@@ -1,8 +1,8 @@
 {
  "id": "medievalmc",
  "name": "Medieval MC (RPG)",
- "revision": 2,
- "description": "RPG medieval de fantasia: classes (mago, paladino, ladino, arqueiro, bruxo...), árvore de habilidades, magia, chefes, dungeons e muita exploração. Versão do grupo: Medieval MC [FABRIC] MMC3 v18 + chat de voz e marcador de lugar para os amigos.",
+ "revision": 3,
+ "description": "RPG medieval de fantasia: classes (mago, paladino, ladino, arqueiro, bruxo...), árvore de habilidades, magia, chefes, dungeons e muita exploração. Versão do grupo: Medieval MC [FABRIC] MMC3 v18 + marcador de lugar para os amigos (Ping Wheel).",
  "folder": "medievalmc",
  "baseVersion": "Fabric 1.21.1",
  "versionName": "Medieval MC 1.21.1",
@@ -13,24 +13,13 @@
  },
  "extraMods": [
   {
-   "file": "voicechat-fabric-1.21.1-2.6.27.jar",
-   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/dyhq1XyO/voicechat-fabric-1.21.1-2.6.27.jar",
-   "sha512": "4ab4e18279bb17b999d67271f45e6eccaaf30b5c86a27693860eaf8dd8d3d3b26030aabcbcfcc51d87b9a28169d753ce96cc8a9e0ceba3619aee9fd1ffc9413c"
-  },
-  {
    "file": "Ping-Wheel-1.12.2-fabric-1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/S05ir9dj/Ping-Wheel-1.12.2-fabric-1.21.1.jar",
    "sha512": "d4d9e1317fba3338597c56ab3eb9266682df960eac824077ee152c189e2a4e373354cd608c6342489d25524e3ca905718db792d53323d7e679efef74510b54e7"
-  },
-  {
-   "file": "sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
-   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/BYhL3BDk/sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
-   "sha512": "b30ca4c5df0e692d779c107c20719d2920021cc44ee07811f2a7c01cf190fc7433798ab35dee10b31a312fd3f1b0f231cc29d04ebd086b82e2068a878080f236"
   }
  ],
  "removeMods": [
-  "tl_skin_cape*.jar",
-  "sound-physics-remastered-fabric-1.21.1-1.4.8.jar"
+  "tl_skin_cape*.jar"
  ],
  "patches": [],
  "files": [
@@ -39,12 +28,7 @@
    "content": "#If maxBlocksBase from veinmining-server.toml is 0, determines how to activate vein mining.\n#Allowed Values: STANDING, CROUCHING, HOLD_KEY_DOWN\nactivationState = \"STANDING\"\n#If maxBlocksBase from veinmining-server.toml is greater than 0, determines how to activate vein mining.\n#Allowed Values: STANDING, CROUCHING, HOLD_KEY_DOWN\nactivationStateWithoutEnchantment = \"CROUCHING\"\nenableEnchantmentWarnings = true\nenableEnchantmentTooltips = true\nenableEnchantmentNotifications = false\n"
   }
  ],
- "keys": {
-  "key_key.voice_chat": "key.keyboard.apostrophe",
-  "key_key.mute_microphone": "key.keyboard.minus",
-  "key_key.disable_voice_chat": "key.keyboard.unknown",
-  "key_key.hide_icons": "key.keyboard.unknown"
- },
+ "keys": {},
  "keysFile": "configureddefaults/options.txt",
  "defaultOptions": "configureddefaults/options.txt",
  "loader": {

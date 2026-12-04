@@ -9,7 +9,7 @@ REVISION (ou APP_VERSION, quando o programa mudar).
 import hashlib, json, os, sys
 
 APP_VERSION = "1.0.1"
-REVISION = 1
+REVISION = 2
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
