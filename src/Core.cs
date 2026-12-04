@@ -36,6 +36,12 @@ namespace ArrangedMods
         }
         public static object Parse(string text) { return S().DeserializeObject(text); }
         public static Dictionary<string, object> Obj(object o) { return o as Dictionary<string, object>; }
+        public static object Get(Dictionary<string, object> d, string k)
+        {
+            object v;
+            return d != null && d.TryGetValue(k, out v) ? v : null;
+        }
+        public static Dictionary<string, object> ObjAt(Dictionary<string, object> d, string k) { return Obj(Get(d, k)); }
         public static object[] Arr(object o)
         {
             if (o == null) return new object[0];
@@ -45,16 +51,17 @@ namespace ArrangedMods
             if (l != null) return l.ToArray();
             return new object[0];
         }
+        public static object[] ArrAt(Dictionary<string, object> d, string k) { return Arr(Get(d, k)); }
         public static string Str(Dictionary<string, object> d, string k)
         {
-            object v;
-            if (d == null || !d.TryGetValue(k, out v) || v == null) return null;
+            object v = Get(d, k);
+            if (v == null) return null;
             return Convert.ToString(v, System.Globalization.CultureInfo.InvariantCulture);
         }
         public static int Int(Dictionary<string, object> d, string k, int def)
         {
-            object v;
-            if (d == null || !d.TryGetValue(k, out v) || v == null) return def;
+            object v = Get(d, k);
+            if (v == null) return def;
             try { return Convert.ToInt32(v); } catch { return def; }
         }
         public static string Write(object o) { return S().Serialize(o); }
@@ -63,13 +70,19 @@ namespace ArrangedMods
             // indentacao simples para arquivos que pessoas podem abrir
             string json = Write(o);
             var sb = new StringBuilder();
-            int ind = 0; bool q = false;
-            for (int i = 0; i < json.Length; i++)
+            int ind = 0; bool q = false, esc = false;
+            foreach (char c in json)
             {
-                char c = json[i];
-                if (c == '"' && (i == 0 || json[i - 1] != '\\' || (i > 1 && json[i - 2] == '\\'))) q = !q;
-                if (q) { sb.Append(c); continue; }
-                if (c == '{' || c == '[') { sb.Append(c).Append('\n').Append(' ', ++ind * 2); }
+                if (q)
+                {
+                    sb.Append(c);
+                    if (esc) esc = false;
+                    else if (c == '\\') esc = true;
+                    else if (c == '"') q = false;
+                    continue;
+                }
+                if (c == '"') { q = true; sb.Append(c); }
+                else if (c == '{' || c == '[') { sb.Append(c).Append('\n').Append(' ', ++ind * 2); }
                 else if (c == '}' || c == ']') { sb.Append('\n').Append(' ', --ind * 2).Append(c); }
                 else if (c == ',') { sb.Append(c).Append('\n').Append(' ', ind * 2); }
                 else if (c == ':') { sb.Append(": "); }
@@ -148,7 +161,8 @@ namespace ArrangedMods
         }
         public static string ActiveDir()
         {
-            string g = Get("minecraft.gamedir");
+            string g = null;
+            try { g = Get("minecraft.gamedir"); } catch { }
             return Paths.Norm(string.IsNullOrEmpty(g) ? Paths.MC : g);
         }
     }
@@ -164,6 +178,8 @@ namespace ArrangedMods
         public Dictionary<string, object> Catalog;
         public int InstalledRevision = -1;   // -1 = nao instalado
         public bool LegacyInstall;           // instalado pelo .bat antigo
+        public bool Incomplete;              // instalacao comecou e nao terminou
+        public bool Offline;                 // pack do grupo instalado, mas sem a lista do site agora
 
         public bool IsCatalog { get { return Catalog != null; } }
         public bool Installed { get { return !IsCatalog || InstalledRevision >= 0 || LegacyInstall; } }
@@ -175,7 +191,9 @@ namespace ArrangedMods
         {
             get
             {
+                if (Offline) return "Instalado (sem a lista)";
                 if (!IsCatalog) return "Pessoal";
+                if (Incomplete) return "Instalação incompleta";
                 if (!Installed) return "Não instalado";
                 if (NeedsUpdate) return "Atualização disponível";
                 return "Pronto para jogar";
@@ -185,46 +203,86 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.0.0";
+        public const string AppVersion = "1.0.1";
+        public const int CatalogFormat = 1;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";
+        // unico lugar de onde o programa aceita bibliotecas do loader (elas rodam dentro do jogo)
+        static readonly string[] AllowedLoaderRepos = { "https://maven.fabricmc.net/" };
         static readonly UTF8Encoding Utf8 = new UTF8Encoding(false);
 
         // ---------- catalogo ----------
-        public static Dictionary<string, object> LoadCatalog(out string warning)
+        static Dictionary<string, object> ParseCatalog(string text, out bool newerFormat)
         {
-            warning = null;
+            newerFormat = false;
+            var parsed = Json.Obj(Json.Parse(text));
+            if (parsed == null) throw new FormatException("lista com formato inválido");
+            int f = Json.Int(parsed, "format", 0);
+            if (f > CatalogFormat) { newerFormat = true; return null; }
+            if (f != CatalogFormat) throw new FormatException("lista com formato desconhecido");
+            if (!(Json.Get(parsed, "packs") is object[] || Json.Get(parsed, "packs") is ArrayList) || Json.ArrAt(parsed, "packs").Length == 0)
+                throw new FormatException("lista sem modpacks");
+            return parsed;
+        }
+
+        public static Dictionary<string, object> LoadCatalog(out string warning, out bool mustUpdateApp)
+        {
+            warning = null; mustUpdateApp = false;
             string src = Environment.GetEnvironmentVariable("AM_CATALOG");
             if (string.IsNullOrEmpty(src)) src = DefaultCatalog;
             string cache = Path.Combine(Paths.AppDir, "catalogo.json");
-            string text = null;
+            string problem;
             try
             {
-                if (File.Exists(src)) text = File.ReadAllText(src, Encoding.UTF8);
-                else text = Net.GetString(src + (src.Contains("?") ? "&" : "?") + "t=" + DateTime.UtcNow.Ticks);
-                var parsed = Json.Obj(Json.Parse(text));
-                if (parsed == null || Json.Int(parsed, "format", 0) != 1) throw new Exception("lista em formato desconhecido");
-                Directory.CreateDirectory(Paths.AppDir);
-                File.WriteAllText(cache, text, Utf8);
+                string text = File.Exists(src) ? File.ReadAllText(src, Encoding.UTF8)
+                    : Net.GetString(src + (src.Contains("?") ? "&" : "?") + "t=" + DateTime.UtcNow.Ticks, 8000);
+                bool newer;
+                var parsed = ParseCatalog(text, out newer);
+                if (newer)
+                {
+                    // ainda da para jogar com a ultima lista salva; so instalar coisa nova precisa do programa novo
+                    mustUpdateApp = true;
+                    warning = "Esta versão do programa ficou velha para a lista de modpacks. Baixe a versão nova no site.";
+                    try
+                    {
+                        bool n2;
+                        if (File.Exists(cache)) return ParseCatalog(File.ReadAllText(cache, Encoding.UTF8), out n2);
+                    }
+                    catch { }
+                    return null;
+                }
+                try { Directory.CreateDirectory(Paths.AppDir); File.WriteAllText(cache, text, Utf8); } catch { }
                 return parsed;
             }
-            catch (Exception e)
+            catch (WebException e) { problem = "Sem internet ou o site não respondeu (" + e.Message + ")."; }
+            catch (FormatException e) { problem = "A lista de modpacks do site está com problema (" + e.Message + "). Avise quem cuida do grupo."; }
+            catch (ArgumentException e) { problem = "A lista de modpacks do site está com problema (" + e.Message + "). Avise quem cuida do grupo."; }
+            catch (Exception e) { problem = "Não consegui carregar a lista de modpacks (" + e.Message + ")."; }
+            try
             {
                 if (File.Exists(cache))
                 {
-                    warning = "Sem internet ou site fora do ar: usando a última lista de modpacks salva.";
-                    return Json.Obj(Json.Parse(File.ReadAllText(cache, Encoding.UTF8)));
+                    bool newer;
+                    var c = ParseCatalog(File.ReadAllText(cache, Encoding.UTF8), out newer);
+                    if (c != null) { warning = problem + " Usando a última lista salva."; return c; }
                 }
-                warning = "Não consegui baixar a lista de modpacks (" + e.Message + "). Verifique a internet.";
-                return null;
             }
+            catch { }
+            warning = problem;
+            return null;
+        }
+
+        static bool SafeName(string n)
+        {
+            return !string.IsNullOrWhiteSpace(n) && n.IndexOfAny(Path.GetInvalidFileNameChars()) < 0 && n.Trim('.', ' ') != "" && !IsReserved(n);
         }
 
         public static string CatalogPackDir(Dictionary<string, object> p)
         {
-            string folder = Json.Str(p, "folder");
-            if (folder == "main") return Paths.MC;
-            return Path.Combine(Paths.Packs, CleanName(Json.Str(p, "id")));
+            if (Json.Str(p, "folder") == "main") return Paths.MC;
+            string id = Json.Str(p, "id");
+            if (!SafeName(id)) return null;
+            return Path.Combine(Paths.Packs, id);
         }
 
         static Dictionary<string, object> ReadJsonFile(string path)
@@ -235,52 +293,79 @@ namespace ArrangedMods
         static void WriteJsonFile(string path, object o)
         {
             Directory.CreateDirectory(Path.GetDirectoryName(path));
+            ClearAttr(path);
             File.WriteAllText(path, Json.Pretty(o), Utf8);
+        }
+        static void WriteText(string path, string text)
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(path));
+            ClearAttr(path);
+            File.WriteAllText(path, text, Utf8);
         }
 
         public static List<PackInfo> GetPacks(Dictionary<string, object> catalog)
         {
             var list = new List<PackInfo>();
             var used = new HashSet<string>();
-            if (catalog != null)
+            foreach (var o in Json.ArrAt(catalog, "packs"))
             {
-                foreach (var o in Json.Arr(catalog.ContainsKey("packs") ? catalog["packs"] : null))
+                var p = Json.Obj(o);
+                string id = Json.Str(p, "id");
+                if (p == null || !SafeName(id)) continue;
+                var pi = new PackInfo();
+                pi.Id = id;
+                pi.Name = Json.Str(p, "name") ?? id;
+                pi.Description = Json.Str(p, "description") ?? "";
+                pi.Catalog = p;
+                pi.Dir = CatalogPackDir(p);
+                if (pi.Dir == null) continue;
+                // a pasta ja e de um modpack pessoal com esse nome: o do grupo vai para outra pasta
+                if (Paths.Norm(pi.Dir) != Paths.Norm(Paths.MC) && File.Exists(Path.Combine(pi.Dir, "modpack.json")) && !File.Exists(Path.Combine(pi.Dir, "arranged-mods.json")))
+                    pi.Dir = pi.Dir + "-grupo";
+                if (used.Contains(Paths.Norm(pi.Dir))) continue;
+                pi.Main = Paths.Norm(pi.Dir) == Paths.Norm(Paths.MC);
+                pi.Version = Json.Str(p, "versionName");
+                var st = ReadJsonFile(Path.Combine(pi.Dir, "arranged-mods.json"));
+                string marker = Json.Str(p, "marker");
+                bool legacy = marker != null && SafeName(marker) && File.Exists(Path.Combine(pi.Dir, marker));
+                if (st != null && Json.Str(st, "id") == pi.Id)
                 {
-                    var p = Json.Obj(o);
-                    if (p == null || Json.Str(p, "id") == null) continue;
-                    var pi = new PackInfo();
-                    pi.Id = Json.Str(p, "id");
-                    pi.Name = Json.Str(p, "name") ?? pi.Id;
-                    pi.Description = Json.Str(p, "description") ?? "";
-                    pi.Catalog = p;
-                    pi.Dir = CatalogPackDir(p);
-                    pi.Main = Paths.Norm(pi.Dir) == Paths.Norm(Paths.MC);
-                    pi.Version = Json.Str(p, "versionName");
-                    var st = ReadJsonFile(Path.Combine(pi.Dir, "arranged-mods.json"));
-                    if (st != null && Json.Str(st, "id") == pi.Id) pi.InstalledRevision = Json.Int(st, "revision", 0);
-                    else
+                    pi.InstalledRevision = Json.Int(st, "revision", 0);
+                    if (pi.InstalledRevision < 0)
                     {
-                        string marker = Json.Str(p, "marker");
-                        if (marker != null && File.Exists(Path.Combine(pi.Dir, marker))) pi.LegacyInstall = true;
+                        // comecou e nao terminou: guarda a revisao anterior, se tinha
+                        pi.Incomplete = true;
+                        int prev = Json.Int(st, "previousRevision", -1);
+                        pi.InstalledRevision = prev;
+                        if (prev < 0 && legacy) pi.LegacyInstall = true;
                     }
-                    list.Add(pi);
-                    used.Add(Paths.Norm(pi.Dir));
                 }
+                else if (legacy) pi.LegacyInstall = true;
+                list.Add(pi);
+                used.Add(Paths.Norm(pi.Dir));
             }
             if (!used.Contains(Paths.Norm(Paths.MC)))
             {
-                var m = ReadJsonFile(Paths.MainMeta);
-                var pi = new PackInfo { Dir = Paths.MC, Main = true };
-                pi.Name = m != null ? Json.Str(m, "name") : "Principal";
-                pi.Version = m != null ? Json.Str(m, "version") : null;
-                pi.Description = "A pasta normal do Minecraft (.minecraft).";
+                var pi = OfflineGroupPack(Paths.MC);
+                if (pi == null)
+                {
+                    var m = ReadJsonFile(Paths.MainMeta);
+                    pi = new PackInfo { Dir = Paths.MC };
+                    pi.Name = (m != null ? Json.Str(m, "name") : null) ?? "Principal";
+                    pi.Version = m != null ? Json.Str(m, "version") : null;
+                    pi.Description = "A pasta normal do Minecraft (.minecraft).";
+                }
+                pi.Main = true;
                 list.Add(pi);
+                used.Add(Paths.Norm(Paths.MC));
             }
             if (Directory.Exists(Paths.Packs))
             {
                 foreach (var d in Directory.GetDirectories(Paths.Packs).OrderBy(x => x))
                 {
                     if (used.Contains(Paths.Norm(d))) continue;
+                    var og = OfflineGroupPack(d);
+                    if (og != null) { list.Add(og); continue; }
                     var j = ReadJsonFile(Path.Combine(d, "modpack.json"));
                     if (j == null) continue;
                     var pi = new PackInfo { Dir = d, Name = Json.Str(j, "name") ?? Path.GetFileName(d), Version = Json.Str(j, "version") };
@@ -289,6 +374,19 @@ namespace ArrangedMods
                 }
             }
             return list;
+        }
+
+        // modpack do grupo ja instalado, quando a lista do site nao esta disponivel: da para jogar, nao para instalar
+        static PackInfo OfflineGroupPack(string dir)
+        {
+            var st = ReadJsonFile(Path.Combine(dir, "arranged-mods.json"));
+            if (st == null || Json.Int(st, "revision", -1) < 0) return null;
+            var pi = new PackInfo { Dir = dir };
+            pi.Name = Json.Str(st, "name") ?? Json.Str(st, "id") ?? Path.GetFileName(dir);
+            pi.Version = Json.Str(st, "versionName");
+            pi.Offline = true;
+            pi.Description = "Modpack do grupo já instalado. A lista do site não está disponível agora: dá para jogar, mas para atualizar ou reparar é preciso internet (ou a versão nova do programa).";
+            return pi;
         }
 
         public static string[] GetVersions()
@@ -309,7 +407,7 @@ namespace ArrangedMods
                     foreach (ManagementObject o in s.Get())
                     {
                         string cl = Convert.ToString(o["CommandLine"]) ?? "";
-                        if (Regex.IsMatch(cl, "tlauncher|minecraft|KnotClient", RegexOptions.IgnoreCase)) return true;
+                        if (Regex.IsMatch(cl, "tlauncher|KnotClient|net\\.minecraft\\.client", RegexOptions.IgnoreCase)) return true;
                     }
             }
             catch { }
@@ -321,11 +419,21 @@ namespace ArrangedMods
         }
 
         // ---------- modpacks pessoais / troca ----------
+        static readonly string[] Reserved = { "CON", "PRN", "AUX", "NUL", "COM1", "COM2", "COM3", "COM4", "COM5", "COM6", "COM7", "COM8", "COM9", "LPT1", "LPT2", "LPT3", "LPT4", "LPT5", "LPT6", "LPT7", "LPT8", "LPT9" };
+        static bool IsReserved(string n)
+        {
+            string b = n.Trim().Split('.')[0].Trim().ToUpperInvariant();
+            return Reserved.Contains(b);
+        }
+
         public static string CleanName(string n)
         {
             n = (n ?? "").Trim();
             foreach (char c in Path.GetInvalidFileNameChars()) n = n.Replace(c.ToString(), "");
-            return n.Trim('.', ' ');
+            n = n.Replace("%", "").Replace("!", "").Replace("^", "");   // o cmd expande %VAR% e !VAR!
+            n = n.Trim('.', ' ');
+            if (IsReserved(n)) n = n + "-pack";
+            return n;
         }
 
         public static void EnsureLinks(string dir)
@@ -337,31 +445,66 @@ namespace ArrangedMods
                 Directory.CreateDirectory(target);
                 string link = Path.Combine(dir, s);
                 if (Directory.Exists(link) || File.Exists(link)) continue;
-                var psi = new ProcessStartInfo("cmd.exe", "/c mklink /J \"" + link + "\" \"" + target + "\"");
+                var psi = new ProcessStartInfo("cmd.exe", "/d /c mklink /J \"" + link + "\" \"" + target + "\"");
                 psi.CreateNoWindow = true; psi.UseShellExecute = false;
                 var pr = Process.Start(psi); pr.WaitForExit();
                 if (!Directory.Exists(link)) throw new UserMessageException("Não consegui criar o atalho da pasta " + s + ".");
             }
         }
 
+        static void CheckUniqueName(string name, List<PackInfo> existing, PackInfo self)
+        {
+            if (existing.Any(p => p != self && string.Equals(p.Name, name, StringComparison.OrdinalIgnoreCase)))
+                throw new UserMessageException("Já existe um modpack chamado '" + name + "'.");
+        }
+
         public static string NewPersonalPack(string name, string version, List<PackInfo> existing)
         {
+            name = (name ?? "").Trim();
             string folder = CleanName(name);
             if (folder == "") throw new UserMessageException("Escolha um nome para o modpack.");
-            if (existing.Any(p => string.Equals(p.Name, name.Trim(), StringComparison.OrdinalIgnoreCase)))
-                throw new UserMessageException("Já existe um modpack chamado '" + name.Trim() + "'.");
+            CheckUniqueName(name, existing, null);
             string dir = Path.Combine(Paths.Packs, folder);
+            if (existing.Any(p => Paths.Norm(p.Dir) == Paths.Norm(dir) || (p.Id != null && string.Equals(p.Id, folder, StringComparison.OrdinalIgnoreCase))))
+                throw new UserMessageException("Esse nome é reservado para um modpack do grupo. Escolha outro nome.");
             if (Directory.Exists(dir)) throw new UserMessageException("A pasta '" + folder + "' já existe em .minecraft-modpacks.");
-            EnsureLinks(dir);
-            Directory.CreateDirectory(Path.Combine(dir, "mods"));
-            string opt = Path.Combine(Paths.MC, "options.txt");
-            if (File.Exists(opt)) File.Copy(opt, Path.Combine(dir, "options.txt"));
-            WriteJsonFile(Path.Combine(dir, "modpack.json"), new Dictionary<string, object> { { "name", name.Trim() }, { "version", version ?? "" } });
+            try
+            {
+                EnsureLinks(dir);
+                Directory.CreateDirectory(Path.Combine(dir, "mods"));
+                string opt = Path.Combine(Paths.MC, "options.txt");
+                if (File.Exists(opt)) File.Copy(opt, Path.Combine(dir, "options.txt"));
+                WriteJsonFile(Path.Combine(dir, "modpack.json"), new Dictionary<string, object> { { "name", name }, { "version", version ?? "" } });
+            }
+            catch
+            {
+                RemovePackFolder(dir);
+                throw;
+            }
             return dir;
         }
 
-        public static void SavePersonal(PackInfo p, string name, string version)
+        // apaga uma pasta de modpack sem entrar nos atalhos (junctions) das pastas compartilhadas
+        static void RemovePackFolder(string dir)
         {
+            try
+            {
+                if (!Directory.Exists(dir)) return;
+                foreach (var s in Paths.Shared)
+                {
+                    var l = new DirectoryInfo(Path.Combine(dir, s));
+                    if (l.Exists && (l.Attributes & FileAttributes.ReparsePoint) != 0) l.Delete(false);
+                }
+                Directory.Delete(dir, true);
+            }
+            catch { }
+        }
+
+        public static void SavePersonal(PackInfo p, string name, string version, List<PackInfo> existing)
+        {
+            name = (name ?? "").Trim();
+            if (name == "") throw new UserMessageException("Escolha um nome.");
+            CheckUniqueName(name, existing, p);
             var o = new Dictionary<string, object> { { "name", name }, { "version", version ?? "" } };
             if (p.Main) WriteJsonFile(Paths.MainMeta, o);
             else WriteJsonFile(Path.Combine(p.Dir, "modpack.json"), o);
@@ -387,6 +530,18 @@ namespace ArrangedMods
         // ---------- utilidades de arquivo ----------
         static void ClearAttr(string p) { if (File.Exists(p)) File.SetAttributes(p, FileAttributes.Normal); }
 
+        static List<KeyValuePair<string, string>> ReadOptions(string path)
+        {
+            var r = new List<KeyValuePair<string, string>>();
+            if (!File.Exists(path)) return r;
+            foreach (var l in File.ReadAllLines(path, Encoding.UTF8))
+            {
+                int i = l.IndexOf(':');
+                if (i > 0) r.Add(new KeyValuePair<string, string>(l.Substring(0, i), l.Substring(i + 1)));
+            }
+            return r;
+        }
+
         static void SetLines(string path, char sep, IDictionary<string, string> pairs)
         {
             var lines = File.Exists(path) ? new List<string>(File.ReadAllLines(path, Encoding.UTF8)) : new List<string>();
@@ -402,9 +557,19 @@ namespace ArrangedMods
             File.WriteAllLines(path, lines, Utf8);
         }
 
+        // Primeira instalacao: as configuracoes padrao do pack (resource packs, interface...) entram
+        // no options.txt que ja existe; so o idioma da pessoa e mantido.
+        static void MergePackOptions(string opt, List<KeyValuePair<string, string>> packOpts)
+        {
+            var pairs = new Dictionary<string, string>();
+            foreach (var kv in packOpts) if (kv.Key != "lang") pairs[kv.Key] = kv.Value;
+            if (pairs.Count > 0) SetLines(opt, ':', pairs);
+        }
+
         static bool SafeRel(string rel)
         {
-            return !string.IsNullOrEmpty(rel) && !rel.Contains("..") && !rel.StartsWith("/") && !rel.StartsWith("\\") && !rel.Contains(":");
+            if (string.IsNullOrEmpty(rel) || rel.Contains("..") || rel.StartsWith("/") || rel.StartsWith("\\") || rel.Contains(":")) return false;
+            return rel.Split('/', '\\').All(s => s.Length > 0 && s.IndexOfAny(Path.GetInvalidFileNameChars()) < 0);
         }
         static string Combine(string dir, string rel) { return Path.Combine(dir, rel.Replace('/', '\\')); }
 
@@ -413,17 +578,38 @@ namespace ArrangedMods
             return Regex.IsMatch(name, "^" + Regex.Escape(pattern).Replace("\\*", ".*").Replace("\\?", ".") + "$", RegexOptions.IgnoreCase);
         }
 
+        static string Need(Dictionary<string, object> d, string k, string what)
+        {
+            string v = Json.Str(d, k);
+            if (string.IsNullOrEmpty(v)) throw new UserMessageException("A lista de modpacks está incompleta (falta " + what + "). Avise quem cuida do grupo.");
+            return v;
+        }
+
         // ---------- instalacao de um modpack do catalogo ----------
         public static void Install(PackInfo pack, Action<string> log, Action<int, int, string> progress)
         {
             var p = pack.Catalog;
             string dir = pack.Dir;
             string MC = Paths.MC;
+
+            // a lista vem da internet: confere tudo que vira caminho ou endereco antes de comecar
+            string baseV = Need(p, "baseVersion", "baseVersion");
+            string vname = Need(p, "versionName", "versionName");
+            if (!SafeName(baseV) || !SafeName(vname)) throw new UserMessageException("Nome de versão inválido na lista de modpacks.");
+            var mr = Json.ObjAt(p, "mrpack");
+            string mrUrl = Need(mr, "url", "o link do modpack"), mrSha1 = Need(mr, "sha1", "o hash do modpack");
+            if (!IsModrinth(mrUrl)) throw new UserMessageException("Link inesperado na lista: " + mrUrl);
+            var loader = Json.ObjAt(p, "loader");
+            string repo = Need(loader, "repo", "o repositório do loader");
+            if (!AllowedLoaderRepos.Contains(repo)) throw new UserMessageException("Repositório de bibliotecas não permitido na lista: " + repo);
+            string marker = Json.Str(p, "marker");
+            if (marker != null && !SafeName(marker)) throw new UserMessageException("Nome de arquivo inválido na lista: " + marker);
+
             if (!TLauncherProps.Exists && !Paths.Test)
                 throw new PrereqException("Não achei o TLauncher neste computador.");
-            string baseV = Json.Str(p, "baseVersion");
             string srcJson = Path.Combine(MC, "versions", baseV, baseV + ".json");
-            if (!File.Exists(srcJson)) throw new PrereqException("Falta a versão " + baseV + " no TLauncher.");
+            string srcJar = Path.Combine(MC, "versions", baseV, baseV + ".jar");
+            if (!File.Exists(srcJson) || !File.Exists(srcJar)) throw new PrereqException("Falta a versão " + baseV + " no TLauncher.");
             RequireClosed();
             var drive = new DriveInfo(Path.GetPathRoot(Path.GetFullPath(MC)));
             if (drive.AvailableFreeSpace < 3L * 1024 * 1024 * 1024) throw new UserMessageException("Pouco espaço no disco. Libere pelo menos 3 GB e tente de novo.");
@@ -436,7 +622,6 @@ namespace ArrangedMods
             log("Preparando a pasta do modpack...");
             string mods = Path.Combine(dir, "mods");
             string state = Path.Combine(dir, "arranged-mods.json");
-            string marker = Json.Str(p, "marker");
             string markerPath = marker != null ? Path.Combine(dir, marker) : null;
             bool again = File.Exists(state) || (markerPath != null && File.Exists(markerPath));
             if (again) log("Achei uma instalação anterior: vou conferir tudo e baixar só o que falta.");
@@ -447,15 +632,30 @@ namespace ArrangedMods
                 log("Seus mods antigos foram guardados em: " + bk);
             }
             Directory.CreateDirectory(mods);
-            WriteJsonFile(state, new Dictionary<string, object> { { "id", pack.Id }, { "revision", -1 }, { "status", "instalando" } });
-            if (markerPath != null && !File.Exists(markerPath)) File.WriteAllText(markerPath, "instalacao em andamento (Arranged Mods)\r\n");
+            var prevState = ReadJsonFile(state);
+            int prevRev = prevState != null ? Json.Int(prevState, "revision", -1) : -1;
+            if (prevRev < 0 && prevState != null) prevRev = Json.Int(prevState, "previousRevision", -1);
+            bool firstInstall = !again;
+            if (prevState != null && Json.Get(prevState, "firstInstall") != null) firstInstall = Convert.ToBoolean(Json.Get(prevState, "firstInstall"));
+            WriteJsonFile(state, new Dictionary<string, object> { { "id", pack.Id }, { "revision", -1 }, { "previousRevision", prevRev }, { "firstInstall", firstInstall }, { "status", "instalando" } });
+            if (markerPath != null && !File.Exists(markerPath)) WriteText(markerPath, "instalacao em andamento (Arranged Mods)\r\n");
 
-            // 2. modpack (.mrpack)
-            var mr = Json.Obj(p["mrpack"]);
-            string mrFile = Path.Combine(tmp, CleanName(pack.Id) + ".mrpack");
-            log("Baixando o modpack (" + Json.Int(mr, "sizeMB", 0) + " MB)...");
-            progress(0, 1, "Baixando o modpack");
-            Net.Download(Json.Str(mr, "url"), mrFile, "SHA1", Json.Str(mr, "sha1"), null);
+            // 2. modpack (.mrpack): fica guardado para as proximas atualizacoes
+            string mrFile = Path.Combine(tmp, CleanName(pack.Id) + "-" + mrSha1.ToLowerInvariant() + ".mrpack");
+            foreach (var old in Directory.GetFiles(tmp, CleanName(pack.Id) + "-*.mrpack"))
+                if (!string.Equals(old, mrFile, StringComparison.OrdinalIgnoreCase)) try { File.Delete(old); } catch { }
+            int sizeMB = Json.Int(mr, "sizeMB", 0);
+            bool cached = File.Exists(mrFile) && Net.Hash(mrFile, "SHA1") == mrSha1.ToLowerInvariant();
+            log(cached ? "Conferindo o modpack (já estava baixado)..." : "Baixando o modpack (" + sizeMB + " MB)...");
+            long lastTick = 0;
+            Net.Download(mrUrl, mrFile, "SHA1", mrSha1, (got, len) =>
+            {
+                long now = Environment.TickCount;
+                if (now - lastTick < 250 && got != len) return;
+                lastTick = now;
+                int tot = len > 0 ? (int)(len / 1048576) : sizeMB;
+                progress((int)(got / 1048576), Math.Max(1, tot), "Baixando o modpack (MB)");
+            });
 
             object[] files;
             using (var zip = ZipFile.OpenRead(mrFile))
@@ -463,28 +663,29 @@ namespace ArrangedMods
                 var e = zip.GetEntry("modrinth.index.json");
                 if (e == null) throw new UserMessageException("Arquivo do modpack corrompido.");
                 using (var r = new StreamReader(e.Open(), Encoding.UTF8))
-                    files = Json.Arr(Json.Obj(Json.Parse(r.ReadToEnd()))["files"]);
+                    files = Json.ArrAt(Json.Obj(Json.Parse(r.ReadToEnd())), "files");
 
                 // 3. mods e arquivos do pack
-                var extras = Json.Arr(p.ContainsKey("extraMods") ? p["extraMods"] : null);
-                var libs = Json.Arr(Json.Obj(p["loader"])["libraries"]);
+                var extras = Json.ArrAt(p, "extraMods");
+                var libs = Json.ArrAt(loader, "libraries");
                 int total = files.Length + extras.Length + libs.Length, n = 0;
                 log("Baixando " + files.Length + " mods e pacotes do modpack...");
                 foreach (var fo in files)
                 {
                     var f = Json.Obj(fo); n++;
-                    var env = Json.Obj(f.ContainsKey("env") ? f["env"] : null);
+                    var env = Json.ObjAt(f, "env");
                     if (env != null && Json.Str(env, "client") == "unsupported") continue;
                     string rel = Json.Str(f, "path");
                     if (!SafeRel(rel)) continue;
-                    string url = Convert.ToString(Json.Arr(f["downloads"]).FirstOrDefault());
-                    if (new Uri(url).Host != "cdn.modrinth.com") throw new UserMessageException("Link inesperado no modpack: " + url);
+                    string url = Convert.ToString(Json.ArrAt(f, "downloads").FirstOrDefault());
+                    if (!IsModrinth(url)) throw new UserMessageException("Link inesperado no modpack: " + url);
                     progress(n, total, Path.GetFileName(rel));
-                    Net.Download(url, Combine(dir, rel), "SHA512", Json.Str(Json.Obj(f["hashes"]), "sha512"), null);
+                    Net.Download(url, Combine(dir, rel), "SHA512", Json.Str(Json.ObjAt(f, "hashes"), "sha512"), null);
                 }
 
                 // 4. configuracoes do pack
                 log("Copiando configurações, texturas e shaders do pack...");
+                int skippedLong = 0;
                 foreach (var pre in new[] { "overrides/", "client-overrides/" })
                     foreach (var en in zip.Entries)
                     {
@@ -492,10 +693,30 @@ namespace ArrangedMods
                         string rel = en.FullName.Substring(pre.Length);
                         if (!SafeRel(rel)) continue;
                         string dest = Combine(dir, rel);
+                        if (rel == "options.txt" && File.Exists(dest))
+                        {
+                            // nunca apaga as configuracoes da pessoa; na primeira vez, aplica as do pack por cima
+                            if (firstInstall)
+                                using (var rr = new StreamReader(en.Open(), Encoding.UTF8))
+                                {
+                                    string tmpOpt = Path.Combine(tmp, "pack-options.txt");
+                                    File.WriteAllText(tmpOpt, rr.ReadToEnd(), Utf8);
+                                    MergePackOptions(dest, ReadOptions(tmpOpt));
+                                    File.Delete(tmpOpt);
+                                }
+                            continue;
+                        }
+                        if (dest.Length >= 259)
+                        {
+                            // o Windows nao aceita caminho tao comprido (acontece com usuario de nome longo)
+                            skippedLong++;
+                            continue;
+                        }
                         Directory.CreateDirectory(Path.GetDirectoryName(dest));
                         ClearAttr(dest);
                         en.ExtractToFile(dest, true);
                     }
+                if (skippedLong > 0) log("Aviso: " + skippedLong + " arquivo(s) do pack não foram copiados porque o caminho ficaria comprido demais para o Windows (normalmente são arquivos internos de shaders).");
 
                 // 5. mods extras do grupo
                 log("Baixando os mods extras do grupo...");
@@ -503,8 +724,9 @@ namespace ArrangedMods
                 {
                     var x = Json.Obj(xo); n++;
                     string url = Json.Str(x, "url");
-                    if (new Uri(url).Host != "cdn.modrinth.com") throw new UserMessageException("Link inesperado na lista: " + url);
-                    string fn = Path.GetFileName(Json.Str(x, "file"));
+                    if (!IsModrinth(url)) throw new UserMessageException("Link inesperado na lista: " + url);
+                    string fn = Path.GetFileName(Json.Str(x, "file") ?? "");
+                    if (!SafeName(fn)) continue;
                     progress(n, total, fn);
                     Net.Download(url, Path.Combine(mods, fn), "SHA512", Json.Str(x, "sha512"), null);
                 }
@@ -514,27 +736,30 @@ namespace ArrangedMods
                 {
                     var expected = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
                     foreach (var fo in files) { string rel = Json.Str(Json.Obj(fo), "path"); if (rel != null && rel.StartsWith("mods/")) expected.Add(Path.GetFileName(rel)); }
-                    foreach (var xo in extras) expected.Add(Path.GetFileName(Json.Str(Json.Obj(xo), "file")));
+                    foreach (var xo in extras) expected.Add(Path.GetFileName(Json.Str(Json.Obj(xo), "file") ?? ""));
                     foreach (var en in zip.Entries) if (en.FullName.StartsWith("overrides/mods/") && en.Name.EndsWith(".jar")) expected.Add(en.Name);
                     string rem = Path.Combine(dir, "mods-removidos");
                     foreach (var f in Directory.GetFiles(mods))
                     {
                         if (expected.Contains(Path.GetFileName(f))) continue;
-                        Directory.CreateDirectory(rem);
-                        string dest = Path.Combine(rem, Path.GetFileName(f));
-                        if (File.Exists(dest)) { ClearAttr(dest); File.Delete(dest); }
-                        File.Move(f, dest);
+                        MoveTo(f, rem);
                         log("Removido da pasta mods (não faz mais parte do modpack): " + Path.GetFileName(f));
                     }
                 }
 
                 // 7. correcoes
                 log("Aplicando correções (Java, skin do TLauncher, teclas, configurações)...");
-                ApplyFixes(p, dir, mods);
+                ApplyFixes(p, dir, mods, firstInstall);
+                // modpack em pasta propria: na primeira vez, usa o idioma que a pessoa ja usa no Minecraft
+                if (firstInstall && !pack.Main)
+                {
+                    var lang = ReadOptions(Path.Combine(MC, "options.txt")).FirstOrDefault(kv => kv.Key == "lang");
+                    if (!string.IsNullOrEmpty(lang.Value)) SetLines(Path.Combine(dir, "options.txt"), ':', new Dictionary<string, string> { { "lang", lang.Value } });
+                }
 
                 // 8. versao no TLauncher
-                log("Criando a versão \"" + pack.Version + "\" no TLauncher...");
-                CreateVersion(p, MC, baseV, srcJson, (name) => { n++; progress(n, total, name); });
+                log("Criando a versão \"" + vname + "\" no TLauncher...");
+                CreateVersion(p, repo, MC, baseV, vname, srcJson, srcJar, (name) => { n++; progress(n, total, name); });
             }
 
             // 9. TLauncher: pasta, versao e memoria
@@ -544,57 +769,70 @@ namespace ArrangedMods
                 long ramGB = (long)Math.Round(new Microsoft.VisualBasic.Devices.ComputerInfo().TotalPhysicalMemory / 1073741824.0);
                 int ram = ramGB >= 14 ? 6144 : ramGB >= 11 ? 5120 : 4096;
                 TLauncherProps.Set(new Dictionary<string, string> {
-                    { "minecraft.gamedir", dir }, { "login.version.game", pack.Version },
+                    { "minecraft.gamedir", dir }, { "login.version.game", vname },
                     { "minecraft.memory.ram3", ram.ToString() }, { "minecraft.versions.modified", "true" } });
                 log("Memória do jogo: " + (ram / 1024) + " GB (seu PC tem " + ramGB + " GB)");
                 if (ramGB < 8) log("Aviso: seu PC tem menos de 8 GB de RAM. O jogo pode ficar pesado.");
             }
-            try { File.Delete(mrFile); } catch { }
             WriteJsonFile(state, new Dictionary<string, object> {
-                { "id", pack.Id }, { "revision", Json.Int(p, "revision", 0) }, { "installed", DateTime.Now.ToString("yyyy-MM-dd HH:mm") }, { "app", AppVersion } });
-            if (markerPath != null) File.WriteAllText(markerPath, pack.Name + " instalado pelo Arranged Mods em " + DateTime.Now + "\r\n");
+                { "id", pack.Id }, { "name", pack.Name }, { "versionName", vname }, { "revision", Json.Int(p, "revision", 0) }, { "installed", DateTime.Now.ToString("yyyy-MM-dd HH:mm") }, { "app", AppVersion } });
+            if (markerPath != null) WriteText(markerPath, pack.Name + " instalado pelo Arranged Mods em " + DateTime.Now + "\r\n");
             pack.InstalledRevision = Json.Int(p, "revision", 0);
             pack.LegacyInstall = false;
+            pack.Incomplete = false;
             log("PRONTO!");
         }
 
-        static void ApplyFixes(Dictionary<string, object> p, string dir, string mods)
+        static bool IsModrinth(string url)
+        {
+            Uri u;
+            return Uri.TryCreate(url, UriKind.Absolute, out u) && u.Scheme == "https" && u.Host == "cdn.modrinth.com";
+        }
+
+        static void MoveTo(string file, string folder)
+        {
+            Directory.CreateDirectory(folder);
+            string dest = Path.Combine(folder, Path.GetFileName(file));
+            if (File.Exists(dest)) { ClearAttr(dest); File.Delete(dest); }
+            ClearAttr(file);
+            File.Move(file, dest);
+        }
+
+        static void ApplyFixes(Dictionary<string, object> p, string dir, string mods, bool firstInstall)
         {
             string rem = Path.Combine(dir, "mods-removidos");
-            foreach (var g in Json.Arr(p.ContainsKey("removeMods") ? p["removeMods"] : null))
+            foreach (var g in Json.ArrAt(p, "removeMods"))
                 foreach (var f in Directory.GetFiles(mods))
-                    if (Glob(Path.GetFileName(f), Convert.ToString(g)))
-                    {
-                        Directory.CreateDirectory(rem);
-                        string dest = Path.Combine(rem, Path.GetFileName(f));
-                        if (File.Exists(dest)) { ClearAttr(dest); File.Delete(dest); }
-                        File.Move(f, dest);
-                    }
+                    if (Glob(Path.GetFileName(f), Convert.ToString(g))) MoveTo(f, rem);
 
-            foreach (var pa in Json.Arr(p.ContainsKey("patches") ? p["patches"] : null))
+            foreach (var pa in Json.ArrAt(p, "patches"))
                 if (Convert.ToString(pa) == "c2me-java21") PatchC2me(mods);
 
-            foreach (var fo in Json.Arr(p.ContainsKey("files") ? p["files"] : null))
+            foreach (var fo in Json.ArrAt(p, "files"))
             {
                 var f = Json.Obj(fo);
                 string rel = Json.Str(f, "path");
-                if (!SafeRel(rel)) continue;
-                string dest = Combine(dir, rel);
-                Directory.CreateDirectory(Path.GetDirectoryName(dest));
-                ClearAttr(dest);
-                File.WriteAllText(dest, Json.Str(f, "content"), Utf8);
+                if (!SafeRel(rel) || rel.EndsWith(".jar", StringComparison.OrdinalIgnoreCase)) continue;
+                WriteText(Combine(dir, rel), Json.Str(f, "content") ?? "");
             }
 
-            var keys = Json.Obj(p.ContainsKey("keys") ? p["keys"] : null);
+            string opt = Path.Combine(dir, "options.txt");
+            string defOpt = Json.Str(p, "defaultOptions");
+            string defPath = defOpt != null && SafeRel(defOpt) ? Combine(dir, defOpt) : null;
+            if (defPath != null && File.Exists(defPath))
+            {
+                if (!File.Exists(opt)) File.Copy(defPath, opt);
+                // quem abriu a versao base antes ja tem options.txt: na primeira instalacao, aplica as do pack
+                else if (firstInstall) MergePackOptions(opt, ReadOptions(defPath));
+            }
+
+            var keys = Json.ObjAt(p, "keys");
             if (keys != null && keys.Count > 0)
             {
                 var pairs = keys.ToDictionary(kv => kv.Key, kv => Convert.ToString(kv.Value));
                 string kf = Json.Str(p, "keysFile");
                 if (kf != null && SafeRel(kf)) SetLines(Combine(dir, kf), ':', pairs);
                 // as teclas vao direto no options.txt (o Default Options nunca mexe em tecla que ja esta la)
-                string opt = Path.Combine(dir, "options.txt");
-                string defOpt = Json.Str(p, "defaultOptions");
-                if (!File.Exists(opt) && defOpt != null && SafeRel(defOpt) && File.Exists(Combine(dir, defOpt))) File.Copy(Combine(dir, defOpt), opt);
                 SetLines(opt, ':', pairs);
             }
         }
@@ -621,30 +859,32 @@ namespace ArrangedMods
             }
         }
 
-        static void CreateVersion(Dictionary<string, object> p, string MC, string baseV, string srcJson, Action<string> tick)
+        static void CreateVersion(Dictionary<string, object> p, string repo, string MC, string baseV, string vname, string srcJson, string srcJar, Action<string> tick)
         {
-            string vname = Json.Str(p, "versionName");
-            var loader = Json.Obj(p["loader"]);
-            string repo = Json.Str(loader, "repo");
-            var libs = Json.Arr(loader["libraries"]);
+            var libs = Json.ArrAt(Json.ObjAt(p, "loader"), "libraries");
             string vdir = Path.Combine(MC, "versions", vname);
             Directory.CreateDirectory(vdir);
             var vj = Json.Obj(Json.Parse(File.ReadAllText(srcJson, Encoding.UTF8)));
-            var keep = Json.Arr(vj["libraries"]).Where(l => Json.Str(Json.Obj(l), "url") != repo).ToList();
-            foreach (var lo in libs) keep.Add(new Dictionary<string, object> { { "name", Json.Str(Json.Obj(lo), "name") }, { "url", repo } });
+            if (vj == null) throw new PrereqException("A versão " + baseV + " do TLauncher está estragada.");
+            var keep = Json.ArrAt(vj, "libraries").Where(l => Json.Str(Json.Obj(l), "url") != repo).ToList();
+            foreach (var lo in libs)
+            {
+                string name = Json.Str(Json.Obj(lo), "name");
+                if (name != null) keep.Add(new Dictionary<string, object> { { "name", name }, { "url", repo } });
+            }
             vj["libraries"] = keep.ToArray();
             vj["id"] = vname;
-            File.WriteAllText(Path.Combine(vdir, vname + ".json"), Json.Write(vj), Utf8);
+            WriteText(Path.Combine(vdir, vname + ".json"), Json.Write(vj));
             string jar = Path.Combine(vdir, vname + ".jar");
             ClearAttr(jar);
-            File.Copy(Path.Combine(MC, "versions", baseV, baseV + ".jar"), jar, true);
+            File.Copy(srcJar, jar, true);
             string add = Path.Combine(MC, "versions", baseV, "TLauncherAdditional.json");
             if (File.Exists(add)) { string d = Path.Combine(vdir, "TLauncherAdditional.json"); ClearAttr(d); File.Copy(add, d, true); }
             foreach (var lo in libs)
             {
                 var l = Json.Obj(lo);
                 string rel = Json.Str(l, "path");
-                if (!SafeRel(rel)) continue;
+                if (!SafeRel(rel) || !rel.EndsWith(".jar")) continue;
                 tick(Path.GetFileName(rel));
                 Net.Download(repo + rel, Combine(Path.Combine(MC, "libraries"), rel), "SHA1", Json.Str(l, "sha1"), null);
             }
@@ -652,22 +892,27 @@ namespace ArrangedMods
     }
 
     // ---------- downloads com conferencia ----------
+    public class HashMismatchException : Exception
+    {
+        public HashMismatchException() : base("o arquivo baixado é diferente do esperado") { }
+    }
+
     public static class Net
     {
         static Net() { ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12; ServicePointManager.DefaultConnectionLimit = 8; }
 
-        static HttpWebRequest Req(string url)
+        static HttpWebRequest Req(string url, int timeout)
         {
             var r = (HttpWebRequest)WebRequest.Create(url);
             r.UserAgent = Core.UA;
-            r.Timeout = 30000; r.ReadWriteTimeout = 60000;
+            r.Timeout = timeout; r.ReadWriteTimeout = Math.Max(timeout, 30000);
             r.AutomaticDecompression = DecompressionMethods.GZip | DecompressionMethods.Deflate;
             return r;
         }
 
-        public static string GetString(string url)
+        public static string GetString(string url, int timeout)
         {
-            using (var resp = Req(url).GetResponse())
+            using (var resp = Req(url, timeout).GetResponse())
             using (var r = new StreamReader(resp.GetResponseStream(), Encoding.UTF8)) return r.ReadToEnd();
         }
 
@@ -681,15 +926,18 @@ namespace ArrangedMods
         public static void Download(string url, string dest, string algo, string hash, Action<long, long> prog)
         {
             hash = (hash ?? "").ToLowerInvariant();
+            if (hash == "") throw new UserMessageException("A lista de modpacks não tem o código de conferência de " + Path.GetFileName(dest) + ". Avise quem cuida do grupo.");
             Directory.CreateDirectory(Path.GetDirectoryName(dest));
             if (File.Exists(dest) && Hash(dest, algo) == hash) return;
             string part = dest + ".part";
             Exception last = null;
+            int mismatches = 0;
             for (int i = 1; i <= 3; i++)
             {
                 try
                 {
-                    using (var resp = Req(url).GetResponse())
+                    if (File.Exists(part)) { File.SetAttributes(part, FileAttributes.Normal); File.Delete(part); }
+                    using (var resp = Req(url, 30000).GetResponse())
                     using (var s = resp.GetResponseStream())
                     using (var o = File.Create(part))
                     {
@@ -703,12 +951,15 @@ namespace ArrangedMods
                         File.Move(part, dest);
                         return;
                     }
-                    last = new Exception("arquivo veio diferente do esperado");
+                    mismatches++;
+                    last = new HashMismatchException();
                 }
                 catch (Exception e) { last = e; }
                 try { File.Delete(part); } catch { }
                 System.Threading.Thread.Sleep(2000 * i);
             }
+            if (mismatches == 3)
+                throw new UserMessageException("O arquivo " + Path.GetFileName(dest) + " veio diferente do que a lista de modpacks espera. Provavelmente a lista precisa ser corrigida: avise quem cuida do grupo.");
             throw new UserMessageException("Não consegui baixar " + Path.GetFileName(dest) + " (" + (last != null ? last.Message : "") + "). Verifique a internet e tente de novo: o que já baixou não se perde.");
         }
     }

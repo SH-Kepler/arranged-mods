@@ -20,14 +20,17 @@ namespace ArrangedMods
 
         Dictionary<string, object> catalog;
         List<PackInfo> packs = new List<PackInfo>();
-        bool busy;
+        bool busy, loading;
 
         Panel top;
         ListView lv;
         Label lName, lDesc, lInfo, lStatus, lUpdate;
-        Button bMain, bTL, bFolder, bNew, bVer, bRen, bReload;
+        Button bMain, bTL, bFolder, bRepair, bNew, bVer, bRen, bReload;
         ProgressBar bar;
         TextBox log;
+
+        float k = 1f;
+        int S(int v) { return (int)Math.Round(v * k); }
 
         public MainForm()
         {
@@ -44,7 +47,7 @@ namespace ArrangedMods
             top = new Panel { Dock = DockStyle.Top, Height = S(64), BackColor = Dark };
             var title = new Label { Text = "Arranged Mods", Font = fTitle, ForeColor = Color.White, AutoSize = true, Location = new Point(S(16), S(6)) };
             var sub = new Label { Text = "Os modpacks do grupo, sempre iguais para todo mundo.", ForeColor = Color.FromArgb(176, 190, 197), AutoSize = true, Location = new Point(S(18), S(38)) };
-            lUpdate = new Label { ForeColor = Color.FromArgb(255, 213, 79), Font = fBold, AutoSize = true, Cursor = Cursors.Hand, Visible = false, Anchor = AnchorStyles.Top | AnchorStyles.Right };
+            lUpdate = new Label { ForeColor = Color.FromArgb(255, 213, 79), Font = fBold, AutoSize = true, Cursor = Cursors.Hand, Visible = false };
             lUpdate.Click += (s, e) => OpenSite();
             top.Controls.AddRange(new Control[] { title, sub, lUpdate });
 
@@ -53,27 +56,35 @@ namespace ArrangedMods
             lv.SelectedIndexChanged += (s, e) => ShowSelected();
             lv.DoubleClick += (s, e) => { if (bMain.Enabled) bMain.PerformClick(); };
 
-            lName = new Label { Font = fTitle, AutoSize = false, Height = 34 };
-            lDesc = new Label { AutoSize = false, Height = 90, ForeColor = Color.FromArgb(55, 71, 79) };
-            lInfo = new Label { AutoSize = false, Height = 44, ForeColor = Color.Gray, AutoEllipsis = true };
+            lName = new Label { Font = fTitle, AutoSize = false };
+            lDesc = new Label { AutoSize = false, ForeColor = Color.FromArgb(55, 71, 79) };
+            lInfo = new Label { AutoSize = false, ForeColor = Color.Gray, AutoEllipsis = true };
             bMain = Btn("Jogar", true);
             bTL = Btn("Abrir TLauncher", false);
             bFolder = Btn("Abrir pasta", false);
+            bRepair = Btn("Reparar", false);
             bNew = Btn("Novo modpack pessoal", false);
             bVer = Btn("Mudar versão", false);
             bRen = Btn("Renomear", false);
             bReload = Btn("Atualizar lista", false);
 
-            bar = new ProgressBar { Height = 18 };
-            lStatus = new Label { AutoSize = false, Height = 22, AutoEllipsis = true };
+            bar = new ProgressBar();
+            lStatus = new Label { AutoSize = false, AutoEllipsis = true };
             log = new TextBox { Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical, BackColor = Color.FromArgb(250, 250, 250), Font = new Font("Consolas", 9f) };
 
-            Controls.AddRange(new Control[] { top, lv, lName, lDesc, lInfo, bMain, bTL, bFolder, bNew, bVer, bRen, bReload, bar, lStatus, log });
+            Controls.AddRange(new Control[] { top, lv, lName, lDesc, lInfo, bMain, bTL, bFolder, bRepair, bNew, bVer, bRen, bReload, bar, lStatus, log });
             Resize += (s, e) => DoLayout();
             DoLayout();
 
             bMain.Click += (s, e) => MainAction();
-            bTL.Click += (s, e) => { try { Core.OpenTLauncher(); } catch (Exception ex) { Warn(ex); } };
+            bRepair.Click += (s, e) =>
+            {
+                var p = Sel();
+                if (p == null || !p.IsCatalog || busy) return;
+                if (MessageBox.Show(this, "Reparar confere todos os arquivos do " + p.Name + " e baixa de novo só o que estiver faltando ou estragado. Seus mundos não são apagados.\n\nReparar agora?", Text, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                    RunInstall(p);
+            };
+            bTL.Click += (s, e) => { if (busy) return; try { Core.OpenTLauncher(); } catch (Exception ex) { Warn(ex); } };
             bFolder.Click += (s, e) => { var p = Sel(); if (p != null && Directory.Exists(p.Dir)) Process.Start("explorer.exe", "\"" + p.Dir + "\""); };
             bNew.Click += (s, e) => NewPack();
             bVer.Click += (s, e) => ChangeVersion();
@@ -89,14 +100,17 @@ namespace ArrangedMods
 
         Button Btn(string text, bool primary)
         {
-            var b = new Button { Text = text, Height = 36, FlatStyle = FlatStyle.Flat, Cursor = Cursors.Hand };
+            var b = new Button { Text = text, FlatStyle = FlatStyle.Flat, Cursor = Cursors.Hand };
             b.FlatAppearance.BorderColor = Color.FromArgb(200, 200, 200);
-            if (primary) { b.BackColor = Green; b.ForeColor = Color.White; b.Font = new Font("Segoe UI", 12f, FontStyle.Bold); b.Height = 46; b.FlatAppearance.BorderColor = Green; }
+            if (primary) { b.BackColor = Green; b.ForeColor = Color.White; b.Font = new Font("Segoe UI", 12f, FontStyle.Bold); b.FlatAppearance.BorderColor = Green; }
+            // botao "Flat" nao fica cinza sozinho quando desativado
+            b.EnabledChanged += (s, e) =>
+            {
+                if (primary) { b.BackColor = b.Enabled ? Green : Color.FromArgb(165, 196, 167); b.FlatAppearance.BorderColor = b.BackColor; }
+                else b.ForeColor = b.Enabled ? Color.Black : Color.FromArgb(160, 160, 160);
+            };
             return b;
         }
-
-        float k = 1f;
-        int S(int v) { return (int)Math.Round(v * k); }
 
         void DoLayout()
         {
@@ -107,13 +121,13 @@ namespace ArrangedMods
             int bottom = H - m - logH - S(50);
             lv.SetBounds(m, y0, listW, bottom - y0);
             lv.Columns[0].Width = S(190); lv.Columns[1].Width = listW - S(190) - S(24);
-            int x = m + listW + S(20), rw = W - x - m, half = (rw - gap) / 2, bh = S(38);
+            int x = m + listW + S(20), rw = W - x - m, half = (rw - gap) / 2, third = (rw - 2 * gap) / 3, bh = S(38);
             int y = y0;
             lName.SetBounds(x, y, rw, S(34)); y += S(38);
             lDesc.SetBounds(x, y, rw, S(84)); y += S(88);
             lInfo.SetBounds(x, y, rw, S(46)); y += S(52);
             bMain.SetBounds(x, y, rw, S(50)); y += S(50) + gap;
-            bTL.SetBounds(x, y, half, bh); bFolder.SetBounds(x + half + gap, y, rw - half - gap, bh);
+            bTL.SetBounds(x, y, third, bh); bFolder.SetBounds(x + third + gap, y, third, bh); bRepair.SetBounds(x + 2 * (third + gap), y, rw - 2 * (third + gap), bh);
             int yb = bottom - bh;
             bNew.SetBounds(x, yb, half, bh); bReload.SetBounds(x + half + gap, yb, rw - half - gap, bh);
             yb -= bh + gap;
@@ -123,41 +137,73 @@ namespace ArrangedMods
             log.SetBounds(m, H - m - logH, W - 2 * m, logH);
             DoLayoutTop();
         }
+        void DoLayoutTop() { if (lUpdate != null) lUpdate.Location = new Point(ClientSize.Width - lUpdate.Width - S(16), S(22)); }
 
         PackInfo Sel() { return lv.SelectedItems.Count == 0 ? null : (PackInfo)lv.SelectedItems[0].Tag; }
         void Warn(Exception ex) { MessageBox.Show(this, ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Warning); }
+
+        // chamadas vindas de outras threads: ignoradas se a janela ja fechou
+        void UI(Action a)
+        {
+            try { if (!IsDisposed && IsHandleCreated) BeginInvoke(a); } catch (InvalidOperationException) { }
+        }
         void Log(string t)
         {
-            if (InvokeRequired) { BeginInvoke(new Action<string>(Log), t); return; }
+            if (InvokeRequired) { UI(() => Log(t)); return; }
             log.AppendText(DateTime.Now.ToString("HH:mm:ss") + "  " + t + Environment.NewLine);
             lStatus.Text = t;
         }
         void OpenSite()
         {
-            string url = catalog != null ? Json.Str(Json.Obj(catalog["app"]), "download") : null;
-            if (!string.IsNullOrEmpty(url) && url.StartsWith("https://")) Process.Start(url);
+            string url = Json.Str(Json.ObjAt(catalog, "app"), "download");
+            if (string.IsNullOrEmpty(url) || !url.StartsWith("https://")) url = "https://sh-kepler.github.io/arranged-mods/";
+            Process.Start(url);
+        }
+        void ShowAppUpdate(string text)
+        {
+            lUpdate.Text = text;
+            lUpdate.Visible = true;
+            DoLayoutTop();
         }
 
         void Reload(bool fetch)
         {
-            if (busy) return;
-            string sel = Sel() != null ? Sel().Dir : null;
-            if (fetch)
+            if (busy || loading) return;
+            if (!fetch) { Fill(); return; }
+            loading = true;
+            lStatus.Text = "Carregando a lista de modpacks...";
+            ShowSelected();
+            var t = new Thread(() =>
             {
-                string warn;
-                Cursor = Cursors.WaitCursor;
-                catalog = Core.LoadCatalog(out warn);
-                Cursor = Cursors.Default;
-                if (warn != null) Log(warn);
-                var app = catalog != null ? Json.Obj(catalog["app"]) : null;
-                Version latest, mine = new Version(Core.AppVersion);
-                if (app != null && Version.TryParse(Json.Str(app, "version") ?? "", out latest) && latest > mine)
+                string warn = null; bool mustUpdate = false;
+                Dictionary<string, object> c = null;
+                try { c = Core.LoadCatalog(out warn, out mustUpdate); }
+                catch (Exception ex) { warn = ex.Message; }
+                UI(() =>
                 {
-                    lUpdate.Text = "Nova versão " + latest + " do programa disponível: clique aqui para baixar";
-                    lUpdate.Visible = true; DoLayoutTop();
-                }
-            }
-            packs = Core.GetPacks(catalog);
+                    loading = false;
+                    catalog = c;
+                    if (warn != null) Log(warn);
+                    if (mustUpdate) ShowAppUpdate("Atualize o programa: clique aqui para baixar a versão nova");
+                    else
+                    {
+                        Version latest;
+                        if (Version.TryParse(Json.Str(Json.ObjAt(catalog, "app"), "version") ?? "", out latest) && latest > new Version(Core.AppVersion))
+                            ShowAppUpdate("Nova versão " + latest + " do programa: clique aqui para baixar");
+                    }
+                    Fill();
+                    if (warn != null) lStatus.Text = warn;
+                });
+            });
+            t.IsBackground = true;
+            t.Start();
+        }
+
+        void Fill()
+        {
+            string sel = Sel() != null ? Sel().Dir : null;
+            try { packs = Core.GetPacks(catalog); }
+            catch (Exception ex) { packs = new List<PackInfo>(); Log("Erro ao ler os modpacks: " + ex.Message); }
             string act = TLauncherProps.ActiveDir();
             lv.BeginUpdate();
             lv.Items.Clear();
@@ -168,7 +214,7 @@ namespace ArrangedMods
                 it.SubItems.Add(p.Status);
                 it.Tag = p;
                 if (isAct) it.Font = fBold;
-                if (p.NeedsUpdate || (p.IsCatalog && !p.Installed)) it.ForeColor = Color.FromArgb(230, 81, 0);
+                if (p.IsCatalog && (p.NeedsUpdate || !p.Installed || p.Incomplete)) it.ForeColor = Color.FromArgb(230, 81, 0);
                 lv.Items.Add(it);
                 if (p.Dir == sel) it.Selected = true;
             }
@@ -178,35 +224,38 @@ namespace ArrangedMods
             if (!busy) lStatus.Text = a != null ? "Ativo no TLauncher agora: " + a.Name : "O TLauncher está usando uma pasta que não é nenhum destes modpacks.";
             ShowSelected();
         }
-        void DoLayoutTop() { if (lUpdate != null) lUpdate.Location = new Point(ClientSize.Width - lUpdate.Width - S(16), S(22)); }
 
         void ShowSelected()
         {
             var p = Sel();
-            bool has = p != null;
-            lName.Text = has ? p.Name : "";
-            lDesc.Text = has ? p.Description : "";
-            if (!has) { bMain.Enabled = false; return; }
+            bool idle = !busy && !loading;
+            lv.Enabled = idle;
+            bNew.Enabled = bReload.Enabled = bTL.Enabled = idle;
+            bFolder.Enabled = idle && p != null;
+            lName.Text = p != null ? p.Name : "";
+            lDesc.Text = p != null ? p.Description : "";
+            if (p == null) { lInfo.Text = ""; bMain.Enabled = bRepair.Enabled = bVer.Enabled = bRen.Enabled = false; return; }
             lInfo.Text = "Versão no TLauncher: " + (string.IsNullOrEmpty(p.Version) ? "(escolher no TLauncher)" : p.Version) + "\nPasta: " + p.Dir;
-            if (p.IsCatalog && !p.Installed) bMain.Text = "Instalar";
+            if (p.Incomplete) bMain.Text = "Continuar instalação";
+            else if (p.IsCatalog && !p.Installed) bMain.Text = "Instalar";
             else if (p.NeedsUpdate) bMain.Text = "Atualizar";
             else bMain.Text = "Jogar";
-            bMain.Enabled = !busy;
-            bVer.Enabled = bRen.Enabled = !busy && !p.IsCatalog;
-            bNew.Enabled = bReload.Enabled = bFolder.Enabled = !busy;
-            lv.Enabled = !busy;
+            bMain.Enabled = idle;
+            bRepair.Enabled = idle && p.IsCatalog && p.Installed && !p.Incomplete;
+            bVer.Enabled = bRen.Enabled = idle && !p.IsCatalog && !p.Offline;
         }
 
         void MainAction()
         {
             var p = Sel();
-            if (p == null || busy) return;
-            if (p.IsCatalog && (!p.Installed || p.NeedsUpdate)) { RunInstall(p); return; }
+            if (p == null || busy || loading) return;
+            if (p.IsCatalog && (!p.Installed || p.NeedsUpdate || p.Incomplete)) { RunInstall(p); return; }
             try
             {
                 Core.Switch(p);
-                Reload(false);
-                AskOpenTL("Pronto! O TLauncher vai abrir o modpack " + p.Name + ".");
+                Fill();
+                string extra = string.IsNullOrEmpty(p.Version) ? "\n\nEste modpack não tem versão definida: no TLauncher, escolha a versão certa na lista antes de clicar em Entrar (ou use \"Mudar versão\" aqui)." : "";
+                AskOpenTL("Pronto! O TLauncher vai abrir o modpack " + p.Name + "." + extra);
             }
             catch (Exception ex) { Warn(ex); }
         }
@@ -230,17 +279,17 @@ namespace ArrangedMods
                 Exception err = null;
                 try
                 {
-                    Core.Install(p, Log, (n, total, name) => BeginInvoke(new Action(() =>
+                    Core.Install(p, Log, (n, total, name) => UI(() =>
                     {
-                        bar.Maximum = Math.Max(1, total); bar.Value = Math.Min(n, bar.Maximum);
-                        lStatus.Text = string.Format("Baixando {0}/{1}: {2}", n, total, name);
-                    })));
+                        bar.Maximum = Math.Max(1, total); bar.Value = Math.Max(0, Math.Min(n, bar.Maximum));
+                        lStatus.Text = string.Format("{2}: {0}/{1}", n, total, name);
+                    }));
                 }
                 catch (Exception ex) { err = ex; }
-                BeginInvoke(new Action(() =>
+                UI(() =>
                 {
                     busy = false;
-                    Reload(false);
+                    Fill();
                     if (err == null)
                     {
                         bar.Value = bar.Maximum;
@@ -251,9 +300,9 @@ namespace ArrangedMods
                     {
                         Log("ERRO: " + err.Message);
                         if (!(err is UserMessageException)) Log(err.ToString());
-                        MessageBox.Show(this, err.Message + "\n\nSe continuar dando erro, tire um print desta janela e mande para quem te passou o programa.", Text, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show(this, err.Message + "\n\nO que já foi baixado não se perde: é só clicar de novo.\nSe continuar dando erro, tire um print desta janela e mande para quem te passou o programa.", Text, MessageBoxButtons.OK, MessageBoxIcon.Error);
                     }
-                }));
+                });
             });
             t.IsBackground = true;
             t.Start();
@@ -262,7 +311,7 @@ namespace ArrangedMods
         void ShowPrereq(PackInfo p, string msg)
         {
             string bv = Json.Str(p.Catalog, "baseVersion");
-            MessageBox.Show(this, msg + "\n\nFalta um passo antes (só na primeira vez):\n\n" +
+            MessageBox.Show(this, msg + "\n\nCada modpack precisa de uma versão do Minecraft instalada pelo TLauncher. Para o " + p.Name + " é a " + bv + ". Falta um passo (só na primeira vez):\n\n" +
                 "1) Abra o TLauncher\n" +
                 "2) Na lista de versões (embaixo), escolha  " + bv + "\n" +
                 "3) Clique em ENTRAR e espere o Minecraft abrir até o menu\n" +
@@ -278,7 +327,7 @@ namespace ArrangedMods
             if (askName)
             {
                 d.Controls.Add(new Label { Text = "Nome do modpack:", Bounds = new Rectangle(S(15), y, S(400), S(22)) }); y += S(24);
-                tb = new TextBox { Text = name, Bounds = new Rectangle(S(15), y, S(400), S(26)) }; d.Controls.Add(tb); y += S(38);
+                tb = new TextBox { Text = name, Bounds = new Rectangle(S(15), y, S(400), S(26)), MaxLength = 60 }; d.Controls.Add(tb); y += S(38);
             }
             if (askVer)
             {
@@ -305,7 +354,7 @@ namespace ArrangedMods
                 try
                 {
                     string dir = Core.NewPersonalPack(tb.Text, VerOf(cb), packs);
-                    Reload(false);
+                    Fill();
                     foreach (ListViewItem it in lv.Items) if (((PackInfo)it.Tag).Dir == dir) it.Selected = true;
                     MessageBox.Show(this, "Modpack criado. Coloque os mods dele na pasta mods que vai abrir agora.\n\nDepois é só clicar em Jogar.", Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
                     Process.Start("explorer.exe", "\"" + Path.Combine(dir, "mods") + "\"");
@@ -316,21 +365,21 @@ namespace ArrangedMods
 
         void ChangeVersion()
         {
-            var p = Sel(); if (p == null || p.IsCatalog) return;
+            var p = Sel(); if (p == null || p.IsCatalog || p.Offline) return;
             TextBox tb; ComboBox cb;
             using (var d = Dialog("Versão de " + p.Name, out tb, out cb, p.Name, p.Version, false, true))
             {
                 if (d.ShowDialog(this) != DialogResult.OK) return;
                 try
                 {
-                    Core.SavePersonal(p, p.Name, VerOf(cb));
+                    Core.SavePersonal(p, p.Name, VerOf(cb), packs);
                     p.Version = VerOf(cb);
                     if (Paths.Norm(p.Dir) == TLauncherProps.ActiveDir() && p.Version != "")
                     {
                         if (Core.GameOpen()) throw new UserMessageException("Salvei a versão, mas o TLauncher está aberto. Feche e clique em Jogar de novo.");
                         TLauncherProps.Set(new Dictionary<string, string> { { "login.version.game", p.Version } });
                     }
-                    Reload(false);
+                    Fill();
                 }
                 catch (Exception ex) { Warn(ex); }
             }
@@ -338,13 +387,12 @@ namespace ArrangedMods
 
         void RenamePack()
         {
-            var p = Sel(); if (p == null || p.IsCatalog) return;
+            var p = Sel(); if (p == null || p.IsCatalog || p.Offline) return;
             TextBox tb; ComboBox cb;
             using (var d = Dialog("Renomear " + p.Name, out tb, out cb, p.Name, p.Version, true, false))
             {
                 if (d.ShowDialog(this) != DialogResult.OK) return;
-                if (tb.Text.Trim() == "") return;
-                try { Core.SavePersonal(p, tb.Text.Trim(), p.Version); Reload(false); }
+                try { Core.SavePersonal(p, tb.Text, p.Version, packs); Fill(); }
                 catch (Exception ex) { Warn(ex); }
             }
         }

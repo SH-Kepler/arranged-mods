@@ -40,6 +40,7 @@
   .pack { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
   .pack h3 { margin: 0 0 4px; font-size: 1.05rem; }
   .pack p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .pack p.base { margin-top: 6px; font-size: .85rem; font-weight: 600; color: var(--wood); }
   ul { margin: 0; padding-left: 20px; }
   footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 16px 40px; }
   a { color: var(--green); }
@@ -60,8 +61,9 @@
     <ol>
       <li><b>Instale o TLauncher</b> pelo site oficial <a href="https://tlauncher.org" rel="noopener">tlauncher.org</a>.
         Na instalação, <b>desmarque</b> as opções de instalar outros programas junto.</li>
-      <li><b>Abra o TLauncher</b>, escolha um nome de jogador, selecione a versão <code>Fabric 1.21.1</code> na lista de baixo e clique em <b>Entrar</b>.
-        Espere o Minecraft abrir até o menu e feche o jogo e o TLauncher. (Só na primeira vez.)</li>
+      <li><b>Abra o TLauncher</b>, escolha um nome de jogador, selecione na lista de baixo a <b>versão base</b> do modpack que você vai jogar
+        (está escrita embaixo de cada modpack nesta página, por exemplo <code>Fabric 1.21.1</code>) e clique em <b>Entrar</b>.
+        Espere o Minecraft abrir até o menu e feche o jogo e o TLauncher. Isso é só uma vez para cada versão base; se você esquecer, o programa avisa.</li>
       <li><b>Baixe o Arranged Mods</b> no botão lá em cima e dê dois cliques nele.</li>
       <li>Escolha o modpack, clique em <b>Instalar</b> e espere. Na primeira vez baixa cerca de 1 GB.</li>
       <li>Clique em <b>Jogar</b>: o TLauncher abre com tudo pronto. Na primeira vez o jogo demora para abrir, é normal.</li>
@@ -91,7 +93,7 @@
   <section class="card">
     <h2>Deu problema?</h2>
     <ul>
-      <li><b>O modpack parou de abrir:</b> feche o TLauncher, abra o Arranged Mods e clique em <b>Atualizar</b> ou <b>Instalar</b> de novo. Ele confere tudo e baixa só o que falta.</li>
+      <li><b>O modpack parou de abrir:</b> feche o TLauncher, abra o Arranged Mods, escolha o modpack e clique em <b>Reparar</b>. Ele confere tudo e baixa só o que falta.</li>
       <li><b>Fechei no meio da instalação:</b> é só abrir de novo, ele continua de onde parou.</li>
       <li><b>Outro erro:</b> tire um print da janela e mande no grupo.</li>
     </ul>
@@ -113,7 +115,9 @@
       const d = document.createElement('div'); d.className = 'pack';
       const h = document.createElement('h3'); h.textContent = p.name;
       const t = document.createElement('p'); t.textContent = p.description || '';
-      d.append(h, t); box.append(d);
+      const b = document.createElement('p'); b.className = 'base';
+      b.textContent = 'Versão base no TLauncher: ' + (p.baseVersion || '?');
+      d.append(h, t, b); box.append(d);
     }
   }).catch(() => {});
 </script>

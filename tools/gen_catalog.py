@@ -8,7 +8,7 @@ REVISION (ou APP_VERSION, quando o programa mudar).
 """
 import hashlib, json, os, sys
 
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.1"
 REVISION = 1
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
@@ -75,6 +75,18 @@ catalog = {
         }
     ],
 }
+
+# outros modpacks do grupo: entradas prontas em data/<id>/entry.json
+for d in sorted(os.listdir(os.path.join(root, "data"))):
+    e = os.path.join(root, "data", d, "entry.json")
+    if not os.path.exists(e):
+        continue
+    entry = json.load(open(e, encoding="utf-8"))
+    assert entry["folder"] != "main" and entry["id"] == d, d
+    assert entry["mrpack"]["url"].startswith("https://cdn.modrinth.com/"), d
+    assert all(x["url"].startswith("https://cdn.modrinth.com/") and len(x["sha512"]) == 128 for x in entry.get("extraMods", [])), d
+    assert entry["loader"]["repo"] == "https://maven.fabricmc.net/", d
+    catalog["packs"].append(entry)
 
 out = os.path.join(root, "docs", "catalogo.json")
 with open(out, "w", encoding="utf-8", newline="\n") as f:

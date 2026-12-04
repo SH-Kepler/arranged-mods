@@ -1,0 +1,89 @@
+{
+ "id": "medievalmc",
+ "name": "Medieval MC (RPG)",
+ "revision": 1,
+ "description": "RPG medieval de fantasia: classes (mago, paladino, ladino, arqueiro, bruxo...), árvore de habilidades, magia, chefes, dungeons e muita exploração. Versão do grupo: Medieval MC [FABRIC] MMC3 v18 + chat de voz e marcador de lugar para os amigos.",
+ "folder": "medievalmc",
+ "baseVersion": "Fabric 1.21.1",
+ "versionName": "Medieval MC 1.21.1",
+ "mrpack": {
+  "url": "https://cdn.modrinth.com/data/3zLAn9i7/versions/uj5uMjUY/MMC3%20%5BFABRIC%5D%201.21.1%20v18.mrpack",
+  "sha1": "c99858efd2e8201fbe3be1bba78c72256237fafb",
+  "sizeMB": 57
+ },
+ "extraMods": [
+  {
+   "file": "voicechat-fabric-1.21.1-2.6.27.jar",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/dyhq1XyO/voicechat-fabric-1.21.1-2.6.27.jar",
+   "sha512": "4ab4e18279bb17b999d67271f45e6eccaaf30b5c86a27693860eaf8dd8d3d3b26030aabcbcfcc51d87b9a28169d753ce96cc8a9e0ceba3619aee9fd1ffc9413c"
+  },
+  {
+   "file": "Ping-Wheel-1.12.2-fabric-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/S05ir9dj/Ping-Wheel-1.12.2-fabric-1.21.1.jar",
+   "sha512": "d4d9e1317fba3338597c56ab3eb9266682df960eac824077ee152c189e2a4e373354cd608c6342489d25524e3ca905718db792d53323d7e679efef74510b54e7"
+  }
+ ],
+ "removeMods": [
+  "tl_skin_cape*.jar"
+ ],
+ "patches": [],
+ "files": [
+  {
+   "path": "config/veinmining-client.toml",
+   "content": "#If maxBlocksBase from veinmining-server.toml is 0, determines how to activate vein mining.\n#Allowed Values: STANDING, CROUCHING, HOLD_KEY_DOWN\nactivationState = \"STANDING\"\n#If maxBlocksBase from veinmining-server.toml is greater than 0, determines how to activate vein mining.\n#Allowed Values: STANDING, CROUCHING, HOLD_KEY_DOWN\nactivationStateWithoutEnchantment = \"CROUCHING\"\nenableEnchantmentWarnings = true\nenableEnchantmentTooltips = true\nenableEnchantmentNotifications = false\n"
+  }
+ ],
+ "keys": {
+  "key_key.voice_chat": "key.keyboard.apostrophe",
+  "key_key.mute_microphone": "key.keyboard.minus",
+  "key_key.disable_voice_chat": "key.keyboard.unknown",
+  "key_key.hide_icons": "key.keyboard.unknown"
+ },
+ "keysFile": "configureddefaults/options.txt",
+ "defaultOptions": "configureddefaults/options.txt",
+ "loader": {
+  "repo": "https://maven.fabricmc.net/",
+  "libraries": [
+   {
+    "name": "org.ow2.asm:asm:9.10.1",
+    "path": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+    "sha1": "ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236"
+   },
+   {
+    "name": "org.ow2.asm:asm-analysis:9.10.1",
+    "path": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+    "sha1": "8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b"
+   },
+   {
+    "name": "org.ow2.asm:asm-commons:9.10.1",
+    "path": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+    "sha1": "4229e4c55fd8e01c23f9fe9884075cc628aacc50"
+   },
+   {
+    "name": "org.ow2.asm:asm-tree:9.10.1",
+    "path": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+    "sha1": "e244332a17564c1d1572449399a842de35881be2"
+   },
+   {
+    "name": "org.ow2.asm:asm-util:9.10.1",
+    "path": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+    "sha1": "7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15"
+   },
+   {
+    "name": "net.fabricmc:sponge-mixin:0.17.4+mixin.0.8.7",
+    "path": "net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar",
+    "sha1": "5f66cc9f59b8efaa942155a3d5a30599bf6640dd"
+   },
+   {
+    "name": "net.fabricmc:intermediary:1.21.1",
+    "path": "net/fabricmc/intermediary/1.21.1/intermediary-1.21.1.jar",
+    "sha1": "4b96f58657aa282efa6bb8ae9369c2d42cf96e8c"
+   },
+   {
+    "name": "net.fabricmc:fabric-loader:0.19.5",
+    "path": "net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar",
+    "sha1": "ff9e65cffca4a67f31523e1807fe0855940fcbfa"
+   }
+  ]
+ }
+}
