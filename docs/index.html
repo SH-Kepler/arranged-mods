@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arranged Mods</title>
+<meta name="description" content="Instale e troque os modpacks do grupo no TLauncher com um clique.">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --bg: #f4f1ea; --card: #ffffff; --ink: #263238; --muted: #5f6b70; --line: #ddd6c8;
+    --green: #2e7d32; --green-d: #1b5e20; --wood: #8d5a2b; --top: #263238; --warn-bg: #fff8e1; --warn: #8a6d00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161b1d; --card: #1f2629; --ink: #e6ecee; --muted: #9aa8ad; --line: #33403f;
+            --green: #43a047; --green-d: #2e7d32; --wood: #c58a4f; --top: #0f1416; --warn-bg: #2b2715; --warn: #e0c35a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  header { background: var(--top); color: #fff; padding: 48px 16px 56px; text-align: center; }
+  header img { width: 88px; height: 88px; image-rendering: pixelated; }
+  header h1 { margin: 8px 0 4px; font-size: 2.2rem; letter-spacing: .5px; }
+  header p { margin: 0 auto; max-width: 560px; color: #b0bec5; }
+  .btn { display: inline-block; margin-top: 24px; background: var(--green); color: #fff; text-decoration: none; font-weight: 700;
+         padding: 14px 28px; border-radius: 10px; font-size: 1.1rem; box-shadow: 0 4px 0 var(--green-d); }
+  .btn:hover { filter: brightness(1.08); }
+  .btn:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--green-d); }
+  .small { font-size: .85rem; color: #90a4ae; margin-top: 10px; }
+  main { max-width: 760px; margin: -28px auto 48px; padding: 0 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px 24px 20px; margin-bottom: 18px; }
+  h2 { margin: 0 0 12px; font-size: 1.3rem; }
+  ol { padding-left: 0; list-style: none; counter-reset: s; margin: 0; }
+  ol li { counter-increment: s; position: relative; padding: 0 0 16px 48px; }
+  ol li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 8px;
+                  background: var(--wood); color: #fff; font-weight: 700; display: grid; place-items: center; }
+  b, strong { font-weight: 650; }
+  code { background: rgba(127,127,127,.15); padding: 1px 6px; border-radius: 5px; font-size: .92em; }
+  .warn { background: var(--warn-bg); color: var(--warn); border-radius: 10px; padding: 12px 14px; font-size: .95rem; }
+  .packs { display: grid; gap: 12px; }
+  .pack { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .pack h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .pack p { margin: 0; color: var(--muted); font-size: .95rem; }
+  ul { margin: 0; padding-left: 20px; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 16px 40px; }
+  a { color: var(--green); }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <h1>Arranged Mods</h1>
+  <p>Instala e troca os modpacks do grupo no TLauncher com um clique. Todo mundo com a mesma versão, tudo funcionando junto.</p>
+  <a class="btn" id="dl" href="https://github.com/SH-Kepler/arranged-mods/releases/latest/download/ArrangedMods.exe">Baixar Arranged Mods</a>
+  <div class="small" id="ver">Para Windows 10 e 11 · não precisa instalar</div>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Como começar</h2>
+    <ol>
+      <li><b>Instale o TLauncher</b> pelo site oficial <a href="https://tlauncher.org" rel="noopener">tlauncher.org</a>.
+        Na instalação, <b>desmarque</b> as opções de instalar outros programas junto.</li>
+      <li><b>Abra o TLauncher</b>, escolha um nome de jogador, selecione a versão <code>Fabric 1.21.1</code> na lista de baixo e clique em <b>Entrar</b>.
+        Espere o Minecraft abrir até o menu e feche o jogo e o TLauncher. (Só na primeira vez.)</li>
+      <li><b>Baixe o Arranged Mods</b> no botão lá em cima e dê dois cliques nele.</li>
+      <li>Escolha o modpack, clique em <b>Instalar</b> e espere. Na primeira vez baixa cerca de 1 GB.</li>
+      <li>Clique em <b>Jogar</b>: o TLauncher abre com tudo pronto. Na primeira vez o jogo demora para abrir, é normal.</li>
+    </ol>
+    <div class="warn">Se aparecer <b>"O Windows protegeu o computador"</b>: clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.
+      Isso aparece com qualquer programa novo que não tem certificado pago. Se o antivírus reclamar, libere o arquivo.</div>
+  </section>
+
+  <section class="card">
+    <h2>Modpacks do grupo</h2>
+    <div class="packs" id="packs">
+      <div class="pack"><h3>Cobbleverse</h3><p>Pokémon no Minecraft (Cobblemon), com ginásios, lendários e regiões.</p></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>O que ele faz</h2>
+    <ul>
+      <li>Baixa os mods direto do <a href="https://modrinth.com" rel="noopener">Modrinth</a> e confere cada arquivo.</li>
+      <li>Corrige sozinho os problemas do TLauncher com os modpacks (Java, skin, versão do Fabric, teclas repetidas).</li>
+      <li>Guarda cada modpack na sua pasta, com seus próprios mundos. Trocar de modpack é um clique.</li>
+      <li>Quando o grupo muda alguma coisa no modpack, aparece <b>Atualizar</b> e todo mundo fica igual de novo.</li>
+      <li>Seus mods antigos não são apagados: vão para a pasta <code>mods-antigos</code>.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Deu problema?</h2>
+    <ul>
+      <li><b>O modpack parou de abrir:</b> feche o TLauncher, abra o Arranged Mods e clique em <b>Atualizar</b> ou <b>Instalar</b> de novo. Ele confere tudo e baixa só o que falta.</li>
+      <li><b>Fechei no meio da instalação:</b> é só abrir de novo, ele continua de onde parou.</li>
+      <li><b>Outro erro:</b> tire um print da janela e mande no grupo.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  Projeto entre amigos, sem fins lucrativos. Não é afiliado à Mojang, à Microsoft, ao TLauncher nem aos autores dos mods.<br>
+  Os mods pertencem aos seus autores e são baixados das páginas oficiais deles no Modrinth.
+</footer>
+
+<script>
+  // mostra a lista e a versao atuais a partir da mesma lista que o programa usa
+  fetch('catalogo.json', { cache: 'no-store' }).then(r => r.json()).then(c => {
+    if (c.app && c.app.version) document.getElementById('ver').textContent = 'Versão ' + c.app.version + ' · Windows 10 e 11 · não precisa instalar';
+    const box = document.getElementById('packs');
+    box.textContent = '';
+    for (const p of c.packs || []) {
+      const d = document.createElement('div'); d.className = 'pack';
+      const h = document.createElement('h3'); h.textContent = p.name;
+      const t = document.createElement('p'); t.textContent = p.description || '';
+      d.append(h, t); box.append(d);
+    }
+  }).catch(() => {});
+</script>
+</body>
+</html>
