@@ -1,7 +1,7 @@
 {
  "id": "medievalmc",
  "name": "Medieval MC (RPG)",
- "revision": 4,
+ "revision": 5,
  "description": "RPG medieval de fantasia: classes (mago, paladino, ladino, arqueiro, bruxo...), árvore de habilidades, magia, chefes, dungeons e muita exploração. Versão do grupo: Medieval MC [FABRIC] MMC3 v18 completo (com os mods que só existem no CurseForge, como as missões FTB Quests) + marcador de lugar para os amigos (Ping Wheel).",
  "folder": "medievalmc",
  "baseVersion": "Fabric 1.21.1",
@@ -136,6 +136,36 @@
    "file": "spellbladenext-2.0.0+1.21.1.jar",
    "url": "https://mediafilez.forgecdn.net/files/6217/378/spellbladenext-2.0.0%2B1.21.1.jar",
    "sha512": "2d726d6a8c2787181866aa51f8d692191d59d46bb4c668d88963731cd1b80e919e0cde6012e18d4192fb12673b3f28138110416f48a081ac4502c8e40071cc8d"
+  },
+  {
+   "file": "NoBushyLeaves.zip",
+   "folder": "resourcepacks",
+   "url": "https://mediafilez.forgecdn.net/files/5495/956/NoBushyLeaves.zip",
+   "sha512": "c7258f4527c0650de42ffba0580d8e04b6ff49e34b27399932c5abefc6edd605a63df7802bb8447a64b9b3f00d7d7ff4db48600abc26a795785d0a615e5d0af1"
+  },
+  {
+   "file": "STONEBORN - 1.4-1.20.1 MeiAdditions.zip",
+   "folder": "resourcepacks",
+   "url": "https://mediafilez.forgecdn.net/files/5152/574/STONEBORN%20-%201.4-1.20.1%20MeiAdditions.zip",
+   "sha512": "ef3319f7dad544edffa4ac5a57f0c97bdcd2f02de0072545371bb3cfa9f916bf3ce5e88910e9c51d3f4d70e28845bc4980c5f46f2699296c363e5ac8e612c874"
+  },
+  {
+   "file": "STONEBORN-+SBMC+-V3.1-Modded-Compatibility.zip",
+   "folder": "resourcepacks",
+   "url": "https://mediafilez.forgecdn.net/files/4373/196/STONEBORN-%2BSBMC%2B-V3.1-Modded-Compatibility.zip",
+   "sha512": "910ebdb089d74444ba2c7b4451ba180cec5b4dc02ba1a23bb11dc3febefb1ba4a4f7ab914981b4e86a119954fa89f7de4996ef679fe858b43a29f656cd56a9fa"
+  },
+  {
+   "file": "EclecticTrove-1.20.1-1.3.0.zip",
+   "folder": "resourcepacks",
+   "url": "https://mediafilez.forgecdn.net/files/4934/33/EclecticTrove-1.19.2-1.3.0.zip",
+   "sha512": "2792431e7917e166cf757498dd8e780ed3053de41b89003347475491ece55b6cb9f9466634ec220cd98e3773d86382c38efd1dfad8ae791fc633ee30b75da089"
+  },
+  {
+   "file": "MMC_Songpack.zip",
+   "folder": "resourcepacks",
+   "url": "https://mediafilez.forgecdn.net/files/6202/261/MMC_Songpack.zip",
+   "sha512": "0645370acf5e9674ed75eec48548d5d034f5fb80c1e99ae5f22b6b1550e3251f4377edf92f128876a5eaf07cffeb9e0132d70cdc952dfa6280292866e9d23a96"
   }
  ],
  "removeMods": [
