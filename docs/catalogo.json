@@ -1,7 +1,7 @@
 {
- "format": 1,
+ "format": 2,
  "app": {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "download": "https://sh-kepler.github.io/arranged-mods/"
  },
  "packs": [
@@ -9,7 +9,7 @@
    "id": "cobbleverse",
    "name": "Cobbleverse",
    "revision": 2,
-   "description": "Pokémon no Minecraft (Cobblemon), com ginásios, lendários e regiões. Versão do grupo: COBBLEVERSE 1.8.1 + árvore inteira, minerar veio, colheita, construção, chat de voz e estruturas novas.",
+   "description": "PokÃ©mon no Minecraft (Cobblemon), com ginÃ¡sios, lendÃ¡rios e regiÃµes. VersÃ£o do grupo: COBBLEVERSE 1.8.1 + Ã¡rvore inteira, minerar veio, colheita, construÃ§Ã£o, chat de voz e estruturas novas.",
    "folder": "main",
    "marker": "cobbleverse-instalador.txt",
    "baseVersion": "Fabric 1.21.1",
@@ -217,8 +217,8 @@
   {
    "id": "medievalmc",
    "name": "Medieval MC (RPG)",
-   "revision": 3,
-   "description": "RPG medieval de fantasia: classes (mago, paladino, ladino, arqueiro, bruxo...), árvore de habilidades, magia, chefes, dungeons e muita exploração. Versão do grupo: Medieval MC [FABRIC] MMC3 v18 + marcador de lugar para os amigos (Ping Wheel).",
+   "revision": 4,
+   "description": "RPG medieval de fantasia: classes (mago, paladino, ladino, arqueiro, bruxo...), árvore de habilidades, magia, chefes, dungeons e muita exploração. Versão do grupo: Medieval MC [FABRIC] MMC3 v18 completo (com os mods que só existem no CurseForge, como as missões FTB Quests) + marcador de lugar para os amigos (Ping Wheel).",
    "folder": "medievalmc",
    "baseVersion": "Fabric 1.21.1",
    "versionName": "Medieval MC 1.21.1",
@@ -232,6 +232,126 @@
      "file": "Ping-Wheel-1.12.2-fabric-1.21.1.jar",
      "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/S05ir9dj/Ping-Wheel-1.12.2-fabric-1.21.1.jar",
      "sha512": "d4d9e1317fba3338597c56ab3eb9266682df960eac824077ee152c189e2a4e373354cd608c6342489d25524e3ca905718db792d53323d7e679efef74510b54e7"
+    },
+    {
+     "file": "athenaeum-fabric-2.0.0.jar",
+     "url": "https://mediafilez.forgecdn.net/files/5982/753/athenaeum-fabric-2.0.0.jar",
+     "sha512": "02188c9a89d68ede59ee905733cdd1fb562836b0a352fe76cde3bfe8f9796c04beeec6cbbaad6b1a99592360455b1094ce63c3e75cc2bda7fccd55a64aa5b23b"
+    },
+    {
+     "file": "chimericlib-fabric-2.2.0.jar",
+     "url": "https://mediafilez.forgecdn.net/files/5943/319/chimericlib-fabric-2.2.0.jar",
+     "sha512": "88807f77fbf78983e0bec5ef1f05bb14874ea86b741dbc471719b3ba969af0620bfef2c6d5d888da370a168bba5a82a98532b074fce5594ce8d3e8b5fb14c5c7"
+    },
+    {
+     "file": "DramaticDoors-NeoQuiFab-1.21.1-3.2.8.jar",
+     "url": "https://mediafilez.forgecdn.net/files/5932/899/DramaticDoors-NeoQuiFab-1.21.1-3.2.8.jar",
+     "sha512": "aa0ac1048c156bf5d085bc175b66c63cea7e2607d5c6739446fd034e623a82481c8c077ff7a60a59d54c57713ebd62ee590ba9d1f48fa30b95f022178a92e1cc"
+    },
+    {
+     "file": "extraspellattributes-1.0.11+1.21.1.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6131/454/extraspellattributes-1.0.11%2B1.21.1.jar",
+     "sha512": "6f20147368639446caecb30df51602d572c9e3ace8cbae45c30e2c99e7ea75ca0072180a53f303c3246eb08b5e18963322a1ca669df35ee8fd66514c208da627"
+    },
+    {
+     "file": "FarmersStructures-1.0.0-1.21_fabric.jar",
+     "url": "https://mediafilez.forgecdn.net/files/5665/782/FarmersStructures-1.0.0-1.21_fabric.jar",
+     "sha512": "c390302f46d332bacbcddc1ba86277de797a005c1f73819feadb1a2301bcf472fbb513a8578bd062767bf4e2d7513c00a3b910cb1c05fc48625c414ab26b5c6c"
+    },
+    {
+     "file": "ftb-chunks-fabric-2101.1.7.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6121/390/ftb-chunks-fabric-2101.1.7.jar",
+     "sha512": "9c5d592a8c088caf691df2e5e77408feca8ded6e1487abcfc08d5a1003196b7421b32b09a5a2dfa13553ad6d194817ce5bdee84cefaddafae98924aedd5214de"
+    },
+    {
+     "file": "ftb-filter-system-fabric-21.0.0.jar",
+     "url": "https://mediafilez.forgecdn.net/files/5584/359/ftb-filter-system-fabric-21.0.0.jar",
+     "sha512": "b0e1503eaaa913c44b1d44292fba6ae1f4dd513758bca0c179437f17ae69815fda08c89999170d617f4bdb1afdd78b64da5a8d5286e445f29f7b678003516e40"
+    },
+    {
+     "file": "ftb-library-fabric-2101.1.10.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6229/315/ftb-library-fabric-2101.1.10.jar",
+     "sha512": "e504f5e536cbcbb11dba2ea564a3e9a6fe77392328ecfe27357a7546fbc6085f4f16660676127c6e0f725dd6211ccdd7e72128a32f11f64879e2807ae6321574"
+    },
+    {
+     "file": "ftb-quests-fabric-2101.1.4.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6130/451/ftb-quests-fabric-2101.1.4.jar",
+     "sha512": "7c809962fd5e28db5b655b2ae2617708e8df4b2931c0e8f29f6675a54532fd95dbe9bd1e1ab7c7bbffc8ec4d0dbd2558810aa90b9a3402e118d8f6a2427942d1"
+    },
+    {
+     "file": "ftb-teams-fabric-2101.1.2.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6119/436/ftb-teams-fabric-2101.1.2.jar",
+     "sha512": "1ccde560a5c33c2b58bbe941f1d6e00f24c27669a8689d6f270888f1c2e1c1dee0b7a82b41af2b2a2cc0e12b166eaa06a9eb92be5f902b836bfe18323549edfb"
+    },
+    {
+     "file": "ftb-xmod-compat-fabric-21.1.2.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6048/647/ftb-xmod-compat-fabric-21.1.2.jar",
+     "sha512": "c6337de0912ac9b94232d43a132c9c915284ac9a1de57de0f89d8237fde2ad42564d61a52372f584fb5996ebcc050d41184cf9643b253dbd5596113caa12fd0a"
+    },
+    {
+     "file": "hexblade-1.2.1+1.21.1.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6248/220/hexblade-1.2.1%2B1.21.1.jar",
+     "sha512": "d1fb2a25110b685759cdc44dc77cd1b45968d9b6bca30528bcbc6ce5486212ee845e1b50b3feb68f96b1dec9c78a6f49c1421b55b7d72e606ce7bc7b7a4ddc10"
+    },
+    {
+     "file": "inventoryhud.fabric.1.21.1-3.4.26.jar",
+     "url": "https://mediafilez.forgecdn.net/files/5639/986/inventoryhud.fabric.1.21.1-3.4.26.jar",
+     "sha512": "d6cf249ba96d57ba86a2798c955ef8321cde43c11028cd6b5b18b8e7877f55f710ddc01db9d54254d97fbbe0536c8e045e21167f5d04d1fe199a0fc547a09eb9"
+    },
+    {
+     "file": "medieval-fabric-1.8.2+1.21.1.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6246/37/medieval-fabric-1.8.2%2B1.21.1.jar",
+     "sha512": "1e122841a1e191860d12b8b3b4b97088c7a4bc953c4fc0b9576b1400c8369c7d6c06694f6590a7e7159e865d084006d3fb8ab7e630d68dea44871565f32dac8d"
+    },
+    {
+     "file": "mediumcore-fabric-1.0.0+1.21.jar",
+     "url": "https://mediafilez.forgecdn.net/files/5588/218/mediumcore-fabric-1.0.0%2B1.21.jar",
+     "sha512": "b5c48c431dc3e5e3cc38e73b5a86acb3005d0ccb88326da30f42bfe408d63a9cf38df4f9196206efc349722808fa277d8ee7deeff3116de110426da37f7108fb"
+    },
+    {
+     "file": "Nirvana Library-fabric-1.21.1-1.0.1.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6018/895/Nirvana%20Library-fabric-1.21.1-1.0.1.jar",
+     "sha512": "f3928e9056bc44eaf7405f6be9517878e10447beb59dd49066034cef1a6e82f2b1a0a0656d0d28e263ae35c83d77b43fae6cfb11e7dfeb72b495272624e1535b"
+    },
+    {
+     "file": "Quest-Kill-Task-fabric-0.2.0+1.21.1.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6241/400/Quest-Kill-Task-fabric-0.2.0%2B1.21.1.jar",
+     "sha512": "a6af4f6f62e68ee75f6a432f62458f3bf7cf13a2502f63751610240d1c958d1ccd9be274de577e194bccd6b6fa67c94a198a060397c9c771a668b8bd3272c383"
+    },
+    {
+     "file": "UndergroundVillages-fabric-1.21-4.0.0.jar",
+     "url": "https://mediafilez.forgecdn.net/files/5477/726/UndergroundVillages-fabric-1.21-4.0.0.jar",
+     "sha512": "223339353350c59af01383b4782cad22d493f8fbdf8ea7f4996cc77724ed24eeabc3516a27eabb26ee43c1434f772976c9db9a2418e9548195703ed6c2e668ef"
+    },
+    {
+     "file": "zmedievalmusic-fabric-1.21-2.1.jar",
+     "url": "https://mediafilez.forgecdn.net/files/5543/219/zmedievalmusic-fabric-1.21-2.1.jar",
+     "sha512": "441ee91d6dd8788fdc986cbb0b36fb1133c25c8a8f8dc37faffcc9a7219456c666ed3afad90f79c7ef520837f0075446ab0954e9ae578c30230243928c735a48"
+    },
+    {
+     "file": "Loot Beams Refork-fabric-1.21.1-2.5.10.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6082/49/Loot%20Beams%20Refork-fabric-1.21.1-2.5.10.jar",
+     "sha512": "3983cf34e786e0553bc03d51ceedcabb755738c81becbcb76c9e50da86cd76e190e08ccfa5637da7d0a830833eaa88d88e1d1bbdce09bacddc9532d9e2f3e2bb"
+    },
+    {
+     "file": "reactivemusic-1.0.3+1.21.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6132/849/reactivemusic-1.0.3%2B1.21.jar",
+     "sha512": "e2fbb08b1de61acfe32b26a409c188ae3fa231d90abec053e83bf49a3eaf901d02d44e5ba7b9bc916e512264da08f457ed556980b04c281eff0c6a359d59ccba"
+    },
+    {
+     "file": "oathswornpaladins-1.0.0+1.21.1.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6217/358/oathswornpaladins-1.0.0%2B1.21.1.jar",
+     "sha512": "8c7a45ff901e02da888382357a11d6a5b42a7c3f5e86c743410ff704a0de8359e3018285928b1fc0499f302180d50862495ee2bd960e4a2fcb1f74955e8706e6"
+    },
+    {
+     "file": "rpg-minibosses-0.2.1+1.21.1.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6248/214/rpg-minibosses-0.2.1%2B1.21.1.jar",
+     "sha512": "17cdb81d971c84411297df8734a9622fcc8be9455d5075ba45543ea88049be762fd9c7335bc6d3a0cfbabc0900da6b313af3b469826c4e575b9bb10b73c534e7"
+    },
+    {
+     "file": "spellbladenext-2.0.0+1.21.1.jar",
+     "url": "https://mediafilez.forgecdn.net/files/6217/378/spellbladenext-2.0.0%2B1.21.1.jar",
+     "sha512": "2d726d6a8c2787181866aa51f8d692191d59d46bb4c668d88963731cd1b80e919e0cde6012e18d4192fb12673b3f28138110416f48a081ac4502c8e40071cc8d"
     }
    ],
    "removeMods": [

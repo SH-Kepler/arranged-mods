@@ -9,7 +9,7 @@ Site: https://sh-kepler.github.io/arranged-mods/
 
 - `docs/catalogo.json` é a **lista oficial**: quais modpacks existem, de onde vem cada mod e o hash
   (SHA-512/SHA-1) de cada arquivo. O programa lê essa lista do site toda vez que abre.
-- Os mods **não** ficam neste repositório: são baixados das páginas oficiais no Modrinth
+- Os mods **não** ficam neste repositório: são baixados das páginas oficiais no Modrinth (ou no servidor de arquivos do CurseForge, para mods que só existem lá)
   (`cdn.modrinth.com`) e conferidos pelo hash.
 - Cada modpack fica numa pasta própria. O Cobbleverse usa `%APPDATA%\.minecraft`; os outros
   ficam em `%APPDATA%\.minecraft-modpacks\<nome>`, com atalhos (junctions) para

@@ -203,8 +203,8 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.0.1";
-        public const int CatalogFormat = 1;
+        public const string AppVersion = "1.0.2";
+        public const int CatalogFormat = 2;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";
         // unico lugar de onde o programa aceita bibliotecas do loader (elas rodam dentro do jogo)
@@ -726,11 +726,20 @@ namespace ArrangedMods
                 {
                     var x = Json.Obj(xo); n++;
                     string url = Json.Str(x, "url");
-                    if (!IsModrinth(url)) throw new UserMessageException("Link inesperado na lista: " + url);
+                    if (!IsModrinth(url) && !IsCurseForgeCdn(url)) throw new UserMessageException("Link inesperado na lista: " + url);
                     string fn = Path.GetFileName(Json.Str(x, "file") ?? "");
                     if (!SafeName(fn)) continue;
                     progress(n, total, fn);
-                    Net.Download(url, Path.Combine(mods, fn), "SHA512", Json.Str(x, "sha512"), null);
+                    long tick = 0;
+                    Net.Download(url, Path.Combine(ExtraFolder(dir, mods, x), fn), "SHA512", Json.Str(x, "sha512"), (got, len) =>
+                    {
+                        // arquivos grandes (as musicas tem ~300 MB): mostra o andamento em MB
+                        if (len < 20 * 1048576) return;
+                        long now = Environment.TickCount;
+                        if (now - tick < 250 && got != len) return;
+                        tick = now;
+                        progress((int)(got / 1048576), (int)(len / 1048576), fn + " (MB)");
+                    });
                 }
 
                 // 6. tira da pasta mods o que nao faz parte desta versao
@@ -738,7 +747,7 @@ namespace ArrangedMods
                 {
                     var expected = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
                     foreach (var fo in files) { string rel = Json.Str(Json.Obj(fo), "path"); if (rel != null && rel.StartsWith("mods/")) expected.Add(Path.GetFileName(rel)); }
-                    foreach (var xo in extras) expected.Add(Path.GetFileName(Json.Str(Json.Obj(xo), "file") ?? ""));
+                    foreach (var xo in extras) if (Json.Str(Json.Obj(xo), "folder") != "resourcepacks") expected.Add(Path.GetFileName(Json.Str(Json.Obj(xo), "file") ?? ""));
                     foreach (var en in zip.Entries) if (en.FullName.StartsWith("overrides/mods/") && en.Name.EndsWith(".jar")) expected.Add(en.Name);
                     string rem = Path.Combine(dir, "mods-removidos");
                     foreach (var f in Directory.GetFiles(mods))
@@ -783,6 +792,22 @@ namespace ArrangedMods
             pack.LegacyInstall = false;
             pack.Incomplete = false;
             log("PRONTO!");
+        }
+
+        // mods que o autor so publica no CurseForge: baixados do servidor oficial de arquivos deles
+        static bool IsCurseForgeCdn(string url)
+        {
+            Uri u;
+            return Uri.TryCreate(url, UriKind.Absolute, out u) && u.Scheme == "https" && (u.Host == "mediafilez.forgecdn.net" || u.Host == "edge.forgecdn.net");
+        }
+
+        // extras vao para mods/ (padrao) ou resourcepacks/ (pacotes de textura)
+        static string ExtraFolder(string dir, string mods, Dictionary<string, object> x)
+        {
+            string f = Json.Str(x, "folder");
+            if (f == "resourcepacks") return Path.Combine(dir, "resourcepacks");
+            if (f == null || f == "mods") return mods;
+            throw new UserMessageException("Pasta inesperada na lista: " + f);
         }
 
         static bool IsModrinth(string url)

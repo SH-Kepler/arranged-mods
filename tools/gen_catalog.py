@@ -8,7 +8,7 @@ REVISION (ou APP_VERSION, quando o programa mudar).
 """
 import hashlib, json, os, sys
 
-APP_VERSION = "1.0.1"
+APP_VERSION = "1.0.2"
 REVISION = 2
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
@@ -42,16 +42,16 @@ for line in open(os.path.join(data, "keys.txt"), encoding="utf-8"):
         keys[k] = v
 
 catalog = {
-    "format": 1,
+    "format": 2,
     "app": {"version": APP_VERSION, "download": SITE},
     "packs": [
         {
             "id": "cobbleverse",
             "name": "Cobbleverse",
             "revision": REVISION,
-            "description": "Pokémon no Minecraft (Cobblemon), com ginásios, lendários e regiões. "
-                           "Versão do grupo: COBBLEVERSE 1.8.1 + árvore inteira, minerar veio, colheita, "
-                           "construção, chat de voz e estruturas novas.",
+            "description": "PokÃ©mon no Minecraft (Cobblemon), com ginÃ¡sios, lendÃ¡rios e regiÃµes. "
+                           "VersÃ£o do grupo: COBBLEVERSE 1.8.1 + Ã¡rvore inteira, minerar veio, colheita, "
+                           "construÃ§Ã£o, chat de voz e estruturas novas.",
             "folder": "main",
             "marker": "cobbleverse-instalador.txt",
             "baseVersion": "Fabric 1.21.1",
@@ -84,7 +84,7 @@ for d in sorted(os.listdir(os.path.join(root, "data"))):
     entry = json.load(open(e, encoding="utf-8"))
     assert entry["folder"] != "main" and entry["id"] == d, d
     assert entry["mrpack"]["url"].startswith("https://cdn.modrinth.com/"), d
-    assert all(x["url"].startswith("https://cdn.modrinth.com/") and len(x["sha512"]) == 128 for x in entry.get("extraMods", [])), d
+    assert all(x["url"].startswith(("https://cdn.modrinth.com/", "https://mediafilez.forgecdn.net/")) and x.get("folder", "mods") in ("mods", "resourcepacks") and len(x["sha512"]) == 128 for x in entry.get("extraMods", [])), d
     assert entry["loader"]["repo"] == "https://maven.fabricmc.net/", d
     catalog["packs"].append(entry)
 
