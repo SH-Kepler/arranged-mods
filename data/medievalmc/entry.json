@@ -1,7 +1,7 @@
 {
  "id": "medievalmc",
  "name": "Medieval MC (RPG)",
- "revision": 1,
+ "revision": 2,
  "description": "RPG medieval de fantasia: classes (mago, paladino, ladino, arqueiro, bruxo...), árvore de habilidades, magia, chefes, dungeons e muita exploração. Versão do grupo: Medieval MC [FABRIC] MMC3 v18 + chat de voz e marcador de lugar para os amigos.",
  "folder": "medievalmc",
  "baseVersion": "Fabric 1.21.1",
@@ -21,10 +21,16 @@
    "file": "Ping-Wheel-1.12.2-fabric-1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/S05ir9dj/Ping-Wheel-1.12.2-fabric-1.21.1.jar",
    "sha512": "d4d9e1317fba3338597c56ab3eb9266682df960eac824077ee152c189e2a4e373354cd608c6342489d25524e3ca905718db792d53323d7e679efef74510b54e7"
+  },
+  {
+   "file": "sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/BYhL3BDk/sound-physics-remastered-fabric-1.21.1-1.5.2.jar",
+   "sha512": "b30ca4c5df0e692d779c107c20719d2920021cc44ee07811f2a7c01cf190fc7433798ab35dee10b31a312fd3f1b0f231cc29d04ebd086b82e2068a878080f236"
   }
  ],
  "removeMods": [
-  "tl_skin_cape*.jar"
+  "tl_skin_cape*.jar",
+  "sound-physics-remastered-fabric-1.21.1-1.4.8.jar"
  ],
  "patches": [],
  "files": [

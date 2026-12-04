@@ -415,6 +415,8 @@ namespace ArrangedMods
         }
         static void RequireClosed()
         {
+            // modo teste: a pasta de teste nao e usada pelo TLauncher de verdade
+            if (Paths.Test && Environment.GetEnvironmentVariable("AM_CMD") != null) return;
             if (GameOpen()) throw new UserMessageException("O TLauncher ou o Minecraft está aberto. Feche os dois (inclusive o ícone perto do relógio) e tente de novo.");
         }
 
