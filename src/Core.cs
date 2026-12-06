@@ -203,7 +203,7 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.0.2";
+        public const string AppVersion = "1.0.3";
         public const int CatalogFormat = 2;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";
@@ -611,8 +611,12 @@ namespace ArrangedMods
                 throw new PrereqException("Não achei o TLauncher neste computador.");
             string srcJson = Path.Combine(MC, "versions", baseV, baseV + ".json");
             string srcJar = Path.Combine(MC, "versions", baseV, baseV + ".jar");
-            if (!File.Exists(srcJson) || !File.Exists(srcJar)) throw new PrereqException("Falta a versão " + baseV + " no TLauncher.");
             RequireClosed();
+            if (!File.Exists(srcJson) || !File.Exists(srcJar))
+            {
+                PrepareBaseVersion(baseV);
+                throw new PrereqException("Falta a versão " + baseV + " no TLauncher.");
+            }
             var drive = new DriveInfo(Path.GetPathRoot(Path.GetFullPath(MC)));
             if (drive.AvailableFreeSpace < 3L * 1024 * 1024 * 1024) throw new UserMessageException("Pouco espaço no disco. Libere pelo menos 3 GB e tente de novo.");
 
@@ -792,6 +796,17 @@ namespace ArrangedMods
             pack.LegacyInstall = false;
             pack.Incomplete = false;
             log("PRONTO!");
+        }
+
+        // a versao base precisa ser aberta uma vez no TLauncher. Se a pasta do jogo ainda for a de outro
+        // modpack, o TLauncher abre a versao base com os mods errados (e ainda deixa o mod de skin dele la).
+        // Por isso aponta o TLauncher para uma pasta vazia, so para esse passo, e ja deixa a versao escolhida.
+        static void PrepareBaseVersion(string baseV)
+        {
+            if (!TLauncherProps.Exists) return;
+            string d = Path.Combine(Paths.Packs, "versao-base");
+            Directory.CreateDirectory(d);
+            TLauncherProps.Set(new Dictionary<string, string> { { "minecraft.gamedir", d }, { "login.version.game", baseV } });
         }
 
         // mods que o autor so publica no CurseForge: baixados do servidor oficial de arquivos deles

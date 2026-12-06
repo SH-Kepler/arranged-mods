@@ -313,8 +313,8 @@ namespace ArrangedMods
             string bv = Json.Str(p.Catalog, "baseVersion");
             MessageBox.Show(this, msg + "\n\nCada modpack precisa de uma versão do Minecraft instalada pelo TLauncher. Para o " + p.Name + " é a " + bv + ". Falta um passo (só na primeira vez):\n\n" +
                 "1) Abra o TLauncher\n" +
-                "2) Na lista de versões (embaixo), escolha  " + bv + "\n" +
-                "3) Clique em ENTRAR e espere o Minecraft abrir até o menu\n" +
+                "2) Confira se a versão escolhida (embaixo) é a  " + bv + "  (já deixei escolhida)\n" +
+                "3) Clique em ENTRAR e espere o Minecraft abrir até o menu. Ele abre sem mods, é normal\n" +
                 "4) Feche o Minecraft e o TLauncher\n" +
                 "5) Volte aqui e clique em Instalar de novo", Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
