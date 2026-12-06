@@ -49,9 +49,9 @@ catalog = {
             "id": "cobbleverse",
             "name": "Cobbleverse",
             "revision": REVISION,
-            "description": "PokÃ©mon no Minecraft (Cobblemon), com ginÃ¡sios, lendÃ¡rios e regiÃµes. "
-                           "VersÃ£o do grupo: COBBLEVERSE 1.8.1 + Ã¡rvore inteira, minerar veio, colheita, "
-                           "construÃ§Ã£o, chat de voz e estruturas novas.",
+            "description": "Pokémon no Minecraft (Cobblemon), com ginásios, lendários e regiões. "
+                           "Versão do grupo: COBBLEVERSE 1.8.1 + árvore inteira, minerar veio, colheita, "
+                           "construção e estruturas novas.",
             "folder": "main",
             "marker": "cobbleverse-instalador.txt",
             "baseVersion": "Fabric 1.21.1",
