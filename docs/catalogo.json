@@ -320,6 +320,73 @@
    }
   },
   {
+   "id": "landscapes",
+   "name": "Landscapes Reimagined (exploração)",
+   "revision": 1,
+   "description": "Exploração e engenharia: mundo novo e bonito (Terralith), muitas estruturas e masmorras (YUNG's e outras), máquinas do Create e até viagem para outros planetas de foguete (Ad Astra), com missões para guiar. Versão do grupo: Landscapes Reimagined Genesis 3.3.0 (Minecraft 1.20.1).",
+   "folder": "landscapes",
+   "baseVersion": "Fabric 1.20.1",
+   "versionName": "Landscapes 1.20.1",
+   "mrpack": {
+    "url": "https://cdn.modrinth.com/data/MdznSbKA/versions/sNVLpajC/Landscapes%20Reimagined%20-%20Genesis%20v3.3.0.mrpack",
+    "sha1": "1d405037e58a77c06da13554842a18a0bc25442d",
+    "sizeMB": 87
+   },
+   "extraMods": [],
+   "removeMods": [
+    "tl_skin_cape*.jar",
+    "voicechat-*.jar"
+   ],
+   "patches": [],
+   "files": [],
+   "keys": {},
+   "loader": {
+    "repo": "https://maven.fabricmc.net/",
+    "libraries": [
+     {
+      "name": "org.ow2.asm:asm:9.10.1",
+      "path": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+      "sha1": "ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236"
+     },
+     {
+      "name": "org.ow2.asm:asm-analysis:9.10.1",
+      "path": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+      "sha1": "8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b"
+     },
+     {
+      "name": "org.ow2.asm:asm-commons:9.10.1",
+      "path": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+      "sha1": "4229e4c55fd8e01c23f9fe9884075cc628aacc50"
+     },
+     {
+      "name": "org.ow2.asm:asm-tree:9.10.1",
+      "path": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+      "sha1": "e244332a17564c1d1572449399a842de35881be2"
+     },
+     {
+      "name": "org.ow2.asm:asm-util:9.10.1",
+      "path": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+      "sha1": "7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15"
+     },
+     {
+      "name": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+      "path": "net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar",
+      "sha1": "0cef8519a91129d0c21fa03bb9378f0e8ca810e5"
+     },
+     {
+      "name": "net.fabricmc:intermediary:1.20.1",
+      "path": "net/fabricmc/intermediary/1.20.1/intermediary-1.20.1.jar",
+      "sha1": "97d0bff94981e37bd7a4362deee53c9a84e3fb21"
+     },
+     {
+      "name": "net.fabricmc:fabric-loader:0.20.1",
+      "path": "net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar",
+      "sha1": "7c7f9831e9f27b303d5d08decb5f4258a9f03296"
+     }
+    ]
+   }
+  },
+  {
    "id": "medievalmc",
    "name": "Medieval MC (RPG)",
    "revision": 7,
