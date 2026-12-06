@@ -217,7 +217,7 @@
   {
    "id": "medievalmc",
    "name": "Medieval MC (RPG)",
-   "revision": 5,
+   "revision": 6,
    "description": "RPG medieval de fantasia: classes (mago, paladino, ladino, arqueiro, bruxo...), árvore de habilidades, magia, chefes, dungeons e muita exploração. Versão do grupo: Medieval MC [FABRIC] MMC3 v18 completo (com os mods que só existem no CurseForge, como as missões FTB Quests) + marcador de lugar para os amigos (Ping Wheel).",
    "folder": "medievalmc",
    "baseVersion": "Fabric 1.21.1",
@@ -391,7 +391,11 @@
    "files": [
     {
      "path": "config/veinmining-client.toml",
-     "content": "#If maxBlocksBase from veinmining-server.toml is 0, determines how to activate vein mining.\n#Allowed Values: STANDING, CROUCHING, HOLD_KEY_DOWN\nactivationState = \"STANDING\"\n#If maxBlocksBase from veinmining-server.toml is greater than 0, determines how to activate vein mining.\n#Allowed Values: STANDING, CROUCHING, HOLD_KEY_DOWN\nactivationStateWithoutEnchantment = \"CROUCHING\"\nenableEnchantmentWarnings = true\nenableEnchantmentTooltips = true\nenableEnchantmentNotifications = false\n"
+     "content": "#If maxBlocksBase from veinmining-server.toml is 0, determines how to activate vein mining.\n#Allowed Values: STANDING, CROUCHING, HOLD_KEY_DOWN\nactivationState = \"STANDING\"\n#If maxBlocksBase from veinmining-server.toml is greater than 0, determines how to activate vein mining.\n#Allowed Values: STANDING, CROUCHING, HOLD_KEY_DOWN\nactivationStateWithoutEnchantment = \"STANDING\"\nenableEnchantmentWarnings = true\nenableEnchantmentTooltips = true\nenableEnchantmentNotifications = false\n"
+    },
+    {
+     "path": "config/veinmining-server.toml",
+     "content": "#The minimum destroy speed the used tool needs on the block to vein mine.\n#Range: 0.0 ~ 100.0\nrequiredDestroySpeed = 1.0\n#If enabled, vein mining will not activate if the used tool cannot harvest drops from the source block.\nrequireCorrectTool = false\n#The maximum number of blocks to vein mine without the enchantment.\n#Range: 0 ~ 1000\nmaxBlocksBase = 50\n#The maximum number of blocks to vein mine per level of the enchantment.\n#Range: 1 ~ 1000\nmaxBlocksPerLevel = 50\n#If enabled, vein mining can mine diagonally.\ndiagonalMining = true\n#If enabled, vein mining will stop when the tool can no longer be used.\nlimitedByDurability = true\n#If enabled, vein mining will move drops from blocks to the source location.\nrelocateDrops = true\n#If enabled, vein mining will never break tools.\npreventToolDestruction = true\n#If enabled, vein mining will damage the tool for each block mined.\naddToolDamage = true\n#The multiplier to tool damage from blocks that are vein mined.\n#Range: 0 ~ 1000\ntoolDamageMultiplier = 1\n#If enabled, vein mining will cause player exhaustion for each block mined.\naddExhaustion = true\n#The multiplier to player exhaustion from blocks that are vein mined.\n#Range: 0.0 ~ 1000.0\nexhaustionMultiplier = 1.0\n#The blocks or block tags for vein mining if blocks is set to \"CONFIG_LIST\".\nblocksList = []\n#Determines if blocksList contains allowed blocks or denied blocks.\n#Allowed Values: ALLOW, DENY\nblocksListType = \"DENY\"\n#Determines the vein mineable blocks based on a preset option or a configured list.\n#Allowed Values: CONFIG_LIST, ALL, ORES, ORES_LOGS, ORES_STONE, ORES_STONE_LOGS, NO_BLOCK_ENTITIES\nblocks = \"ORES\"\n#If enabled, vein mining will not attempt to mine past the boundary of a world.\nlimitedByWorld = true\n"
     }
    ],
    "keys": {},
