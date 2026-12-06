@@ -341,6 +341,7 @@ namespace ArrangedMods
                     }
                 }
                 else if (legacy) pi.LegacyInstall = true;
+                if (pi.InstalledRevision >= 0 || pi.LegacyInstall) HealMods(pi.Dir);
                 list.Add(pi);
                 used.Add(Paths.Norm(pi.Dir));
             }
@@ -517,9 +518,25 @@ namespace ArrangedMods
             if (!TLauncherProps.Exists) throw new UserMessageException("Não achei as configurações do TLauncher. Abra o TLauncher uma vez, feche, e tente de novo.");
             RequireClosed();
             if (!p.Main) EnsureLinks(p.Dir);
+            if (p.Catalog != null) HealMods(p.Dir);
             var pairs = new Dictionary<string, string> { { "minecraft.gamedir", p.Dir } };
             if (!string.IsNullOrEmpty(p.Version)) pairs["login.version.game"] = p.Version;
             TLauncherProps.Set(pairs);
+        }
+
+        // Se alguem escolher no TLauncher uma versao "de fabrica" (ex.: Fabric 1.20.1) enquanto a pasta do jogo
+        // e a de um modpack do grupo, o TLauncher poe o mod de skin dele (de outra versao) na pasta mods
+        // e o modpack para de abrir. Aqui tira esse arquivo (vai para mods-removidos, nada e apagado).
+        static void HealMods(string dir)
+        {
+            try
+            {
+                string mods = Path.Combine(dir, "mods");
+                if (!Directory.Exists(mods) || GameOpen()) return;
+                foreach (var f in Directory.GetFiles(mods, "tl_skin_cape*.jar"))
+                    MoveTo(f, Path.Combine(dir, "mods-removidos"));
+            }
+            catch { }
         }
 
         public static void OpenTLauncher()
