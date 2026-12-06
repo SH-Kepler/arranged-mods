@@ -1,8 +1,8 @@
 {
  "id": "homestead",
  "name": "Homestead (vida no campo)",
- "revision": 1,
- "description": "Vida tranquila no campo, estilo Stardew Valley: fazenda, cozinha (quase 200 pratos), bebidas, pesca, decoração, máquinas do Create e 709 missões para guiar tudo. Ótimo para construir uma vila junto com os amigos. Versão do grupo: Homestead 2.0.1 (Minecraft 1.20.1), sem chat de voz.",
+ "revision": 2,
+ "description": "Vida tranquila no campo, estilo Stardew Valley: fazenda, cozinha (quase 200 pratos), bebidas, pesca, decoração, máquinas do Create e 709 missões para guiar tudo. Ótimo para construir uma vila junto com os amigos. Versão do grupo: Homestead 2.0.1 (Minecraft 1.20.1) completo (com as missões FTB Quests, que só existem no CurseForge), sem chat de voz.",
  "folder": "homestead",
  "baseVersion": "Fabric 1.20.1",
  "versionName": "Homestead 1.20.1",
@@ -11,7 +11,43 @@
   "sha1": "554468613c025e1e7148c5fe7c0e802f7ada9aaa",
   "sizeMB": 99
  },
- "extraMods": [],
+ "extraMods": [
+  {
+   "file": "ftb-essentials-fabric-2001.2.3.jar",
+   "url": "https://mediafilez.forgecdn.net/files/6555/286/ftb-essentials-fabric-2001.2.3.jar",
+   "sha512": "5354dc9d20948c251d8c36e2088192c7a6d033f884e398b51e426cbbf068ebcaac08344fbdcf55b734672633251b7990b4a3bb6ddb862e9d45c1ed0a2e03368e"
+  },
+  {
+   "file": "ftb-filter-system-fabric-20.0.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/6466/152/ftb-filter-system-fabric-20.0.1.jar",
+   "sha512": "7ea19c2e32333a07d8aa4cf98f0949375b32de85d0e42b4b7a6bde1e5e0c72c8576c46984932df5df42543021e7274906f44f3d3f6a49dc516145e5040023500"
+  },
+  {
+   "file": "ftb-library-fabric-2001.2.9.jar",
+   "url": "https://mediafilez.forgecdn.net/files/6164/52/ftb-library-fabric-2001.2.9.jar",
+   "sha512": "2e9cd8af9f6b8367bf998a77ec03e707b8b5955d0540611dc6c678ba9868bd1b53bc133194822745f1eccfa7ee571f2177f45a2f692e18faf4f36fc7e7bfb62a"
+  },
+  {
+   "file": "ftb-quests-fabric-2001.4.13.jar",
+   "url": "https://mediafilez.forgecdn.net/files/6431/736/ftb-quests-fabric-2001.4.13.jar",
+   "sha512": "3600678f883e2ae00c60bd1144a6e869916adb38c75a0da3cb46487be3e9651cc590309a8297cb3c56f04f9221ce04fd82fbb3501a3e30e8c5a651c42d6f0a62"
+  },
+  {
+   "file": "ftb-teams-fabric-2001.3.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/6130/783/ftb-teams-fabric-2001.3.1.jar",
+   "sha512": "d36cff3670b6943e5c9a74b419126852a01bb360bb00fac8cef24deb825b51a5422ca639d3077ad11b6701f1163d10877e45999b934a5781d6c9904a2a7c5c74"
+  },
+  {
+   "file": "ftb-xmod-compat-fabric-2.1.3.jar",
+   "url": "https://mediafilez.forgecdn.net/files/6402/485/ftb-xmod-compat-fabric-2.1.3.jar",
+   "sha512": "2e99ce5d32c4ada845001c39a71b4b018e1e9e096ddbd5c017c4f4bd89c716f2ce23970100569d2c63eb5f10e311c66bbefeb420e3c11b79556b34abb11b2766"
+  },
+  {
+   "file": "questsadditions-fabric-1.20.1-1.4.6.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5698/979/questsadditions-fabric-1.20.1-1.4.6.jar",
+   "sha512": "a98e575c4c8ced2ac3b8275cb31edb5e705262fd51f63d18099662df64fb9da2b09400ae685087365b6c43dbb16c6d2fa2a34cea132e9c91820f11a3fe0d2cde"
+  }
+ ],
  "removeMods": [
   "tl_skin_cape*.jar",
   "voicechat-*.jar"
