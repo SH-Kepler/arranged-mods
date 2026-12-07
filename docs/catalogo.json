@@ -322,7 +322,7 @@
   {
    "id": "landscapes",
    "name": "Landscapes Reimagined (exploração)",
-   "revision": 1,
+   "revision": 2,
    "description": "Exploração e engenharia: mundo novo e bonito (Terralith), muitas estruturas e masmorras (YUNG's e outras), máquinas do Create e até viagem para outros planetas de foguete (Ad Astra), com missões para guiar. Versão do grupo: Landscapes Reimagined Genesis 3.3.0 (Minecraft 1.20.1).",
    "folder": "landscapes",
    "baseVersion": "Fabric 1.20.1",
@@ -332,10 +332,23 @@
     "sha1": "1d405037e58a77c06da13554842a18a0bc25442d",
     "sizeMB": 87
    },
-   "extraMods": [],
+   "extraMods": [
+    {
+     "file": "drippyloadingscreen_fabric_3.1.5_MC_1.20.1.jar",
+     "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/ewn2Ljq2/drippyloadingscreen_fabric_3.1.5_MC_1.20.1.jar",
+     "sha512": "671ffaba463d605d1f14f44f6188f1b0de17910fd1543393bf0996a1af236762979bb92da9ea77646dc31c5cb85d934f5183cab5be5cd1bcd3c1e1ffe8e160c3"
+    },
+    {
+     "file": "fancymenu_fabric_3.9.14_MC_1.20.1.jar",
+     "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/ywyEnvpm/fancymenu_fabric_3.9.14_MC_1.20.1.jar",
+     "sha512": "202a628c2647c317b2572b862bac7519d87030fdf5d002211ba658cfb01f87b38c0d905befcb198514ee4d0cbe2a7b210f20233d1d18ae86909c726ad36a2a37"
+    }
+   ],
    "removeMods": [
     "tl_skin_cape*.jar",
-    "voicechat-*.jar"
+    "voicechat-*.jar",
+    "fancymenu_fabric_3.8.1_MC_1.20.1.jar",
+    "drippyloadingscreen_fabric_3.1.0_MC_1.20.1.jar"
    ],
    "patches": [],
    "files": [],
