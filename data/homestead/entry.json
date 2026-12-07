@@ -1,7 +1,7 @@
 {
  "id": "homestead",
  "name": "Homestead (vida no campo)",
- "revision": 2,
+ "revision": 3,
  "description": "Vida tranquila no campo, estilo Stardew Valley: fazenda, cozinha (quase 200 pratos), bebidas, pesca, decoração, máquinas do Create e 709 missões para guiar tudo. Ótimo para construir uma vila junto com os amigos. Versão do grupo: Homestead 2.0.1 (Minecraft 1.20.1) completo (com as missões FTB Quests, que só existem no CurseForge), sem chat de voz.",
  "folder": "homestead",
  "baseVersion": "Fabric 1.20.1",

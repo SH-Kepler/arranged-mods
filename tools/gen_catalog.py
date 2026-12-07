@@ -9,7 +9,7 @@ REVISION (ou APP_VERSION, quando o programa mudar).
 import hashlib, json, os, sys
 
 APP_VERSION = "1.0.3"
-REVISION = 2
+REVISION = 3
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -87,6 +87,17 @@ for d in sorted(os.listdir(os.path.join(root, "data"))):
     assert all(x["url"].startswith(("https://cdn.modrinth.com/", "https://mediafilez.forgecdn.net/")) and x.get("folder", "mods") in ("mods", "resourcepacks") and len(x["sha512"]) == 128 for x in entry.get("extraMods", [])), d
     assert entry["loader"]["repo"] == "https://maven.fabricmc.net/", d
     catalog["packs"].append(entry)
+
+# mods do grupo em TODOS os packs: skin do TLauncher (o TLauncher so mostra skin nas versoes dele)
+SKIN_MOD = {"file": "CustomSkinLoader_Universal-15.1.jar",
+            "url": "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar",
+            "sha512": "1c3ee525200d3dff69b19d4667f0c40155d0a8eedcfed4749ec8883fcf169bcf1123942a87ca73ecf46002fded35ec653bb902b0d3900c42f4eab0323793daf2"}
+SKIN_CFG = {"path": "CustomSkinLoader/CustomSkinLoader.json",
+            "content": json.dumps({"version": "15.1", "buildNumber": 0,
+                                   "loadlist": [{"name": "TLauncher"}, {"name": "Mojang"}]}, indent=2) + "\n"}
+for pk in catalog["packs"]:
+    pk["extraMods"] = [x for x in pk["extraMods"] if not x["file"].lower().startswith("customskinloader")] + [SKIN_MOD]
+    pk["files"] = [f for f in pk["files"] if f["path"] != SKIN_CFG["path"]] + [SKIN_CFG]
 
 out = os.path.join(root, "docs", "catalogo.json")
 with open(out, "w", encoding="utf-8", newline="\n") as f:

@@ -1,8 +1,8 @@
 {
  "id": "landscapes",
  "name": "Landscapes Reimagined (exploração)",
- "revision": 2,
- "description": "Exploração e engenharia: mundo novo e bonito (Terralith), muitas estruturas e masmorras (YUNG's e outras), máquinas do Create e até viagem para outros planetas de foguete (Ad Astra), com missões para guiar. Versão do grupo: Landscapes Reimagined Genesis 3.3.0 (Minecraft 1.20.1).",
+ "revision": 3,
+ "description": "Exploração e engenharia: mundo novo e bonito (Terralith), muitas estruturas e masmorras (YUNG's e outras), máquinas do Create e até viagem para outros planetas de foguete (Ad Astra), com missões para guiar. Quebrar o tronco derruba a árvore inteira. Versão do grupo: Landscapes Reimagined Genesis 3.3.0 (Minecraft 1.20.1).",
  "folder": "landscapes",
  "baseVersion": "Fabric 1.20.1",
  "versionName": "Landscapes 1.20.1",
@@ -21,6 +21,11 @@
    "file": "fancymenu_fabric_3.9.14_MC_1.20.1.jar",
    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/ywyEnvpm/fancymenu_fabric_3.9.14_MC_1.20.1.jar",
    "sha512": "202a628c2647c317b2572b862bac7519d87030fdf5d002211ba658cfb01f87b38c0d905befcb198514ee4d0cbe2a7b210f20233d1d18ae86909c726ad36a2a37"
+  },
+  {
+   "file": "FallingTree-1.20.1-4.3.6.jar",
+   "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/SLGqTNx5/FallingTree-1.20.1-4.3.6.jar",
+   "sha512": "5379f6161037d94190b040639f077314f151035b804f432a0f9082271a9fddd630eeee4a599ce4ff26a1a6fa57eedfc7b25c551d2d68cd130823f18bd2145ad9"
   }
  ],
  "removeMods": [
