@@ -180,12 +180,17 @@ namespace ArrangedMods
         public bool LegacyInstall;           // instalado pelo .bat antigo
         public bool Incomplete;              // instalacao comecou e nao terminou
         public bool Offline;                 // pack do grupo instalado, mas sem a lista do site agora
+        public string InstalledAjustes = ""; // ajustes do grupo que estavam ligados na ultima instalacao
 
         public bool IsCatalog { get { return Catalog != null; } }
         public bool Installed { get { return !IsCatalog || InstalledRevision >= 0 || LegacyInstall; } }
         public bool NeedsUpdate
         {
-            get { return IsCatalog && Installed && (LegacyInstall || InstalledRevision < Json.Int(Catalog, "revision", 0)); }
+            get
+            {
+                return IsCatalog && Installed && (LegacyInstall || InstalledRevision < Json.Int(Catalog, "revision", 0)
+                    || InstalledAjustes != Core.AjustesAssinatura(Catalog));
+            }
         }
         public string Status
         {
@@ -203,7 +208,7 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.0.3";
+        public const string AppVersion = "1.0.4";
         public const int CatalogFormat = 2;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";
@@ -331,6 +336,7 @@ namespace ArrangedMods
                 if (st != null && Json.Str(st, "id") == pi.Id)
                 {
                     pi.InstalledRevision = Json.Int(st, "revision", 0);
+                    pi.InstalledAjustes = Json.Str(st, "ajustes") ?? "";
                     if (pi.InstalledRevision < 0)
                     {
                         // comecou e nao terminou: guarda a revisao anterior, se tinha
@@ -660,7 +666,8 @@ namespace ArrangedMods
             if (prevRev < 0 && prevState != null) prevRev = Json.Int(prevState, "previousRevision", -1);
             bool firstInstall = !again;
             if (prevState != null && Json.Get(prevState, "firstInstall") != null) firstInstall = Convert.ToBoolean(Json.Get(prevState, "firstInstall"));
-            WriteJsonFile(state, new Dictionary<string, object> { { "id", pack.Id }, { "revision", -1 }, { "previousRevision", prevRev }, { "firstInstall", firstInstall }, { "status", "instalando" } });
+            var ajustesAntes = new HashSet<string>(prevState != null ? Json.ArrAt(prevState, "ajustesAplicados").Select(x => Convert.ToString(x)) : new string[0]);
+            WriteJsonFile(state, new Dictionary<string, object> { { "id", pack.Id }, { "revision", -1 }, { "previousRevision", prevRev }, { "firstInstall", firstInstall }, { "ajustesAplicados", ajustesAntes.ToArray() }, { "status", "instalando" } });
             if (markerPath != null && !File.Exists(markerPath)) WriteText(markerPath, "instalacao em andamento (Arranged Mods)\r\n");
 
             // 2. modpack (.mrpack): fica guardado para as proximas atualizacoes
@@ -788,6 +795,8 @@ namespace ArrangedMods
                     var lang = ReadOptions(Path.Combine(MC, "options.txt")).FirstOrDefault(kv => kv.Key == "lang");
                     if (!string.IsNullOrEmpty(lang.Value)) SetLines(Path.Combine(dir, "options.txt"), ':', new Dictionary<string, string> { { "lang", lang.Value } });
                 }
+                // ajustes do grupo (traducao etc.): ligados/desligados pela lista do site
+                ApplyAjustes(p, dir, ajustesAntes, log);
 
                 // 8. versao no TLauncher
                 log("Criando a versão \"" + vname + "\" no TLauncher...");
@@ -807,7 +816,10 @@ namespace ArrangedMods
                 if (ramGB < 8) log("Aviso: seu PC tem menos de 8 GB de RAM. O jogo pode ficar pesado.");
             }
             WriteJsonFile(state, new Dictionary<string, object> {
-                { "id", pack.Id }, { "name", pack.Name }, { "versionName", vname }, { "revision", Json.Int(p, "revision", 0) }, { "installed", DateTime.Now.ToString("yyyy-MM-dd HH:mm") }, { "app", AppVersion } });
+                { "id", pack.Id }, { "name", pack.Name }, { "versionName", vname }, { "revision", Json.Int(p, "revision", 0) },
+                { "ajustes", AjustesAssinatura(p) }, { "ajustesAplicados", AjustesLigados(p).Select(a => Json.Str(a, "id")).ToArray() },
+                { "installed", DateTime.Now.ToString("yyyy-MM-dd HH:mm") }, { "app", AppVersion } });
+            pack.InstalledAjustes = AjustesAssinatura(p);
             if (markerPath != null) WriteText(markerPath, pack.Name + " instalado pelo Arranged Mods em " + DateTime.Now + "\r\n");
             pack.InstalledRevision = Json.Int(p, "revision", 0);
             pack.LegacyInstall = false;
@@ -894,6 +906,126 @@ namespace ArrangedMods
                 // as teclas vao direto no options.txt (o Default Options nunca mexe em tecla que ja esta la)
                 SetLines(opt, ':', pairs);
             }
+        }
+
+        // ---------- ajustes do grupo ----------
+        // Cada modpack pode ter "ajustes": mudancas nossas (traducao, guia...) que ligam e desligam pela
+        // lista do site ("ativo"). Cada um vira um pacote de recursos proprio em resourcepacks/Arranged-...,
+        // sem mexer nos arquivos do pack; desligado, o pacote e apagado e sai da lista do jogo.
+        static List<Dictionary<string, object>> AjustesLigados(Dictionary<string, object> p)
+        {
+            var r = new List<Dictionary<string, object>>();
+            foreach (var ao in Json.ArrAt(p, "ajustes"))
+            {
+                var a = Json.Obj(ao);
+                object on = a != null ? Json.Get(a, "ativo") : null;
+                if (on is bool && (bool)on && !string.IsNullOrEmpty(Json.Str(a, "id"))) r.Add(a);
+            }
+            return r;
+        }
+        // muda quando um ajuste e ligado, desligado ou ganha versao nova: o programa mostra "Atualizar"
+        public static string AjustesAssinatura(Dictionary<string, object> p)
+        {
+            return string.Join(",", AjustesLigados(p).Select(a => Json.Str(a, "id") + ":" + Json.Int(a, "versao", 1)));
+        }
+
+        static List<string> ReadPackList(List<KeyValuePair<string, string>> opts, string key)
+        {
+            var kv = opts.LastOrDefault(x => x.Key == key);
+            if (kv.Value == null) return null;
+            try { return Json.Arr(Json.Parse(kv.Value)).Select(x => Convert.ToString(x)).ToList(); }
+            catch { return null; }
+        }
+
+        static void ApplyAjustes(Dictionary<string, object> p, string dir, HashSet<string> antes, Action<string> log)
+        {
+            var todos = Json.ArrAt(p, "ajustes");
+            if (todos.Length == 0) return;
+            string opt = Path.Combine(dir, "options.txt");
+            string rp = Path.Combine(dir, "resourcepacks");
+            var opts = ReadOptions(opt);
+            var packs = ReadPackList(opts, "resourcePacks");
+            var incompat = ReadPackList(opts, "incompatibleResourcePacks");
+            var packs0 = packs != null ? string.Join("|", packs) : null;
+            if (packs == null) packs = new List<string> { "vanilla", "fabric" };
+            string lang = null;
+            foreach (var ao in todos)
+            {
+                var a = Json.Obj(ao);
+                if (a == null) continue;
+                string id = Json.Str(a, "id");
+                object on0 = Json.Get(a, "ativo");
+                bool on = on0 is bool && (bool)on0;
+                string pasta = Json.Str(a, "pacote");
+                if (pasta != null && (!SafeName(pasta) || !pasta.StartsWith("Arranged-"))) pasta = null;
+                if (pasta != null)
+                {
+                    // sempre refaz do zero: o que estiver no pacote e exatamente o que a lista manda
+                    string key = "file/" + pasta, pd = Path.Combine(rp, pasta);
+                    packs.Remove(key);
+                    if (incompat != null) incompat.Remove(key);
+                    if (Directory.Exists(pd)) Directory.Delete(pd, true);
+                    if (on)
+                    {
+                        log("Ajuste do grupo: " + (Json.Str(a, "nome") ?? id));
+                        var meta = new Dictionary<string, object> { { "pack", new Dictionary<string, object> {
+                            { "pack_format", Json.Int(a, "packFormat", 15) }, { "description", "Arranged Mods: " + (Json.Str(a, "nome") ?? id) } } } };
+                        WriteText(Path.Combine(pd, "pack.mcmeta"), Json.Pretty(meta));
+                        var junta = Json.ObjAt(a, "juntarTraducoes");
+                        if (junta != null) JuntarTraducoes(rp, pd, junta, log);
+                        foreach (var fo in Json.ArrAt(a, "arquivos"))
+                        {
+                            var f = Json.Obj(fo);
+                            string rel = f != null ? Json.Str(f, "path") : null;
+                            if (SafeRel(rel)) WriteText(Combine(pd, rel), Json.Str(f, "content") ?? "");
+                        }
+                        packs.Add(key); // fim da lista = mais prioridade
+                    }
+                }
+                string l = Json.Str(a, "idioma");
+                // o idioma so e trocado quando o ajuste e ligado; depois a pessoa pode mudar no jogo
+                if (on && !string.IsNullOrEmpty(l) && !antes.Contains(id)) lang = l;
+            }
+            var pairs = new Dictionary<string, string>();
+            bool temNosso = packs.Any(k => k.StartsWith("file/Arranged-"));
+            if (string.Join("|", packs) != packs0 && (packs0 != null || temNosso)) pairs["resourcePacks"] = Json.Write(packs.ToArray());
+            if (incompat != null) pairs["incompatibleResourcePacks"] = Json.Write(incompat.ToArray());
+            if (lang != null) pairs["lang"] = lang;
+            if (pairs.Count > 0) SetLines(opt, ':', pairs);
+        }
+
+        // junta as traducoes que vieram em varios pacotes (com nome de arquivo errado ou formato velho) num so
+        static void JuntarTraducoes(string rp, string pd, Dictionary<string, object> junta, Action<string> log)
+        {
+            string glob = Json.Str(junta, "pacotes") ?? "";
+            var de = new HashSet<string>(Json.ArrAt(junta, "de").Select(x => Convert.ToString(x)), StringComparer.OrdinalIgnoreCase);
+            string para = Json.Str(junta, "para");
+            if (glob == "" || de.Count == 0 || !SafeName(para ?? "") || !Directory.Exists(rp)) return;
+            var porNs = new SortedDictionary<string, Dictionary<string, object>>(StringComparer.Ordinal);
+            int lidos = 0;
+            foreach (var zf in Directory.GetFiles(rp, "*.zip").Where(f => Glob(Path.GetFileName(f), glob)).OrderBy(f => f, StringComparer.OrdinalIgnoreCase))
+            {
+                try
+                {
+                    using (var zip = ZipFile.OpenRead(zf))
+                        foreach (var en in zip.Entries)
+                        {
+                            var m = Regex.Match(en.FullName, @"^assets/([a-z0-9_.\-]+)/lang/([^/]+)$");
+                            if (!m.Success || !de.Contains(m.Groups[2].Value)) continue;
+                            string txt;
+                            using (var r = new StreamReader(en.Open(), Encoding.UTF8)) txt = r.ReadToEnd();
+                            var d = Json.Obj(Json.Parse(txt));
+                            if (d == null) continue;
+                            Dictionary<string, object> acc;
+                            if (!porNs.TryGetValue(m.Groups[1].Value, out acc)) porNs[m.Groups[1].Value] = acc = new Dictionary<string, object>();
+                            foreach (var kv in d) acc[kv.Key] = kv.Value;
+                        }
+                    lidos++;
+                }
+                catch (Exception e) { log("Aviso: não consegui ler a tradução " + Path.GetFileName(zf) + " (" + e.Message + ")"); }
+            }
+            foreach (var kv in porNs) WriteText(Path.Combine(pd, "assets", kv.Key, "lang", para), Json.Pretty(kv.Value));
+            log("Tradução: " + lidos + " pacotes juntados (" + porNs.Values.Sum(x => x.Count) + " frases).");
         }
 
         // c2me: tira o submodulo que exige Java 25 (o Cobblemon exige Java 21)

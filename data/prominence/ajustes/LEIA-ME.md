@@ -1,0 +1,18 @@
+# Ajustes do grupo no Prominence II
+
+Cada arquivo `.json` desta pasta é uma mudança nossa no modpack (tradução, guia, etc.).
+Eles não mexem nos arquivos do pack: cada um vira um pacote de recursos próprio
+(`resourcepacks/Arranged-...`) que o programa cria, liga e apaga sozinho.
+
+- **Desligar/ligar:** mude `"ativo"` para `false`/`true`, rode o `gen_catalog.py` e publique.
+  Na próxima vez que abrirem o programa aparece **Atualizar**; ao atualizar o pacote some (ou volta).
+- **Mudou o conteúdo de um ajuste:** aumente `"versao"` (também faz aparecer **Atualizar**).
+- **Ordem:** o número no começo do nome do arquivo. O último ganha quando dois mudam a mesma frase.
+
+Campos: `id`, `nome`, `descricao`, `ativo`, `versao`, `pacote` (pasta, começa com `Arranged-`),
+`idioma` (aplicado só quando o ajuste é ligado), `juntarTraducoes`, `arquivos` (`[{path, content}]`
+dentro do pacote, ex.: `assets/simplyswords/lang/pt_br.json`).
+
+| Arquivo | O que faz | Ligado |
+|---|---|---|
+| 01-traducao-base.json | Jogo em PT-BR + junta as 37 traduções que vêm no pack | sim |

@@ -8,7 +8,7 @@ REVISION (ou APP_VERSION, quando o programa mudar).
 """
 import hashlib, json, os, sys
 
-APP_VERSION = "1.0.3"
+APP_VERSION = "1.0.4"
 REVISION = 3
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
@@ -86,6 +86,12 @@ for d in sorted(os.listdir(os.path.join(root, "data"))):
     assert entry["mrpack"]["url"].startswith("https://cdn.modrinth.com/"), d
     assert all(x["url"].startswith(("https://cdn.modrinth.com/", "https://mediafilez.forgecdn.net/")) and x.get("folder", "mods") in ("mods", "resourcepacks") and len(x["sha512"]) == 128 for x in entry.get("extraMods", [])), d
     assert entry["loader"]["repo"] == "https://maven.fabricmc.net/", d
+    # ajustes do grupo (liga/desliga): data/<id>/ajustes/NN-nome.json, na ordem do nome
+    aj = os.path.join(root, "data", d, "ajustes")
+    if os.path.isdir(aj):
+        entry["ajustes"] = [json.load(open(os.path.join(aj, f), encoding="utf-8")) for f in sorted(os.listdir(aj)) if f.endswith(".json")]
+        for a in entry["ajustes"]:
+            assert a["id"] and isinstance(a["ativo"], bool) and a.get("pacote", "Arranged-").startswith("Arranged-"), (d, a.get("id"))
     catalog["packs"].append(entry)
 
 # mods do grupo em TODOS os packs: skin do TLauncher (o TLauncher so mostra skin nas versoes dele)

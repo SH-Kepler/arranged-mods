@@ -1,7 +1,7 @@
 {
  "format": 2,
  "app": {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "download": "https://sh-kepler.github.io/arranged-mods/"
  },
  "packs": [
@@ -781,7 +781,26 @@
       "sha1": "ff9e65cffca4a67f31523e1807fe0855940fcbfa"
      }
     ]
-   }
+   },
+   "ajustes": [
+    {
+     "id": "traducao-base",
+     "nome": "Tradução PT-BR (base)",
+     "descricao": "Coloca o jogo em português do Brasil (só na primeira vez; depois dá para trocar no jogo) e junta num pacote só as 37 traduções PT-BR que já vêm no Prominence. Elas vêm desligadas e com o nome de arquivo errado (pt-br.json), por isso não funcionavam.",
+     "ativo": true,
+     "versao": 1,
+     "pacote": "Arranged-Traducao-Base",
+     "idioma": "pt_br",
+     "juntarTraducoes": {
+      "pacotes": "*PT-BR*.zip",
+      "de": [
+       "pt-br.json",
+       "pt_br.json"
+      ],
+      "para": "pt_br.json"
+     }
+    }
+   ]
   }
  ]
 }

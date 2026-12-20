@@ -24,6 +24,13 @@ Site: https://sh-kepler.github.io/arranged-mods/
    `python -I tools/gen_catalog.py "%APPDATA%\.minecraft"`
 4. Publique (`git commit` + `git push`). Na próxima vez que cada pessoa abrir o programa, aparece **Atualizar**.
 
+## Ajustes do grupo (liga/desliga)
+
+Mudanças nossas dentro de um modpack (tradução, guia...) ficam em `data/<id>/ajustes/NN-nome.json`,
+uma por arquivo. Cada uma vira um pacote de recursos próprio (`resourcepacks/Arranged-...`), sem mexer
+nos arquivos do pack. Para desligar, `"ativo": false`; mudou o conteúdo, aumente `"versao"`. Rode o
+`gen_catalog.py` e publique: aparece **Atualizar** para todo mundo. Detalhes no `LEIA-ME.md` da pasta.
+
 ## Nova versão do programa
 
 1. Mude `AppVersion` em `src/Core.cs` e `APP_VERSION` em `tools/gen_catalog.py`.
