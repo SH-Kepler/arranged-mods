@@ -1,0 +1,11 @@
+{
+ "block.runes.crafting_altar": "Altar de Criação de Runas",
+ "block.runes.crafting_altar.hint": "Crie runas de forma mais econômica.",
+ "gui.runes.rune_crafting": "Criação de Runas",
+ "item.runes.arcane_stone": "Runa Arcana",
+ "item.runes.fire_stone": "Runa de Fogo",
+ "item.runes.frost_stone": "Runa de Gelo",
+ "item.runes.healing_stone": "Runa de Cura",
+ "item.runes.lightning_stone": "Runa de Raio",
+ "item.runes.soul_stone": "Runa de Alma"
+}

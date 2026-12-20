@@ -11,8 +11,10 @@ Eles não mexem nos arquivos do pack: cada um vira um pacote de recursos própri
 
 Campos: `id`, `nome`, `descricao`, `ativo`, `versao`, `pacote` (pasta, começa com `Arranged-`),
 `idioma` (aplicado só quando o ajuste é ligado), `juntarTraducoes`, `arquivos` (`[{path, content}]`
-dentro do pacote, ex.: `assets/simplyswords/lang/pt_br.json`).
+dentro do pacote, ex.: `assets/simplyswords/lang/pt_br.json`), `pasta` (subpasta daqui cujos arquivos
+entram no pacote; é o jeito mais fácil de guardar traduções).
 
 | Arquivo | O que faz | Ligado |
 |---|---|---|
 | 01-traducao-base.json | Jogo em PT-BR + junta as 37 traduções que vêm no pack | sim |
+| 02-traducao-rpg.json (+ pasta 02-traducao-rpg/) | Nossa tradução: armas, talentos, classes, magias, Prominence (6.939 frases) | sim |

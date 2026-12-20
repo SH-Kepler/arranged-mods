@@ -1,0 +1,9 @@
+{
+ "id": "traducao-rpg",
+ "nome": "Tradução PT-BR (armas, classes e talentos)",
+ "descricao": "Tradução nossa do que não tinha português: Simply Swords, Simply Skills (talentos), o mod do Prominence, Soulslike Weaponry, Wizards, classes extras (arqueiro, bardo, mestre da força...), magias, joias, gemas (Zenith), níveis de item (Tiered), artefatos, mini-chefões e Mine Cells. Textos de configuração ficaram de fora.",
+ "ativo": true,
+ "versao": 1,
+ "pacote": "Arranged-Traducao-RPG",
+ "pasta": "02-traducao-rpg"
+}

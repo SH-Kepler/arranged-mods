@@ -1,0 +1,12 @@
+{
+ "command.puffish_skills.category.open.success.multiple": "Tela da categoria %s aberta para %s jogadores",
+ "command.puffish_skills.category.open.success.single": "Tela da categoria %s aberta para %s",
+ "command.puffish_skills.experience.get.success": "%3$s tem %1$s de experiência na categoria %2$s",
+ "command.puffish_skills.no_experience": "A experiência não está ativada para esta categoria",
+ "command.puffish_skills.open.success.multiple": "Tela da Árvore de Talentos aberta para %s jogadores",
+ "command.puffish_skills.open.success.single": "Tela da Árvore de Talentos aberta para %s",
+ "command.puffish_skills.points.get.success": "%3$s tem %1$s pontos na categoria %2$s",
+ "command.puffish_skills.skills.lock.success.multiple": "Talento %s bloqueado na categoria %s para %s jogadores",
+ "command.puffish_skills.skills.lock.success.single": "Talento %s bloqueado na categoria %s para %s",
+ "toast.puffish_skills.missing_config.description": "Nenhuma Árvore de Talentos fornecida, certifique-se de adicionar uma."
+}

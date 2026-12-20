@@ -91,6 +91,18 @@ for d in sorted(os.listdir(os.path.join(root, "data"))):
     if os.path.isdir(aj):
         entry["ajustes"] = [json.load(open(os.path.join(aj, f), encoding="utf-8")) for f in sorted(os.listdir(aj)) if f.endswith(".json")]
         for a in entry["ajustes"]:
+            # "pasta": os arquivos do ajuste ficam em data/<id>/ajustes/<pasta>/ (ex.: assets/x/lang/pt_br.json)
+            if a.get("pasta"):
+                base = os.path.join(aj, a.pop("pasta"))
+                a["arquivos"] = a.get("arquivos", [])
+                for dp, _, fs in sorted(os.walk(base)):
+                    for f in sorted(fs):
+                        full = os.path.join(dp, f)
+                        rel = os.path.relpath(full, base).replace(os.sep, "/")
+                        txt = open(full, encoding="utf-8").read()
+                        if rel.endswith(".json"):
+                            txt = json.dumps(json.loads(txt), ensure_ascii=False, separators=(",", ":"))
+                        a["arquivos"].append({"path": rel, "content": txt})
             assert a["id"] and isinstance(a["ativo"], bool) and a.get("pacote", "Arranged-").startswith("Arranged-"), (d, a.get("id"))
     catalog["packs"].append(entry)
 
