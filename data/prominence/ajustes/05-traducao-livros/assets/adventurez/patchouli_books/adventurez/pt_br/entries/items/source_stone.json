@@ -1,0 +1,16 @@
+{
+ "name": "Pedra Fonte",
+ "icon": "adventurez:source_stone",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:source_stone",
+   "text": "A Pedra Fonte é dropada pela Sombra do Vazio. É uma pedra lendária feita em tempos antigos por um mago sombrio cujo nome foi esquecido há muito. Clicar com o botão direito dispara uma bala do vazio. Shift + botão direito tenta fazer você atravessar blocos."
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

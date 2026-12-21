@@ -1,0 +1,29 @@
+{
+ "name": "Alcachofra-d'água",
+ "icon": "enchanted:textures/item/water_artichoke.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Esta subespécie da alcachofra comum só cresce em água parada. Ao contrário de sua prima verde, ela não é considerada comestível.$(br2)Consumir esta planta sacia a fome, mas esvazia o estômago.$(br2)$(br)$(bold)Obtenção:$()$(br)Sabe-se que é dropada pela Grama Alta"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:water_artichoke[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

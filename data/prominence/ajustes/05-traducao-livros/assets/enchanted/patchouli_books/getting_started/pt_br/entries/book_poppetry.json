@@ -1,0 +1,17 @@
+{
+ "name": "Bruxaria: Poppetaria",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Poppetaria é a arte de criar poppets, que servem de substitutos do alvo para realizar magia; esse conhecimento é descrito em Bruxaria: Poppetaria."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_poppetry"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 3
+}

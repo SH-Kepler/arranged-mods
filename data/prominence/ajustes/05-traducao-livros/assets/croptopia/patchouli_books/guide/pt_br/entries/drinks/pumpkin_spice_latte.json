@@ -1,0 +1,12 @@
+{
+ "name": "Latte de Especiarias de Abóbora",
+ "icon": "croptopia:pumpkin_spice_latte",
+ "category": "croptopia:drinks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:pumpkin_spice_latte",
+   "text": "Receita de latte de especiarias de abóbora."
+  }
+ ]
+}

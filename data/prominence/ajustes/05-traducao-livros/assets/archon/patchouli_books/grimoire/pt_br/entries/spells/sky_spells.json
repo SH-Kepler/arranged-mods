@@ -1,0 +1,42 @@
+{
+ "name": "Magias do Céu",
+ "icon": "archon:gust_tome",
+ "category": "archon:spells",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Magias do Céu podem ser encontradas em Vilas"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Propulsão",
+   "text": "Lança o usuário no ar por uma curta distância (maior com mais poder mágico) $(li)Custo de Mana: 10"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Rajada",
+   "text": "Dispara uma rajada de vento que empurra o alvo para trás $(li)Custo de Mana: 20"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Trovoada",
+   "text": "Faz um raio cair sobre a cabeça do alvo $(li)Custo de Mana: 30 $(li)Alcance: 15"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Tiro de Nuvem",
+   "text": "Dispara uma nuvem mágica que causa muito dano $(li)Custo de Mana: 30"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Brisa Limpadora",
+   "text": "Permite ao usuário limpar o clima $(li)Custo de Mana: 90"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Vácuo",
+   "text": "Puxa o alvo rapidamente em sua direção $(li)Custo de Mana: 50"
+  }
+ ]
+}

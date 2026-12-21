@@ -1,0 +1,32 @@
+{
+ "name": "Magias de Fogo",
+ "icon": "archon:fireball_tome",
+ "category": "archon:spells",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Magias de fogo podem ser encontradas em Fortalezas do Nether e Bastiões"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Bola de Fogo",
+   "text": "Lança uma bola de fogo explosiva $(li)Custo de Mana: 20"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Incombustível",
+   "text": "Concede resistência ao fogo por 1 minuto + 2 segundos por poder mágico $(li)Custo de Mana: 50"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Chamuscar",
+   "text": "Incendeia o alvo por 10 segundos $(li)Custo de Mana: 30 $(li)Alcance: 30"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Raio Infernal",
+   "text": "Dispara um feixe rápido de calor que causa dano aos alvos $(li)Custo de Mana: 10"
+  }
+ ]
+}

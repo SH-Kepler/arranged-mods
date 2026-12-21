@@ -1,0 +1,12 @@
+{
+ "name": "Vitamina de Couve",
+ "icon": "croptopia:kale_smoothie",
+ "category": "croptopia:drinks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:kale_smoothie",
+   "text": "Receita de vitaminas de couve."
+  }
+ ]
+}

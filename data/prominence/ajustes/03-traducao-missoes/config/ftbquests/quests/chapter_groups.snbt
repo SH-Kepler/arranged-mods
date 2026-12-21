@@ -1,0 +1,12 @@
+{
+	chapter_groups: [
+		{ id: "5EA21B61C2E147CB", title: "&6Tutoriais" }
+		{ id: "3DBADFFDA1FDAD84", title: "&6Campanha" }
+		{ id: "1E972F135ACD3687", title: "&6Eventos Sazonais" }
+		{ id: "3E586F2160161EEA", title: "&6Exploração" }
+		{ id: "555B69C1AF8C1C7F", title: "&6Combate e Equipamento" }
+		{ id: "244F516C4853FD2F", title: "&6Magia" }
+		{ id: "49D52BD6447C5CC0", title: "&6Tecnologia" }
+		{ id: "7367AB870F5BB5DC", title: "&dJornada ao Conhecimento Eterno" }
+	]
+}

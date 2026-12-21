@@ -1,0 +1,62 @@
+{
+ "name": "Pedra-guia",
+ "icon": "enchanted:bound_waystone",
+ "category": "enchanted:binding",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone",
+   "text": "Realize este rito para vincular a localização do círculo usado a uma pedra-guia, para ser usada em outros ritos baseados em localização."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone",
+   "text": "Realize este rito para vincular a localização do círculo usado a uma pedra-guia, para ser usada em outros ritos baseados em localização."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone_charged"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone Duplication",
+   "text": "Transfere a localização vinculada de uma pedra-guia para outra, criando duas pedras-guia idênticas."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:duplicate_waystone"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone Duplication",
+   "text": "Transfere a localização vinculada de uma pedra-guia para outra, criando duas pedras-guia idênticas."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:duplicate_waystone_charged"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Blooded Waystone",
+   "text": "Este rito vincula uma pedra-guia à localização de um jogador, que se moverá conforme o jogador se move."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone_blooded"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Blooded Waystone",
+   "text": "Este rito vincula uma pedra-guia à localização de um jogador, que se moverá conforme o jogador se move."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone_blooded_charged"
+  }
+ ],
+ "read_by_default": true
+}

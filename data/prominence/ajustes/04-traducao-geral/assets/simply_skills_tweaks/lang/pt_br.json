@@ -1,0 +1,15 @@
+{
+ "simply_skills_tweaks.category.righteous_hammers": "Martelos Justos",
+ "simply_skills_tweaks.category.righteous_hammers.desc": "Configurações do escalonamento da habilidade de ascensão Martelos Justos.",
+ "simply_skills_tweaks.config_screen.title": "Configurações do Simply Skills Tweaks",
+ "simply_skills_tweaks.group.general": "Configurações Gerais",
+ "simply_skills_tweaks.group.general.desc": "Ative ou desative a fórmula de escalonamento personalizada e a depuração.",
+ "simply_skills_tweaks.group.holy": "Escalonamento Sagrado",
+ "simply_skills_tweaks.group.holy.desc": "Escalonamento para builds §6Sagradas§f baseado em Poder Mágico de §6Cura§f e §7Armadura§f.",
+ "simply_skills_tweaks.group.lightning": "Escalonamento de Raio",
+ "simply_skills_tweaks.group.lightning.desc": "Escalonamento para builds de §eRaio§f baseado em Poder Mágico de §eRaio§f e Dano de Ataque.",
+ "simply_skills_tweaks.group.physical": "Escalonamento Físico",
+ "simply_skills_tweaks.group.physical.desc": "Escalonamento para builds de §6Dano Físico§f.",
+ "simply_skills_tweaks.group.tank": "Escalonamento de Tanque",
+ "simply_skills_tweaks.group.tank.desc": "Escalonamento para builds de §6Tanque§f baseado em §cVida Máxima§f, §7Armadura§f e §eEscudos§f."
+}

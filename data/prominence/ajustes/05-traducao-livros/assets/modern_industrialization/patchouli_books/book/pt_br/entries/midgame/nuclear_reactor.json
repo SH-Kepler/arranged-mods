@@ -1,0 +1,72 @@
+{
+ "name": "O Reator Nuclear",
+ "category": "modern_industrialization:midgame",
+ "icon": "modern_industrialization:uranium_fuel_rod_quad",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/nuclear_reactor_asbl",
+   "text": "O Reator Nuclear é uma grande multibloco cujo objetivo é gerar enormes quantidades de energia consumindo combustível nuclear. Ele pode produzir centenas de vezes mais EU/t que o diesel. Vem em vários tamanhos, do pequeno ao grande."
+  },
+  {
+   "type": "text",
+   "text": "Para produzir energia com o Reator Nuclear, você precisa colocar algum tipo de Água em uma Escotilha de Fluido Nuclear. Ela se transformará em Vapor, que poderá ser usado para gerar energia, talvez passando antes por um Trocador de Calor.$(br2)O Reator Nuclear também é a única forma de produzir alguns materiais, como o Plutônio.$(br2)Por fim, ele pode produzir os fluidos usados na fusão nuclear: Deutério e Trítio."
+  },
+  {
+   "type": "text",
+   "text": "O funcionamento interno pode ser um pouco confuso, apesar de as páginas seguintes tentarem explicá-lo. Mesmo assim, você não precisa entender os detalhes para projetar um reator poderoso.$(br2)Recomendamos que você experimente vários projetos no modo criativo até encontrar um que lhe agrade."
+  },
+  {
+   "type": "text",
+   "text": "Note que o Reator Nuclear não pode explodir, emitir radiação nem danificar o mapa de outras formas. A única coisa que ele pode danificar são os itens colocados dentro dele, caso a temperatura fique alta demais (mais sobre isso adiante).$(br2)Sinta-se à vontade para experimentar e aproveite sua nova vida de cientista nuclear!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/casing/nuclear_casing_asbl",
+   "text": "O componente principal é a Carcaça Nuclear, feita com Liga Nuclear: uma mistura de cádmio, berílio e liga à prova de explosões."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/casing/nuclear_item_hatch_asbl",
+   "text": "A parte superior da estrutura aceita Escotilhas de Item ou de Fluido Nucleares (ou simples carcaças). Elas são as entradas e saídas do reator."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/casing/nuclear_fluid_hatch_asbl",
+   "text": "Cada escotilha tem uma entrada (de item ou de fluido) e duas saídas. Os espaços de entrada formam uma grade, exibida na interface do reator (acessível clicando com o botão direito no controlador)."
+  },
+  {
+   "type": "text",
+   "text": "Cada escotilha tem uma temperatura e armazena calor, que pode ser dissipado de várias formas. O calor se move naturalmente para uma escotilha adjacente, ou para o exterior se a escotilha estiver na borda (e então o calor se perde). A velocidade desse processo é igual ao coeficiente de transferência de calor do conteúdo da escotilha (mostrado no REI) vezes a diferença de temperatura. O calor também pode ser extraído em uma escotilha de fluido produzindo vapor. Uma temperatura acima do máximo de um item o destruirá."
+  },
+  {
+   "type": "text",
+   "text": "Os elementos centrais do reator nuclear são os nêutrons, produzidos pelo combustível nuclear. Há dois tipos de nêutrons, rápidos e térmicos: os rápidos carregam energia, enquanto os térmicos não. Os nêutrons se movem em linha reta até encontrar um elemento ou sair do reator (no caso dos rápidos, sua energia é então perdida). O fluxo de nêutrons é mostrado na interface do reator."
+  },
+  {
+   "type": "text",
+   "text": "Quando um nêutron encontra uma escotilha não vazia, duas coisas podem acontecer: o nêutron é absorvido ou espalhado. Um nêutron espalhado muda de direção aleatoriamente. Se o nêutron espalhado for rápido, ele tem chance de desacelerar e se tornar térmico. Isso transfere a energia do nêutron para a escotilha na forma de calor. Um nêutron absorvido encerra sua trajetória e também transfere sua energia, se era um nêutron rápido."
+  },
+  {
+   "type": "text",
+   "text": "O número de nêutrons absorvidos em cada escotilha pode ser visto na interface. A probabilidade de cada processo é mostrada no REI. Elas dependem muito do conteúdo da escotilha e do tipo de nêutron (rápido ou térmico). Os combustíveis nucleares absorvem nêutrons térmicos muito melhor."
+  },
+  {
+   "type": "text",
+   "text": "Quando um nêutron, rápido ou térmico, é absorvido por combustível nuclear, mais nêutrons são gerados. Eles são sempre rápidos e têm direção aleatória. Sua geração é acompanhada da liberação direta de energia, na forma de calor adicional na escotilha."
+  },
+  {
+   "type": "text",
+   "text": "Acima de certo limite, o número de nêutrons gerados diminui com a temperatura até chegar a zero. Esse processo desperdiça um pouco de energia, mas garante a estabilidade do reator. O número de nêutrons gerados (e a eficiência efetiva), a energia direta e o limite de temperatura aparecem no REI."
+  },
+  {
+   "type": "text",
+   "text": "Cada componente nuclear tem um número máximo de absorções. Ao atingi-lo, o item é destruído ou transformado em uma versão esgotada. Isso é especialmente útil para o combustível nuclear, pois parte do U238 se transforma em Plutônio na versão esgotada, ou seja, parte dele pode voltar a virar combustível."
+  },
+  {
+   "type": "text",
+   "text": "O mesmo vale para os fluidos: um pouco do fluido é transformado a cada absorção de nêutron. Isso pode ser usado para produzir em massa isótopos úteis, como deutério e trítio. Em ambos os casos, o resultado é mostrado no REI."
+  }
+ ],
+ "sortnum": 206
+}

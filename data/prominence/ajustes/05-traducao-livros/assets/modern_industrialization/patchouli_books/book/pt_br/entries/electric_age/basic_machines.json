@@ -1,0 +1,36 @@
+{
+ "name": "Máquinas Elétricas",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:assembler",
+ "pages": [
+  {
+   "type": "text",
+   "text": "As máquinas elétricas funcionam exatamente como as a vapor, exceto que exigem eletricidade em vez de vapor e fazem overclock progressivo das receitas até 32 EU/t.$(br2)Você pode usar o REI para ver as receitas da versão elétrica das máquinas que você já conhece."
+  },
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:lubricant_bucket",
+   "text": "O lubrificante é um fluido que pode ser obtido misturando creosoto e redstone. Clique com o botão direito em uma máquina elétrica com um recipiente de lubrificante, como um balde de lubrificante, para fazer overclock manual.$(br2)Cada 25 mb de lubrificante adiciona 1 tick de eficiência (overclock) à máquina."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/configurable_chest_asbl",
+   "text": "O Baú Configurável não é uma máquina, mas, assim que você tiver Circuitos Analógicos, poderá fabricá-lo!$(br2)Ele tem 27 espaços configuráveis e função de extração automática! Muito útil para automação!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/polarizer_asbl",
+   "text": "O Polarizador polariza coisas. Ainda não tem muitas receitas, mas já é útil para automatizar Motores!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/assembler_asbl",
+   "text": "A primeira máquina que você vai querer em grande quantidade! A Montadora permite automatizar quase todas as receitas, até 3 por Montadora se você usar o travamento de espaços."
+  },
+  {
+   "type": "text",
+   "text": "Recomendamos fortemente automatizar o Casco de Máquina, os Circuitos Analógicos, os Motores, os Pistões, os Braços Robóticos e as Esteiras usando Montadoras o quanto antes: assim, fabricar máquinas elétricas fica praticamente de graça!"
+  }
+ ],
+ "sortnum": 105
+}

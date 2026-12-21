@@ -1,0 +1,16 @@
+{
+ "name": "Mutandis",
+ "icon": "enchanted:mutandis",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Mutandis é um mutagênico usado para transformar plantas em outras espécies que você normalmente não conseguiria obter. Usar essa substância em uma planta pequena, como grama, mudas e flores, a transformará em outra.$(br2)$(br2)$(br)$(bold)Obtenção:$()$(br)Criado em uma poção de caldeirão."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/mutandis"
+  }
+ ],
+ "read_by_default": true
+}

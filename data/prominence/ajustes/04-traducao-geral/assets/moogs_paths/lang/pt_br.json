@@ -1,0 +1,20 @@
+{
+ "modmenu.descriptionTranslation.moogs_paths": "Adiciona uma rede gerada de caminhos e trilhas ao mundo comum, com estilos específicos de cada bioma e decorações à beira da estrada como marcos de pedra, placas de sinalização e lampiões. Totalmente configurável por meio de datapacks.",
+ "modmenu.nameTranslation.moogs_paths": "Moog's Paths",
+ "modmenu.summaryTranslation.moogs_paths": "Adiciona uma rede gerada de caminhos e trilhas ao mundo comum, com superfícies específicas de cada bioma e decorações espalhadas como marcos de pedra, placas de sinalização e santuários. Totalmente configurável por meio de datapacks.",
+ "moogs_paths.cloth_required.message": "Os controles de raridade dos caminhos precisam do Cloth Config. Sem ele, defina a chance de cada caminho (de 0 a 100) em config/moogs_paths.json.",
+ "moogs_paths.cloth_required.title": "Cloth Config necessário",
+ "moogs_paths.curseforge": "CurseForge",
+ "moogs_paths.kofi": "Ko-fi",
+ "moogs_paths.modrinth": "Modrinth",
+ "moogs_paths.network.moogs_paths.mvs_desert_house": "Casa Voyager do Deserto",
+ "moogs_paths.network.moogs_paths.mvs_house": "Casa Voyager",
+ "moogs_paths.network.moogs_paths.mvs_swamp_house": "Casa Pequena Voyager do Pântano",
+ "moogs_paths.network.moogs_paths.mvs_tall_house": "Casa Alta Voyager",
+ "moogs_paths.network.moogs_paths.village_road_desert": "Estradas de Vilarejo do Deserto",
+ "moogs_paths.network.moogs_paths.village_road_plains": "Estradas de Vilarejo das Planícies",
+ "moogs_paths.network.moogs_paths.village_road_savanna": "Estradas de Vilarejo da Savana",
+ "moogs_paths.network.moogs_paths.village_road_snowy": "Estradas de Vilarejo Nevado",
+ "moogs_paths.network.moogs_paths.village_road_taiga": "Estradas de Vilarejo da Taiga",
+ "moogs_paths.releases": "Lançamentos no GitHub"
+}

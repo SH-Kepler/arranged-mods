@@ -1,0 +1,26 @@
+{
+ "name": "Tanques e Barris",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:bronze_tank",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Tanques de bronze armazenam 4 baldes de fluido cada, podem ser usados para interagir com máquinas e podem ser colocados no mundo.$(br2)Barris de bronze servem para armazenar e transportar 32 pilhas de um item. Veja as próximas páginas para mais informações!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:materials/bronze/craft/tank",
+   "text": "Quando colocados no mundo, você pode clicar com o botão direito neles com baldes ou outros tanques para transferir fluidos.$(br2)Além disso, você pode empilhá-los no inventário se tiverem o mesmo conteúdo. Que prático!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:materials/bronze/craft/barrel",
+   "text": "Clique com o botão esquerdo para dar uma pilha a um barril colocado (com shift, dá o máximo possível).$(br2)Clique com o botão direito para pegar uma pilha de um barril colocado (com shift, pega apenas 1 item)."
+  },
+  {
+   "type": "text",
+   "text": "Se você quebrar um barril, ele mantém o conteúdo armazenado, e você recebe um item com o qual pode interagir.$(br2)Clique com o botão esquerdo em um barril (item) com um item na mão para inseri-lo no barril.$(br2)Clique com o botão esquerdo no barril (item) em um espaço vazio para extrair alguns itens dele."
+  }
+ ],
+ "sortnum": 7
+}

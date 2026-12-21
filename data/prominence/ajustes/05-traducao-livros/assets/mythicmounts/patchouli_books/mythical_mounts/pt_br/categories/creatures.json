@@ -1,0 +1,6 @@
+{
+ "name": "Criaturas",
+ "description": "Este capítulo descreve os hábitos, temperamentos e moradas de várias criaturas míticas que podem ser conquistadas por quem tiver ousadia e paciência suficientes.$(br2)Mas atenção: embora as criaturas deste livro possam ser conquistadas, é sensato entender o que elas gostam e desgostam antes de se aproximar, pois algumas podem não revelar sua natureza amigável no primeiro encontro.",
+ "icon": "mythicmounts:textures/gui/book/griffon.png",
+ "sortnum": 0
+}

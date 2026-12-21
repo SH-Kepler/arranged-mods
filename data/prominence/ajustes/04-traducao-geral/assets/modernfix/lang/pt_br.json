@@ -1,0 +1,14 @@
+{
+ "asynclocator.map.locating": "Mapa (Localizando...)",
+ "asynclocator.map.none": "Mapa (Nenhuma estrutura próxima encontrada)",
+ "key.modernfix": "ModernFix",
+ "key.modernfix.config": "Abrir tela de configuração",
+ "modernfix.config": "Configuração de mixin do ModernFix",
+ "modernfix.connectedness_dynresoruces": "Connectedness e a opção de recursos dinâmicos do ModernFix não são compatíveis. Remova o Connectedness ou desative os recursos dinâmicos na configuração do ModernFix.",
+ "modernfix.jei_load": "Carregando o JEI, isso pode demorar um pouco",
+ "modernfix.message.reload_config": "Uma alteração em um arquivo de configuração de mod foi detectada. Para evitar carregar arquivos que ainda não terminaram de ser salvos, é preciso acionar o recarregamento executando /mfrc.",
+ "modernfix.no_ferritecore": "O FerriteCore não está instalado. O uso de memória será muito alto.",
+ "modernfix.no_lazydfu": "O LazyDFU não está instalado. Se o Minecraft precisar atualizar dados do jogo de uma versão mais antiga, pode haver lag perceptível.",
+ "modernfix.perf_mod_warning": "Os avisos do ModernFix podem ser desativados desligando mixin.feature.warn_missing_perf_mods na configuração do ModernFix.",
+ "modernfix.redirector_installed": "O ModernFix detectou que o Redirector está instalado. O Redirector é conhecido por causar muitos problemas estranhos e difíceis de depurar, e recomenda-se fortemente removê-lo."
+}

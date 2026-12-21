@@ -1,0 +1,33 @@
+{
+ "name": "Alta Pressão!",
+ "category": "modern_industrialization:midgame",
+ "icon": "modern_industrialization:pressurizer",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/pressurizer_asbl",
+   "text": "O Pressurizador é um novo multibloco feito de titânio que pode transformar água em água HP (alta pressão), vapor em vapor HP e vice-versa."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/high_pressure_large_steam_boiler_asbl",
+   "text": "Quando tiver acesso à água HP, você poderá usar uma Grande Caldeira a Vapor de Alta Pressão para produzir vapor HP.$(br2)Um milibalde de vapor HP vale 8 mb de vapor comum, ou seja, 8 EU."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/large_steam_turbine_asbl",
+   "text": "Uma Grande Turbina a Vapor aceita tanto vapor comum (1 mb = 1 EU) quanto vapor HP (1 mb = 8 EU), converte em EU e gera até 16384 EU/t! $(l)Porém, ela não devolve água comum nem água HP.$()"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/heat_exchanger_asbl",
+   "text": "Lembre-se de que pressurizar água em água HP custa muita energia, mas a turbina não a devolve! Você pode usar um Trocador de Calor para recuperar a água HP para outro ciclo."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/hv_steam_turbine_asbl",
+   "text": "Outra opção para instalações pequenas é usar uma turbina a vapor HV. Como os outros geradores HV, ela produz 512 EU/t. Esta só aceita vapor comum."
+  }
+ ],
+ "sortnum": 202
+}

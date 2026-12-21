@@ -1,0 +1,31 @@
+{
+ "name": "Grande Caldeira a Vapor",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:large_steam_boiler",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/large_steam_boiler_asbl",
+   "text": "A Grande Caldeira a Vapor é uma versão aprimorada das Caldeiras de Bronze e de Aço, menores. Ela usa combustível 8 vezes mais rápido que a Fornalha, mas produz 256 mb/t de vapor quando totalmente aquecida."
+  },
+  {
+   "type": "text",
+   "text": "Diferente da versão de um bloco só, na Grande Caldeira a Vapor 80% do calor não consumido é perdido. Isso significa que a proporção entre a energia produzida e o combustível consumido cai bastante quando a produção fica abaixo do máximo. Isso acontece quando a Caldeira não é usada continuamente na produção máxima."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/casing/bronze_plated_bricks_asbl",
+   "text": "O bloco principal de que você vai precisar é o Tijolo Revestido de Bronze, mas também vai precisar de Carcaças de Máquina de Tubo de Bronze e Carcaças de Máquina Resistentes ao Calor."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/bronze/casing_pipe_asbl",
+   "recipe2": "modern_industrialization:electric_age/casing/heatproof_machine_casing_asbl"
+  },
+  {
+   "type": "text",
+   "text": "A Grande Caldeira a Vapor é composta por uma camada de Carcaças de Máquina Resistentes ao Calor e três camadas de Tijolos Revestidos de Bronze.$(br2)O controlador vai na segunda camada (ou seja, a primeira camada de Tijolos Revestidos de Bronze).$(br2)Os dois blocos do meio são Carcaças de Máquina de Tubo de Bronze.$(br2)As escotilhas devem ser colocadas na camada de baixo."
+  }
+ ],
+ "sortnum": 103
+}

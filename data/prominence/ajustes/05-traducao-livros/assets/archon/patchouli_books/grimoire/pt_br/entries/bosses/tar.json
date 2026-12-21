@@ -1,0 +1,17 @@
+{
+ "name": "Tar",
+ "icon": "archon:terranite_stone",
+ "category": "archon:bosses",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Tar é um chefão da Terra e o mais fraco dos cinco. Tar dropa uma Pedra Terranita ao morrer. Você encontra os itens necessários para invocá-lo na próxima página."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "archon:tar",
+   "text": "Ardósia abissal, 2x Essência da Terra, Esmeralda"
+  }
+ ]
+}

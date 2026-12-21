@@ -1,0 +1,13 @@
+{
+ "name": "Inventário",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:gear",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Selas de carga permitem que as montarias carreguem itens extras além do cavaleiro. Embora a maioria das montarias deste livro seja capaz de carregar pelo menos uma pessoa, o espaço de inventário é determinado em grande parte pelo tamanho e pela força de cada criatura.$(br2)Selas comuns podem ser aprimoradas para selas de carga com a adição de um baú. "
+  }
+ ],
+ "sortnum": 2
+}

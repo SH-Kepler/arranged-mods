@@ -1,0 +1,45 @@
+{
+ "name": "Distribuidor de Oxigênio",
+ "icon": "ad_astra:oxygen_distributor",
+ "sortnum": 2,
+ "category": "ad_astra:the_moon",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "title": "Distribuidor de Oxigênio",
+   "item": "ad_astra:oxygen_distributor",
+   "text": "O distribuidor de oxigênio é uma máquina poderosa que distribui oxigênio em uma sala selada, permitindo que qualquer ser vivo lá dentro sobreviva. Funciona exatamente como um carregador de oxigênio: você coloca água no tanque, mas, em vez de lhe dar oxigênio, ele é distribuído pelo ar."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Bomba de Água",
+   "item": "ad_astra:water_pump",
+   "text": "A bomba de água é essencial para manter o distribuidor de oxigênio funcionando infinitamente. Para usá-la, coloque uma fonte de água infinita embaixo, depois coloque a bomba de água acima de um dos blocos de água e então coloque o distribuidor de oxigênio ao lado dela. Lembre-se de fornecer energia suficiente tanto à bomba quanto ao distribuidor de oxigênio."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Distribuidor e Bomba",
+   "recipe": "ad_astra:oxygen_distributor",
+   "recipe2": "ad_astra:water_pump"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Usando o Distribuidor",
+   "text": "Depois que você fornecer ao distribuidor de oxigênio uma fonte de água infinita, energia suficiente e uma sala completamente selada, ele distribuirá oxigênio nessa sala. Para conferir se o oxigênio está sendo distribuído, clique em \"show\" na interface do distribuidor. Se a sala ficar destacada, o oxigênio foi distribuído com sucesso."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Se houver um buraco na sua estrutura que esteja deixando o oxigênio escapar, a interface do distribuidor mostrará um aviso. Tape o buraco para evitar consumo desnecessário de energia e oxigênio. Depois disso, você poderá tirar o traje de oxigênio e sobreviver. Cada distribuidor de oxigênio comporta até 6.000 blocos, o que permite construir uma estação espacial ou base de tamanho moderado. Se precisar de mais, coloque mais distribuidores de oxigênio."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Ventilação",
+   "text": "Dentro da sua estrutura oxigenada, providencie uma ventilação adequada para que o oxigênio não fique bloqueado quando uma porta estiver fechada. Para isso, você pode deixar um vão de um bloco entre as paredes ou usar um bloco de ventilação para permitir o fluxo de oxigênio."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Despressurização rápida",
+   "text": "Quando sua estrutura está totalmente selada e surge um buraco, ela despressuriza rapidamente. Isso pode ser catastrófico. Todas as entidades lá dentro serão violentamente sugadas pelo buraco e morrerão sem um traje espacial. O distribuidor de oxigênio também perderá oxigênio e energia rapidamente. Evite isso tapando os buracos o quanto antes e impedindo que buracos acidentais sejam criados."
+  }
+ ]
+}

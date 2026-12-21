@@ -1,0 +1,47 @@
+{
+ "name": "Nudibrânquio",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Originários de oceanos tropicais, esses invertebrados macios nadam pelos recifes de coral pastando algas e kelp.$(br2)Fora da água, exsudam continuamente uma gosma restauradora que lhes permite tomar sol sem ressecar, embora raramente se afastem da água."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:nudibranch",
+   "title": "Mariposa",
+   "text": "$(br)Um nudibrânquio tropical.",
+   "scale": 0.5,
+   "offset": 0.65,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:nudibranch"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:nudibranch"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:nudibranch"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:nudibranch"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:nudibranch"
+  }
+ ]
+}

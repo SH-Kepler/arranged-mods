@@ -1,0 +1,18 @@
+{
+ "name": "Fera Piglin",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Uma Fera dos Piglins! Os Piglins a chamam se você matou amigos demais deles, e às vezes a chamam quando você minera ouro. Ela pode soltar a Bandeira Piglin"
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:piglin_beast",
+   "scale": 0.9,
+   "offset": 0.3
+  }
+ ]
+}

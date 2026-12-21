@@ -1,0 +1,7 @@
+{
+ "entity.connectiblechains.chain_collision": "Colisão de Corrente",
+ "entity.connectiblechains.chain_knot": "Nó de Corrente",
+ "message.connectiblechains.connectible_chain": "Compatível com Catenária [Shift]",
+ "message.connectiblechains.connectible_chain_detailed": "Clique em cercas/muros para criar uma catenária!",
+ "tag.item.connectiblechains.catenary_items": "Itens de catenária"
+}

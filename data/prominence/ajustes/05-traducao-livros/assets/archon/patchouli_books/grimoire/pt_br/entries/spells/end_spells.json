@@ -1,0 +1,42 @@
+{
+ "name": "Magias do Fim",
+ "icon": "archon:ender_tome",
+ "category": "archon:spells",
+ "sortnum": 6,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Magias do Fim podem ser encontradas em Cidades do Fim ou nas Bibliotecas da Fortaleza"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Bola Sombria",
+   "text": "Dispara um feixe do vazio que cria uma zona de Sopro do Dragão ao atingir um mob. $(li)Custo de Mana: 10"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Troca",
+   "text": "Permite ao usuário trocar de lugar com o alvo $(li)Custo de Mana: 40 $(li)Alcance: 20"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Ender",
+   "text": "Abre instantaneamente o inventário do baú do Ender do usuário $(li)Custo de Mana: 20"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sombra",
+   "text": "Transforma o usuário em uma sombra que pode voar e atravessar paredes por 10s + 2 por Poder Mágico $(li)Custo de Mana: 50"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Dobra",
+   "text": "Teleporta você na direção em que está olhando por 8 blocos + 1 por Poder Mágico $(li)Custo de Mana: 10"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Queda Astral",
+   "text": "Gera meteoros caindo sobre o alvo, que despencam e explodem ao impacto $(li)Custo de Mana: 80"
+  }
+ ]
+}

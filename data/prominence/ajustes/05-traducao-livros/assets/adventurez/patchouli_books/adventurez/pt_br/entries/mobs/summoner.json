@@ -1,0 +1,26 @@
+{
+ "name": "Invocador",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "O Invocador aparece de repente, quando você menos espera. Mas só durante uma tempestade há chance de vê-lo. Ele também aprendeu a usar diferentes magias que podem surpreender você, e Guardas serão invocados durante a luta"
+  },
+  {
+   "type": "entity",
+   "name": "Demonstração",
+   "entity": "adventurez:summoner"
+  },
+  {
+   "type": "text",
+   "title": "Vanguarda Esqueleto",
+   "text": "A Vanguarda defende seu invocador e ataca os inimigos. Ela pode aparar ataques recebidos com seu escudo"
+  },
+  {
+   "type": "entity",
+   "name": "Demonstração",
+   "entity": "adventurez:skeleton_vanguard"
+  }
+ ]
+}

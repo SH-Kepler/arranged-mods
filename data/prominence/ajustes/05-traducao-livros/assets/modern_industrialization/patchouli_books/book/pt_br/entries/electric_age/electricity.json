@@ -1,0 +1,35 @@
+{
+ "name": "Eletricidade",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:lv_steam_turbine",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/lv_steam_turbine_asbl",
+   "text": "A Turbina a Vapor usa Vapor para produzir eletricidade. Ela converte cada mb de Vapor em 1 EU, até 32 mb convertidos por tick."
+  },
+  {
+   "type": "text",
+   "text": "A Turbina a Vapor envia eletricidade automaticamente a qualquer máquina conectada diretamente ao seu lado de saída. Ela só se conecta a cabos colocados nesse lado. Ela tem o $(thing)Nível$() de Baixa Tensão (LV).$(br2)Todo cabo elétrico tem um Nível que determina quantos EU/t ele consegue transferir e a quais máquinas pode se conectar. Cobre, Prata e Estanho são LV, Cuproníquel e Electrum são MV, e assim por diante..."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/lv_diesel_generator_asbl",
+   "text": "O Gerador a Diesel é uma alternativa à Turbina a Vapor. Ele usa vários combustíveis para produzir eletricidade. Por enquanto, você pode queimar Creosoto. (Veja no REI a lista de combustíveis queimáveis)."
+  },
+  {
+   "type": "text",
+   "text": "Redes de cabos têm limites na quantidade de energia que puxam para a rede: no máximo 256 EU/t para cabos LV, 1024 EU/t para cabos MV e 8192 EU/t para cabos HV. Como não há limite de saída para a rede e os cabos têm um pequeno armazenamento interno, uma rede LV pode fornecer mais de 256 EU/t por um curto período.$(br2)Note, porém, que máquinas elétricas de bloco único só se conectam a cabos LV!"
+  },
+  {
+   "type": "text",
+   "text": "Para transferir mais energia, você precisa criar várias redes de tubos ou usar Transformadores.$(br2)Um Transformador de nível baixo para alto (por exemplo, LV para MV) tem 5 entradas e 1 saída. Um Transformador de nível alto para baixo (por exemplo, MV para LV) tem 1 entrada e 5 saídas."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/transformer/lv_mv/up_asbl",
+   "recipe2": "modern_industrialization:electric_age/transformer/lv_mv/down_asbl"
+  }
+ ],
+ "sortnum": 104
+}

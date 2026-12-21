@@ -1,0 +1,20 @@
+{
+ "name": "Tomos de Magia",
+ "icon": "minecraft:book",
+ "category": "archon:spells",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Tomos de Magia são livros especiais que contêm o conhecimento para aprender uma magia. Para aprender uma magia, basta usar o tomo. Um jogador pode aprender quantas magias quiser, mas só magias do mesmo elemento da sua $(l:archon:spells/wands)varinha$() podem ser conjuradas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Tomos podem ser fabricados em uma mesa de escrituras ou encontrados em várias estruturas. A mesa de escrituras exige 3 ingredientes, lápis-lazúli e um livro para escrever uma magia. As receitas podem ser vistas usando o REI ou um mod similar."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:scripture_table"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Pesadelo",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "O Pesadelo é a montaria do Ceifador de Almas, encontrado em vales de areia das almas. Ele tem uma alma sombria por influência de seu cavaleiro. Pode ser domado"
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:nightmare",
+   "scale": 0.6,
+   "offset": 0.5
+  }
+ ]
+}

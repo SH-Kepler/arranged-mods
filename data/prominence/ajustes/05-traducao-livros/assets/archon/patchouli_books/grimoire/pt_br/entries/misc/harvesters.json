@@ -1,0 +1,30 @@
+{
+ "name": "Colhedores",
+ "icon": "archon:warping_harvester",
+ "category": "archon:misc",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Os colhedores funcionam como armas normais, mas com bônus adicionais de drops. Cada elemento de colhedor concede drops de mobs relacionados a esse elemento."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(li)Colhedor Rochoso: Zumbi -> Carne Podre, Esqueleto -> Osso, Slime -> Bola de Slime$(li)Colhedor Dimensional: Enderman -> Pérola do Ender, Shulker -> Casca de Shulker, Endermite -> Obsidiana$(li)Colhedor Flamejante: Blaze -> Vara de Blaze, Cubo de Magma -> Creme de Magma, Piglin Zumbi -> Lingote de Ouro$(li)Colhedor Ventoso: Ghast -> Lágrima de Ghast, Phantom -> Membrana de Phantom, Vex -> Esmeralda$(li)Colhedor Encharcado: Lula -> Bolsa de Tinta, Afogado -> Lingote de Cobre, Guardião -> Fragmento de Prismarinho"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:rocky_harvester",
+   "recipe2": "archon:warping_harvester"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:flaming_harvester",
+   "recipe2": "archon:breezy_harvester"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:soaking_harvester"
+  }
+ ]
+}

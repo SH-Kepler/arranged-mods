@@ -1,0 +1,17 @@
+{
+ "name": "Null",
+ "icon": "archon:soulless_eye",
+ "category": "archon:bosses",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Null é um chefão final e o mais poderoso dos cinco. Null solta um Olho Sem Alma ao morrer. Você encontra os itens necessários para invocá-lo na próxima página."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "archon:null",
+   "text": "Pérola do Ender, Cristal do Fim, 2x Essência do Fim"
+  }
+ ]
+}

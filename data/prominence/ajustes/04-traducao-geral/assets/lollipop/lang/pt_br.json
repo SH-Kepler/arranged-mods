@@ -1,0 +1,14 @@
+{
+ "info.lollipop.block": "Bloco",
+ "info.lollipop.fe": "%s FE",
+ "info.lollipop.fe.per.mb": "%s FE/%s mb",
+ "info.lollipop.fe.pet.tick": "%s FE/t",
+ "info.lollipop.fe.stored": "%s/%s FE",
+ "info.lollipop.io.mode.all": "Rec/Ext",
+ "info.lollipop.mb": "%s mB",
+ "info.lollipop.mb.pet.tick": "%s mb/t",
+ "info.lollipop.mb.stored": "%s/%s mB",
+ "info.lollipop.redstone": "Redstone",
+ "info.lollipop.temperature": "Temp",
+ "info.lollipop.temperature.c": "%s C"
+}

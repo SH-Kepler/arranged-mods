@@ -1,0 +1,16 @@
+{
+ "name": "Giz Dourado",
+ "icon": "enchanted:golden_chalk",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O giz dourado é usado para criar o glifo central de um círculo mágico, que deve ser clicado com o botão direito para ser ativado. Nenhum rito funciona sem um glifo central."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/golden_chalk"
+  }
+ ],
+ "read_by_default": true
+}

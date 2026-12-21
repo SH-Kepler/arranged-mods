@@ -1,0 +1,422 @@
+{
+	autofocus_id: "3D769BC0E31CF27B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "e_spell_books"
+	group: "5EA21B61C2E147CB"
+	id: "0A5ED3FF6297E59E"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&eA Mesa de Vinculação de Magias é a fonte de criação dos livros de magias de Nível I. Ela também permite anexar magias a todos os livros de magias, independentemente do nível."
+				""
+				"&7Para maximizar seu desempenho e permitir que desbloqueie todas as magias, você deve cercá-la de &eEstantes de Livros&7, de forma parecida com uma Mesa de Encantamento. &n&l&4Você precisará de 18 Estantes de Livros para obter as quatro Magias.&r&r&r"
+			]
+			id: "2ACBF734342376E6"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&8[Clique para ler as instruções]"
+			tasks: [{
+				id: "27A316975F783582"
+				item: "spell_engine:spell_binding"
+				type: "item"
+			}]
+			title: "&eA Mesa de Vinculação de Magias"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2ACBF734342376E6"]
+			description: [
+				"&eAntes de mergulhar na criação do seu primeiro livro de magias, você pode se perguntar: o que significam os níveis?"
+				"&8A dificuldade ao lado deles define a complexidade de cada livro, ou seja, o quão difícil é dominá-los."
+				""
+				"&eNível I: &7Livros de classes base, que podem ser obtidos na Mesa de Vinculação de Magias."
+				"&6Nível II: &7Livros de classes híbridas, que exigem uma receita de criação usando um livro de Nível I."
+				"&cNível III: &7Livros de classes avançadas, que expandem / evoluem livros de Nível II ou têm uma jogabilidade avançada. Exigem um Troféu de Cinderstone para serem feitos."
+				""
+				"&7Um livro de nível mais alto &cnão significa que é mais forte&7, e sim que é obtido de outra forma."
+			]
+			id: "3D769BC0E31CF27B"
+			rewards: [{
+				count: 8
+				id: "63E0801C38149B0D"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&8[Clique para ler as instruções]"
+			tasks: [{
+				id: "5C2381C13E96EC72"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			title: "&eO Poder Dentro de Você"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &eCódice do Guerreiro"
+				"&7Um livro básico para brigões ou protetores. Um ótimo meio-termo para builds de Dano Físico mais lentas."
+			]
+			id: "680CDC0CDDB2A1E7"
+			shape: "diamond"
+			subtitle: "&eNível I&7- &aFácil"
+			tasks: [{
+				id: "0CC8838FD229F0D3"
+				item: "rogues:warrior_spell_book"
+				type: "item"
+			}]
+			title: "&eUm Caminho Berserker"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &eManual do Ladino"
+				"&7Um livro de magias focado em fornecer utilidades para builds de ladino, de acúmulo de aumento de dano a teleportes, atordoamentos e furtividade rápida."
+			]
+			id: "78944A4B5A1CD1EA"
+			shape: "diamond"
+			subtitle: "&eNível I &7- &aFácil"
+			tasks: [{
+				id: "420A3C82E6373505"
+				item: "rogues:rogue_spell_book"
+				type: "item"
+			}]
+			title: "&eSombras Letais"
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &eManual de Arquearia"
+				"&7O livro de magias básico para Arqueiros. Foca em melhorar a jogabilidade com arco usando habilidades extras. De uma melhoria passiva dos seus tiros ao controle de grupos e uma saraivada de flechas."
+			]
+			id: "39463E71A1709CE8"
+			shape: "diamond"
+			subtitle: "&eNível I &7- &aFácil"
+			tasks: [{
+				id: "659C0887A14C58E8"
+				item: "archers:archer_spell_book"
+				type: "item"
+			}]
+			title: "&eNa Mosca"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &eLivro Sagrado"
+				"&7Canalize os poderes sagrados primordiais para curar seus aliados."
+			]
+			id: "420BD41EBB2FCBF2"
+			shape: "diamond"
+			subtitle: "&eNível I &7- &aFácil"
+			tasks: [{
+				id: "4A76EA93FA7EBA05"
+				item: "paladins:priest_spell_book"
+				type: "item"
+			}]
+			title: "&eUm Curandeiro Sagrado"
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &eTomo do Arcano"
+				"&7Um livro de magias de conjuração à distância que usa magia Arcana para causar ataques muito poderosos com alto dano crítico."
+				""
+				"- &eTomo do Gelo"
+				"&7Um livro de magias de conjuração à distância que usa magia de Gelo para causar dano constante e rápido, com utilidades como controle de grupos e magias defensivas."
+				""
+				"- &eTomo do Fogo"
+				"&7Um livro de magias de conjuração à distância que usa magia de Fogo para causar ataques fortes com alta chance de crítico."
+			]
+			id: "2FE046702FE7E363"
+			shape: "diamond"
+			subtitle: "&eNível I  &7- &aFácil"
+			tasks: [
+				{
+					id: "767C8498E6F73BF4"
+					item: "wizards:arcane_spell_book"
+					type: "item"
+				}
+				{
+					id: "1645A1DF79B0CC8F"
+					item: "wizards:frost_spell_book"
+					type: "item"
+				}
+				{
+					id: "0AC2E4E46CF093ED"
+					item: "wizards:fire_spell_book"
+					type: "item"
+				}
+			]
+			title: "&eMagia Elemental"
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"680CDC0CDDB2A1E7"
+				"420BD41EBB2FCBF2"
+			]
+			description: [
+				"- &eLibram do Paladino (Tanque)"
+				"&7Uma combinação de Guerreiro e Sacerdote, um protetor que invoca o Sagrado para proteger seus aliados."
+				"- &eJuramento de Desafio (Tanque)"
+				"&7Uma combinação de Tanque e Sacerdote, um defensor do que está atrás de si e um agressor contra o que está em seu caminho."
+				"- &eJuramento de Vingança (Tanque)"
+				"&7Uma combinação de Tanque com algumas técnicas que os antigos Monges usariam. Feito para provocar o inimigo e mostrar o quão sólida é sua armadura, facilitando a proteção dos aliados."
+			]
+			id: "55D2E1055E762E33"
+			shape: "pentagon"
+			subtitle: "&6Nível II &7- &eMédio"
+			tasks: [
+				{
+					id: "1B0545C60E16399F"
+					item: "paladins:paladin_spell_book"
+					type: "item"
+				}
+				{
+					id: "4EC5F01ABFBED7BA"
+					item: "spellbladenext:defiance_spell_book"
+					type: "item"
+				}
+				{
+					id: "0F29E2EE6A65CD5B"
+					item: "spellbladenext:vengeance_spell_book"
+					type: "item"
+				}
+			]
+			title: "&eUm Guerreiro Sagrado"
+			x: 3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["680CDC0CDDB2A1E7"]
+			description: [
+				"&7Existem três tipos de Cavaleiros da Morte"
+				""
+				"- &eTomo do Inverno Eterno (Gelo - DPS)"
+				"&7Focado em causar dano a vários alvos; fácil de entender, mas o mais difícil dos três de dominar."
+				""
+				"- &eTomo dos Ensinamentos Profanos (Profano, DPS)"
+				"&7Focado em causar alto dano a um único alvo, especialmente bom com o talento de destino Devoção Decadente."
+				""
+				"- &eTomo do Conhecimento Vampírico (Sangue - Tanque)"
+				"&7Focado em autossustentação, com magias voltadas à autocura baseada na vida máxima."
+			]
+			id: "12369F6ACB62CBC1"
+			shape: "pentagon"
+			subtitle: "&6Nível II &7- &eMédio"
+			tasks: [
+				{
+					id: "7F6EA37603A11140"
+					item: "death_knights:blood_spell_book"
+					type: "item"
+				}
+				{
+					id: "4A010BC27744790E"
+					item: "death_knights:unholy_spell_book"
+					type: "item"
+				}
+				{
+					id: "5022B3CA9933DD1B"
+					item: "death_knights:frost_spell_book"
+					type: "item"
+				}
+			]
+			title: "&eCavaleiros da Morte"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2FE046702FE7E363"
+				"78944A4B5A1CD1EA"
+			]
+			description: [
+				"&eAs Lâminas Mágicas combinam os ladinos letais com o uso da magia."
+				""
+				"- &eLivros de Técnicas"
+				"&7Uma série de livros com magias elementais de corpo a corpo."
+			]
+			id: "2D6DC01DD507C1EC"
+			shape: "pentagon"
+			subtitle: "&6Nível II &7- &aFácil"
+			tasks: [
+				{
+					id: "17F3314D40F30CEE"
+					item: "spellbladenext:frost_battlemage_spell_book"
+					type: "item"
+				}
+				{
+					id: "7BABA4105E09F7BE"
+					item: "spellbladenext:fire_battlemage_spell_book"
+					type: "item"
+				}
+				{
+					id: "6CFA154E9DDFAF6B"
+					item: "spellbladenext:arcane_battlemage_spell_book"
+					type: "item"
+				}
+			]
+			title: "&eAs Lâminas Mágicas"
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2FE046702FE7E363"]
+			description: [
+				"&eA magia Astral é a combinação das magias Arcana, de Fogo e de Gelo."
+				""
+				"- &eInvocações Astrais"
+				"&7Use o poder dos elementos astrais para conjurar três magias diferentes de cada elemento. Você pode usar uma magia suprema que muda de acordo com os elementos usados."
+				""
+				"&cCom um total de &l39&r&c magias possíveis, este é o livro de magias mais difícil. "
+			]
+			id: "6EBA56E6576665E2"
+			shape: "hexagon"
+			subtitle: "&cNível III &7- &cDifícil"
+			tasks: [{
+				id: "6FF598197E4A5471"
+				item: "invoke:invoker_spell_book"
+				type: "item"
+			}]
+			title: "&eMagia Astral"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["39463E71A1709CE8"]
+			description: [
+				"- &eTerror de Mintaka"
+				"&7Um livro de arquearia que combina arco com magia de gelo, focando em controle de grupos com atordoamentos."
+				""
+				"- &eVisão de Alnilam"
+				"&7Um livro de arquearia feito para arqueiros ladinos letais, focando em jogabilidade rápida."
+				""
+				"- &ePoder de Alnitak"
+				"&7Um livro de arquearia que combina arco com magia de fogo, focando em alto dano com queimaduras e explosões."
+			]
+			id: "24588E0C17F50C15"
+			shape: "pentagon"
+			subtitle: "&cNível III &7- &eMédio"
+			tasks: [
+				{
+					id: "362CF726EC9049D2"
+					item: "archers_expansion:tundra_hunter_spell_book"
+					type: "item"
+				}
+				{
+					id: "3BDCCF2AA3A70E04"
+					item: "archers_expansion:deadeye_spell_book"
+					type: "item"
+				}
+				{
+					id: "09E48B2921BFBA96"
+					item: "archers_expansion:war_archer_spell_book"
+					type: "item"
+				}
+			]
+			title: "&eOs Três Caçadores"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2D6DC01DD507C1EC"]
+			description: [
+				"&eEvoluções dos livros de técnicas, um pouco mais avançadas."
+				""
+				"- &eEcos Libertados"
+				"&7Uma evolução enigmática das Técnicas Arcanas."
+				""
+				"- &eTomo do Frio Mortal"
+				"&7Uma evolução congelada das Técnicas de Gelo."
+				""
+				"- &eRitos da Fênix"
+				"&7Uma evolução piromântica das Técnicas de Fogo."
+			]
+			id: "54865C68BCE9863A"
+			shape: "hexagon"
+			subtitle: "&cNível III &7- &eMédio"
+			tasks: [
+				{
+					id: "0C0195D29CA499EE"
+					item: "spellbladenext:runic_echoes_spell_book"
+					type: "item"
+				}
+				{
+					id: "1822DD768F03A89D"
+					item: "spellbladenext:deathchill_spell_book"
+					type: "item"
+				}
+				{
+					id: "61E0031395517090"
+					item: "spellbladenext:phoenix_spell_book"
+					type: "item"
+				}
+			]
+			title: "&eConhecimento do Magíster"
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &eCaminho do Punho Espiritual"
+				"&7Um livro de magias focado em socos, aproximando-se do oponente e usando dano de alma e físico."
+			]
+			id: "67895CAA675A5B43"
+			shape: "diamond"
+			subtitle: "&eNível II &7- &aMédio"
+			tasks: [{
+				id: "4AB151D6D5D2485C"
+				item: "forcemaster_rpg:forcemaster_spell_book"
+				type: "item"
+			}]
+			title: "&eCaminhos do Punho"
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3D769BC0E31CF27B"]
+			description: [
+				"- &eCanções da Harmonia"
+				"&7Um livro básico para apoiar seus companheiros, removendo penalidades, enquanto cura e causa algum dano. Ótimo para utilidade e para Bardos mais voltados ao suporte."
+				"- &eCanções do Valor"
+				"&7Um livro básico para Bardos que querem usar Controle de Grupos sem abrir mão de cura ou dano. Ótimo para uma build mais resistente, mas também pode ser usado como suporte."
+			]
+			id: "46965AED1B06D22B"
+			shape: "diamond"
+			subtitle: "&eNível I&7- &aFácil"
+			tasks: [
+				{
+					id: "3F291FBC53208B35"
+					item: "bards_rpg:bard_spell_book"
+					type: "item"
+				}
+				{
+					id: "1320A2F4CE9D2A14"
+					item: "bards_rpg:bard2_spell_book"
+					type: "item"
+				}
+			]
+			title: "&eCanções das Lendas"
+			x: 2.5d
+			y: -0.5d
+		}
+	]
+	title: "&e Desbloqueando Habilidades"
+}

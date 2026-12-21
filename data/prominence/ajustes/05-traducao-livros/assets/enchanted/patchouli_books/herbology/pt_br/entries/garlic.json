@@ -1,0 +1,29 @@
+{
+ "name": "Alho",
+ "icon": "enchanted:textures/item/garlic.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O alho, uma espécie de planta bulbosa com flor do gênero Allium, é mais conhecido por seu uso como tempero em muitas culinárias. $(br2)Um uso menos conhecido dessa planta é ser um forte repelente contra seres vampíricos.$(br2)$(bold)Obtenção:$()$(br)Sabe-se que é largado pela Grama Alta"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:garlic[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

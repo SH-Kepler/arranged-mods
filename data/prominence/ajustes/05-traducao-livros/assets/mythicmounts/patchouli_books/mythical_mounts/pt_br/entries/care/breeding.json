@@ -1,0 +1,17 @@
+{
+ "name": "Reprodução",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:care",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Montarias podem ser cruzadas para transmitir características dos pais, como vida, velocidade e coloração, embora às vezes ocorram mutações.$(br2)Para cruzar montarias:$(li)ambas devem estar domadas$(li)ambas devem estar com a vida cheia$(li)ambas devem ter um item de reprodução adequado$(li)pelo menos uma deve estar de pé"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(br2)Se um filhote de montaria receber um fungo distorcido, ele na verdade ficará menor, e não maior, ao amadurecer.$(br2)Essas montarias só podem ser montadas por cavaleiros bem pequenos.$(br2)O fungo carmesim anula o efeito de encolhimento se for dado ao filhote antes de ele amadurecer."
+  }
+ ],
+ "sortnum": 5
+}

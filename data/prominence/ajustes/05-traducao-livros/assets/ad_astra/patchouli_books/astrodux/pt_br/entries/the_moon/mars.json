@@ -1,0 +1,19 @@
+{
+ "name": "Marte",
+ "icon": "ad_astra:/textures/environment/mars.png",
+ "sortnum": 8,
+ "category": "ad_astra:the_moon",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Marte",
+   "text": "Agora que você explorou a lua e trabalhou com desh, é hora de ir além e ir ao planeta vermelho. Construir um foguete de nível dois capaz de viajar a Marte é parecido com construir o de nível um, mas com materiais de desh em vez de aço. Construa as peças, monte o foguete na bancada da NASA, abasteça e rumo a Marte!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Ostrum",
+   "item": "ad_astra:ostrum_ingot",
+   "text": "Ostrum é o próximo material que você procura no planeta vermelho. Ele é usado para fabricar armaduras espaciais mais poderosas, construir máquinas excepcionais e montar um foguete capaz de resistir a calor extremo, permitindo viajar a planetas quentes."
+  }
+ ]
+}

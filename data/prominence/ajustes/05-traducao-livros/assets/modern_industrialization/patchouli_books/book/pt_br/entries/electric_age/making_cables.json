@@ -1,0 +1,17 @@
+{
+ "name": "Fabricando Cabos",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:tin_wire",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Misture Pó de Coque com Água em um misturador e você obterá Óleo Sintético Bruto, que pode ser queimado em um Alto-Forno a Vapor para obter Óleo Sintético. Misture-o com papel e você obtém folhas de borracha!$(br2)Automatizar esse processo é fortemente recomendado! Note que o papel pode ser feito de madeira usando polpa de madeira."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/steel/wiremill_asbl",
+   "text": "Para os fios, você precisará do Laminador de Fios! Combine esses fios com folhas de borracha para obter cabos!"
+  }
+ ],
+ "sortnum": 100
+}

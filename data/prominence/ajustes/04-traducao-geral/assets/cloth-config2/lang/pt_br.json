@@ -1,0 +1,11 @@
+{
+ "modifier.cloth-config.alt": "Alt + %s",
+ "modifier.cloth-config.ctrl": "Ctrl + %s",
+ "modifier.cloth-config.shift": "Shift + %s",
+ "text.cloth-config.disabled_tooltip": "Desativado (requisitos não atendidos)",
+ "text.cloth-config.search": "Pesquisar...",
+ "text.cloth-config.testing.1": "Você é desenvolvedor de mods e quer usar %1$s? Acesse %2$s para começar. Você também pode %3$s.",
+ "text.cloth-config.testing.2": "a Wiki do Cloth Config",
+ "text.cloth-config.testing.3": "clicar aqui para abrir o arquivo de opções do Minecraft sem nenhum motivo específico",
+ "text.cloth-config.value": "Valor: %s"
+}

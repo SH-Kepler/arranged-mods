@@ -1,0 +1,46 @@
+{
+ "name": "Máquinas a Vapor",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:bronze_furnace",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Agora é hora de construir algumas máquinas de bronze. A caldeira produz e envia vapor automaticamente para as máquinas adjacentes, até 8 milibaldes por tick.$(br2)Máquinas de bronze só processam receitas de até 2 EU/t, ou seja, a receita usa 2 Unidades de Energia por Tick. Como 1 milibalde de vapor = 1 EU, uma caldeira na temperatura máxima consegue alimentar 4 máquinas ao mesmo tempo!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/bronze/compressor_asbl",
+   "text": "A Compressora transforma lingotes em placas na proporção de 1:1. Ela também transforma cada lingote duplo em 2 placas. Provavelmente é a primeira máquina que você vai querer construir!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/bronze/mixer_asbl",
+   "text": "A Misturadora ajuda a misturar pós, dando uma proporção melhor para bronze, argila refratária e, mais tarde, aço cru. Ela também pode criar pedregulho e argila."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/bronze/macerator_asbl",
+   "text": "A Maceradora transforma 3 pós triturados/minérios brutos em 4,5 pós. Hemiquadruplicação de minérios para vencer! Ela também recicla todo tipo de material, transformando-o em pó."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/bronze/cutting_machine_asbl",
+   "text": "A Máquina de Corte dá proporções melhores para parafusos, engrenagens, anéis e hastes. Ela usa um pouco de lubrificante a cada uso."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/bronze/furnace_asbl",
+   "text": "A Fornalha é... bem... uma Fornalha. Ela é tão lenta quanto as fornalhas normais, mas usa 10 vezes menos combustível, porque o vapor é muito eficiente."
+  },
+  {
+   "type": "text",
+   "text": "As máquinas a vapor aceitam entrada por qualquer lado, seja de itens, vapor ou outro fluido.$(br2)Você pode travar os espaços delas clicando no cadeado na interface. Espaços travados só aceitam um tipo de item ou fluido.$(br2)Toda máquina tem um lado de saída, e você pode ativar a saída automática pela interface. Funis, tubos e outras automações podem extrair os itens de saída de qualquer lado, é claro. Você também pode reduzir o número máximo de itens em um espaço rolando o mouse."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:tools/wrench",
+   "text": "Com uma chave inglesa, você pode girar qualquer máquina clicando com o botão direito. Você pode girar o lado de saída agachando enquanto clica com shift.$(br2)Note que quebrar uma máquina com a chave inglesa não a solta como item. Use uma picareta para isso!"
+  }
+ ],
+ "sortnum": 3
+}

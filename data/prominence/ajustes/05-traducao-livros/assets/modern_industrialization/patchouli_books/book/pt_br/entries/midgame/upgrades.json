@@ -1,0 +1,20 @@
+{
+ "name": "Aprimoramentos!",
+ "category": "modern_industrialization:midgame",
+ "icon": "modern_industrialization:basic_upgrade",
+ "pages": [
+  {
+   "type": "spotlight",
+   "title": "Aprimoramentos de Overclock",
+   "item": "modern_industrialization:basic_upgrade",
+   "text": "Você sabia que as máquinas elétricas comuns têm o overclock limitado a 32 EU/t, e os multiblocos elétricos, a 128 EU/t?$(br2) No menu da máquina ou do multiblock, adicione aprimoramentos para aumentar o overclock máximo! Consulte o REI para ver os valores exatos."
+  },
+  {
+   "type": "spotlight",
+   "title": "Aprimoramentos do Casco de Máquina",
+   "item": "modern_industrialization:advanced_machine_hull",
+   "text": "Sim, é possível! Clique com o botão direito em uma máquina com um Casco de Máquina Avançado para mudá-la para o nível MV: ela passará a aceitar apenas conexões de cabo MV. O casco da máquina também pode ser definido ou removido pela interface."
+  }
+ ],
+ "sortnum": 200
+}

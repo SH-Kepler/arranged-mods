@@ -1,0 +1,16 @@
+{
+ "name": "Ceifador de Almas",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "O Ceifador de Almas é mais mortal que qualquer outro esqueleto wither que você já viu. Seja atirando flechas withers ou cortando você ao meio com uma espada de netherita, ele está preparado para tudo. Normalmente cavalga um Pesadelo para se locomover mais rápido, e você o encontrará no vale de areia das almas."
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:soul_reaper"
+  }
+ ]
+}

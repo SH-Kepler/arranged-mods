@@ -1,0 +1,17 @@
+{
+ "name": "Almas",
+ "icon": "archon:soul",
+ "category": "archon:necromancy",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Almas são itens especiais obtidos ao matar criaturas com uma $(l:archon:necromancy/soul_scythe)Foice de Almas$() ou com um item encantado com $(l:archon:effects_enchants/reaping)Colheita$()."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Uso",
+   "text": "Essas almas são usadas com um $(l:archon:necromancy/undead_staff)Cajado dos Mortos-Vivos$() para obter Poder da Alma. Quando você tem um Cajado dos Mortos-Vivos no inventário, ele consome automaticamente as almas coletadas."
+  }
+ ]
+}

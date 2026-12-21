@@ -1,0 +1,13 @@
+{
+ "name": "Raio na Garrafa",
+ "icon": "archon:lightning_bottle",
+ "category": "archon:misc",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:lightning_bottle",
+   "text": "O Raio na Garrafa pode ser arremessado a uma curta distância, fazendo um raio cair onde atingir. Também pode ser usado em creepers para carregá-los. Ele pode ser obtido com aldeões $(l:archon:world/wizard)Mago$() ou arremessando uma garrafa vazia em um raio."
+  }
+ ]
+}

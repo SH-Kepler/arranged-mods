@@ -1,0 +1,47 @@
+{
+ "name": "Mariposa Gigante",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Dizem que habitam as florestas mais escuras, e essas mariposas procuram avidamente objetos brilhantes.$(br2)Embora gigantescas, são bastante frágeis e precisam tomar cuidado para não danificar as delicadas asas ao voar entre os emaranhados de galhos.$(br2)Elas são cobertas por uma pelagem espessa e macia."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:moth",
+   "title": "Mariposa",
+   "text": "$(br)$(o)Para $(l)@Sushi$()$(o), obrigado por toda a ajuda! ^_^",
+   "scale": 0.5,
+   "offset": 0.3,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:moth"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:moth"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:moth"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:moth"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:moth"
+  }
+ ]
+}

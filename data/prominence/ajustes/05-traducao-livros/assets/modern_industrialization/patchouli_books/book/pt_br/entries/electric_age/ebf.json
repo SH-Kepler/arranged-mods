@@ -1,0 +1,28 @@
+{
+ "name": "Alto-Forno Elétrico",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:electric_blast_furnace",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/electric_blast_furnace_asbl",
+   "text": "O Alto-Forno Elétrico é a versão elétrica do Alto-Forno a Vapor. Ele libera novas receitas e, como outras máquinas elétricas multibloco, seu overclock é limitado a 128 EU/t por padrão."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:materials/cupronickel/craft/coil",
+   "text": "O EBF é feito de uma camada de Carcaças de Máquina Resistentes ao Calor, duas camadas ocas de Bobinas de Cuproníquel e outra camada de Carcaças de Máquina Resistentes ao Calor. O controlador deve ficar na camada inferior, e as escotilhas na camada superior ou inferior."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:hatches/basic/energy_input_hatch",
+   "text": "Não se esqueça de adicionar Escotilha(s) de Entrada de Energia, ou o EBF ficará sem energia! A Escotilha de Entrada de Energia LV só se conecta a cabos LV."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:hatches/advanced/energy_input_hatch",
+   "text": "Escotilhas de Entrada de Energia MV só se conectam a cabos MV, o que pode ser útil se você precisar de muita energia para o seu EBF! Você ainda não consegue fabricá-las, mas lembre-se de que elas existem..."
+  }
+ ],
+ "sortnum": 106
+}

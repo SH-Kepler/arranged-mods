@@ -1,0 +1,17 @@
+{
+ "name": "Esmagador de Almas",
+ "icon": "archon:soul_crusher",
+ "category": "archon:necromancy",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:soul_crusher",
+   "text": "O Esmagador de Almas é um item especial de necromancia que condensa as almas daqueles que você mata em mana. Em vez de dropar almas, matar mobs lhe dará 40 de mana por mob morto."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:soul_crusher"
+  }
+ ]
+}

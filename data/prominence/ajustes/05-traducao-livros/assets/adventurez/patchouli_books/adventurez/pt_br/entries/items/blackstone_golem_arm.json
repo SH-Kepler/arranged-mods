@@ -1,0 +1,17 @@
+{
+ "name": "Braço de Golem",
+ "icon": "adventurez:blackblackstone_golem_arm",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:blackstone_golem_arm",
+   "link_recipe": true,
+   "text": "O Braço de Blackstone é uma arma fabricada com o Coração do Golem de Blackstone e desbloqueia a habilidade de arremessar pedras nos inimigos. Carregue-o segurando o botão direito até brilhar em vermelho e arremesse uma pedra soltando o botão"
+  },
+  {
+   "type": "crafting",
+   "recipe": "adventurez:blackstone_golem_arm"
+  }
+ ]
+}

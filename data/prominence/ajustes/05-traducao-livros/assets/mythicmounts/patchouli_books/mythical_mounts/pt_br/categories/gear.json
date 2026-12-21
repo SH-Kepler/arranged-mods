@@ -1,0 +1,6 @@
+{
+ "name": "Equipamento",
+ "description": "Este capítulo trata do equipamento de criaturas lendárias.$(br2)O equipamento padrão pode ser colocado dando dois cliques em uma montaria enquanto se agacha para abrir a tela de inventário. Outros tipos de trajes de montaria podem ser aplicados clicando com o botão direito com o item em questão.",
+ "icon": "mythicmounts:summoning_staff",
+ "sortnum": 3
+}

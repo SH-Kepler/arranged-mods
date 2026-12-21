@@ -1,0 +1,9 @@
+{
+ "attribute.name.ranged_weapon.damage": "Dano à Distância",
+ "attribute.name.ranged_weapon.haste": "Velocidade de Saque",
+ "attribute.name.ranged_weapon.pull_time": "s de Tempo de Tensão",
+ "effect.ranged_weapon.damage": "Impacto",
+ "effect.ranged_weapon.haste": "Disparo Rápido",
+ "item.modifiers.both_hands": "Quando Empunhado:",
+ "item.ranged_weapon.pull_time": "%1$s s de Tempo de Tensão"
+}

@@ -1,0 +1,33 @@
+{
+ "name": "Nós",
+ "icon": "archon:end_node",
+ "category": "archon:world",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:earth_node",
+   "text": "Veios de Nó de Terra são gerados no subsolo do Overworld entre os níveis Y -64 e 0 (configurável). Eles dropam 1 Essência da Terra."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:water_node",
+   "text": "Veios de Nó de Água são gerados no subsolo de biomas de oceano entre os níveis Y 40 e 27 (configurável). Eles dropam 1 Essência da Água."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:fire_node",
+   "text": "Veios de Nó de Fogo são gerados no Nether entre os níveis Y 10 e 117 (configurável). Eles dropam 1 Essência do Fogo."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:end_node",
+   "text": "Veios de Nó do Fim são gerados em qualquer lugar dentro das ilhas do Fim. Eles dropam 1 Essência do Fim."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:sky_node",
+   "text": "Veios de Nó do Céu são gerados em pequenas nuvens no Overworld. As nuvens são geradas entre Y 192 e 196 e também contêm pedaços de ferro. Os nós dropam 1 Essência do Céu. Se a geração de nuvens estiver desativada na configuração, os veios de Nó do Céu serão gerados em biomas de montanha entre Y 128 e 192."
+  }
+ ]
+}

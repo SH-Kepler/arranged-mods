@@ -1,0 +1,26 @@
+{
+ "name": "Transpor Jogador",
+ "icon": "minecraft:ender_pearl",
+ "category": "enchanted:transposition",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Transpose Player",
+   "text": "Teleporta o conjurador para o local contido em uma pedra-guia vinculada. $(br2)Sabe-se que, em raras ocasiões, deixa algumas partes para trás se for mal conjurado."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:transpose_caster_waystone"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Transpose Player",
+   "text": "Teleporta o conjurador para o local contido em uma pedra-guia ensanguentada. $(br2)Sabe-se que, em raras ocasiões, deixa algumas partes para trás se for mal conjurado."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:transpose_caster_blooded"
+  }
+ ],
+ "read_by_default": true
+}

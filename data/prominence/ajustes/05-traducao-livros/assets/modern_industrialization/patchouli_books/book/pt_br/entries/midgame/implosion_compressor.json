@@ -1,0 +1,19 @@
+{
+ "name": "Compressora de Implosão!",
+ "category": "modern_industrialization:midgame",
+ "icon": "modern_industrialization:implosion_compressor",
+ "pages": [
+  {
+   "type": "spotlight",
+   "title": "Uma Gema Azul Familiar",
+   "item": "minecraft:diamond",
+   "text": "Usando TNT Industrial, a Compressora de Implosão consegue comprimir pós e lingotes dos materiais mais resistentes. Isso inclui Tungstênio, Liga à Prova de Explosão, Berílio — materiais muito importantes para a fissão nuclear — e, enfim, Diamantes!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/implosion_compressor_asbl",
+   "text": "Esperamos que você já tenha aprendido a conferir todas as receitas no REI, então deve descobrir facilmente que Lingotes Mistos à Prova de Explosão e Pepitas de Tungstênio podem ser feitos em uma Compressora... até ter sua primeira Compressora de Implosão, é claro!"
+  }
+ ],
+ "sortnum": 205
+}

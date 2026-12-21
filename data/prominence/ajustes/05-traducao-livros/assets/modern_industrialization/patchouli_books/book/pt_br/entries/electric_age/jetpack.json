@@ -1,0 +1,28 @@
+{
+ "name": "Jetpack a Diesel e Ferramentas",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:diesel_jetpack",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:armor/diesel_jetpack",
+   "text": "Jetpack vrum vrum... Quanto mais potente o combustível, mais rápido o jetpack! Recomendamos Botas de Borracha e um Capacete de Borracha...$(br2)Não esqueça de ativá-lo usando a tecla $(o)Alternar Voo$()!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:armor/rubber_helmet",
+   "recipe2": "modern_industrialization:armor/rubber_boots"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:tools/diesel_mining_drill",
+   "text": "Esta Broca de Mineração finalmente pode substituir seus Piquetes e Pás. Abasteça-a com combustível potente para a melhor velocidade!$(br2)Alterne entre Toque Suave e Fortuna III com shift + botão direito."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:tools/diesel_chainsaw",
+   "text": "Derrubando árvores com estilo!"
+  }
+ ],
+ "sortnum": 110
+}

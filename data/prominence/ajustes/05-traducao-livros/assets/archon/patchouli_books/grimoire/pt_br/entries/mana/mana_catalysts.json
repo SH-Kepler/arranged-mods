@@ -1,0 +1,21 @@
+{
+ "name": "Catalisadores de Mana",
+ "icon": "archon:mana_catalyst",
+ "category": "archon:mana",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Catalisadores de Mana são blocos que aumentam a mana máxima de todos os jogadores dentro de um raio. Cada catalisador tem um alcance e um aumento de mana diferentes, conforme o nível. O Normal tem alcance de 16 e bônus de $(#2895CB)50$(), o de Diamante tem alcance de 22 e bônus de $(#2895CB)100$(), e o de Netherita tem alcance de 34 e bônus de $(#2895CB)200$()."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:mana_catalyst",
+   "recipe2": "archon:diamond_mana_catalyst"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:netherite_mana_catalyst"
+  }
+ ]
+}

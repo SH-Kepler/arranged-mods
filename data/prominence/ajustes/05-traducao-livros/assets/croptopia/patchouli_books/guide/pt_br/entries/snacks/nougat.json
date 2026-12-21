@@ -1,0 +1,12 @@
+{
+ "name": "Nugá",
+ "icon": "croptopia:nougat",
+ "category": "croptopia:snacks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:nougat",
+   "text": "Receita para fazer nugá."
+  }
+ ]
+}

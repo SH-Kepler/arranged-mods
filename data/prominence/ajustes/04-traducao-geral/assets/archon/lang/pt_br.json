@@ -1,0 +1,15 @@
+{
+ "advancements.archon.channel.title": "Zip Zap",
+ "advancements.archon.root.title": "Archon",
+ "category.archon.archon": "Archon",
+ "entity.archon.ayla": "Ayla",
+ "entity.archon.inigo": "Inigo",
+ "entity.archon.leven": "Leven",
+ "entity.archon.null": "Null",
+ "entity.archon.skelt": "Skelt",
+ "entity.archon.tar": "Tar",
+ "itemGroup.archon.archon": "Archon",
+ "spell.archon.ender": "Ender",
+ "summon.archon.deathstrider": "Deathstrider",
+ "text.archon.obj": "%s"
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Manteiga de Amendoim e Geleia",
+ "icon": "croptopia:peanut_butter_and_jam",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:peanut_butter_and_jam",
+   "text": "Receita de um sanduíche com manteiga de amendoim e geleia."
+  }
+ ]
+}

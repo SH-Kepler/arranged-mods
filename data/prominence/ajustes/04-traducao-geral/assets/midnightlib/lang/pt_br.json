@@ -1,0 +1,9 @@
+{
+ "midnightconfig.action.color_chooser": "Abrir seletor de cores",
+ "midnightconfig.action.file_chooser": "Abrir seletor de arquivos",
+ "midnightconfig.action.list_index": "Editando a lista no índice %s",
+ "midnightconfig.colorChooser.title": "Escolha uma cor",
+ "midnightlib.curseforge": "CurseForge",
+ "midnightlib.modrinth": "Modrinth",
+ "midnightlib.wiki": "Wiki"
+}

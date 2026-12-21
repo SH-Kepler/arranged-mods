@@ -1,0 +1,9 @@
+{
+ "id": "traducao-missoes",
+ "nome": "Tradução PT-BR (missões)",
+ "descricao": "Livro de missões (FTB Quests) inteiro em português: 31 capítulos, 3.751 textos. O mod não tem sistema de idiomas, então os arquivos de missão do pack são substituídos pelos traduzidos; desligando o ajuste, a próxima atualização volta os originais em inglês. Funciona em mundo próprio; em servidor valem as missões do servidor.",
+ "ativo": true,
+ "versao": 1,
+ "pacote": "Arranged-Traducao-Missoes",
+ "pasta": "03-traducao-missoes"
+}

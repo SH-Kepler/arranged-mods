@@ -1,0 +1,16 @@
+{
+ "name": "Fervendo Comida",
+ "icon": "minecraft:cooked_beef",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Outro uso para o caldeirão da bruxa é ferver comida para cozinhá-la sem precisar de combustível. É um método eficaz de cozimento e funciona com qualquer comida. $(br2)Por enquanto só funciona com comidas do jogo base; mais serão adicionadas depois."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/cooked_beef"
+  }
+ ],
+ "read_by_default": true
+}

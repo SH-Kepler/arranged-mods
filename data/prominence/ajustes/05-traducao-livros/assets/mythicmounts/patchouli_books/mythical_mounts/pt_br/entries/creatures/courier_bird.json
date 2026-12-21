@@ -1,0 +1,47 @@
+{
+ "name": "Ave Mensageira",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Nativas de matas tropicais, essas grandes aves semelhantes a papagaios ficaram pesadas demais para voar.$(br2)Em vez disso, usam as pernas poderosas para saltar entre os galhos em busca de frutas silvestres e outros frutos.$(br2)São uma montaria popular entre mensageiros, pois correm em alta velocidade carregando pouca carga."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:courierbird",
+   "title": "Ave Mensageira",
+   "text": "$(br)Uma ave mensageira.",
+   "scale": 0.55,
+   "offset": 0.45,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:courierbird"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:courierbird"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:courierbird"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:courierbird"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:courierbird"
+  }
+ ]
+}

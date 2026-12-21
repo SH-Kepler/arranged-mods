@@ -1,0 +1,23 @@
+{
+ "colorwheel.alert.broken_pack": "O pacote de shaders atual contém shaders quebrados, espere problemas gráficos",
+ "colorwheel.alert.broken_pack.disable": "Silenciar este alerta",
+ "colorwheel.alert.incompatible_pack": "O pacote de shaders %1$s pode não funcionar corretamente",
+ "colorwheel.alert.incompatible_pack.disable": "Silenciar este alerta",
+ "colorwheel.alert.incompatible_pack.patch_available": "Em vez disso, você deve selecionar %1$s no menu de Pacotes de Shaders",
+ "colorwheel.alert.incompatible_pack.warning": "Este pacote de shaders não suporta o mod, e você pode ter falhas visuais ou outros problemas gráficos.\nSe tiver problemas, considere contatar o desenvolvedor do pacote de shaders.",
+ "colorwheel.click_here": "clique aqui",
+ "colorwheel.fallback_mode": "modo de contingência",
+ "colorwheel.fallback_mode.enable": "Ativar modo de contingência",
+ "command.colorwheel.alert_broken_pack.get.off": "O alerta de pacote de shaders quebrado está desativado",
+ "command.colorwheel.alert_broken_pack.get.on": "O alerta de pacote de shaders quebrado está ativado",
+ "command.colorwheel.alert_broken_pack.set.off": "O alerta de pacote de shaders quebrado agora está desativado",
+ "command.colorwheel.alert_broken_pack.set.on": "O alerta de pacote de shaders quebrado agora está ativado",
+ "command.colorwheel.alert_incompatible_pack.get.off": "O alerta de pacote de shaders incompatível está desativado",
+ "command.colorwheel.alert_incompatible_pack.get.on": "O alerta de pacote de shaders incompatível está ativado",
+ "command.colorwheel.alert_incompatible_pack.set.off": "O alerta de pacote de shaders incompatível agora está desativado",
+ "command.colorwheel.alert_incompatible_pack.set.on": "O alerta de pacote de shaders incompatível agora está ativado",
+ "command.colorwheel.fallback_mode.get.off": "O modo de contingência está desativado",
+ "command.colorwheel.fallback_mode.get.on": "O modo de contingência está ativado",
+ "command.colorwheel.fallback_mode.set.off": "O modo de contingência agora está desativado",
+ "command.colorwheel.fallback_mode.set.on": "O modo de contingência agora está ativado. Aqui há dragões !"
+}

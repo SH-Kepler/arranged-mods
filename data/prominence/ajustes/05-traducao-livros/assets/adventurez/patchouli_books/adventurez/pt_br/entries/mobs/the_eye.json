@@ -1,0 +1,17 @@
+{
+ "name": "The Eye",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Jamais visto antes, The Eye drenará toda a energia que você tiver até que você seja um cadáver. Ele pode ser invocado no santuário. Se o VoidZ estiver instalado, ele fará surgir um portal para a dimensão da Void Shadow."
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:the_eye",
+   "offset": 0.6
+  }
+ ]
+}

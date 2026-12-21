@@ -1,0 +1,15 @@
+{
+ "emi.category.emi_enchanting.enchantments": "Informações do Encantamento",
+ "emi_enchanting.curse": "Maldição: %s",
+ "emi_enchanting.description": "Descrição do Encantamento",
+ "emi_enchanting.exclusions": "Exclusões",
+ "emi_enchanting.maxLvl": "Nível máximo: %s",
+ "emi_enchanting.no_bad": "§0Não",
+ "emi_enchanting.no_good": "§4Não",
+ "emi_enchanting.random": "Selecionável aleatoriamente: %s",
+ "emi_enchanting.tradeable": "Aldeões negociam: %s",
+ "emi_enchanting.treasure": "Tesouro: %s",
+ "emi_enchanting.valid_items": "Itens válidos",
+ "emi_enchanting.yes_bad": "§4Sim",
+ "emi_enchanting.yes_good": "§0Sim"
+}

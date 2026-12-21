@@ -1,0 +1,10 @@
+{
+ "category.smart_tooltip_scroll.keys": "Smart Tooltip Scroll",
+ "key.category.smart_tooltip_scroll.keys": "Smart Tooltip Scroll",
+ "key.smart_tooltip_scroll.bypass_scroll": "Ignorar Rolagem da Dica",
+ "smart_tooltip_scroll.category.general": "Rolagem e Dimensões Personalizadas da Dica",
+ "smart_tooltip_scroll.group.compatibility": "Configuração de Compatibilidade",
+ "smart_tooltip_scroll.group.custom_dimensions": "Configuração de Dimensões Personalizadas",
+ "smart_tooltip_scroll.group.scrolling": "Configuração de Rolagem",
+ "smart_tooltip_scroll.group.title_options": "Configuração das Opções de Título"
+}

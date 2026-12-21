@@ -1,0 +1,12 @@
+{
+ "name": "Sanduíche BLT",
+ "icon": "croptopia:blt",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:blt",
+   "text": "Receita de sanduíche BLT."
+  }
+ ]
+}

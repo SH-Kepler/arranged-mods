@@ -1,0 +1,17 @@
+{
+ "name": "GraviPeitoral",
+ "category": "modern_industrialization:endgame",
+ "icon": "modern_industrialization:gravichestplate",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:gravichestplate",
+   "text": "O GraviPeitoral usa tecnologia avançada de supercondutores para inverter o campo gravitacional ao redor do jogador que o veste.$(br2)Ele usa EU e pode ser carregado clicando com o botão direito em um bloco que forneça energia."
+  },
+  {
+   "type": "text",
+   "text": "Note que a tecnologia GSP atual concede voo e evita dano de queda, mas não protege contra outros tipos de dano.$(br2)Os engenheiros do Modern Industrialization estão tentando encontrar uma solução, mas a P&D está demorando mais do que o esperado."
+  }
+ ],
+ "sortnum": 300
+}

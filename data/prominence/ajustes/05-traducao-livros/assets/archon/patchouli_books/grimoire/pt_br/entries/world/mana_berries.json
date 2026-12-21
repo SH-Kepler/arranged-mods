@@ -1,0 +1,17 @@
+{
+ "name": "Canteiros de Frutas de Mana",
+ "icon": "archon:textures/block/mana_berry_bush_stage3.png",
+ "category": "archon:world",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Arbustos de Frutas de Mana são gerados em grandes aglomerados nos biomas de Taiga, de forma semelhante às Frutinhas Doces. Quando colhidos na idade máxima, dropam 2 a 3 frutas de mana."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:mana_berries",
+   "text": "Frutas de Mana são um alimento que concede 0,1 de saturação e 2 de fome. Elas também restauram 10 de mana ao serem consumidas."
+  }
+ ]
+}

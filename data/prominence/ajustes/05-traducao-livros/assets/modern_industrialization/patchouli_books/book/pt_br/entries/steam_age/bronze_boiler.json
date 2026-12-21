@@ -1,0 +1,27 @@
+{
+ "name": "Água Quente",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:bronze_boiler",
+ "pages": [
+  {
+   "type": "text",
+   "text": "As máquinas a vapor precisam de vapor para funcionar, e é exatamente isso que a caldeira fornece.$(br2)Ela gasta combustível lentamente para esquentar. Quando estiver quente o bastante, começará a produzir vapor."
+  },
+  {
+   "type": "smelting",
+   "recipe": "modern_industrialization:vanilla_recipes/steam_bucket",
+   "text": "Você também pode fundir baldes de água em baldes de vapor. Faça seu primeiro $(l:modern_industrialization:steam_age/steam_machines)Compressor de Bronze$() antes da caldeira para economizar bastante nas placas!$(br2)Vire a página para ver a caldeira em si..."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/bronze/boiler_asbl",
+   "text": "Provavelmente parece cara para você agora, mas não esqueça que dá para triplicar minérios com o Martelo de Forja. Além disso, assim que você tiver suas duas primeiras máquinas, ela ficará mais de duas vezes mais barata!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:materials/fire_clay_dust",
+   "text": "Para fazer tijolos de argila refratária, você precisará cozinhar pós de argila refratária e, para fabricá-los, precisará de pós de tijolo. Para obtê-los, coloque tijolos no Martelo de Forja. A eficiência do processo pode ser melhorada em máquinas a vapor ou com um Martelo."
+  }
+ ],
+ "sortnum": 2
+}

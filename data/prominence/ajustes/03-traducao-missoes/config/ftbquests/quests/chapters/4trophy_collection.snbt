@@ -1,0 +1,359 @@
+{
+	autofocus_id: "5675731BD892A014"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4trophy_collection"
+	group: "3DBADFFDA1FDAD84"
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
+	icon: "prominent:cinderstone_trophy"
+	id: "6F4737D47ADBFAB8"
+	images: [
+		{
+			dependency: "5675731BD892A014"
+			height: 2.3d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 2.3d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependency: "5675731BD892A014"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependency: "5675731BD892A014"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependency: "5675731BD892A014"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependency: "5675731BD892A014"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependency: "5675731BD892A014"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependency: "34C3284620E16342"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependency: "25D03BCD4D240D90"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependency: "0953F58E223F0EC2"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependency: "29B862369BADE58F"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.0d
+			y: -9.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"5B31D4D4029F1891"
+				"49C9DC2F3D131A14"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&7Estes Troféus podem ser obtidos ao completar Missões da história. Se você está vendo isto, já conseguiu o primeiro! Parabéns!"]
+			id: "5675731BD892A014"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "1A3119D023865E24"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "none"
+			size: 2.0d
+			subtitle: "Quente ao toque"
+			tasks: [{
+				id: "6E03DE713402299C"
+				item: "prominent:cinderstone_trophy"
+				type: "item"
+			}]
+			title: "&4Troféus de Pedra de Brasa"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5675731BD892A014"]
+			description: [
+				"&7As primeiras Varinhas não usam mais Troféus, mas as posteriores usam."
+				""
+				"&7Este é basicamente um item utilitário usado apenas para colocar blocos. Ele não quebra Blocos. Esta Varinha pode ser usada para preencher buracos grandes que seus amigos não se importam em tapar ou para construir Muralhas enormes e manter seus amigos de fora."
+			]
+			id: "34C3284620E16342"
+			rewards: [{
+				id: "4F5C96707A6B3C79"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "none"
+			tasks: [{
+				id: "156477641C9D32B4"
+				item: {
+					Count: 1
+					id: "wands:stone_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["25D03BCD4D240D90"]
+			description: [
+				"&7Igual à anterior, mas esta atinge uma Área maior que a Varinha de Pedra."
+				""
+				"&7Esta também é a última Varinha que não custa Troféus."
+			]
+			id: "0953F58E223F0EC2"
+			rewards: [{
+				id: "1ED060F027F0097A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "none"
+			tasks: [{
+				id: "4B5439206259FCF0"
+				item: {
+					Count: 1
+					id: "wands:iron_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0953F58E223F0EC2"]
+			description: ["&7Caro, mas útil. Não recomendado se você ainda não tem a Bússola do Explorador, pelo menos um Livro de Magias, a Bússola da Natureza e o Buraco de Minhoca de Bolso."]
+			id: "29B862369BADE58F"
+			rewards: [{
+				id: "6D62913A039497A6"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "none"
+			tasks: [{
+				id: "49615DB960081A79"
+				item: {
+					Count: 1
+					id: "wands:diamond_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["29B862369BADE58F"]
+			id: "7826A4281EAAB27E"
+			rewards: [
+				{
+					id: "112AABAF2AB04E0A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "32E621205E49C72C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "none"
+			subtitle: "Exagero"
+			tasks: [{
+				id: "53AC21665C4F8B7C"
+				item: {
+					Count: 1
+					id: "wands:netherite_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["5675731BD892A014"]
+			description: ["&7Embora este item ofereça um enorme Conforto, não se esqueça de que no início você pode perder itens incrivelmente úteis por causa dele. Recomendado fabricar depois do Fim."]
+			id: "0C1FBFE401C27A26"
+			rewards: [{
+				id: "10ED516AC70B477D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "none"
+			tasks: [{
+				id: "0F7A534809E39E47"
+				item: "fwaystones:pocket_wormhole"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5675731BD892A014"]
+			description: ["&7Este é o Melhor item para fazer com Troféus, que lhe dá muita utilidade. Extremamente recomendado assim que você puder fabricá-lo. Vai poupar horas de busca."]
+			id: "7AAD2112843038CC"
+			rewards: [{
+				id: "71E2C2DBDEC1385B"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "none"
+			tasks: [{
+				id: "46C61967867A6F36"
+				item: {
+					Count: 1
+					id: "explorerscompass:explorerscompass"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5675731BD892A014"]
+			description: ["&7Esta Bússola oferece muitas oportunidades, mas você ainda consegue encontrar a maioria dos biomas se souber se virar com Estruturas usando a Bússola do Explorador. Altamente recomendada depois do Fim."]
+			id: "0419784E7F5972C4"
+			rewards: [{
+				id: "6954CF31496B37F6"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "none"
+			tasks: [{
+				id: "57B2EA024B7CF733"
+				item: {
+					Count: 1
+					id: "naturescompass:naturescompass"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5675731BD892A014"]
+			description: ["&7Você está falando sério que tem preguiça demais para estes?"]
+			id: "0DADFB6B16AB9487"
+			rewards: [
+				{
+					count: 2
+					id: "02793A59D64D9E98"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+				{
+					id: "5CA116646A4A5150"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "none"
+			tasks: [{
+				id: "4AA5658C0E43A1CB"
+				item: "things:bater_wucket"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34C3284620E16342"]
+			description: ["&7Cobre."]
+			id: "25D03BCD4D240D90"
+			rewards: [{
+				id: "5BDA2D962A9E4325"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "none"
+			tasks: [{
+				id: "69F4DACE91CCC228"
+				item: {
+					Count: 1
+					id: "wands:copper_wand"
+					tag: {
+						Damage: 0
+						inverted: 0b
+						stair_slab: 0b
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+	]
+	title: "&6&l Coleção de Troféus"
+}

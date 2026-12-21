@@ -1,0 +1,12 @@
+{
+ "name": "Sombra",
+ "icon": "archon:textures/mob_effect/shadow.png",
+ "category": "archon:effects_enchants",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O Efeito de Sombra dá ao usuário a capacidade de voar e atravessar paredes. Ao se agachar, o jogador atravessa blocos. Ele pode ser obtido com a magia Sombra ou por comandos."
+  }
+ ]
+}

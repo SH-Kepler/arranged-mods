@@ -1,0 +1,22 @@
+{
+ "name": "Tanque Grande",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:large_tank",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/large_tank_asbl",
+   "text": "O Tanque Grande é um multibloco que permite armazenar grandes quantidades de algum fluido, por exemplo vapor. Ele armazena o equivalente a 64 baldes de fluido para cada bloco da estrutura (incluindo as laterais)."
+  },
+  {
+   "type": "text",
+   "text": "O Tanque Grande tem vários tamanhos possíveis, dependendo de quanto armazenamento você precisa. Você pode abrir o painel de configuração de tamanho clicando em um botão no controlador.$(br2)Apenas tubos podem acessar o tanque, seja pelo controlador ou por uma Escotilha de Tanque Grande (veja a próxima página).$(br2)Não quebre o controlador ou você perderá todo o fluido armazenado!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/large_tank_hatch_asbl",
+   "text": "A Escotilha de Tanque Grande funciona como uma extensão do bloco do Tanque Grande. Você pode clicar nela com o botão direito para abrir o menu do Tanque Grande, e os tubos conectados a ela acessam diretamente o armazenamento do Tanque Grande."
+  }
+ ],
+ "sortnum": 101
+}

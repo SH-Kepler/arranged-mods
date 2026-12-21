@@ -1,0 +1,10 @@
+{
+ "__comment_advancements": "Advancement titles and descriptions.",
+ "__comment_blocks": "Block names",
+ "__comment_creative_tabs": "Creative Tabs",
+ "__comment_descriptions": "Item and BlockItem description tooltips",
+ "__comment_file": "English Localization for Dark Utilities",
+ "__comment_font_previews": "Preview text for fonts. Should be a pangram.",
+ "__comment_items": "Items names",
+ "itemGroup.darkutils.creative_tab": "Dark Utilities"
+}

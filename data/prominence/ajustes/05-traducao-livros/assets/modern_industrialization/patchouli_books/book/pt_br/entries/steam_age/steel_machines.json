@@ -1,0 +1,44 @@
+{
+ "name": "Aprimorando para Aço",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:steel_boiler",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Agora que você tem aço, pode aprimorar suas máquinas de bronze se quiser. Máquinas de aço processam receitas de até 4 EU/t e as processam com o dobro da velocidade, desde que o consumo de energia não passe de 4 EU/t. Basicamente, são duas vezes mais rápidas que as de bronze e também podem liberar novas receitas."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/steel/steel_upgrade_asbl",
+   "text": "Para aprimorar uma máquina de bronze, fabrique um Aprimoramento de Aço e aplique-o em uma Mesa de Ferraria."
+  },
+  {
+   "type": "text",
+   "text": "Escotilhas de aço têm mais capacidade que as de bronze, e um multibloco com pelo menos uma escotilha de aço será elevado ao nível do aço. Isso significa que ele será duas vezes mais rápido se o consumo de energia não passar de 4 EU/t.$(br2)Uma caldeira de aço produz o dobro de vapor de uma de bronze, ou seja, até 16 EU/t, e uma bomba d'água de aço produz o dobro de água da sua equivalente de bronze, isto é, até 2 baldes / 5 segundos."
+  },
+  {
+   "type": "text",
+   "text": "Tanques de aço armazenam até 8 baldes.$(br2)Você pode ver todas as receitas no REI!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/steel/packer_asbl",
+   "text": "O Empacotador, uma nova máquina disponível apenas em aço, faz fabricações simples para você. Agora você pode automatizar lingotes duplos e tubos, por exemplo! Mais uma vez, confira o REI."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/steel/unpacker_asbl",
+   "text": "O Desempacotador, uma nova máquina disponível apenas em aço... Adivinhe o que ele faz. o_O"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:trash_can",
+   "text": "Com algumas placas de aço, você já pode fabricar um bloco muito útil!$(br2)A Lixeira Automática destrói qualquer item ou fluido que for enviado por tubo até ela!"
+  },
+  {
+   "type": "text",
+   "text": "Além disso, ao segurar a lixeira sobre o tanque de fluido de uma máquina, você pode clicar para despejar esse tanque diretamente na lixeira."
+  }
+ ],
+ "sortnum": 11
+}

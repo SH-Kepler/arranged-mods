@@ -1,0 +1,12 @@
+{
+ "name": "Tomos de Alma",
+ "icon": "archon:hound_pack_soul_tome",
+ "category": "archon:necromancy",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Tomos de Alma são essenciais para adicionar invocações ao seu Cajado dos Mortos-Vivos. Você tem chance de encontrar Tomos de Alma em baús de Bastiões e Cidades Antigas, ou chance garantida em $(l:archon:world/wither_tombs)Tumbas do Wither$(). Combine-os em uma mesa de trabalho com um Cajado dos Mortos-Vivos para adicionar a invocação específica ao cajado."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Seu Primeiro Aço",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:steel_ingot",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Você pode macerar coque para obter Pó de Coque, que pode ser combinado com ferro para obter Pó de Aço Cru. Usar a misturadora dá uma proporção melhor, é claro. Agora, você vai precisar de um Alto-Forno a Vapor para transformar isso em aço.$(br2)Fabrique o controlador, 29 Tijolos de Argila Refratária e as mesmas três escotilhas do Forno de Coque."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/fireclay/steam_blast_furnace",
+   "text": "A estrutura do Alto-Forno é a mesma do Forno de Coque, com os Tijolos trocados por Tijolos de Argila Refratária e uma camada oca extra no topo."
+  }
+ ],
+ "sortnum": 10
+}

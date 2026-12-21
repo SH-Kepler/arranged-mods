@@ -1,0 +1,17 @@
+{
+ "name": "Tostar",
+ "icon": "minecraft:beef",
+ "category": "enchanted:world",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Broiling",
+   "text": "Cozinha rapidamente todos os alimentos crus dentro do círculo $(br2)Como o calor é muito intenso, há chance de que parte da comida queime."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:broiling"
+  }
+ ],
+ "read_by_default": true
+}

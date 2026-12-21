@@ -1,0 +1,373 @@
+{
+	autofocus_id: "31388834855FB88E"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reforging"
+	group: "5EA21B61C2E147CB"
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "tiered:textures/gui/reforge_tab_icon.png"
+		}
+	}
+	id: "7501A35FAE3E34FE"
+	images: [
+		{
+			height: 2.0d
+			image: "tiered:textures/gui/reforge_tab_icon.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/common.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: -4.638218923957993E-4d
+			y: 3.2397959183673493d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/uncommon.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/rare.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: -4.638218923957993E-4d
+			y: 3.790816326530596d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/uncommon.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.5301484230055564d
+			y: 3.2193877551020336d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/rare.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.5d
+			y: 3.5d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/legendary.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.509740259740255d
+			y: 4.096938775510203d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/epic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 2.509740259740255d
+			y: 3.79081632653061d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/rare.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 4.99953617810759d
+			y: 3.2193877551020407d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/epic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 4.99953617810759d
+			y: 3.5051020408163254d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/legendary.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 5.019944341372899d
+			y: 3.79081632653061d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/mythic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: 5.019944341372899d
+			y: 4.0969387755102105d
+		}
+		{
+			height: 0.35d
+			image: "tiered:textures/plates/epic.png"
+			rotation: 0.0d
+			width: 1.3363636363636364d
+			x: -4.6382189241001015E-4d
+			y: 4.079846938775518d
+		}
+		{
+			dependency: "014ABD8E6E102E16"
+			height: 1.0d
+			image: "minecraft:block/fire_1"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.027597402597387d
+			y: -0.7033163265306115d
+		}
+		{
+			height: 1.0d
+			image: "ftblibrary:icons/blank"
+			rotation: 0.0d
+			width: 0.1d
+			x: 13.5d
+			y: 19.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"&7Ao criar ou obter ferramentas, armaduras ou armas, você notará que elas têm uma qualidade."
+				""
+				"&7As qualidades vão de:"
+				"&8- &fComum"
+				"&8- &2Incomum"
+				"&8- &3Raro"
+				"&8- &dÉpico"
+				"&8- &6Lendário"
+				"&8- &cMítico"
+				""
+				"{@pagebreak}"
+				""
+				"&6Reforjar&7 é uma parte essencial da sua progressão, pois permite mudar a raridade do seu item."
+				""
+				"&7Para isso, você encontra a aba &eReforjar&7 em uma &eBigorna&7. Você vai precisar de:"
+				""
+				"&8- &eO Material Base &8(Espaço Esquerdo)"
+				"&8- &eO Item a Reforjar &8(Espaço do Meio)"
+				"&8- &eO Material de Reforja &8(Espaço Direito)"
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&e&lMaterial Base &r&8(Espaço Esquerdo)"
+				""
+				"&7O material base está diretamente relacionado ao item que você quer reforjar. Por exemplo, uma &eVarinha Sagrada&7 exigiria um &eLingote de Ouro&7 como material base. Você pode ver os materiais necessários passando o mouse sobre o botão de reforjar depois de colocar seu item no espaço do meio."
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&e&lItem Base &r&8(Espaço do Meio)"
+				""
+				"&7O Item Base é o item cuja raridade você quer mudar. Nem todos os itens podem ser reforjados, apenas ferramentas, armas e armaduras."
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&e&lMaterial de Reforja"
+				""
+				"&7Este material decide a qualidade para a qual seu item será reforjado. Existem 3 níveis de materiais, que você verá nas próximas missões desta linha de missões."
+				""
+				""
+				"{@pagebreak}"
+				""
+				"&a&lAumentando Suas Chances"
+				""
+				"&7Não é só farmar! Você pode &eaumentar as chances de qualidades mais altas&7 com sua &aSorte&7! Itens que dão sorte passivamente, poções de sorte, amuletos, vinho: pegue todos!"
+			]
+			id: "3C95FD1F14D109CF"
+			shape: "hexagon"
+			subtitle: "&8[Clique para ler as instruções]"
+			tasks: [{
+				id: "71FAC91280FBBF9C"
+				item: "minecraft:anvil"
+				title: "Crie uma Bigorna"
+				type: "item"
+			}]
+			title: "&eO Que é Reforjar?"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C95FD1F14D109CF"]
+			description: [
+				""
+				"&7O &nPedaço de Calcário&r&7 é o primeiro nível de materiais de reforja."
+				""
+				"&7It is found in the &aOverworld&7, obtainable by &ecrafting&7 4x &fLimestone Blocks&r&8 (for 4 pieces)&7, or 4x &fDiorite Block&r &8(for 4 pieces)"
+				""
+				"&7Pode reforjar para as seguintes qualidades:"
+				"&8- &fComum"
+				"&8- &2Incomum"
+				"&8- &3Raro"
+				"&8- &dÉpico"
+			]
+			id: "4D3F0D8217067D24"
+			shape: "diamond"
+			subtitle: "&8[Clique para ler as instruções]"
+			tasks: [{
+				id: "4593A7256861742B"
+				item: "tiered:limestone_chunk"
+				type: "item"
+			}]
+			title: "&6&lNível I: &fCalcário"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4D3F0D8217067D24"]
+			description: [
+				""
+				"&7O &nPedaço de Pirita&r&7 é o segundo nível de materiais de reforja."
+				""
+				"&7É encontrado no &cNether&7 e pode ser obtido &eCriando&7 com 4 &6Pós de Pirita&r&8 (para 1 peça)&7, ou &eCortando na Pedra&7 um bloco de &6Detritos Antigos&r&7 &8(para 4 peças) &7Também pode ser &bassombrado em massa&r &7a partir de &eGlowstone&r."
+				""
+				"&8* O Pó de Pirita pode ser obtido minerando Minério de Pirita no Nether"
+				""
+				"&7Pode reforjar para as seguintes qualidades:"
+				"&8- &2Incomum"
+				"&8- &3Raro"
+				"&8- &dÉpico"
+				"&8- &6Lendário"
+			]
+			id: "31388834855FB88E"
+			shape: "diamond"
+			subtitle: "&8[Clique para ler as instruções]"
+			tasks: [{
+				id: "23DAEBDBFD05AB7B"
+				item: "tiered:pyrite_chunk"
+				type: "item"
+			}]
+			title: "&6&lNível II: &ePirita"
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31388834855FB88E"]
+			description: [
+				""
+				"&7O &nPedaço de Galena&r&7 é o terceiro e último nível de materiais de reforja."
+				""
+				"&7É encontrado no &dFim&7 e pode ser obtido &eCriando&7 com 2 &3Pós de Galena&r&7 e 2 &3Frutos do Coro Estourados&r&8 (para 1 peça)&7."
+				"&7Como alternativa, em vez de usar Pó de Galena, você pode usar &3Pedra do Fim&r."
+				""
+				"&8* O Pó de Galena pode ser encontrado nas cavernas profundas do Overworld."
+				""
+				"&7Pode reforjar para as seguintes qualidades:"
+				"&8- &3Raro"
+				"&8- &dÉpico"
+				"&8- &6Lendário"
+				"&8- &cMítico"
+			]
+			id: "2DE7359A85169236"
+			shape: "diamond"
+			subtitle: "&8[Clique para ler as instruções]"
+			tasks: [{
+				id: "7C188E7D00623268"
+				item: "tiered:galena_chunk"
+				type: "item"
+			}]
+			title: "&6&lNível III: &3Galena"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2DE7359A85169236"]
+			description: ["&eCem itens Míticos... Você realmente se tornou mestre da reforja."]
+			hide_until_deps_visible: true
+			id: "014ABD8E6E102E16"
+			invisible: true
+			rewards: [
+				{
+					id: "3F13487D35D42A30"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "127869B7CFFDBE8F"
+					item: "prominent:xmog_molten_sword"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&6Desafio Eterno"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "tiered:textures/gui/anvil_tab_icon.png"
+					}
+				}
+				id: "14E96A8846C480E8"
+				stat: "prominent:mythic_reforges"
+				title: "&eTorne-se um Ferreiro Mítico"
+				type: "stat"
+				value: 100
+			}]
+			title: "&cFerreiro Mítico"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"014ABD8E6E102E16"
+				"3C95FD1F14D109CF"
+				"31388834855FB88E"
+				"2DE7359A85169236"
+				"4D3F0D8217067D24"
+			]
+			description: ["&8Você se tornou um ferreiro muito renomado. O que você vai fazer com esse conhecimento?"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "the_bumblezone:item/essence/knowing"
+				}
+			}
+			id: "658C9A0DDEC15431"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "the_bumblezone:item/essence/knowing"
+					}
+				}
+				id: "79653CF8DF5D7969"
+				title: "&dPeça do Conhecimento Eterno"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "&8Conhecimento Secreto"
+			tasks: [{
+				id: "57A269372AAD28C6"
+				title: "Aprendi o Conhecimento."
+				type: "checkmark"
+			}]
+			title: "&dConhecimento Eterno: &eDa Ferraria"
+			x: -9.0d
+			y: -16.5d
+		}
+	]
+	title: " &eReforjar"
+}

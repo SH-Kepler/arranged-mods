@@ -1,0 +1,12 @@
+{
+ "name": "Impulso de Mana",
+ "icon": "archon:textures/mob_effect/mana_boost.png",
+ "category": "archon:effects_enchants",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O Efeito de Impulso de Mana aumenta a mana máxima do usuário em $(#2895CB)50$() por nível. Ele é adicionado por $(l:archon:mana/mana_catalysts)Catalisadores de Mana$() ou pode ser aplicado por comandos."
+  }
+ ]
+}

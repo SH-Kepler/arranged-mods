@@ -1,0 +1,8 @@
+{
+ "config_category.icarus.client": "Configurações do Cliente",
+ "effect.icarus.flightless": "Sem Voo",
+ "itemGroup.icarus": "Icarus",
+ "message.icarus.status.no_fly.dimension": "Voar não é permitido nesta dimensão!",
+ "message.icarus.status.no_fly.hunger": "Você não consegue voar de estômago vazio!",
+ "message.icarus.status.no_fly.status_effect": "Você não pode voar agora!"
+}

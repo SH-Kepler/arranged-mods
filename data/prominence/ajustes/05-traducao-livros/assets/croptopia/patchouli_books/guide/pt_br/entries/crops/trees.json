@@ -1,0 +1,11 @@
+{
+ "name": "Árvores",
+ "icon": "croptopia:apple_sapling",
+ "category": "croptopia:crops",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "No mundo você encontra várias árvores com plantações personalizadas crescendo nelas. Para colhê-las, clique com o botão direito quando estiverem totalmente crescidas."
+  }
+ ]
+}

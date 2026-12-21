@@ -1,0 +1,29 @@
+{
+ "name": "Musgo-espanhol",
+ "icon": "enchanted:textures/block/spanish_moss.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma planta epífita com flores, semelhante a um musgo ou líquen, que cresce em árvores de climas tropicais ou subtropicais. O musgo-espanhol é muito usado na criação de Poppets.$(br2)Deve ser colhido com tesoura para se manter intacto.$(br2)$(bold)Obtenção:$()$(br)Mutado a partir de plantas pequenas."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:spanish_moss[south=true]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

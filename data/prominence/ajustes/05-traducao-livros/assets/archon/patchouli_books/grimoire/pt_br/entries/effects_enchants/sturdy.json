@@ -1,0 +1,12 @@
+{
+ "name": "Robusto",
+ "icon": "archon:textures/mob_effect/sturdy.png",
+ "category": "archon:effects_enchants",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O Efeito Robusto desvia a maioria dos projéteis do corpo do usuário. Pode ser obtido usando um $(l:archon:weapons/earth#terranean)Machado Terrano$() ou por comandos."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Fúria",
+ "icon": "archon:textures/mob_effect/rage.png",
+ "category": "archon:effects_enchants",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O Efeito Fúria triplica a velocidade de ataque de quem o recebe. Ele pode ser obtido usando a Magia Fúria ou por comandos."
+  }
+ ]
+}

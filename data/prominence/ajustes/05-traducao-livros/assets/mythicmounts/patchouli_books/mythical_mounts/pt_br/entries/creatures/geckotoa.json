@@ -1,0 +1,47 @@
+{
+ "name": "Geckotoa",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Preferindo sistemas de cavernas subterrâneas rasas, esses gigantes dóceis berram alto para localizar outros da sua espécie.$(br2)Famosas pelo apetite enorme, as lendas dizem que essas criaturas gostavam tanto de abóboras que quase as erradicaram do mundo.$(br2)Têm visão fraca e podem tentar consumir objetos não comestíveis que lembrem vagamente comida."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:geckotoalizard",
+   "title": "Mariposa",
+   "text": "$(br)Um lagarto Geckotoa.",
+   "scale": 0.5,
+   "offset": 0.2,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:geckotoalizard"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:geckotoalizard"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:geckotoalizard"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:geckotoalizard"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:geckotoalizard"
+  }
+ ]
+}

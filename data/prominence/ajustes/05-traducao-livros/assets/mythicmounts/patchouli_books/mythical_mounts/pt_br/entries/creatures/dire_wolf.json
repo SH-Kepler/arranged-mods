@@ -1,0 +1,47 @@
+{
+ "name": "Lobo Terrível",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Diz-se que são os ancestrais dos lobos modernos; as lendas falam de criaturas grandes como cavalos de tração, à espreita nas matas profundas.$(br2)Antigamente, apareciam para viajantes perdidos e os acompanhavam de volta a um lugar seguro.$(br2)Embora supostamente extintos, pastores de regiões especialmente remotas às vezes encontram pegadas gigantescas em áreas de floresta perto das pastagens..."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:direwolf",
+   "title": "Lobo Terrível",
+   "text": "$(br)Um Lobo Terrível.",
+   "scale": 0.75,
+   "offset": 0.25,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:direwolf"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:direwolf"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:direwolf"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:direwolf"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:direwolf"
+  }
+ ]
+}

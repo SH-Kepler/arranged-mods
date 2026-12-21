@@ -1,0 +1,16 @@
+{
+ "name": "Fungo do Nether",
+ "icon": "minecraft:nether_wart",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Embora caro, o fungo do nether pode ser sintetizado em um caldeirão caso a Bruxa não consiga encontrá-lo por meios normais.$(br2)Recomenda-se não fazer isso, pois é caro e ineficaz."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/nether_wart"
+  }
+ ],
+ "read_by_default": true
+}

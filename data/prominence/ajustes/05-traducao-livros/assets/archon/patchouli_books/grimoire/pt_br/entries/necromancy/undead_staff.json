@@ -1,0 +1,21 @@
+{
+ "name": "Cajado dos Mortos-Vivos",
+ "icon": "archon:undead_staff",
+ "category": "archon:necromancy",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:undead_staff",
+   "text": "O Cajado dos Mortos-Vivos é um item usado para $(l:archon:necromancy/summons)invocar$(). Para invocar, você precisará encontrar $(l:archon:necromancy/soul_tomes)Tomos de Alma$() pelo mundo e vinculá-los ao seu cajado em uma bancada de trabalho. Conforme você coleta $(l:archon:necromancy/souls)almas$(), seu cajado ganha poder de alma para tornar as invocações mais fortes. Obs.: suas invocações são vinculadas apenas ao cajado, não a você."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Depois de vincular invocações ao seu cajado, você pode clicar com o botão direito para invocar, ao custo de 100 de Mana. As invocações desaparecem após um curto período. Você pode alternar entre as invocações que possui com agachar + botão direito, como nas varinhas. As invocações terão mais tempo de vida, vida, dano e velocidade conforme seu poder de alma aumentar."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:undead_staff"
+  }
+ ]
+}

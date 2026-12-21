@@ -1,0 +1,17 @@
+{
+ "name": "Foice de Almas",
+ "icon": "archon:soul_scythe",
+ "category": "archon:necromancy",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:soul_scythe",
+   "text": "A Foice de Almas é uma ferramenta crucial na necromancia, permitindo que você receba $(l:archon:necromancy/souls)almas$() ao matar qualquer mob vivo (ex.: jogadores, galinhas, zumbis)."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:soul_scythe"
+  }
+ ]
+}

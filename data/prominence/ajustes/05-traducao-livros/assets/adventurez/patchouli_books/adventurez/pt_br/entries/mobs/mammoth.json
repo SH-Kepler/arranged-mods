@@ -1,0 +1,17 @@
+{
+ "name": "Mamute",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Mamutes são mobs amigáveis e algumas pessoas dizem que foram extintos. Podem ser reproduzidos com grama e são encontrados em ambientes muito frios."
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:mammoth",
+   "scale": 0.8
+  }
+ ]
+}

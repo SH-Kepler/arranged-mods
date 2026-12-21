@@ -1,0 +1,17 @@
+{
+ "name": "Bruxaria: Magia Circular",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "A magia circular é um processo poderoso usado para canalizar energia mágica e concentrá-la em um efeito específico. Isso está detalhado em Bruxaria: Magia Circular."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_circle_magic"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 3
+}

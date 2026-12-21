@@ -1,0 +1,17 @@
+{
+ "name": "Enderwarthog",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Os Enderwarthogs aparecem na dimensão do Fim e tentarão jogar você no vazio"
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:enderwarthog",
+   "scale": 0.6
+  }
+ ]
+}

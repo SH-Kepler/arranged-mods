@@ -1,0 +1,21 @@
+{
+ "name": "Domesticação",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:care",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Se você tiver a sorte de encontrar uma criatura mítica na natureza, muitas vezes é possível fazer amizade com a fera, desde que se conheçam os meios corretos.$(br2)Oferecer certos alimentos ou itens de que a criatura gosta é uma forma infalível de conquistar muitos tipos de montaria lendária, com tempo e persistência suficientes."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(br)Montarias selvagens também podem ser treinadas para carregar um cavaleiro usando técnicas tradicionais de equitação.$(br2)Ao montar repetidamente uma montaria selvagem, ela acabará se acostumando com o cavaleiro. Conforme a confiança se desenvolve com o tempo, a montaria criará um vínculo com o domador e, por fim, aceitará uma sela, permitindo que seja montada livremente."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(br)É preciso alguma paciência, qualquer que seja o método de domesticação. Por isso, o tempo necessário para domar uma montaria depende muito do temperamento individual da criatura. Algumas levam mais tempo que outras para se acostumar com um cavaleiro.$(br2)Lembre-se de recompensar a cooperação com reforço positivo, petiscos e carinho!$(br)$(o)(agachar + clique direito)."
+  }
+ ],
+ "sortnum": 0
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Encantamento Arcano",
+ "icon": "minecraft:enchanted_book",
+ "category": "archon:effects_enchants",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O Encantamento Arcano reduz o custo de mana das armas em $(#2895CB)10%$() para cada nível do encantamento (Ex.: Arcano II = 20%). Ele não pode ser aplicado a itens especiais como o Canalizador e o $(l:archon:necromancy/undead_staff)Cajado dos Mortos-Vivos$(). O Arcano pode ser obtido de um $(l:archon:world/wizard)Mago$(), de um Aldeão Bibliotecário ou de uma mesa de encantamento."
+  }
+ ]
+}

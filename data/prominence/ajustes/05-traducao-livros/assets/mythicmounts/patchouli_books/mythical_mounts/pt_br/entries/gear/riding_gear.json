@@ -1,0 +1,13 @@
+{
+ "name": "Equipamento de Montaria",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:gear",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Antes de uma montaria poder ser montada corretamente, ela deve estar equipada com uma sela$(br2)Laços também podem ser usados para guiar e prender montarias.$(br2)Montarias que voam não decolarão se estiverem presas."
+  }
+ ],
+ "sortnum": 0
+}

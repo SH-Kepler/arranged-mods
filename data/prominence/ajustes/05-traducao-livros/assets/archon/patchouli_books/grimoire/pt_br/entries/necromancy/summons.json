@@ -1,0 +1,37 @@
+{
+ "name": "Invocações",
+ "icon": "archon:textures/gui/book/skelt_head.png",
+ "category": "archon:necromancy",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As próximas páginas listam todas as invocações possíveis com um $(l:archon:necromancy/undead_staff)Cajado dos Mortos-Vivos$(). A 'duração base' é o número de segundos que a invocação dura com 0 de Poder da Alma."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Matilha de Cães",
+   "text": "Invoca uma matilha de cinco lobos furiosos para lutar ao seu lado. Duração Base: 20"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "O Titã",
+   "text": "Invoca O Titã, um golem veloz com um ataque devastador. Duração Base: 25"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cavaleiros Gêmeos",
+   "text": "Invoca dois cavaleiros mortos-vivos com espadas encantadas aleatoriamente e um escudo. Duração Base: 20"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Enxame Prateado",
+   "text": "Invoca um enxame de traças que roubam vida para atacar seus inimigos. Duração Base: 10"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Arqueiro",
+   "text": "Invoca um arqueiro morto-vivo com um poderoso arco de fogo cujo dano aumenta com o poder da alma. Duração Base: 15"
+  }
+ ]
+}

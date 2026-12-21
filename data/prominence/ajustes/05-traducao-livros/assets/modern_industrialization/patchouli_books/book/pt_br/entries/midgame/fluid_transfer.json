@@ -1,0 +1,16 @@
+{
+ "name": "Velocidade dos Tubos de Fluido",
+ "category": "modern_industrialization:midgame",
+ "icon": "minecraft:water_bucket",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Você deve estar se perguntando como é possível transferir todos esses vários milhares de milibaldes de vapor a cada tick. A resposta: com tubos de fluido comuns!$(br2)Cada tubo de fluido tem um buffer interno de exatamente um balde (= 1000 milibaldes). Quando você conecta vários tubos diretamente, eles ficam ligados e compartilham o armazenamento interno."
+  },
+  {
+   "type": "text",
+   "text": "A quantidade de fluido transferida a cada tick fica então limitada pela capacidade total da rede. Por exemplo, 25 tubos de fluido ligados podem transferir até 25000 mb/t de fluido — supondo que você consiga produzir tanto fluido, é claro!$(br2)Note que você pode ser limitado pelas taxas de transferência dos tanques/máquinas aos quais os tubos estão conectados."
+  }
+ ],
+ "sortnum": 203
+}

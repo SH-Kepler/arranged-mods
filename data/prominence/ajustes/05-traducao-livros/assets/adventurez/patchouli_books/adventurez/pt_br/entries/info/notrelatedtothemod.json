@@ -1,0 +1,31 @@
+{
+ "name": "NRTTM",
+ "icon": "minecraft:paper",
+ "category": "adventurez:info_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Você pode estar se perguntando o que significa NRTTM... Significa: Not Related To The Mod (Nada a ver com o mod) :D São só algumas frases que juntei porque gosto de fazer isso^^ Antes de tudo, obrigado por jogar o mod AdventureZ. Espero que ele deixe seu mundo um pouco mais desafiador e que você goste :) Mas o que eu realmente quero dizer é: você é valorizado e amado do jeito que é!"
+  },
+  {
+   "type": "text",
+   "text": "Sei que parece meio brega, mas é a verdade: você é amado! Meu nome é Micha, em alguns jogos usei o nome Globox (porque gosto do personagem Rayman ;)), sou uma pessoa normal como você (sei que todo mundo é especial, claro, mas você entendeu) e espero que você acredite lá no fundo que é uma pessoa amada. Espero que seja por pessoas próximas a você; se não, haverá quem te ame exatamente como você é. Por que estou escrevendo isto? Boa pergunta :D"
+  },
+  {
+   "type": "text",
+   "text": "Porque, de vez em quando, sinto que as pessoas acreditam numa mentira sobre isso: que não são amadas, ou algo ainda pior. Também acho que, além das necessidades humanas, o amor é a coisa mais importante de que você precisa na vida. Está no meu coração dizer a você: você é amado! Quer dizer, eu não conheço você, talvez não tenhamos a mesma sintonia de personalidade e talvez nem fôssemos amigos se nos conhecêssemos, mas isso não muda a verdade sobre você"
+  },
+  {
+   "type": "text",
+   "text": "(em que eu acredito e espero que você também). Você pode ser jovem ou um pouco mais velho; em algum momento da vida você deveria descobrir por que e para que vive neste mundo (basicamente o sentido da sua vida). Espero que você já tenha encontrado, mas deixe-me dizer uma coisa: é um ótimo processo pelo qual todo mundo tem que passar :D (não sei como cheguei ao sentido da vida agora... hmm...). De qualquer forma, talvez eu edite este texto algumas vezes^^."
+  },
+  {
+   "type": "text",
+   "text": "Desejo o melhor para você. Se tiver dúvidas sobre os mods ou qualquer outra coisa, fale comigo no Discord (Globox_Z #1024) ou em qualquer outro lugar"
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

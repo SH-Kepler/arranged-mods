@@ -1,0 +1,16 @@
+{
+ "block.decorative_blocks.bamboo_beam": "Viga de Bambu",
+ "block.decorative_blocks.bamboo_palisade": "Paliçada de Bambu",
+ "block.decorative_blocks.bamboo_seat": "Assento de Bambu",
+ "block.decorative_blocks.bamboo_support": "Suporte de Bambu",
+ "block.decorative_blocks.cherry_beam": "Viga de Cerejeira",
+ "block.decorative_blocks.cherry_palisade": "Paliçada de Cerejeira",
+ "block.decorative_blocks.cherry_seat": "Assento de Cerejeira",
+ "block.decorative_blocks.cherry_support": "Suporte de Cerejeira",
+ "block.decorative_blocks.mangrove_beam": "Viga de Mangue",
+ "block.decorative_blocks.mangrove_palisade": "Paliçada de Mangue",
+ "block.decorative_blocks.mangrove_seat": "Assento de Mangue",
+ "block.decorative_blocks.mangrove_support": "Suporte de Mangue",
+ "key.decorative_blocks.switch_item_state": "Alternar estado do item",
+ "wiki.decorative_blocks.shift": "Pressione §lSHIFT§r para mais informações"
+}

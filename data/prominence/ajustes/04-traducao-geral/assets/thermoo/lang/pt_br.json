@@ -1,0 +1,20 @@
+{
+ "attribute.thermoo.generic.frost_resistance": "Resistência ao Gelo",
+ "attribute.thermoo.generic.heat_resistance": "Resistência ao Calor",
+ "attribute.thermoo.generic.max_temperature": "Temperatura Máxima",
+ "attribute.thermoo.generic.min_temperature": "Temperatura Mínima",
+ "commands.thermoo.environment.checktemperature.success": "A mudança passiva de temperatura em %s, %s, %s (%s) é %s",
+ "commands.thermoo.environment.checktemperature.unit.success": "A temperatura em %s, %s, %s (%s) é %s°%s",
+ "commands.thermoo.environment.printcontroller.success": "Controlador registrado no console",
+ "commands.thermoo.temperature.add.success.multiple": "Adicionado %d de temperatura a %d entidades",
+ "commands.thermoo.temperature.add.success.single": "Adicionado %d de temperatura a %s (agora %d)",
+ "commands.thermoo.temperature.exception.not_living_entity": "O alvo não é uma entidade viva!",
+ "commands.thermoo.temperature.get.current.success": "A temperatura atual de %s é %d",
+ "commands.thermoo.temperature.get.max.success": "%s pode ter uma temperatura máxima de %d",
+ "commands.thermoo.temperature.get.min.success": "%s pode ter uma temperatura mínima de %d",
+ "commands.thermoo.temperature.get.scale.success": "A escala de temperatura de %s é %d",
+ "commands.thermoo.temperature.remove.success.multiple": "Removido %d de temperatura de %d entidades",
+ "commands.thermoo.temperature.remove.success.single": "Removido %d de temperatura de %s (agora %d)",
+ "commands.thermoo.temperature.set.success.multiple": "Temperatura de %s entidades definida como %d",
+ "commands.thermoo.temperature.set.success.single": "Temperatura de %s definida como %d"
+}

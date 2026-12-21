@@ -1,0 +1,23 @@
+{
+ "bclib.updates.curseforge_link": "[CurseForge]",
+ "bclib.updates.download_link": "Baixar",
+ "bclib.updates.modrinth_link": "[Modrinth]",
+ "entity.bclib.chair": "Assento",
+ "generator.bclib.amplified": "Ampl. & BetterX",
+ "generator.bclib.large": "Large & BetterX",
+ "generator.bclib.normal": "BetterX",
+ "message.bclib.datafixer.progress.reading": "Lendo Dados",
+ "title.bclib.the_end": "O Fim",
+ "title.bclib.the_nether": "O Nether",
+ "title.screen.bclib.worldgen.custom_end_biome_source": "Usar Fonte de Biomas do Fim Personalizada",
+ "title.screen.bclib.worldgen.custom_nether_biome_source": "Usar Fonte de Biomas do Nether Personalizada",
+ "title.screen.bclib.worldgen.nether_amplified": "Dobrar a Altura do Nether (Amplificado)",
+ "title.screen.bclib.worldgen.nether_biome_size": "Tamanho dos Biomas",
+ "title.screen.bclib.worldgen.nether_vertical": "Gerar Biomas verticais",
+ "title.screen.bclib.worldgen.nether_vertical_biome_size": "Altura dos Biomas",
+ "title.screen.bclib.worldgen.other": "Outras Configurações",
+ "tooltip.bclib.place_underwater": "Sobrevive debaixo d'água",
+ "tooltip.bclib.place_underwater_depth": "prof. mín.: %d",
+ "tooltip.bclib.place_underwater_on": "Sobrevive debaixo d'água em: %s",
+ "tooltip.bclib.pottable_on": "Pode ser plantado em vaso em: %s"
+}

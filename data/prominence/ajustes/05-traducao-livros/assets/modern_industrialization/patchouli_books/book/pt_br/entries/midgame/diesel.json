@@ -1,0 +1,18 @@
+{
+ "name": "Diesel Melhor",
+ "category": "modern_industrialization:midgame",
+ "icon": "modern_industrialization:hv_diesel_generator",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/hv_diesel_generator_asbl",
+   "text": "Lembre-se de que você pode usar um Gerador a Diesel HV para uma geração compacta de energia HV. Como esperado, ele produz até 1024 EU/t. Lembre-se também de que você pode ver a energia armazenada em cada combustível pelo REI."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/large_diesel_generator_asbl",
+   "text": "Quando tiver acesso a unidades de processamento e a cascos de máquina bem avançados, considere construir alguns Geradores a Diesel Grandes. Cada um desses belezinhas transforma combustível em EU, até 16384 EU/t!"
+  }
+ ],
+ "sortnum": 204
+}

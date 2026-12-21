@@ -1,0 +1,10 @@
+{
+ "allthetrims.website": "Meu Site",
+ "emi.category.allthetrims.smithing": "Acabamento de Armadura",
+ "item.allthetrims.dummy_armour": "Qualquer Armadura",
+ "item.allthetrims.dummy_material": "Qualquer Material",
+ "item.allthetrims.dummy_trim_template": "Qualquer Molde de Acabamento",
+ "item.allthetrims.dummy_trimmed_armour": "Qualquer Armadura com Acabamento",
+ "text.allthetrims.material": "Material %s",
+ "tooltip.elytratrims.missing": "§cExige Elytra Trims para exibir o acabamento"
+}

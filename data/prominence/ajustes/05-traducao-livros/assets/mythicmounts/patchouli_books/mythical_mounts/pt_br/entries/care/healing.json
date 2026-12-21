@@ -1,0 +1,17 @@
+{
+ "name": "Artes da Cura",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:care",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Saber prestar os primeiros socorros é um conhecimento indispensável para qualquer cuidador de criaturas míticas. Há muitos perigos durante as cavalgadas, e é essencial que um bom escudeiro saiba prestar atendimento a tempo.$(br2)"
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(br2)As técnicas básicas de primeiros socorros incluem poções de cura arremessáveis e itens de comida.$(br2)As montarias também podem ser tratadas deixando-as descansar, pois recuperam vida aos poucos quando têm a oportunidade de dormir."
+  }
+ ],
+ "sortnum": 4
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Aprisionamento",
+ "icon": "minecraft:iron_bars",
+ "category": "enchanted:creature",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Imprisonment",
+   "text": "Impede que monstros saiam do círculo. $(br2)Embora seja eficaz, essa barreira certamente não é impenetrável. Altas velocidades ou teleporte podem permitir que um monstro escape. $(br2)Exige 3 de poder adicional por tick"
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:imprisonment"
+  }
+ ],
+ "read_by_default": true
+}

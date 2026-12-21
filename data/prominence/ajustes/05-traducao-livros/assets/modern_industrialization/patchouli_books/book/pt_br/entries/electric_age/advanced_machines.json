@@ -1,0 +1,39 @@
+{
+ "name": "Máquinas Avançadas",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:advanced_machine_hull",
+ "pages": [
+  {
+   "type": "spotlight",
+   "title": "Alumínio",
+   "item": "modern_industrialization:aluminum_ingot",
+   "text": "O alumínio é um material usado para fazer máquinas mais avançadas. Como as outras máquinas elétricas, essas novas máquinas só se conectam a cabos LV. Coloque pó de bauxita em um Alto-Forno Elétrico e você obterá pepitas de alumínio."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/centrifuge_asbl",
+   "text": "A Centrífuga separa itens girando-os muito rápido. Você pode usá-la para fazer pó de carbono e desbloquear receitas melhores de aço e silício."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/chemical_reactor_asbl",
+   "text": "O Reator Químico pode fazer itens e fluidos reagirem."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/distillery_asbl",
+   "text": "A Destilaria transforma vários fluidos em suas partes mais leves. Isso será muito útil no Processamento de Petróleo."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/electrolyzer_asbl",
+   "text": "O Eletrolisador pode separar materiais em suas diferentes partes usando correntes elétricas fortes. Você pode eletrolisar pó de bauxita para obter pó de alumínio, que pode então ser fundido diretamente em lingotes de alumínio no EBF."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/configurable_tank_asbl",
+   "text": "O Tanque Configurável é o equivalente em fluidos do Baú Configurável.$(br2)Ele tem 9 compartimentos configuráveis que podem guardar 16 baldes cada, e extração automática! Útil para automação com muitos fluidos diferentes!"
+  }
+ ],
+ "sortnum": 107
+}

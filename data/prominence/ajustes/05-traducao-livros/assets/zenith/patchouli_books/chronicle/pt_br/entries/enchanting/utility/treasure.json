@@ -1,0 +1,19 @@
+{
+ "name": "Encantamentos de Tesouro",
+ "icon": "zenith:treasure_shelf",
+ "category": "zenith:enchanting/utility",
+ "flag": "zenith:enchanting",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Encantamentos de tesouro são encantamentos especiais que normalmente não estão disponíveis na Mesa de Encantamento.$(p)No entanto, isso pode ser contornado com uma $(9)Estante Profunda de Tesouros Arcanos$()."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "zenith:treasure_shelf",
+   "title": "Tesouros Arcanos",
+   "text": "Colocar esta estante em um espaço válido fará com que encantamentos de tesouro apareçam ao encantar.$(p)Lembre-se de que a maioria das $(4)Maldições$() são encantamentos de tesouro."
+  }
+ ]
+}

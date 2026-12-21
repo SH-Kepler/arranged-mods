@@ -1,0 +1,18 @@
+{
+ "name": "Maldição da Praga",
+ "icon": "minecraft:spider_eye",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Curse of Blight",
+   "text": "Faz as plantas em uma grande área morrerem, a grama e a terra apodrecerem, os animais adoecerem e os aldeões virarem zumbis."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:blight"
+  }
+ ],
+ "read_by_default": true,
+ "sortnum": 2
+}

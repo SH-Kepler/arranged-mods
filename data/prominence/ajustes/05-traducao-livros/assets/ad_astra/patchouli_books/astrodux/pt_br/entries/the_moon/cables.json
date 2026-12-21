@@ -1,0 +1,32 @@
+{
+ "name": "Cabos",
+ "icon": "ad_astra:desh_cable",
+ "sortnum": 6,
+ "category": "ad_astra:the_moon",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "title": "Cabos",
+   "item": "ad_astra:desh_cable",
+   "text": "Os cabos permitem a transferência de energia a longa distância. Há duas variantes: aço e desh – o desh tem maior taxa de transferência. Com uma chave inglesa, os cabos podem ser configurados para se estender em certas direções ou se desconectar de nós da rede."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "ad_astra:steel_cable",
+   "recipe2": "ad_astra:desh_cable"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "ad_astra:wrench"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Dutos de cabo",
+   "text": "Os cabos não são blocos sólidos. Por isso, não vedam uma estrutura, o que impede o funcionamento dos distribuidores de oxigênio e dos normalizadores de gravidade. O duto de cabo é um bloco completo que funciona exatamente como os cabos, mas evita vazamentos."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "ad_astra:cable_duct"
+  }
+ ]
+}

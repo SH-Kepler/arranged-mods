@@ -1,0 +1,24 @@
+{
+ "name": "Introdução",
+ "category": "modern_industrialization:introduction",
+ "icon": "minecraft:writable_book",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Modern Industrialization é um mod sobre automação! Isso significa que, em algum momento, qualquer recurso pode (e deve) ser automatizado."
+  },
+  {
+   "type": "text",
+   "text": "A progressão é dividida entre a Era do Vapor (início do jogo) e o resto. Na Era do Vapor, você criará suas primeiras fábricas, que produzirão os recursos necessários para a segunda parte. O desafio desta etapa vem do gerenciamento de recursos e da otimização do tempo de processamento.$(br2)Saiba que a maioria das instalações ficará obsoleta quando você terminar a Era do Vapor, então não invista esforço demais nelas."
+  },
+  {
+   "type": "text",
+   "text": "A segunda parte da progressão é a Era Elétrica. Nesta etapa, você é fortemente incentivado a automatizar todas as linhas de processamento.$(br2)As instalações que você construir nesta etapa devem ser permanentes, pois podem ser aprimoradas continuamente. O sistema de overclock das máquinas elétricas fará com que sua produção se adapte automaticamente ao seu consumo."
+  },
+  {
+   "type": "text",
+   "text": "O desafio virá de construir linhas de processamento eficientes e equilibradas, priorizando as mais úteis.$(br2)O poder total das Máquinas Elétricas é alcançado quando elas operam continuamente. Por isso, é FORTEMENTE DESACONSELHADO usar Modern Industrialization junto com um mod de automação sob demanda, como AE2 ou Refined Storage, pois isso deixará seu progresso extremamente lento e ineficiente."
+  }
+ ],
+ "sortnum": 0
+}

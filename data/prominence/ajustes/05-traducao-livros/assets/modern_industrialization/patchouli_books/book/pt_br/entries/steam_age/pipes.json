@@ -1,0 +1,33 @@
+{
+ "name": "Tubos",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:wrench",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Tubos são usados nas receitas de algumas máquinas, mas também podem ser colocados no mundo. Até 3 tubos cabem em um único bloco.$(br2)Tubos de cores diferentes não se conectam.$(br2)Clicar com o botão direito em um tubo com uma chave inglesa muda o tipo de conexão; Shift + botão direito solta o tubo."
+  },
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:fluid_pipe",
+   "title": "Tubos de Fluido",
+   "text": "Tubos de fluido só podem conter um tipo de fluido e, por padrão, não se conectam a tubos ou blocos vazios. Você pode forçar uma conexão clicando com o botão direito no centro do tubo com a chave inglesa, ou clicando com o botão direito em um bloco com um tubo na mão: ele vai se conectar, mas sem consumir o item da sua mão."
+  },
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:item_pipe",
+   "title": "Tubos de Itens",
+   "text": "Tubos de itens não se conectam a inventários por padrão, mas, de novo, você pode forçar a conexão.$(br2)Clique com o botão direito em uma conexão sem segurar uma chave inglesa e você verá um filtro. Por padrão, o modo lista de permissão está ativado, então nenhum item será inserido ou extraído diretamente."
+  },
+  {
+   "type": "text",
+   "text": "Os diferentes tipos de tubo não funcionam exatamente do mesmo jeito.$(br2)A cada tick, os tubos de fluido tentam extrair de maneira uniforme de todos os blocos conectados e depois inserir de maneira uniforme. $(l:modern_industrialization:midgame/fluid_transfer)Saiba mais sobre a velocidade deles aqui.$()$(br2)Tubos de itens inserem primeiro nas prioridades mais altas e transferem 16 itens a cada poucos segundos. $(l)Eles podem ser aprimorados com motores.$()"
+  },
+  {
+   "type": "text",
+   "title": "Nota",
+   "text": "Os tubos de itens usam lista de permissão por padrão (ou seja, só os itens no filtro serão movidos). Você precisa mudar para lista de bloqueio (só os itens que NÃO estão no filtro serão movidos) ou adicionar ao filtro o item que quer mover. Cuidado: é preciso configurar os dois lados do tubo, senão os itens não se moverão."
+  }
+ ],
+ "sortnum": 4
+}

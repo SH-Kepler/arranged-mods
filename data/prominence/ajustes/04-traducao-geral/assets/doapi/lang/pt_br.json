@@ -1,0 +1,23 @@
+{
+ "block.doapi.standard": "Estandarte do Completista",
+ "block.doapi.wall_standard": "Estandarte de Parede do Completista",
+ "pack.source.builtinMod": "embutido: %s",
+ "sound.doapi.beer_elemental_ambient": "Bebida ambiente",
+ "sound.doapi.beer_elemental_attack": "Bebida atacando",
+ "sound.doapi.beer_elemental_death": "Bebida morrendo",
+ "sound.doapi.beer_elemental_hurt": "Bebida ferida",
+ "sound.doapi.breath": "Respiração",
+ "sound.doapi.brewstation_ambient": "Zumbido da estação de fermentação",
+ "sound.doapi.brewstation_kettle": "Bolhas estourando",
+ "sound.doapi.brewstation_oven": "Forno estalando",
+ "sound.doapi.brewstation_timer": "Temporizador tiquetaqueando",
+ "sound.doapi.brewstation_whistle": "Apito assobiando",
+ "sound.doapi.cabinet_close": "Armário fechando",
+ "sound.doapi.cabinet_open": "Armário abrindo",
+ "sound.doapi.cake_cut": "Bolo sendo cortado",
+ "sound.doapi.dinner_bell": "Sino de jantar tocando",
+ "sound.doapi.drawer_close": "Gaveta fechando",
+ "sound.doapi.drawer_open": "Gaveta abrindo",
+ "sound.doapi.timer_ticking": "Temporizador tiquetaqueando",
+ "sound.doapi.typewriter": "Máquina de escrever digitando"
+}

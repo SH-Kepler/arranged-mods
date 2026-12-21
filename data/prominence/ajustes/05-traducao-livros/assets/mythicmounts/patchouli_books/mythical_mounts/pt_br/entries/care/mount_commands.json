@@ -1,0 +1,13 @@
+{
+ "name": "Comandos da Montaria",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:care",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Depois de criar um vínculo com o cavaleiro, as montarias passam a entender e seguir comandos básicos.$(br2)Clique com o botão direito em uma montaria com um cajado de invocação ou outro item de comando para alternar entre ficar sentada, vagar e seguir o dono.$(br2)Nota: só o dono da montaria pode mandá-la segui-lo."
+  }
+ ],
+ "sortnum": 1
+}

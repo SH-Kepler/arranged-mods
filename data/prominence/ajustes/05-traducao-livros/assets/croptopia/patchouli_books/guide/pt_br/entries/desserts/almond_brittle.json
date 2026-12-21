@@ -1,0 +1,12 @@
+{
+ "name": "Brittle de Amêndoa",
+ "icon": "croptopia:almond_brittle",
+ "category": "croptopia:desserts",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:almond_brittle",
+   "text": "Receita de brittle de amêndoa."
+  }
+ ]
+}

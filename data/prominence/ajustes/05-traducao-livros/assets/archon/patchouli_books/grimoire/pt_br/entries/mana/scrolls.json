@@ -1,0 +1,27 @@
+{
+ "name": "Pergaminhos Antigos",
+ "icon": "archon:capacity_scroll",
+ "category": "archon:mana",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Pergaminhos Antigos são itens especiais que, ao serem usados, dão ao jogador um aprimoramento específico de mana. Lembre-se de que você só pode vincular $(#2895CB)1 Pergaminho$() a si mesmo por vez, então escolha com cuidado!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:capacity_scroll",
+   "text": "O pergaminho de Capacidade pode ser obtido em uma troca com o aldeão $(l:archon:world/wizard)Mago$() ou nas $(l:archon:world/spires)Torres$(), e aumenta a $(#2895CB)mana máxima do jogador para 200 (configurável)$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:accelerate_scroll",
+   "text": "O pergaminho de Aceleração pode ser obtido em uma troca com o aldeão $(l:archon:world/wizard)Mago$() ou nas $(l:archon:world/spires)Torres$(), e faz a mana do jogador regenerar muito mais rápido (configurável)$()."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:removal_scroll",
+   "text": "O Pergaminho de Remoção pode ser obtido em uma troca com o aldeão $(l:archon:world/wizard)Mago$() ou nas $(l:archon:world/spires)Torres$(). Ele remove o pergaminho aplicado atualmente ao jogador."
+  }
+ ]
+}

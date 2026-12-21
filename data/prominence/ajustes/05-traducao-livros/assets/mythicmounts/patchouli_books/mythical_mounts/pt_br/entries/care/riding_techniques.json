@@ -1,0 +1,13 @@
+{
+ "name": "Técnicas de Montaria",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:care",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Montarias domadas podem ser montadas equipando-as primeiro com uma sela e depois clicando com o botão esquerdo nelas com a mão vazia.$(br2)Montarias voadoras decolam e ganham altitude se forem instruídas a pular várias vezes seguidas.$(br2)Montarias aquáticas também avançam em disparada se forem instruídas a pular enquanto nadam."
+  }
+ ],
+ "sortnum": 2
+}

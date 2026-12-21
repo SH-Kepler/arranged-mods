@@ -1,0 +1,18 @@
+{
+ "name": "E = mc²",
+ "category": "modern_industrialization:endgame",
+ "icon": "modern_industrialization:uu_matter_bucket",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:uu_matter_bucket",
+   "text": "Com uma instalação adequada de Eletrolisador e uma Singularidade, grandes quantidades de energia podem ser transformadas, por meio da Radiação Quantum Hawnking, em Matéria Universalmente Utilizável, também conhecida como Matéria UU, o próprio tecido do universo."
+  },
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:replicator",
+   "text": "Com 100 mB de Matéria UU, o replicador pode duplicar (quase) qualquer item do jogo!$(br2)Parabéns, agora é Yourcraft. Obrigado por jogar Modern Industrialization."
+  }
+ ],
+ "sortnum": 303
+}

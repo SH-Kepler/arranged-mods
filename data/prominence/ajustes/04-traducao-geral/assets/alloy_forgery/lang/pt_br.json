@@ -1,0 +1,13 @@
+{
+ "itemGroup.alloy_forgery.alloy_forgery.button.curseforge": "CurseForge",
+ "itemGroup.alloy_forgery.alloy_forgery.button.discord": "Discord",
+ "itemGroup.alloy_forgery.alloy_forgery.button.github": "GitHub",
+ "itemGroup.alloy_forgery.alloy_forgery.button.modrinth": "Modrinth",
+ "tag.item.c.copper_ores": "Minérios de Cobre",
+ "tag.item.c.gold_ores": "Minérios de Ouro",
+ "tag.item.c.iron_ores": "Minérios de Ferro",
+ "tag.item.c.raw_copper_blocks": "Blocos de Cobre Bruto",
+ "tag.item.c.raw_gold_blocks": "Blocos de Ouro Bruto",
+ "tag.item.c.raw_iron_blocks": "Blocos de Ferro Bruto",
+ "tooltip.alloy_forgery.invalid_tier": "Esta receita exige um Controlador de Forja de Nível %d"
+}

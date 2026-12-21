@@ -1,0 +1,37 @@
+{
+ "name": "Magias da Terra",
+ "icon": "archon:rumble_tome",
+ "category": "archon:spells",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Magias da Terra podem ser encontradas em minas abandonadas ou Templos do Deserto"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Estrondo",
+   "text": "Cria um terremoto que desacelera os alvos e sacode a tela (configurável) dos jogadores afetados. $(li)Custo de Mana: 40 $(li)Alcance: 20"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Esmagar",
+   "text": "Destrói instantaneamente o bloco mirado e o solta como item. Só funciona em blocos minerados com picareta até o nível do ferro. $(li)Custo de Mana: 2"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Espeto",
+   "text": "Cria um espeto sob o alvo que o arremessa para cima e causa dano se ele cair sobre ele. $(li)Custo de Mana: 20 $(li)Alcance: 20"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Arremesso de Terreno",
+   "text": "Lança um pedaço de terreno que causa dano e muita repulsão $(li)Custo de Mana: 10"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Fúria",
+   "text": "Concede o efeito Fúria por 7 segundos + 2 por poder mágico $(li)Custo de Mana: 40"
+  }
+ ]
+}

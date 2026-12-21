@@ -1,0 +1,12 @@
+{
+ "msat.category.general": "Configuração Geral",
+ "msat.config_screen.title": "Ajustes da Armadura de Esqueleto Mutante",
+ "msat.group.armor_effects": "Efeitos da Armadura",
+ "msat.group.armor_effects.desc": "Configure os efeitos da armadura fornecidos pelo conjunto de Esqueleto Mutante.",
+ "msat.tooltip.chestplate_crossbow.disabled": "§7- Compatibilidade com Besta",
+ "msat.tooltip.chestplate_crossbow.enabled": "§a- Compatibilidade com Besta",
+ "msat.tooltip.chestplate_draw_speed.enabled": "§a- Velocidade de Saque Maior",
+ "msat.tooltip.jump_boost": " II (∞)",
+ "msat.tooltip.skull_multishot": "Ativa Multitiro para Arcos",
+ "msat.tooltip.speed": " II (∞)"
+}

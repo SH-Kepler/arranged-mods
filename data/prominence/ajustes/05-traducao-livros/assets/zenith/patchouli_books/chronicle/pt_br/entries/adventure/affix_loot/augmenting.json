@@ -1,0 +1,39 @@
+{
+ "name": "Aprimoramento",
+ "icon": "zenith:augmenting_table",
+ "category": "zenith:adventure/affix_loot",
+ "flag": "zenith:adventure",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "A $(9)Mesa de Aprimoramento$() é uma estação de criação de fim de jogo usada para aprimorar os afixos individuais de um item.$(p)Com ela, você pode aprimorar ou rerrolar afixos específicos, deixando o restante intacto."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "zenith:augmenting_table",
+   "text": "Para criar uma Mesa de Aprimoramento, é preciso concentrar a energia de uma $(9)Estrela do Nether$() através de duas $(9)Pérolas Forjadas pelos Deuses$(), usando uma $(9)Mesa de Encantamento$() como base."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Espaços de Entrada",
+   "text": "A Mesa de Aprimoramento tem dois espaços de entrada.$(p)O espaço superior recebe o item que você deseja aprimorar, que deve ser um item com afixos.$(p)Normalmente, vale aprimorar apenas itens de raridade $(#ED7014)Mítica$() ou superior, embora você possa considerar aprimorar os $(#BB00BB)Épicos$() também."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "zenith:sigil_of_enhancement",
+   "title": "Espaços de Entrada",
+   "text": "O espaço inferior recebe os $(9)Sigilos de Aprimoramento$(), o item de combustível usado no Aprimoramento.$(p)Por fim, você precisará selecionar o afixo desejado no menu suspenso."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Aprimorando",
+   "text": "A primeira operação possível na mesa de aprimoramento é aprimorar um afixo.$(p)Isso custa dois $(9)Sigilos de Aprimoramento$() e aumenta em 25% a força interna do afixo atual.$(p)O quanto isso melhora o efeito varia de acordo com o afixo."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Rerrolagem",
+   "text": "A segunda operação da mesa de aprimoramento é rerrolar um afixo.$(p)Isso custa um $(9)Sigilo de Aprimoramento$() e troca o afixo selecionado por outro do mesmo tipo.$(p)As opções alternativas serão mostradas à esquerda."
+  }
+ ]
+}

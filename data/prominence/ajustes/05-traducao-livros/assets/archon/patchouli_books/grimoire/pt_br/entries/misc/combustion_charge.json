@@ -1,0 +1,17 @@
+{
+ "name": "Carga de Combustão",
+ "icon": "archon:combustion_charge",
+ "category": "archon:misc",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:combustion_charge",
+   "text": "As cargas de combustão escavam uma área de 7x7 de um piso ou parede, deixando também os itens largados. Podem ser úteis para mineração rápida e em grande escala."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:combustion_charge"
+  }
+ ]
+}

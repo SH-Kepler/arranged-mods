@@ -1,0 +1,13 @@
+{
+ "name": "Armadura",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:gear",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Montarias de batalha podem ser equipadas com armadura para proteção extra.$(br2)A maioria dos tipos comuns de armadura para cavalo pode ser adaptada para criaturas lendárias."
+  }
+ ],
+ "sortnum": 1
+}

@@ -1,0 +1,4 @@
+{
+ "gamerule.doConcreteSetup": "Preparação do Concrete",
+ "gamerule.doConcreteSetup.description": "Defina como false para desativar o surgimento de criaturas, travar o horário ao meio-dia e limpar o clima."
+}

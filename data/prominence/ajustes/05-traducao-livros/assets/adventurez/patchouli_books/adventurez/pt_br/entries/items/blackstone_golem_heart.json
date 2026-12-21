@@ -1,0 +1,17 @@
+{
+ "name": "Coração do Golem de Pedra Negra",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:blackstone_golem_heart",
+   "link_recipe": false,
+   "text": "O coração do golem de pedra negra é um drop do chefão Golem de Pedra Negra e pode ser usado de três formas diferentes. É um material de criação para o braço de pedra negra; você pode se infundir com ele para ganhar um bônus ou aprimorar um golem de ferro com ele para torná-lo mais forte!"
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

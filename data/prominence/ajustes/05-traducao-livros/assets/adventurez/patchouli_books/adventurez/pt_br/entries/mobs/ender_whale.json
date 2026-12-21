@@ -1,0 +1,40 @@
+{
+ "name": "Baleia do Ender",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "As Baleias do Ender são criaturas amigáveis que voam pelo vazio. Podem ser montadas, até com um amigo, e podem ser chamadas com a Flauta do Ender. Pegue uma fruta do coro e fabrique uma Fruta do Coro no Palito para guiá-las na direção que você quiser"
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:ender_whale",
+   "rotate": false,
+   "default_rotation": 25.0,
+   "scale": 0.6,
+   "offset": -0.3
+  },
+  {
+   "type": "spotlight",
+   "item": "adventurez:ender_flute",
+   "link_recipe": true,
+   "text": "A Flauta do Ender é um antigo instrumento para chamar as Baleias do Ender para um passeio"
+  },
+  {
+   "type": "crafting",
+   "recipe": "adventurez:ender_flute"
+  },
+  {
+   "type": "spotlight",
+   "item": "adventurez:chorus_fruit_on_a_stick",
+   "link_recipe": true,
+   "text": "A Fruta do Coro no Palito é um simples palito para guiar as Baleias do Ender, já que elas adoram comer essas frutas"
+  },
+  {
+   "type": "crafting",
+   "recipe": "adventurez:chorus_fruit_on_a_stick"
+  }
+ ]
+}

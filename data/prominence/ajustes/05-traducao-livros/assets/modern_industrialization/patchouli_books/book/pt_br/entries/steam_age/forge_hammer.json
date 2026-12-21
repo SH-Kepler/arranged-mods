@@ -1,0 +1,31 @@
+{
+ "name": "Primeiros Passos",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:forge_hammer",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Antes de fazer bronze, precisaremos criar um Martelo de Forja. Ele é usado nas etapas básicas de processamento.$(br2)Você pode colocar minério de ferro, cobre e estanho no martelo de forja e receberá 2 minérios brutos por minério. Você pode aumentar essa proporção usando um Martelo. Todo minério bruto pode ser fundido em um lingote. "
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:materials/iron/craft/hammer",
+   "text": "O Martelo aumenta a proporção no Martelo de Forja e desbloqueia mais receitas, ao custo de um pouco de durabilidade."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:forge_hammer",
+   "text": "Agora, você pode considerar fazer uma Broca de Mineração a Vapor para obter os minérios diretamente, sem precisar de uma picareta com Toque Suave."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:tools/steam_mining_drill",
+   "text": "A Broca de Mineração a Vapor consegue minerar blocos em área 3x3, perfeita para a mineração do início do jogo! Ela também tem Toque Suave, que combina bem com o Martelo de Forja."
+  },
+  {
+   "type": "text",
+   "text": "A Broca de Mineração a Vapor precisa de água e de combustível sólido (por exemplo, carvão).$(br2)Clique com o botão direito em uma fonte de água para enchê-la e sempre coloque combustível na broca clicando com o botão direito sobre ela com os itens de combustível no inventário. O combustível será consumido lentamente enquanto você minera."
+  }
+ ],
+ "sortnum": 0
+}

@@ -1,0 +1,7 @@
+{
+ "effect.shield_overhaul.stun": "Atordoado",
+ "effect.shield_overhaul.stun.description": "O alvo fica incapaz de se mover, usar itens ou atacar.",
+ "effect.shield_overhaul.stun_immunity": "Imunidade a Atordoamento",
+ "enchantment.shield_overhaul.vigor": "Vigor",
+ "enchantment.shield_overhaul.vigor.desc": "A pancada de escudo causa repulsão adicional, que aumenta com o nível do encantamento."
+}

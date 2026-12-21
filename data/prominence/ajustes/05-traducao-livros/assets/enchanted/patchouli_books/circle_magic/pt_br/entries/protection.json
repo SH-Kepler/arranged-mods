@@ -1,0 +1,35 @@
+{
+ "name": "Proteção",
+ "icon": "minecraft:shield",
+ "category": "enchanted:creature",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Protection",
+   "text": "Invoca uma cúpula impenetrável que só pode ser atravessada por jogadores agachados. $(br2)Uma pedra-guia vinculada ou sangrenta pode ser usada para mirar em outra posição. $(br2)Requer 4 de poder adicional por tick."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:protection"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Protection (Large)",
+   "text": "Invoca uma cúpula impenetrável que só pode ser atravessada por jogadores agachados. $(br2)Uma pedra-guia vinculada ou sangrenta pode ser usada para mirar em outra posição.  $(br2)Requer 6 de poder adicional por tick."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:protection_large"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Protection (Temporary)",
+   "text": "Invoca uma cúpula impenetrável que não pode ser atravessada por nada durante 60 segundos. $(br2)Uma pedra-guia vinculada ou sangrenta pode ser usada para mirar em outra posição. "
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:protection_temporary"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,11 @@
+{
+ "name": "Plantas",
+ "icon": "croptopia:eggplant_seed",
+ "category": "croptopia:crops",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As plantações podem ser encontradas pelo mundo. Cada uma tem biomas específicos onde nasce. Na versão 2.0.0, o surgimento das plantações passou a ser determinado por datapacks, em vez da 'categoria' do bioma; agora é determinado pelo nome do bioma. Se quiser que certas plantações sejam adicionadas a biomas de mods, abra uma issue na minha página do GitHub."
+  }
+ ]
+}

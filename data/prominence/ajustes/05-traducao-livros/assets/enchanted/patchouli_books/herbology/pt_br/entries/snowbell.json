@@ -1,0 +1,29 @@
+{
+ "name": "Snowbells",
+ "icon": "minecraft:textures/item/snowball.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Snowbell, ou Estoraque, é um gênero de arbustos grandes da família Styracaceae. Apesar do nome, são nativos de climas quentes da Ásia.$(br2)Sua resina é usada para purificação, dissipar a raiva ou aliviar a tensão.$(br2)$(bold)Obtenção:$()$(br)Sabe-se que é dropada por Grama Alta"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:snowbell[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

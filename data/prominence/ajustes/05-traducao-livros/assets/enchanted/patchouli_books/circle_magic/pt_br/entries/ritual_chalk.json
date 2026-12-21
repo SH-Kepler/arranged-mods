@@ -1,0 +1,16 @@
+{
+ "name": "Giz Ritual",
+ "icon": "enchanted:ritual_chalk",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O giz ritual é a forma mais básica de giz usada na magia de círculos; é bem fácil de obter e serve para muitas aplicações simples, bem como ritos mais complexos."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:ritual_chalk"
+  }
+ ],
+ "read_by_default": true
+}

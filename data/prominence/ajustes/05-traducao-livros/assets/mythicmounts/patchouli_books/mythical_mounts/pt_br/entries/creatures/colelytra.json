@@ -1,0 +1,47 @@
+{
+ "name": "Colelytra",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Nativos das lendárias Ilhas de Cogumelos, esses besouros coloridos vivem em paz ao lado das vacas-cogumelo.$(br2)Os besouros adultos cuidam dos filhotes, protegendo-os e alimentando-os até que seus cascos endureçam.$(br2)Acredita-se que a cor da carapaça seja influenciada pelos pigmentos naturais presentes na dieta à base de cogumelos."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:colelytra",
+   "title": "Colelytra",
+   "text": "$(o)Nota do autor: agradecimentos especiais a $(l)@Atlan$()$(o), que foi o primeiro a registrar esta criatura maravilhosa!",
+   "scale": 0.6,
+   "offset": 0.2,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:colelytra"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:colelytra"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:colelytra"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:colelytra"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:colelytra"
+  }
+ ]
+}

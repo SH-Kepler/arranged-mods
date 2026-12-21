@@ -1,0 +1,16 @@
+{
+ "name": "Sanguessuga de Mana",
+ "icon": "archon:mana_leech_spawn_egg",
+ "category": "archon:misc",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As Sanguessugas de Mana são criaturas fracas, porém ágeis. Elas infligem o efeito $(l:archon:effects_enchants/obstructed)Obstruído$() aos jogadores e surgem dentro de $(l:archon:world/spires)Torres$()."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "archon:mana_leech"
+  }
+ ]
+}

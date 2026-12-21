@@ -1,0 +1,26 @@
+{
+ "name": "Eclipse Total",
+ "icon": "minecraft:clock",
+ "category": "enchanted:world",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Total Eclipse",
+   "text": "Cubra o céu com escuridão e oculte o sol. $(br2)(Define a hora para meia-noite)"
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:total_eclipse"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Total Eclipse",
+   "text": "Cubra o céu com escuridão e oculte o sol. $(br2)(Define a hora para meia-noite)"
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:total_eclipse_charged"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,50 @@
+{
+ "name": "Sombra do Vazio",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "A Sombra do Vazio é o chefão final do Minecraft, vista em um vazio diferente daquele que você provavelmente conhece. Você ficará conhecido por todos, e até os Aldeões reconhecerão sua fama se você conseguir matá-la. Um portal para a dimensão surgirá quando The Eye for morto"
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:void_shadow",
+   "scale": 0.8,
+   "offset": 0.8
+  },
+  {
+   "type": "text",
+   "title": "Espectro do Vazio",
+   "text": "O Espectro do Vazio é uma criatura que persegue a sua vida. Ele dispara projéteis do vazio que podem ser bloqueados com socos"
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:void_shade"
+  },
+  {
+   "type": "text",
+   "title": "Fragmento do Vazio",
+   "text": "Fragmentos do Vazio surgem durante a luta contra a Sombra do Vazio. Não chegue perto demais deles, este livro avisou! Os fragmentos maiores se chamam Orbes do Vazio e só podem ser destruídos por projéteis do vazio, mas causam dano à Sombra"
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:void_fragment",
+   "scale": 0.6
+  },
+  {
+   "type": "link",
+   "title": "Complemento VoidZ",
+   "text": "Você precisa baixar e instalar o mod VoidZ, pois a Sombra do Vazio surge em uma nova dimensão usada apenas para a luta. O motivo de ser um complemento é que o Fabric tem sua API de dimensões, que pode não ser atualizada rapidamente quando sai uma atualização maior",
+   "url": "https://www.curseforge.com/minecraft/mc-mods/voidz",
+   "link_text": "Página do Mod VoidZ"
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

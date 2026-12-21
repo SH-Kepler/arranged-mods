@@ -1,0 +1,17 @@
+{
+ "name": "Guardião Blaze",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "O Guardião Blaze pode ser encontrado em fortalezas do Nether e as defende dos jogadores até a morte. Cuidado com o ataque de explosão de chamas, que pode matar você. Os escudos ao redor o protegem, mas podem ser destruídos. Geradores de Blaze não funcionam se um Guardião estiver por perto."
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:blaze_guardian",
+   "offset": 0.2
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "name": "Necromante",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "O sombrio Necromante fez das fortalezas do Nether o seu lar. Ele aprendeu a usar magia negra e invocará Fantoches Wither para se proteger dos inimigos"
+  },
+  {
+   "type": "entity",
+   "name": "Demonstração",
+   "entity": "adventurez:necromancer",
+   "offset": 0.2
+  },
+  {
+   "type": "text",
+   "title": "Fantoche Wither",
+   "text": "O Fantoche Wither é controlado por seu líder e infecta seus inimigos com o efeito de Wither. Mate o líder para destruir a vontade dele"
+  },
+  {
+   "type": "entity",
+   "name": "Demonstração",
+   "entity": "adventurez:wither_puppet",
+   "scale": 1.1
+  }
+ ]
+}

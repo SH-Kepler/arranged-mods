@@ -1,0 +1,47 @@
+{
+ "name": "Archelon",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Seres antigos, essas tartarugas marinhas cruzavam as profundezas dos mares primordiais em busca de invertebrados ricos em cálcio.$(br2)Seus cascos são imensamente fortes, um resquício protetor de uma época em que precisavam enfrentar gigantescos predadores marinhos que patrulhavam os oceanos do mundo antigo."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:archelon",
+   "title": "Archelon",
+   "text": "$(o)Nota do autor: entrada vencedora da 1ª votação de mobs do Patreon, enviada por $(l)@Zura!",
+   "scale": 0.65,
+   "offset": 0,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:archelon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:archelon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:archelon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:archelon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:archelon"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "ae2-emi-crafting.category_attunement": "Sintonização de Túnel P2P",
+ "ae2-emi-crafting.category_charger": "Carregador",
+ "ae2-emi-crafting.category_condenser": "Condensador de Matéria",
+ "ae2-emi-crafting.category_entropy_manipulator": "Manipulador de Entropia",
+ "ae2-emi-crafting.category_inscriber": "Inscritor",
+ "ae2-emi-crafting.category_transform": "Transformação no Mundo",
+ "ae2-emi-crafting.error.crafting.storage_terminal": "Não é possível fabricar usando um Terminal de Armazenamento ME"
+}

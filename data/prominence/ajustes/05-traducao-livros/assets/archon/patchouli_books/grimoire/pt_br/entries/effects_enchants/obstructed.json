@@ -1,0 +1,12 @@
+{
+ "name": "Obstruído",
+ "icon": "archon:textures/mob_effect/obstructed.png",
+ "category": "archon:effects_enchants",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O Efeito de Obstrução impede o alvo de usar qualquer mana. Ele é causado por $(l:archon:misc/mana_leech)Sanguessugas de Mana$() ou pode ser aplicado por comandos."
+  }
+ ]
+}

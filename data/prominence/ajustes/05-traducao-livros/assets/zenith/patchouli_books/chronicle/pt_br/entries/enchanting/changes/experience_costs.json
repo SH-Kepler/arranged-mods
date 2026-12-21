@@ -1,0 +1,17 @@
+{
+ "name": "Custos de Experiência",
+ "icon": "minecraft:experience_bottle",
+ "category": "zenith:enchanting/changes",
+ "flag": "zenith:enchanting",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "No Vanilla, as coisas que custam níveis (mesas de encantamento e bigornas) tiram de você uma quantidade fixa de níveis, não importa quantos níveis você tenha.$(p)O Zenith muda ambos para custarem a quantidade \"ideal\" de experiência."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Nas mesas de encantamento, você será cobrado a quantidade de experiência como se sempre tivesse exatamente o número de níveis necessário para realizar aquele encantamento.$(p)O mesmo vale para as bigornas, exceto que o custo parte do zero (em vez de apenas dos N níveis do topo)."
+  }
+ ]
+}

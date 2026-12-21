@@ -1,0 +1,16 @@
+{
+ "name": "Aprimoramentos de Tocha",
+ "icon": "enchanted:candelabra",
+ "category": "enchanted:altars",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um aprimoramento da categoria de tochas pode ser colocado em um altar. Os benefícios de cada aprimoramento desta categoria são:$(br2)$(bold)Tocha$() +0,5x Taxa de Recarga$(br)$(bold)Vela$() +1x Taxa de Recarga$(br)$(bold)Candelabro$() +2x Taxa de Recarga"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:candelabra"
+  }
+ ],
+ "read_by_default": true
+}

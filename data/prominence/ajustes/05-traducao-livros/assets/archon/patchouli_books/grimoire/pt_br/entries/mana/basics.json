@@ -1,0 +1,16 @@
+{
+ "name": "Básico de Mana",
+ "icon": "minecraft:lapis_lazuli",
+ "category": "archon:mana",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Você já deve ter notado o contador no canto inferior esquerdo da tela. Esse contador representa sua mana e sua mana máxima. A mana flui por todas as entidades vivas e pode ser usada pelos jogadores para diversas coisas."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "A mana é gerada passivamente a uma taxa base de $(#2895CB)1 mana por segundo$(). A velocidade de regeneração e a mana máxima podem ser aprimoradas com o uso de diversos itens, como $(l:archon:mana/scrolls)Pergaminhos$()."
+  }
+ ]
+}

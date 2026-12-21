@@ -1,0 +1,11 @@
+{
+ "effect_limiter.category.effects": "Efeitos",
+ "effect_limiter.category.general": "Geral",
+ "effect_limiter.group.general": "Jogadores",
+ "effect_limiter.group.mobs": "Mobs",
+ "effect_limiter.tooltip.disabled": "(Desativado)",
+ "effect_limiter.tooltip.disabled_info.line1": "Este efeito de poção foi desativado.",
+ "effect_limiter.tooltip.disabled_info.line2": "Beber esta poção não dará o efeito dela.",
+ "effect_limiter.tooltip.disabled_info.line3": "Se esta poção tiver outros efeitos, você os receberá.",
+ "effect_limiter.tooltip.hold_alt": "Segure Alt Esquerdo para ver informações"
+}

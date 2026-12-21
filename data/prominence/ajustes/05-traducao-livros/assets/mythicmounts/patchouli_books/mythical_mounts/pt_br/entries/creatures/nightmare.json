@@ -1,0 +1,47 @@
+{
+ "name": "Pesadelo",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Nativos das planícies do Nether, esses garanhões flamejantes podem ser vistos galopando sobre a superfície de lagos de lava em perseguição a esqueletos.$(br2)Criaturas profundamente mágicas, essas montarias são naturalmente abençoadas com o encantamento Velocidade das Almas e também são imunes a fogo e aos efeitos de Wither."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:nightmare",
+   "title": "Grifo",
+   "text": "$(br)Um pesadelo.",
+   "scale": 0.75,
+   "offset": 0.4,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:nightmare"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:nightmare"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:nightmare"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:nightmare"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:nightmare"
+  }
+ ]
+}

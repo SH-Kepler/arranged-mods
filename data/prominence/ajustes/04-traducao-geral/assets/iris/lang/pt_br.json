@@ -1,0 +1,9 @@
+{
+ "iris.keybind.wireframe": "Wireframe (apenas um jogador)",
+ "iris.keybinds": "Iris",
+ "iris.load.failure.generic": "O Iris encontrou um problema ao tentar carregar o shader; por favor, relate isso aos desenvolvedores do Iris. ",
+ "iris.load.failure.shader": "O pacote de shaders falhou ao carregar! Por favor, relate o erro ao desenvolvedor do shader. ",
+ "iris.unsupported.iris": "Iris",
+ "options.iris.colorSpace": "Espaço de Cores",
+ "options.iris.colorSpace.sodium_tooltip": "O espaço de cores para o qual a tela será transformada. Funciona sobre os pacotes de shaders. Use SRGB se estiver em dúvida."
+}

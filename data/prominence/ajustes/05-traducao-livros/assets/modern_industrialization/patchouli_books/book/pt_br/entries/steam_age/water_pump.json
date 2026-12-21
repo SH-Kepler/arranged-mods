@@ -1,0 +1,17 @@
+{
+ "name": "Água Infinita?",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:bronze_water_pump",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Você pode ter se perguntado se havia um jeito de inserir água na caldeira automaticamente. Há sim! É exatamente isso que a bomba de água faz. Cerque-a horizontalmente com blocos de água e ela começará a produzir água por 1 EU/t.$(br)Ela transfere a água automaticamente para a máquina ao lado de sua saída."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/bronze/water_pump_asbl",
+   "text": "A Bomba de Água de Bronze produz 1/8 de balde de água para cada fonte de água adjacente a cada 5 segundos, com saída máxima de 1 balde / 5 segundos."
+  }
+ ],
+ "sortnum": 8
+}

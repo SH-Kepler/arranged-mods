@@ -1,0 +1,9 @@
+{
+ "id": "traducao-livros",
+ "nome": "Tradução PT-BR (livros-guia dos mods)",
+ "descricao": "Traduz os livros dentro do jogo (2.940 textos em 856 páginas): Lexicon do Botania, Enchanted, Modern Industrialization, Croptopia, Ad Astra (Astrodux), Mythic Mounts, Archon, AdventureZ, Mine Cells, Zenith e BetterEnd.",
+ "ativo": true,
+ "versao": 1,
+ "pacote": "Arranged-Traducao-Livros",
+ "pasta": "05-traducao-livros"
+}

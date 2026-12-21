@@ -1,0 +1,12 @@
+{
+ "name": "Aspargos Assados",
+ "icon": "croptopia:roasted_asparagus",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:shaped_roasted_asparagus",
+   "text": "Receita"
+  }
+ ]
+}

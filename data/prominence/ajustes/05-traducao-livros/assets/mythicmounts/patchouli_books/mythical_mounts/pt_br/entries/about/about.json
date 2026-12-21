@@ -1,0 +1,13 @@
+{
+ "name": "Informações de Licença",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:about",
+ "read_by_default": true,
+ "pages": [
+  {
+   "title": "Informações de Licença",
+   "type": "patchouli:text",
+   "text": "Código-fonte e recursos do projeto: Todos os Direitos Reservados."
+  }
+ ]
+}

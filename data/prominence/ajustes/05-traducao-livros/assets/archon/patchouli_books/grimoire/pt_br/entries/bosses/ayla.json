@@ -1,0 +1,17 @@
+{
+ "name": "Ayla",
+ "icon": "archon:angelic_star",
+ "category": "archon:bosses",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ayla é uma chefona do Céu que lança ataques de vento. Ayla dropa uma Estrela Angelical ao morrer. Você encontra os itens necessários para invocá-la na próxima página."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "archon:ayla",
+   "text": "Pena, Barra de Ouro, 2x Essência do Céu"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "name": "Processamento de Petróleo",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:diesel_bucket",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:oil/oil_drilling_rig_asbl",
+   "text": "A Plataforma de Perfuração de Petróleo é um enorme multibloco que pode escavar Petróleo Bruto sob a rocha-mãe usando tubos de fluido. Sim, basicamente é uma pedreira de petróleo. O processamento de petróleo dá muitos subprodutos e energia!"
+  },
+  {
+   "type": "text",
+   "text": "A estrutura do multibloco é feita de: Carcaças de Máquina de Aço, Carcaças de Máquina com Tubo de Aço e Correntes, como você pode ver ao colocar o controlador e segurar uma Chave Inglesa. As Escotilhas podem ser trocadas por Carcaças de Máquina de Aço, mas tenha ao menos Escotilhas de Entrada de Itens, Saída de Fluido e Entrada de Energia!$(br2)O Petróleo Bruto pode ser transformado em vários combustíveis e usado para uma produção mais eficiente de Folhas de Borracha."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/mv_diesel_generator_asbl",
+   "text": "Vários combustíveis podem ser queimados no Gerador a Diesel, e você pode ver no REI quantos EU cada combustível produz. O Gerador a Diesel produz até 256 EU/t e só se conecta a cabos de MV."
+  },
+  {
+   "type": "text",
+   "text": "Geradores a Diesel só consomem combustível quando precisam, mas se você precisa de um fornecimento constante de energia, pode colocar combustíveis líquidos na Caldeira a Vapor Grande em vez de itens.$(br2)Uma Caldeira a Vapor Grande totalmente aquecida produz cerca do dobro de energia que um Gerador a Diesel produziria com a mesma quantidade de combustível."
+  }
+ ],
+ "sortnum": 109
+}

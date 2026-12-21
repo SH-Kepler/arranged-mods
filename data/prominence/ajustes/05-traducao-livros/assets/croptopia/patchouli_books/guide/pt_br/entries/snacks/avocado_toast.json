@@ -1,0 +1,12 @@
+{
+ "name": "Torrada de Abacate",
+ "icon": "croptopia:avocado_toast",
+ "category": "croptopia:snacks",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:shaped_avocado_toast",
+   "text": "Receita para fazer torrada de abacate. (Favorita dos millennials em todo lugar!)"
+  }
+ ]
+}

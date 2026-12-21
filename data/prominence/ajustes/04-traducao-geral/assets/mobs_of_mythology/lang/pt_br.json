@@ -1,0 +1,9 @@
+{
+ "advancements.mobs_of_mythology.title": "Mobs of Mythology",
+ "category.mobs_of_mythology": "Mobs of Mythology",
+ "entity.mobs_of_mythology.drake": "Drake",
+ "entity.mobs_of_mythology.kobold": "Kobold",
+ "sound.mobs_of_mythology.drake_death": "Morte do Drake",
+ "sound.mobs_of_mythology.drake_roar": "Rugido do Drake",
+ "sound.mobs_of_mythology.robotic_voice": "Voz robótica"
+}

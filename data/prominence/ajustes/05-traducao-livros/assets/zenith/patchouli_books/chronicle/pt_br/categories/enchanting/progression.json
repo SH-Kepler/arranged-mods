@@ -1,0 +1,8 @@
+{
+ "name": "Progressão de Níveis",
+ "description": "Esta seção dá uma visão geral de como aprimorar sua Mesa de Encantamento.",
+ "icon": "zenith:dormant_deepshelf",
+ "flag": "zenith:enchanting",
+ "parent": "zenith:enchanting/enchanting",
+ "sortnum": -1
+}

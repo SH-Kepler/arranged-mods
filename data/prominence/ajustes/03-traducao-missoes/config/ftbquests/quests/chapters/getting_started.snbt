@@ -1,0 +1,530 @@
+{
+	autofocus_id: "33961F7EE650AA60"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_started"
+	group: "5EA21B61C2E147CB"
+	icon: "minecraft:grass_block"
+	id: "7539C31213D86E55"
+	images: [
+		{
+			height: 1.0d
+			image: "prominent:textures/text/the_basics.png"
+			rotation: 0.0d
+			width: 2.504166666666667d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			image: "prominent:textures/text/storage.png"
+			rotation: 0.0d
+			width: 2.504166666666667d
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			color: 11250603
+			height: 7.311518324607329d
+			image: "prominent:textures/text/prominence-desc.png"
+			rotation: 0.0d
+			width: 10.5d
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era"
+			height: 1.0d
+			hover: ["Check out the Wiki!"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			height: 1.0d
+			image: "ftblibrary:icons/down"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -2.0d
+		}
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["25A207BCEA963D3B"]
+			description: [
+				"&7O &6livro de missões&7 é muito importante em Prominence e vai guiar você durante a maior parte da progressão do jogo."
+				""
+				"&7Para acessar facilmente o &6livro de missões&7, clique no ícone de livro no canto superior esquerdo do seu inventário."
+				""
+				"&7Ao abrir uma missão, o lado esquerdo mostra as tarefas que você precisa cumprir para concluí-la, e o lado direito mostra as recompensas que você vai receber."
+			]
+			id: "6E9F5146EA3F505F"
+			rewards: [{
+				id: "78B218622FE5FA2B"
+				type: "xp"
+				xp: 2
+			}]
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "4184344EFBA63388"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "c:crops"
+					}
+				}
+				title: "Encontre uma fruta ou um vegetal!"
+				type: "item"
+			}]
+			title: "&f&lComo Fazer&r: &aMissões!"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2BE6B7EC6F6CC58B"]
+			id: "52C0EB35542648C6"
+			rewards: [{
+				id: "3685CADB8B28BF24"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "rsquare"
+			subtitle: "Minere um pouco de cobre e use o &eAprimoramento de Baú em Branco&r para fazer um aprimoramento de cobre para os seus &6baús&r!"
+			tasks: [{
+				id: "1C2CEDE48DF1D506"
+				item: "ironchests:copper_chest_upgrade"
+				type: "item"
+			}]
+			title: "&e&lAprimorando:&f &fBaús"
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6E9F5146EA3F505F"]
+			description: ["Para abrir a tela de &2Capítulos de Missões&r, feche esta missão e mova o cursor para a esquerda. Cada capítulo tem um conjunto diferente de missões dentro de um tema."]
+			icon: "minecraft:filled_map"
+			id: "33961F7EE650AA60"
+			rewards: [{
+				id: "10944260335D83B1"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "diamond"
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "6E754EF86972872E"
+				title: "Clique aqui!"
+				type: "checkmark"
+			}]
+			title: "&f&lComo Fazer: &r&aCapítulos"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			id: "2BE6B7EC6F6CC58B"
+			rewards: [
+				{
+					id: "578E739C5F5BB9AC"
+					item: "ironchests:blank_chest_upgrade"
+					type: "item"
+				}
+				{
+					id: "4FA5E60B4E68FDBF"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "55DC8F156573C515"
+					item: "travelersbackpack:backpack_tank"
+					type: "item"
+				}
+			]
+			subtitle: "Fabrique um &6baú&r, que poderá ser aprimorado depois."
+			tasks: [{
+				id: "17209749B99F5873"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "c:chests"
+					}
+				}
+				title: "Fabrique um Baú"
+				type: "item"
+			}]
+			title: "&f&lComo Fazer&r: &aFabricar um Baú"
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2BE6B7EC6F6CC58B"]
+			description: [
+				"Para equipar uma &9mochila&r, clique no ícone Equipar no menu da &9mochila&r."
+				""
+				"Com a &9mochila&r equipada, você pode abri-la pressionando &bB&r"
+				""
+				"As &9Mochilas&r podem ser aprimoradas por vários níveis. &9Mochilas&r com benefícios especiais podem ser encontradas em baús de saque."
+				""
+				"Para ver todas as variantes de &9mochila&r, pesquise &d@traveler&r na barra de busca do &eREI&r."
+				""
+				"Você encontra essa barra de busca na parte de baixo do seu inventário. "
+				""
+				"Clicar nos itens da lista à direita do seu inventário mostra as receitas e os usos deles."
+				""
+				"Você também pode pressionar &bR&r e &bU&r ao passar o cursor sobre qualquer item para ver a Receita e os Usos dele"
+			]
+			hide_dependency_lines: true
+			id: "702ED6D1B159048D"
+			rewards: [{
+				id: "1510D8B226901BAD"
+				item: "travelersbackpack:blank_upgrade"
+				type: "item"
+			}]
+			shape: "rsquare"
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "524D333C37CC1E78"
+				item: {
+					Count: 1
+					id: "travelersbackpack:standard"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "&e&lAprimorando:&f Inventário"
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: [
+				"Pressione &a[M]&r para abrir o &eMapa Mundial&r."
+				""
+				"Para &ereivindicar um chunk&r, basta clicar com o botão direito sobre um chunk e selecionar &eReivindicar Selecionado&r."
+				""
+				"Alguns servidores podem ter limites de reivindicação menores que o normal. Fique atento a esse limite para não ficar sem chunks."
+			]
+			icon: "supplementaries:slice_map"
+			id: "723951CD2A49AEB7"
+			rewards: [{
+				id: "3232A941301388D8"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			size: 0.75d
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "1BC73062E2DC9CB8"
+				title: "Clique para continuar!"
+				type: "checkmark"
+			}]
+			title: "&e&lMultijogador: &dReivindicação"
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["002FC90E5914D9C2"]
+			description: [""]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/dialogue/heads/skellak.png"
+				}
+			}
+			id: "2F5A3E304ABAADF6"
+			rewards: [{
+				id: "2CBB2CDF05805373"
+				item: "prominent_ost:music_disc_iv"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&eContinue sua jornada pelos outros Capítulos!"
+			tasks: [{
+				id: "721111D6BBD02194"
+				title: "Clique aqui para continuar!"
+				type: "checkmark"
+			}]
+			title: "&6&lBem-vindo a Prominence!"
+			x: 3.75d
+			y: -2.25d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			id: "002FC90E5914D9C2"
+			rewards: [{
+				id: "09883A3C64098DAA"
+				item: "fwaystones:waystone_scroll"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "A forma mais fácil de se teleportar entre locais é usar &eWaystones&r. Waystones são geradas naturalmente em vilas e também podem ser fabricadas."
+			tasks: [{
+				icon: "fwaystones:waystone"
+				id: "70CE3441ADA82DBA"
+				observe_type: 0
+				timer: 0L
+				title: "Use uma Waystone!"
+				to_observe: "fwaystones:waystone"
+				type: "observation"
+			}]
+			title: "&f&lO Básico: &dTeleporte"
+			x: 2.017857142857146d
+			y: -2.2207367240089795d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: [
+				"&7A Árvore de Talentos, junto com o nível, é o método mais importante de progressão do jogador em Prominence, pois com ela você aumenta seus atributos e desbloqueia novas habilidades."
+				""
+				"&7Ela está diretamente ligada ao nível, pois você recebe um ponto de talento a cada 2 níveis."
+				""
+				"&7Você pode abri-la pressionando &eN&7. Para redefini-la, use um &ePergaminho do Conhecimento&7. Esse item é consumido ao ser usado e seus pontos de talento são devolvidos."
+			]
+			icon: "prominent:knowledge_scroll"
+			id: "6F99CB89833D7AA2"
+			rewards: [{
+				id: "19F81DCB4196EE34"
+				item: "prominent:knowledge_scroll"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "31F7356F773E8E8E"
+				title: "Clique aqui para continuar"
+				type: "checkmark"
+			}]
+			title: "&d&lProgressão: &e&lTalentos"
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: ["&7Todas as ferramentas terão uma &eraridade&7 aleatória, que afeta os atributos delas. Para melhorar a raridade, você pode &ereforjar as ferramentas&7 usando a segunda aba da bigorna. Você precisará de &eum material específico da ferramenta&7 e de &eum dos 3 minérios&7 para mudar a raridade com sucesso. &cVocê pode ler o tutorial de \"Reforja\" para mais informações!"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "tiered:textures/gui/anvil_tab_icon.png"
+				}
+			}
+			id: "58AD6DBD81B67C1C"
+			rewards: [
+				{
+					count: 32
+					id: "4EB0CB7EF7E56D4D"
+					item: "tiered:limestone_chunk"
+					type: "item"
+				}
+				{
+					id: "64D9D6301277044B"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "Clique para ler a minha descrição!"
+			tasks: [{
+				id: "2AC258EF05B19E8F"
+				item: "minecraft:anvil"
+				title: "Obtenha uma Bigorna"
+				type: "item"
+			}]
+			title: "&f&lO Básico: &e&lRaridades \\& Reforja"
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: [
+				""
+				"&7Um aspecto central da sua progressão é o nível, exibido no canto superior esquerdo do seu inventário."
+				""
+				"&7Ele cresce com a experiência de combate, como lutar contra inimigos ou derrotar chefões. Ele faz os inimigos escalarem para o seu nível e serve como requisito de progressão para enfrentar certos chefões."
+				""
+				"&7A cada nível, sua vida máxima aumenta."
+				""
+				"&eEm algumas lutas contra chefões, é essencial estar no nível exigido! A missão do chefão mostrará na descrição o nível recomendado, caso ele tenha um."
+				""
+				"&cO Nível do Jogador é diferente do nível de experiência da sua hotbar!"
+			]
+			icon: "minecraft:writable_book"
+			id: "72EE0A2E9D410B2C"
+			rewards: [{
+				id: "645DC116254AAA07"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "7E40E783D7E377CB"
+				title: "Clique aqui para continuar"
+				type: "checkmark"
+			}]
+			title: "&d&lProgressão:&6&l Subindo de Nível"
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"72EE0A2E9D410B2C"
+				"6F99CB89833D7AA2"
+			]
+			description: [
+				"&7O nível máximo que você pode alcançar está ligado ao seu Progresso na Campanha."
+				""
+				"&7Se você está preso em um nível e não consegue subir, é porque ainda não desbloqueou o próximo nível."
+				""
+				"- &eNíveis 1-10:"
+				"&7Desbloqueados por padrão"
+				""
+				"- &eNíveis 11-20:"
+				"&7Desbloqueados ao derrotar qualquer um dos dois primeiros chefões."
+				""
+				"- &eNíveis 20-50:"
+				"&7Desbloqueados ao concluir o &ePrólogo&7 da campanha &dInvasão do Vazio&7."
+				""
+				"- &eNíveis 51-65:"
+				"&7Desbloqueados ao iniciar a campanha &eEra Hasturian&7."
+				""
+				"&6O nível 65 é o nível máximo atual."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "simplyskills:textures/mob_effect/undying.png"
+				}
+			}
+			id: "600F88849D115EDD"
+			shape: "hexagon"
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "17D457CEC7A4515B"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&d&lProgressão:&e&l Limites de Nível"
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2F5A3E304ABAADF6"]
+			description: [
+				"&eVocê encontra a Wiki Oficial de Prominence em &9https://wiki.cinderstonestudios.com/prominence-hasturian-era &8(O link não é clicável)"
+				""
+				"&7Ela tem mais de 10 horas de conteúdo para ler, com tutoriais mais aprofundados, guias avançados, guias de mods específicos, lore, dicas úteis e muito mais! E o melhor: ela cresce cada vez mais com o tempo!"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "emi_loot:textures/gui/random_book.png"
+				}
+			}
+			id: "2B96D4BA73511402"
+			shape: "diamond"
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "6D8469C9D4BE7FB6"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&eDica Pro: &7Consulte a wiki!"
+			x: 5.0535714285714235d
+			y: -2.6135938668661183d
+		}
+		{
+			dependencies: ["2F5A3E304ABAADF6"]
+			description: [
+				"&eAs linhas de missões do Tutorial são informações essenciais que você precisa saber."
+				""
+				"&7Alguns dizem que também é o caminho para obter o Conhecimento Eterno."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "emi_loot:textures/gui/random_book.png"
+				}
+			}
+			id: "0773C097052A3D27"
+			rewards: [{
+				count: 2
+				id: "61403C9010BD08CE"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "54CE4C73454909E0"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&eDica Pro: &7Faça os tutoriais!"
+			x: 5.053571428571431d
+			y: -1.6850224382946877d
+		}
+		{
+			dependencies: ["33961F7EE650AA60"]
+			description: [
+				"&7Para ativar o PvP entre membros da party, use &e/opacpvp&7. Lembre-se de que todos os jogadores que participarem do PvP precisam ativá-lo."
+				""
+				"&n&7Pressione &c\"P\"&r&n&7 para&n convidar jogadores e se aliar a eles.&r"
+			]
+			icon: "supplementaries:slice_map"
+			id: "239866A8BF58469A"
+			rewards: [{
+				id: "39486CD50933E2A6"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			size: 0.75d
+			subtitle: "Clique em mim e leia a minha descrição!"
+			tasks: [{
+				id: "5216CF72CFF2B653"
+				title: "Clique para continuar!"
+				type: "checkmark"
+			}]
+			title: "&e&lMultijogador: &dParties"
+			x: -1.482142857142854d
+			y: -3.292165295437549d
+		}
+		{
+			description: [
+				"&7Dois reis que caíram no passado foram agora trazidos de volta à vida na forma de demônios mortos-vivos. S'kellak precisa que você investigue e, se necessário, os derrote. Isso pode fazer parte de algo maior."
+				""
+				"&cEntre na categoria Invasão do Vazio, no lado esquerdo do Livro de Missões, para começar a campanha."
+				""
+				"&eA linha de missões a seguir vai ensinar coisas básicas sobre a jogabilidade, como missões, nível do jogador, reivindicação no multijogador etc."
+			]
+			id: "25A207BCEA963D3B"
+			shape: "square"
+			subtitle: "&7Conclua o Tutorial"
+			tasks: [{
+				advancement: "prominent:intro/reaching_overworld"
+				criterion: ""
+				id: "010557879E57CE4A"
+				title: "Conclua o Tutorial"
+				type: "advancement"
+			}]
+			title: "&eDe Vaaz ao Desconhecido!"
+			x: 0.0d
+			y: -0.5d
+		}
+	]
+	title: " &eComeçando"
+}

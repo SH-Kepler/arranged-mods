@@ -1,0 +1,24 @@
+{
+ "name": "Aço Inoxidável",
+ "category": "modern_industrialization:midgame",
+ "icon": "modern_industrialization:stainless_steel_dust",
+ "pages": [
+  {
+   "type": "spotlight",
+   "title": "Aço Inoxidável",
+   "item": "modern_industrialization:stainless_steel_ingot",
+   "text": "O Aço Inoxidável é o próximo material de que você vai querer uma grande quantidade. Continue lendo para saber por quê!$(br2)Fundir pó de aço inoxidável em uma EBF resulta em lingotes quentes, que você pode resfriar de volta em lingotes comuns com um Congelador a Vácuo."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/vacuum_freezer_asbl",
+   "text": "Você pode conferir os materiais base com o REI e o formato exato com uma chave inglesa!"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:electric_age/machine/distillation_tower_asbl",
+   "text": "Assim que tiver alguns circuitos digitais funcionando, construa uma Torre de Destilação. A Destilaria só oferece uma saída de processamento de petróleo, mas a torre oferece UMA POR CAMADA!"
+  }
+ ],
+ "sortnum": 201
+}

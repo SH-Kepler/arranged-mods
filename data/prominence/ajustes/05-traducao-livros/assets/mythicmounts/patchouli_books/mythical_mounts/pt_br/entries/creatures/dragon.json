@@ -1,0 +1,47 @@
+{
+ "name": "Dragão",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Seres imensamente poderosos, dizem que seu ronco adormecido causa terremotos e o bater de suas asas levanta ciclones.$(br2)Habitantes de cavernas profundas no subsolo, essas criaturas lendárias são famosas pela ganância. Embora excepcionalmente inteligentes, seu apetite insaciável por tesouros muitas vezes leva dragões jovens a cavar fundo demais atrás de riquezas. Se ficarem tempo demais, podem crescer demais para sair."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:dragon",
+   "title": "Dragão",
+   "text": "$(br)Um dragão.",
+   "scale": 0.5,
+   "offset": 1.65,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:dragon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:dragon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:dragon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:dragon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:dragon"
+  }
+ ]
+}

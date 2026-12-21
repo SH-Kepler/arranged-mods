@@ -1,0 +1,28 @@
+{
+ "name": "Dragão",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "O Dragão é o filho do conhecido Dragão do Fim. Você precisa chocar o ovo de dragão e ele crescerá com o tempo. Depois, ele pode ser montado e, se for grande o bastante, até carregar um baú. Ele adora comer pele de orc, mas também não tem nada contra carne crua, então, se estiver com pouca vida, alimente-o."
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:dragon",
+   "scale": 1.1,
+   "offset": -1.2
+  },
+  {
+   "type": "text",
+   "title": "Chocando o Ovo",
+   "text": "Depois de obter o ovo de dragão, você terá de invocar e matar The Eye para conseguir o efeito de fama. Se o VoidZ estiver instalado, você deverá matar a Void Shadow no lugar. Construa um ninho na sua base para chocar o ovo com segurança. Se ele sentir sua fama, começará a chocar e emitir partículas."
+  },
+  {
+   "type": "text",
+   "title": "Crescimento",
+   "text": "Depois que o dragão nascer, você pode alimentá-lo com pele de orc para crescer mais rápido, se ele estiver com fome o bastante. Ele aumenta de tamanho duas vezes até se tornar um dragão grande. Após o primeiro estágio, você pode colocar uma sela de dragão para montá-lo; após o segundo, pode colocar um baú, e ele já terá idade para cuspir fogo."
+  }
+ ]
+}

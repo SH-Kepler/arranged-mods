@@ -1,0 +1,20 @@
+{
+ "name": "Pináculos",
+ "icon": "minecraft:deepslate_bricks",
+ "category": "archon:world",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Pináculos são gerados em biomas de floresta e montanha em altitudes (y) mais altas. Essas estruturas contêm saque como $(l:archon:mana/scrolls)pergaminhos$(), lingotes de glisteel, pão e lápis-lazúli. Você também encontrará algumas $(l:archon:misc/mana_leech)sanguessugas de mana$() surgindo do teto."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "archon:textures/gui/book/spire.png"
+   ],
+   "title": "Pináculo",
+   "border": true
+  }
+ ]
+}

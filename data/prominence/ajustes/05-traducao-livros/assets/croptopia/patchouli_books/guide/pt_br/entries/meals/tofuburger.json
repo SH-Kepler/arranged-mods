@@ -1,0 +1,12 @@
+{
+ "name": "Hambúrguer de Tofu",
+ "icon": "croptopia:tofuburger",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:tofuburger",
+   "text": "Receita de hambúrguer de tofu."
+  }
+ ]
+}

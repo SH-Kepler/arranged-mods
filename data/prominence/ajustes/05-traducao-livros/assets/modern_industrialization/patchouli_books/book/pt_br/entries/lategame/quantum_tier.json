@@ -1,0 +1,38 @@
+{
+ "name": "Nível Quântico",
+ "category": "modern_industrialization:endgame",
+ "icon": "modern_industrialization:quantum_upgrade",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:singularity",
+   "text": "O que acontece quando cientistas tentam construir um buraco negro em miniatura no laboratório?$(br2)A Singularidade é a resposta: essa bola de matéria imensamente poderosa tem aplicações muito úteis na física quântica, com os materiais estabilizadores certos."
+  },
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:quantum_upgrade",
+   "text": "O Aprimoramento Quântico é o aprimoramento de máquina mais poderoso que existe. Veja você mesmo."
+  },
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:quantum_sword",
+   "text": "A Espada Quântica usa o poder bruto da equação de Schrödinger para vaporizar instantaneamente qualquer inimigo (ou amigo!) que ela atingir."
+  },
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:quantum_chestplate",
+   "text": "Pelo efeito gravitacional do princípio da incerteza de Heisenberg, o conjunto completo da Armadura Quântica deixa você imune a todo dano e concede voo criativo. Cada peça de armadura adicional aumenta em 25% a chance de anular qualquer dano recebido. "
+  },
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:quantum_barrel",
+   "text": "O Barril Quântico é o nível máximo de barril: ele pode guardar 2.147.483.647 pilhas de um único item!"
+  },
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:quantum_tank",
+   "text": "O Tanque Quântico é o nível mais poderoso de tanque: ele pode guardar 2.147.483.647 baldes de um único fluido!"
+  }
+ ],
+ "sortnum": 301
+}

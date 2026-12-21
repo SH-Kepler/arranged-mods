@@ -1,0 +1,17 @@
+{
+ "name": "Inigo",
+ "icon": "archon:charred_eye",
+ "category": "archon:bosses",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Inigo é um chefão de fogo que dispara lasers de alto dano. Inigo dropa um Olho Carbonizado ao morrer. Você encontra os itens necessários para invocá-lo na próxima página."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "archon:inigo",
+   "text": "Creme de Magma, Pó de Blaze, 2x Essência do Fogo"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Grifo",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma fera com asas e cabeça de águia e corpo de leão, fortemente associada à sabedoria e à força.$(br2)Representando o domínio do céu e da terra, os Grifos são há muito um símbolo de bravura e nobreza.$(br2)Costumam ser vistos voando sobre os picos de montanhas geladas, onde fazem seus ninhos."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:griffon",
+   "title": "Grifo",
+   "text": "$(br)Um grifo.",
+   "scale": 0.55,
+   "offset": 0.45,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:griffon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:griffon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:griffon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:griffon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:griffon"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Gosta de Coque?",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:coke_oven",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Quando você se cansar das máquinas de bronze, pode começar a trabalhar para fazer aço. O objetivo final é conseguir construir a pedreira, uma multibloco que vai escavar minérios para você!$(br2)O primeiro passo é fazer coque, aquecendo carvão sem oxigênio. Para isso, você precisará construir a multibloco Forno de Coque."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:steam_age/fireclay/coke_oven",
+   "text": "Para esta primeira multibloco, você precisará do próprio Forno de Coque, é claro, de 21 Tijolos e de 3 $(thing)Escotilhas$(): uma de entrada de itens, uma de saída de itens e uma de entrada de fluidos."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:hatches/bronze/item_input_hatch",
+   "recipe2": "modern_industrialization:hatches/bronze/item_output_hatch"
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:hatches/bronze/fluid_input_hatch",
+   "recipe2": "modern_industrialization:hatches/bronze/fluid_output_hatch"
+  },
+  {
+   "type": "text",
+   "text": "O bloco do Forno de Coque aqui tem o papel de $(thing)Controlador$(). Toda multibloco é gerenciada por um controlador, mas normalmente você não pode interagir com ele diretamente: toda entrada e saída passa pelas escotilhas. Precisamos de uma entrada de fluidos porque o forno de coque funciona a vapor, de uma entrada de itens para o carvão e de uma saída para o coque.$(br2)Se esquecermos alguma das escotilhas, o forno de coque não conseguirá começar!"
+  },
+  {
+   "type": "text",
+   "text": "$(l)Segure uma Chave Inglesa para ver os blocos que faltam e os erros!$() Você também pode segurar uma Escotilha para saber onde ela pode ser colocada.$(br2)Precisamos de 21 Tijolos para esta multibloco! Confira no REI: ele diz 24 no total, mas como temos 3 escotilhas, só precisamos de tijolos para os 21 blocos restantes!"
+  },
+  {
+   "type": "image",
+   "title": "Forno de Coque!",
+   "images": [
+    "modern_industrialization:textures/guidebook/coke_oven.png"
+   ],
+   "text": "Há muitas maneiras de posicionar as escotilhas; esta é uma delas!"
+  },
+  {
+   "type": "text",
+   "text": "Quando o Forno de Coque indicar $(o)Forma Válida$(), encha a escotilha de entrada de fluidos com vapor, coloque carvão na escotilha de entrada de itens e pronto!$(br2)O coque será muito útil para o aço, mas também é um combustível poderoso. Ele dura 4 vezes mais que o carvão!"
+  }
+ ],
+ "sortnum": 9
+}

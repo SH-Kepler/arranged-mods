@@ -1,0 +1,5 @@
+{
+ "reborncore.gui.fluidconfig.enabled_off": "§cRedstone §4Desligada",
+ "reborncore.gui.fluidconfig.enabled_on": "§cRedstone §aLigada",
+ "reborncore.gui.tooltip.tank_amount": "%s / %s"
+}

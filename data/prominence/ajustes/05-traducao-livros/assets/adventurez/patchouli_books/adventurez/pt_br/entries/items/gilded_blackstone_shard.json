@@ -1,0 +1,17 @@
+{
+ "name": "Fragmento de Pedra Negra Dourada",
+ "icon": "adventurez:gilded_blackstone_shard",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:gilded_blackstone_shard",
+   "link_recipe": false,
+   "text": "Fragmentos de pedra negra dourada podem ser encontrados em Bastiões do Nether, são dropados por Piglins Brutos ou obtidos negociando com Piglins."
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

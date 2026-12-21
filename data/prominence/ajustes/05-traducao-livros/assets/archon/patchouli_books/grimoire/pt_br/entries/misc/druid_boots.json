@@ -1,0 +1,17 @@
+{
+ "name": "Botas de Druida",
+ "icon": "archon:druid_boots",
+ "category": "archon:misc",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:druid_boots",
+   "text": "As Botas de Druida são botas de nível couro que permitem fertilizar os blocos ao seu redor. Você pode ativar isso agachando, mas custa 30 de mana e tem recarga de 3 segundos."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:druid_boots"
+  }
+ ]
+}

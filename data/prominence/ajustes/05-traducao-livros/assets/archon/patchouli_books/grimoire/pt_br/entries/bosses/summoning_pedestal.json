@@ -1,0 +1,16 @@
+{
+ "name": "Pedestal de Invocação",
+ "icon": "archon:summoning_pedestal",
+ "category": "archon:bosses",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O Pedestal de Invocação permite invocar chefões de acordo com os itens fornecidos. Basta clicar com o botão direito no bloco para colocar um item, ou agachar + botão direito para remover todos os itens. Quando todos os itens exigidos pelo chefão forem colocados, raios começarão a cair. Isso indica que o chefão está prestes a aparecer, então se prepare!"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:summoning_pedestal"
+  }
+ ]
+}

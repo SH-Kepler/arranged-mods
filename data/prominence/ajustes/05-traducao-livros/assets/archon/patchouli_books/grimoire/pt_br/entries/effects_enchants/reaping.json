@@ -1,0 +1,12 @@
+{
+ "name": "Encantamento Colheita",
+ "icon": "minecraft:enchanted_book",
+ "category": "archon:effects_enchants",
+ "sortnum": 6,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O Encantamento Colheita pode ser aplicado em armas, machados ou em um Cajado dos Mortos-Vivos. Ele é usado para obter $(l:archon:necromancy/souls)almas$(). Colheita é um encantamento de tesouro e só pode ser obtido de um $(l:archon:world/wizard)Mago$() ou de um Aldeão Bibliotecário."
+  }
+ ]
+}

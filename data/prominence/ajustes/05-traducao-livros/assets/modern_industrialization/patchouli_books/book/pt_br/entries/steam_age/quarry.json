@@ -1,0 +1,19 @@
+{
+ "name": "Recursos Infinitos?",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:steam_quarry",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "modern_industrialization:steam_quarry",
+   "title": "A Pedreira a Vapor",
+   "text": "A Pedreira a Vapor é uma máquina multibloco a vapor que consome brocas de bronze, usa-as para cavar mais fundo que a bedrock e devolve alguns minérios, como você pode ver no REI.$(br2)Recomenda-se ter várias SBFs funcionando antes de tentar construí-la, pois ela exige $(l)muito aço$()."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:quarry/drill/bronze_drill_asbl",
+   "text": "Se este for o primeiro multibloco que você constrói, leia $(l:modern_industrialization:steam_age/coke_oven)a entrada do Forno de Coque$()! Ela explica como os multiblocos funcionam, como verificar se a estrutura está correta e como usar as escotilhas."
+  }
+ ],
+ "sortnum": 12
+}

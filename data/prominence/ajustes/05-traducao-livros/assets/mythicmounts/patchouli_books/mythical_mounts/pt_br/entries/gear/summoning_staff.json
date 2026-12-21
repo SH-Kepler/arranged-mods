@@ -1,0 +1,17 @@
+{
+ "name": "Cajado de Invocação",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:gear",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um item que pode ser usado para teletransportar uma montaria até um jogador.$(br2)Depois de vinculada ao clicar com o botão direito na montaria com o cajado, ela pode ser invocada para o lado de seu cavaleiro num instante.$(br2)O alcance de um cajado de invocação é extenso, mas ele falha se a montaria vinculada estiver longe demais."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "mythicmounts:summoning_staff"
+  }
+ ],
+ "sortnum": 3
+}

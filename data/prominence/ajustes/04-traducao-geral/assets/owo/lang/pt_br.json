@@ -1,0 +1,7 @@
+{
+ "text.owo.configure_hot_reload.choose_file": "Escolher arquivo",
+ "text.owo.configure_hot_reload.choose_ui_model_source": "Escolher origem do modelo de UI",
+ "text.owo.configure_hot_reload.reload_from.unset": "Não definido",
+ "text.owo.configure_hot_reload.save": "Salvar",
+ "text.owo.configure_hot_reload.title": "Configurar Hot Reload"
+}

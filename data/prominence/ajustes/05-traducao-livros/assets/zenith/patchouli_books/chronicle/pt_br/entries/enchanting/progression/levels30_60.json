@@ -1,0 +1,44 @@
+{
+ "name": "Níveis 30 - 60",
+ "icon": "zenith:hellshelf",
+ "category": "zenith:enchanting/progression",
+ "flag": "zenith:enchanting",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "title": "Alcançando o Nível 45",
+   "recipe": "zenith:hellshelf",
+   "text": "Para alcançar o nível 45, você vai querer criar algumas $(9)Estantes Infernais$() e adicioná-las às suas Estantes de Livros atuais."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Alcançando o Nível 45",
+   "recipe": "zenith:seashelf",
+   "text": "Se você não gosta do Nether, também pode se aventurar no Oceano e criar $(9)Estantes Marinhas$() no lugar."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Alcançando o Nível 60",
+   "item": "zenith:infused_hellshelf",
+   "text": "Ao alcançar o Nível 45, você precisará explorar o $(l:zenith:enchanting/table/infusion)Encantamento por Infusão$() para aprimorar suas estantes."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Alcançando o Nível 60",
+   "item": "zenith:infused_seashelf",
+   "text": "Crie mais algumas estantes do tipo que você estava usando, infunda-as e aprimore-as.$(p)Essas novas estantes, somadas às antigas, permitirão que você alcance o Nível 60."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Outros Atributos",
+   "item": "zenith:sightshelf",
+   "text": "Agora você tem acesso a opções melhores para aumentar outros atributos.$(p)Além dos bônus das Estantes Infernais e Estantes Marinhas, você também pode criar $(9)Estantes da Visão$() para aumentar suas $(clues)."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Outros Atributos",
+   "recipe": "zenith:rectifier",
+   "text": "Se você tem um fornecimento estável de Ametista, também pode fazer $(9)Retificadores$() para aumentar ainda mais sua $(rectification)."
+  }
+ ]
+}

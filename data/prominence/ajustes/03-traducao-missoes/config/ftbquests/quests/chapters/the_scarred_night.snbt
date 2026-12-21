@@ -1,0 +1,558 @@
+{
+	autofocus_id: "6CEAFB0EBF711698"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_scarred_night"
+	group: "1E972F135ACD3687"
+	hide_quest_until_deps_complete: true
+	icon: "chipped:anguished_carved_pumpkin"
+	id: "5F3F02C289CF3BA2"
+	images: [{
+		dependency: "48438CDCDFEB0FAE"
+		height: 1.0d
+		image: "decorative_blocks:block/bonfire_alt"
+		rotation: 0.0d
+		width: 1.0d
+		x: 7.5d
+		y: -3.1892857142857167d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&eDisponível apenas de 20 de outubro a 12 de novembro"]
+			hide_until_deps_complete: true
+			id: "2A009494CC293B5B"
+			shape: "hexagon"
+			subtitle: "&cEvento de Halloween"
+			tasks: [{
+				advancement: "prominent:halloween_check"
+				criterion: ""
+				id: "5E2F23002B2F4B3B"
+				title: "&eJogue Prominence durante o evento de Halloween"
+				type: "advancement"
+			}]
+			title: "&eSinto algo no ar..."
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B74F20D9FFC44D4"]
+			description: [
+				"&7Para entalhar uma abóbora, primeiro precisamos de uma abóbora."
+				""
+				"&e- Guia dos Corvos para Destruir os Espantalhos, Página 1"
+			]
+			id: "6F84EE0AEF1A3784"
+			rewards: [{
+				id: "3013550C64755383"
+				type: "xp"
+				xp: 15
+			}]
+			subtitle: "&8[Clique para ler a Página do Guia]"
+			tasks: [{
+				id: "089D8024F1726C3C"
+				item: "minecraft:pumpkin"
+				title: "Pegue uma Abóbora"
+				type: "item"
+			}]
+			title: "&ePreparando-se para Entalhar (Página 1)"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2A009494CC293B5B"]
+			description: [
+				"&7Os Espantalhos invadem o nosso mundo há centenas de anos."
+				""
+				"&7Precisamos que você invoque o líder ardiloso deles e o derrote. Temos uma recompensa muito boa para você se conseguir."
+				""
+				"&7Entregaremos a você o nosso livro. Nele está tudo o que sabemos sobre o espantalho e seu líder, e deve bastar para você invocá-lo e nos livrar do domínio deles."
+				""
+				"&7Atenciosamente,"
+				"&7Os Corvos"
+			]
+			icon: "minecraft:paper"
+			id: "2B74F20D9FFC44D4"
+			rewards: [{
+				auto: "enabled"
+				icon: "minecraft:writable_book"
+				id: "101DBC5BFEBA7FDE"
+				title: "O Guia dos Corvos para destruir os espantalhos"
+				type: "custom"
+			}]
+			subtitle: "&8[Clique para mais informações]"
+			tasks: [{
+				id: "6931FBC9B9D34339"
+				title: "Aceitar"
+				type: "checkmark"
+			}]
+			title: "&cProcurado: &eLíder dos Espantalhos"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6F84EE0AEF1A3784"]
+			description: [
+				"&7Agora que você tem uma abóbora, vamos pegar sua ferramenta: a tesoura."
+				""
+				"&e- Guia dos Corvos para Destruir os Espantalhos, Página 2"
+			]
+			id: "2368213E35BAB69D"
+			rewards: [{
+				id: "59FFCFE5D364B693"
+				type: "xp"
+				xp: 56
+			}]
+			subtitle: "&8[Clique para ler a Página do Guia]"
+			tasks: [{
+				id: "0EE8DBCFB3154BBA"
+				item: {
+					Count: 1
+					id: "minecraft:shears"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&eAs Ferramentas (Página 2)"
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2368213E35BAB69D"]
+			description: [
+				"&7Depois de pegar a tesoura, coloque a abóbora no chão e use a tesoura nela para entalhá-la, é claro."
+				""
+				"&e- Guia dos Corvos para Destruir os Espantalhos, Página 2"
+			]
+			id: "6CEAFB0EBF711698"
+			rewards: [{
+				id: "1E9B13CFB8B71062"
+				type: "xp"
+				xp: 15
+			}]
+			subtitle: "&8[Clique para ler a Página do Guia]"
+			tasks: [{
+				id: "35F58113F2DC9474"
+				item: "minecraft:carved_pumpkin"
+				type: "item"
+			}]
+			title: "&eEntalhando! (Página 3)"
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["69982837AB51D95A"]
+			description: [
+				"&7Para ser um pouco mais criativo com os entalhes, você precisará de ferramentas melhores; essa tesoura mal consegue cortar direito. Você precisará de "
+				""
+				"&7Faça uma Bancada de Botânico; com ela podemos re-entalhar aquela Lanterna de Abóbora e conseguir designs melhores."
+				""
+				"&e- Guia dos Corvos para Destruir os Espantalhos, Página 6"
+			]
+			id: "3B31610F00660E03"
+			subtitle: "&8[Clique para ler a Página do Guia]"
+			tasks: [{
+				id: "7B80824A90E215D7"
+				item: "chipped:botanist_workbench"
+				type: "item"
+			}]
+			title: "&eTrabalho Não É Fácil (Página 6)"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6CB0B02DE7105856"]
+			description: [
+				"&7Pelo que sabemos até agora, essas coisas se materializam a partir de estruturas inanimadas. Uma aparência diferente da estrutura significa um espantalho diferente."
+				""
+				"&7Sabemos que o líder deles tem um gancho de metal no braço esquerdo, porque o idiota que o construiu ficou sem cercas de madeira. Dá para acreditar?? Enfim, sabemos como é a estrutura dele, mas não sabemos qual é o rosto. Você precisará ser criativo no entalhe e testar todos até funcionar, entende?"
+				""
+				"&e- Guia dos Corvos para Destruir os Espantalhos, Página 5"
+			]
+			icon: "minecraft:paper"
+			id: "69982837AB51D95A"
+			subtitle: "&8[Clique para ler a Página do Guia]"
+			tasks: [{
+				id: "41CF251EA1D8AE9C"
+				title: "Próxima Página"
+				type: "checkmark"
+			}]
+			title: "&eO Que Sabemos (Página 5)"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6CEAFB0EBF711698"]
+			description: [
+				"&7A única forma de eles ganharem vida é se houver luz dentro da abóbora, então pegue uma tocha e combine-a com sua abóbora entalhada para fazer uma \"lanterna de abóbora\"."
+				""
+				"&e- Guia dos Corvos para Destruir os Espantalhos, Página 5"
+			]
+			id: "6CB0B02DE7105856"
+			rewards: [{
+				id: "132F55FD69F45E5B"
+				type: "xp"
+				xp: 67
+			}]
+			subtitle: "&8[Clique para ler a Página do Guia]"
+			tasks: [{
+				id: "64633DE25FF7C024"
+				item: "minecraft:jack_o_lantern"
+				type: "item"
+			}]
+			title: "&eHora de Iluminar! (Página 4)"
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3B31610F00660E03"]
+			description: [
+				"&7Agora que você tem a bancada, vamos começar a entalhar!"
+				""
+				"&7Entalhe o design que quiser; vamos testá-lo com a estrutura para ver se conseguimos invocar o líder deles."
+				""
+				"&e- Guia dos Corvos para Destruir os Espantalhos, Página 7"
+			]
+			id: "015A49544148F653"
+			rewards: [{
+				id: "6E1396ACD8EC0E58"
+				type: "xp"
+				xp: 53
+			}]
+			tasks: [{
+				id: "3BEAC1491E82917D"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "chipped:squished_cute_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:nether_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:kitty_faced_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:overjoyed_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:owo_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:slight_smile_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:smiling_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:suspicious_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:tiny_smug_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:upside_down_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:wide_eyed_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:silly_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:anguished_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:bad_time_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:boo_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:creepy_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:devious_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:end_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:end_purple_jack_o_lantern"
+							}
+							{
+								Count: 1b
+								id: "chipped:horrified_jack_o_lantern"
+							}
+						]
+					}
+				}
+				title: "&eEntalhe um Chique"
+				type: "item"
+			}]
+			title: "&eEntalhe Elegante (Página 7)"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["015A49544148F653"]
+			description: [
+				"&7E, como próximo passo, tente fazer um Espantalho Assustador!"
+				""
+				""
+				"&7Depois, teste quantas lanternas de abóbora entalhadas puder, até aquele desgraçado aparecer. A coisa idiota tem algo &oArdiloso&r &7planejado."
+				""
+				"&e- Guia dos Corvos para Destruir os Espantalhos, Página 8"
+			]
+			icon: "minecraft:hay_block"
+			id: "3D69B78F6275C119"
+			rewards: [{
+				advancement: "prominent:carved_up"
+				auto: "enabled"
+				criterion: ""
+				id: "3C400491D666AF72"
+				type: "advancement"
+			}]
+			subtitle: "&8[Clique para ler a Página do Guia]"
+			tasks: [
+				{
+					id: "64F7BE1E85FCB99E"
+					item: "minecraft:hay_block"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5ED4C8292E1CF2B7"
+					item: { Count: 2, id: "minecraft:oak_fence" }
+					type: "item"
+				}
+				{
+					id: "337AEC275737ECA0"
+					item: "minecraft:iron_bars"
+					type: "item"
+				}
+			]
+			title: "&eInvocando o Desgraçado (Página 8)"
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D69B78F6275C119"]
+			description: [
+				"&7O líder dos Espantalhos, \"Sir Scar Crow\", assim chamado por ter sido marcado uma vez por um Corvo (scar, \"cicatriz\") e porque rima com scarecrow, aparentemente."
+				""
+				"&7Ele é meio covarde: foge de você e ataca de longe, enquanto invoca mortos-vivos para atacá-lo."
+			]
+			id: "48438CDCDFEB0FAE"
+			rewards: [{
+				id: "6BD27EF90B8936F1"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "sbprom:scarecrow"
+				icon: "chipped:devious_jack_o_lantern"
+				id: "0590D18F6093F64C"
+				title: "Derrote Sir Scar Crow"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &e&lSir Scar Crow"
+			x: 7.5d
+			y: -2.1428571428571423d
+		}
+		{
+			dependencies: ["48438CDCDFEB0FAE"]
+			description: [
+				"&7Obrigado, Flameborn, por nos ajudar a destruir esse desgraçado de uma vez por todas."
+				""
+				"&7Como recompensa, daremos a você a arma dele, que roubamos há alguns anos por pura sorte. Ele é extremamente perigoso com ela, então você teve sorte de não enfrentá-lo assim."
+				""
+				"&eNão comeremos suas plantações,"
+				"&e- Os Corvos"
+			]
+			icon: "minecraft:paper"
+			id: "078928DAA8041116"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "413E519C74789AA4"
+				table_id: 572401419304168382L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "760397317E5B8523"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&eCarta dos Corvos"
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["48438CDCDFEB0FAE"]
+			id: "0BCE118F9416B437"
+			ignore_reward_blocking: true
+			optional: true
+			rewards: [
+				{
+					id: "0F09D3D14421B867"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 10
+					id: "03EC2DF14E8F17F1"
+					item: "croptopia:pumpkin_spice_latte"
+					type: "item"
+				}
+				{
+					id: "5C4AC7FF195BC64B"
+					item: "mcwholidays:scarecrow"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "sbprom:scarecrow"
+				icon: "chipped:devious_jack_o_lantern"
+				id: "075C3705F25AEE23"
+				title: "Mate Esses Malditos Espantalhos"
+				type: "kill"
+				value: 3L
+			}]
+			x: 9.5d
+			y: -2.1d
+		}
+		{
+			dependencies: ["0BCE118F9416B437"]
+			description: [
+				"&7Divirta-se!"
+				""
+				"&7Eles podem ser aplicados a qualquer Arma na Mesa de Transmog; mais informações podem ser encontradas aqui&r"
+				""
+				"[ \"Esta Missão \", { \"text\": \"esta missão\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1F3A415DDF6355EE\" } } ]"
+			]
+			hide_until_deps_complete: true
+			icon: "prominent:xmog_excalibur"
+			id: "2D967AE6EC4A2CA0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5372EFE0DD39398F"
+					table_id: 572401419304168382L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "55F7C5BB00C8833F"
+					table_id: 572401419304168382L
+					type: "choice"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "406298A9EF655A59"
+					table_id: 1877317905884575919L
+					type: "choice"
+				}
+			]
+			tasks: [{
+				id: "0D7C63F972793256"
+				type: "checkmark"
+			}]
+			title: "Você conseguiu!"
+			x: 9.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["078928DAA8041116"]
+			description: ["&7Mate o Espantalho mítico dentro dos desafios míticos."]
+			id: "761B36B26BD29164"
+			rewards: [
+				{
+					id: "10200C8BA6102054"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 3
+					id: "1F209C60A697D4C7"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Corruption Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:corruption_items_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "sbprom:scarecrow_mythic"
+				icon: "mcwholidays:scarecrow"
+				id: "013FA60F7CDBE96D"
+				title: "Mate o desgraçado de novo"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&4Desafio Mítico: Mate o Espantalho Mítico"
+			x: 7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["761B36B26BD29164"]
+			description: ["&7Você o derrotou na ampulheta!"]
+			id: "3835E61640C18A50"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "369E81310F5BE514"
+					table_id: 572401419304168382L
+					type: "choice"
+				}
+				{
+					id: "56D54F820DFCDA18"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				id: "19B2953640F27D85"
+				title: "Legal!"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -8.0d
+		}
+	]
+	title: " &cA Noite Marcada"
+}

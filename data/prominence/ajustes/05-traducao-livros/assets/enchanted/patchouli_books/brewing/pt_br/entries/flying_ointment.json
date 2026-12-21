@@ -1,0 +1,16 @@
+{
+ "name": "Unguento Voador",
+ "icon": "enchanted:flying_ointment",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O unguento voador é um líquido que parece desafiar a gravidade. Qualquer coisa impregnada com ele ganha a propriedade de voar, incluindo jogadores que o bebam.$(br2)Usado para infundir vassouras."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/flying_ointment"
+  }
+ ],
+ "read_by_default": true
+}

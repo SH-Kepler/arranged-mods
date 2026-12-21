@@ -1,0 +1,22 @@
+{
+ "name": "Seu Primeiro Bronze!",
+ "category": "modern_industrialization:steam_age",
+ "icon": "modern_industrialization:bronze_dust",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Primeiro, você precisa fazer pós de cobre e de estanho (pequenos) martelando lingotes (pepitas) de cobre e de estanho no martelo de forja. Depois, você pode combinar os pós de cobre e de estanho (pequenos) para fazer pó de bronze (pequeno). Esse processo é mais eficiente em uma $(l:modern_industrialization:steam_age/steam_machines)Misturadora$().$(br2)Lembre-se sempre de que 9 pós pequenos equivalem a um pó."
+  },
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:materials/bronze_dust",
+   "recipe2": "modern_industrialization:materials/bronze_tiny_dust"
+  },
+  {
+   "type": "smelting",
+   "recipe": "modern_industrialization:materials/bronze/smelting/dust_to_ingot_smelting",
+   "text": "Fundir o pó de bronze lhe dará um lingote de bronze."
+  }
+ ],
+ "sortnum": 1
+}

@@ -1,0 +1,12 @@
+{
+ "options.dimensions.minecraft.the_end": "Fim",
+ "options.dimensions.minecraft.the_nether": "Nether",
+ "options.particles.minecraft.current_down": "Corrente Descendente",
+ "options.particles.minecraft.item": "Item",
+ "options.particles.minecraft.item_cobweb": "Teia de Aranha do Item",
+ "options.particles.minecraft.landing_obsidian_tear.tooltip": "Partículas de obsidiana chorona pingando através de blocos que caíram no chão.",
+ "options.particles.minecraft.lava": "Lava",
+ "options.particles.minecraft.portal": "Portal",
+ "options.particles.minecraft.smoke.tooltip": "Tochas, TNT ativada, ejetores, dispensadores, portais do Fim, postos de poção, geradores de monstros, fornalhas, bolas de fogo de ghast, crânios de wither, domesticação, withers, lava (quando chove), colocar um olho de ender em uma moldura de portal do Fim, tochas de redstone queimando, alimentos na fogueira.",
+ "sodium-extra.overlay.coordinates": "X: %s, Y: %s, Z: %s"
+}

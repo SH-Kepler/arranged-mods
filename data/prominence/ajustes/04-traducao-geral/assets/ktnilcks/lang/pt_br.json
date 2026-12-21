@@ -1,0 +1,8 @@
+{
+ "_comment": "Mensagens de erro de teclas de atalho",
+ "error.key.ktnilcks.lock.bypass": "§6ItemLocks§8: §7A tecla de ignorar bloqueios foi restaurada ao padrão para evitar uma falha!",
+ "error.key.ktnilcks.lock.toggle": "§6ItemLocks§8: §7A tecla de alternar bloqueio foi restaurada ao padrão para evitar uma falha!",
+ "key.categories.ktnilcks": "ItemLocks",
+ "key.ktnilcks.lock.bypass.hold": "Ignorar Bloqueios (Segurar)",
+ "key.ktnilcks.lock.toggle.hold": "Alternar Bloqueio (Segurar)"
+}

@@ -1,0 +1,9 @@
+{
+ "entity_model_features.global_var_property": "Variável Float Global (Opcional)\ncorresponde ao valor da variável global de animação CEM\npadrão: 0\nExemplo: (para a variável de animação 'global_var.xyz') global_var.1.xyz= 2 4 6\n§aglobal_var.<n>.<variable>=<list>",
+ "entity_model_features.global_varb_property": "Variável Booleana Global (Opcional)\ncorresponde ao valor da variável global de animação CEM\npadrão: false\nExemplo: (para a variável de animação 'global_varb.xyz') global_varb.1.xyz=true\n§aglobal_varb.<n>.<variable>=<true|false>",
+ "entity_model_features.rule_property": "Regra do Modelo (Opcional)\ncorresponde ao último número de regra de modelo aleatório com o qual o modelo da entidade correspondeu\npadrão: 0\nExemplo: modelRule.1= 2 4 6\n§amodelRule.<n>=<list>",
+ "entity_model_features.suffix_property": "Sufixo do Modelo (Opcional)\ncorresponde ao último número de sufixo de modelo aleatório definido para o modelo da entidade\npadrão: 0\nExemplo: modelSuffix.1= 2 4 6\n§amodelSuffix.<n>=<list>",
+ "entity_model_features.title": "Entity Model Features",
+ "entity_model_features.var_property": "Variável Float da Entidade (Opcional)\ncorresponde ao valor da variável de animação CEM da entidade\npadrão: 0\nExemplo: (para a variável de animação 'var.xyz') var.1.xyz= 2 4 6\n§avar.<n>.<variable>=<list>",
+ "entity_model_features.varb_property": "Variável Booleana da Entidade (Opcional)\ncorresponde ao valor da variável de animação CEM da entidade\npadrão: false\nExemplo: (para a variável de animação 'varb.xyz') varb.1.xyz=true\n§avarb.<n>.<variable>=<true|false>"
+}

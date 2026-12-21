@@ -1,0 +1,47 @@
+{
+ "name": "Acencia",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ágeis e esquivos, esses felinos semelhantes a leopardos escalam superfícies íngremes para cair sobre presas desavisadas.$(br2)As Acencias selvagens são especialistas em camuflagem e usam essa habilidade para permanecer indetectáveis tanto para presas quanto para intrusos.$(br2)Apesar da natureza solitária, elas podem ser bastante carinhosas se alguém conseguir ganhar sua confiança."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:acencia",
+   "title": "Acencia",
+   "text": "$(o)Nota do autor: vencedor da 1ª votação de mobs da comunidade, enviado por $(l)@God!",
+   "scale": 0.75,
+   "offset": 0.1,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:acencia"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:acencia"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:acencia"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:acencia"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:acencia"
+  }
+ ]
+}

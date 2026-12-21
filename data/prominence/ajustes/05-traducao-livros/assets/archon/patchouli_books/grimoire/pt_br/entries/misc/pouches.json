@@ -1,0 +1,18 @@
+{
+ "name": "Bolsas de Experiência",
+ "icon": "archon:super_experience_pouch",
+ "category": "archon:misc",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:experience_pouch",
+   "text": "Bolsas de Experiência servem para guardar XP com facilidade. Basta clicar com o botão direito para abrir um menu que permite guardar XP na bolsa ou retirá-lo. A capacidade de armazenamento de XP é configurável."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:experience_pouch",
+   "recipe2": "archon:super_experience_pouch"
+  }
+ ]
+}

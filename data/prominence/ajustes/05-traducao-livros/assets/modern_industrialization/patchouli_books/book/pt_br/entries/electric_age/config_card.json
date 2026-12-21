@@ -1,0 +1,17 @@
+{
+ "name": "Configuração Avançada de Tubos",
+ "category": "modern_industrialization:electric_age",
+ "icon": "modern_industrialization:config_card",
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "modern_industrialization:tools/config_card",
+   "text": "O cartão de configuração pode ser usado para camuflar tubos e copiar as configurações de Tubos de Itens."
+  },
+  {
+   "type": "text",
+   "text": "Segurar o cartão na mão secundária aplica automaticamente suas configurações a qualquer Tubo de Itens que você colocar."
+  }
+ ],
+ "sortnum": 102
+}

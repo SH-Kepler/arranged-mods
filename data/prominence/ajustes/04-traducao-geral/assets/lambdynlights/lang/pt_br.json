@@ -1,0 +1,7 @@
+{
+ "lambdynlights": "LambDynamicLights",
+ "lambdynlights.key.toggle_fps_dynamic_lighting": "Alternar Iluminação em Primeira Pessoa",
+ "lambdynlights.key.toggle_fps_dynamic_lighting.info": "Iluminação Dinâmica em Primeira Pessoa: %s",
+ "lambdynlights.menu.sodium.tab": "%s",
+ "modmenu.bluesky": "Bluesky"
+}

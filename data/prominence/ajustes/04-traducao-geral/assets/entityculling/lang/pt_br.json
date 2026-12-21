@@ -1,0 +1,8 @@
+{
+ "key.category.minecraft.text.entityculling.title": "EntityCulling",
+ "text.entityculling.forceDisplayCulling": "Forçar culling de exibição",
+ "text.entityculling.forceDisplayCulling.tooltip": "Quando ativado, entidades de exibição sem caixa de colisão recebem uma caixa padrão para fins de culling. Isso pode melhorar o desempenho em mapas/servidores que não configuram corretamente suas entidades de exibição, mas pode causar problemas visuais.",
+ "text.entityculling.solidLeaves": "Folhas sólidas",
+ "text.entityculling.solidLeaves.tooltip": "Quando ativado, as folhas são tratadas como sólidas para fins de culling. Isso pode melhorar o desempenho em florestas, mas também causar problemas visuais. Útil ao definir 'Folhas Transparentes' como Desligado, ou ao usar um pacote de recursos de folhas volumosas.",
+ "text.entityculling.title": "EntityCulling"
+}

@@ -1,0 +1,12 @@
+{
+ "name": "Tumbas Wither",
+ "icon": "minecraft:nether_bricks",
+ "category": "archon:world",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As Tumbas Wither são estruturas perdidas que guardam o bem mais precioso de Necromantes caídos: $(l:archon:necromancy/soul_tomes)Tomos de Alma$(). Essas estruturas podem ser encontradas em qualquer lugar do Nether. Você pode encontrar pequenos itens de saque dentro da tumba, mas cuidado com os guardas mortos-vivos."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Leven",
+ "icon": "archon:wave_crystal",
+ "category": "archon:bosses",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Leven é um chefão aquático com vários ataques. Leven solta um Cristal da Onda ao morrer. Você encontra os itens necessários para invocá-lo na próxima página."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "archon:leven",
+   "text": "Alga, Baiacu, 2x Essência da Água"
+  }
+ ]
+}

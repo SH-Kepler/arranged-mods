@@ -1,0 +1,17 @@
+{
+ "name": "Estábulo",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:care",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Há várias coisas a considerar ao construir uma morada para uma montaria. Muitas montarias apreciam um ambiente que ofereça espaço suficiente para vagar e um lugar para se abrigar das intempéries.$(br2)Nesse sentido, quando não estão acompanhando um cavaleiro nem descansando, as montarias vagam naturalmente perto do último local onde seu cavaleiro desmontou."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "$(br2)Isso é especialmente relevante para montarias voadoras, que podem voar livremente pelo cercado sem o risco de se afastar demais e se perder.$(br2)$(o)(Todas as montarias vagam dentro de um quadrado vertical de 16x16 blocos centrado no último ponto de desmontagem, se não estiverem sentadas/seguindo o dono)"
+  }
+ ],
+ "sortnum": 3
+}

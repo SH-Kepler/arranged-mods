@@ -208,7 +208,7 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.0.4";
+        public const string AppVersion = "1.0.5";
         public const int CatalogFormat = 2;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";
@@ -973,6 +973,8 @@ namespace ArrangedMods
                         WriteText(Path.Combine(pd, "pack.mcmeta"), Json.Pretty(meta));
                         var junta = Json.ObjAt(a, "juntarTraducoes");
                         if (junta != null) JuntarTraducoes(rp, pd, junta, log);
+                        var zo = Json.ObjAt(a, "zip");
+                        if (zo != null) ExtrairAjuste(zo, dir, pd, log);
                         foreach (var fo in Json.ArrAt(a, "arquivos"))
                         {
                             var f = Json.Obj(fo);
@@ -992,6 +994,37 @@ namespace ArrangedMods
             if (incompat != null) pairs["incompatibleResourcePacks"] = Json.Write(incompat.ToArray());
             if (lang != null) pairs["lang"] = lang;
             if (pairs.Count > 0) SetLines(opt, ':', pairs);
+        }
+
+        // conteudo grande de um ajuste (traducoes, missoes) fica num .zip no site do grupo:
+        // "pacote/..." vai para o pacote de recursos do ajuste e "config/..." para a pasta config do jogo
+        // (o que estiver em config/ volta ao original do pack quando o ajuste e desligado, porque toda
+        // instalacao copia de novo as configuracoes do pack antes dos ajustes)
+        const string SiteAjustes = "https://sh-kepler.github.io/arranged-mods/ajustes/";
+        static void ExtrairAjuste(Dictionary<string, object> zo, string dir, string pd, Action<string> log)
+        {
+            string url = Json.Str(zo, "url"), sha = Json.Str(zo, "sha512");
+            if (url == null || !url.StartsWith(SiteAjustes) || url.Contains("..") || sha == null || sha.Length != 128)
+                throw new UserMessageException("Link inesperado na lista: " + url);
+            string tmp = Paths.Temp; Directory.CreateDirectory(tmp);
+            string zf = Path.Combine(tmp, "ajuste-" + sha.Substring(0, 16).ToLowerInvariant() + ".zip");
+            log("Baixando o ajuste (" + Path.GetFileName(new Uri(url).AbsolutePath) + ")...");
+            Net.Download(url, zf, "SHA512", sha, null);
+            int n = 0;
+            using (var zip = ZipFile.OpenRead(zf))
+                foreach (var en in zip.Entries)
+                {
+                    if (en.FullName.EndsWith("/")) continue;
+                    string dest = null;
+                    if (en.FullName.StartsWith("pacote/") && SafeRel(en.FullName.Substring(7))) dest = Combine(pd, en.FullName.Substring(7));
+                    else if (en.FullName.StartsWith("config/") && SafeRel(en.FullName)) dest = Combine(dir, en.FullName);
+                    if (dest == null) continue;
+                    Directory.CreateDirectory(Path.GetDirectoryName(dest));
+                    ClearAttr(dest);
+                    en.ExtractToFile(dest, true);
+                    n++;
+                }
+            log("Ajuste: " + n + " arquivos.");
         }
 
         // junta as traducoes que vieram em varios pacotes (com nome de arquivo errado ou formato velho) num so

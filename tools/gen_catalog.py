@@ -6,9 +6,10 @@ dos arquivos ja instalados e conferidos nessa pasta.
 Para soltar uma atualizacao para todo mundo: mude os dados em data/ e aumente
 REVISION (ou APP_VERSION, quando o programa mudar).
 """
+import zipfile, hashlib
 import hashlib, json, os, sys
 
-APP_VERSION = "1.0.4"
+APP_VERSION = "1.0.5"
 REVISION = 3
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
@@ -91,18 +92,27 @@ for d in sorted(os.listdir(os.path.join(root, "data"))):
     if os.path.isdir(aj):
         entry["ajustes"] = [json.load(open(os.path.join(aj, f), encoding="utf-8")) for f in sorted(os.listdir(aj)) if f.endswith(".json")]
         for a in entry["ajustes"]:
-            # "pasta": os arquivos do ajuste ficam em data/<id>/ajustes/<pasta>/ (ex.: assets/x/lang/pt_br.json)
+            # "pasta": os arquivos do ajuste ficam em data/<id>/ajustes/<pasta>/ e viram um .zip no site
+            # (docs/ajustes/). config/... vai para a pasta config do jogo; o resto, para o pacote de recursos.
             if a.get("pasta"):
                 base = os.path.join(aj, a.pop("pasta"))
-                a["arquivos"] = a.get("arquivos", [])
-                for dp, _, fs in sorted(os.walk(base)):
-                    for f in sorted(fs):
+                zname = "%s-%s.zip" % (d, a["id"])
+                os.makedirs(os.path.join(root, "docs", "ajustes"), exist_ok=True)
+                zpath = os.path.join(root, "docs", "ajustes", zname)
+                entries = []
+                for dp, _, fs in os.walk(base):
+                    for f in fs:
                         full = os.path.join(dp, f)
                         rel = os.path.relpath(full, base).replace(os.sep, "/")
-                        txt = open(full, encoding="utf-8").read()
+                        data = open(full, "rb").read()
                         if rel.endswith(".json"):
-                            txt = json.dumps(json.loads(txt), ensure_ascii=False, separators=(",", ":"))
-                        a["arquivos"].append({"path": rel, "content": txt})
+                            data = json.dumps(json.loads(data.decode("utf-8")), ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode("utf-8")
+                        entries.append((rel if rel.startswith("config/") else "pacote/" + rel, data))
+                with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+                    for name, data in sorted(entries):
+                        zi = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0)); zi.compress_type = zipfile.ZIP_DEFLATED
+                        z.writestr(zi, data)
+                a["zip"] = {"url": SITE + "ajustes/" + zname, "sha512": hashlib.sha512(open(zpath, "rb").read()).hexdigest()}
             assert a["id"] and isinstance(a["ativo"], bool) and a.get("pacote", "Arranged-").startswith("Arranged-"), (d, a.get("id"))
     catalog["packs"].append(entry)
 

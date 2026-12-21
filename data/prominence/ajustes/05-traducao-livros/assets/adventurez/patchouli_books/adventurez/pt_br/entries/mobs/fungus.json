@@ -1,0 +1,25 @@
+{
+ "name": "Fungo",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "O Fungo Vermelho e Marrom pode ser encontrado nas raras ilhas de cogumelos e costuma ser pacífico. De vez em quando ele solta cogumelos"
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:red_fungus"
+  },
+  {
+   "type": "entity",
+   "name": "Vitrine",
+   "entity": "adventurez:brown_fungus"
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

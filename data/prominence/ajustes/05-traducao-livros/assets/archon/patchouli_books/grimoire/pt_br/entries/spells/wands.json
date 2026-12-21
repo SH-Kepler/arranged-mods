@@ -1,0 +1,26 @@
+{
+ "name": "Varinhas",
+ "icon": "archon:water_wand",
+ "category": "archon:spells",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Varinhas são um componente essencial da conjuração. Elas só conjuram magias do mesmo elemento que elas. Para usar uma varinha, você precisa conhecer ao menos uma magia. Você pode alternar entre as magias pressionando shift + botão direito. Sua magia atual e o custo de mana dela aparecem na dica da varinha."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:fire_wand",
+   "recipe2": "archon:water_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:earth_wand",
+   "recipe2": "archon:sky_wand"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:end_wand"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "entity.tconstruct.efln_ball": "EFLN",
+ "entity.tconstruct.flint_shuriken": "Shuriken de Sílex",
+ "entity.tconstruct.glow_ball": "Bola Luminosa",
+ "entity.tconstruct.quartz_shuriken": "Shuriken de Quartzo",
+ "jade.modName.jadeaddons.create": "Create",
+ "jade.modName.jadeaddons.deepresonance": "Deep Resonance",
+ "jade.modName.jadeaddons.lootr": "Lootr",
+ "jade.modName.jadeaddons.mcjtylib": "McJtyLib",
+ "jade.modName.jadeaddons.tconstruct": "Tinkers' Construct",
+ "jadeaddons.create.backtank_air": "Ar: %s/%s",
+ "jadeaddons.deepresonance.id": "ID: %s"
+}

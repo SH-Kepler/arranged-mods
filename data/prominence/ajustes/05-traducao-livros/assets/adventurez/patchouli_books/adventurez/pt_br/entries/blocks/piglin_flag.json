@@ -1,0 +1,17 @@
+{
+ "name": "Bandeira de Piglin",
+ "icon": "adventurez:piglin_flag",
+ "category": "adventurez:block_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:piglin_flag",
+   "link_recipe": false,
+   "text": "A Bandeira de Piglin é um bloco raro, dropado pela Besta Piglin. Ela acalma os Piglins próximos se o jogador se aproximar. 2 min de tempo de recarga."
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

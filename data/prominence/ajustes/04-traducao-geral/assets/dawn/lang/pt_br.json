@@ -1,0 +1,13 @@
+{
+ "chat.fileExplorer.click": "Clique para abrir no Explorador de Arquivos",
+ "commands.export.dynamic.fail.multiplayer": "Você não pode exportar conteúdo dinâmico no multijogador!",
+ "commands.export.fail.already_exists": "Já existe uma pasta para esta exportação! Veja aqui: %s e apague-a se quiser exportar de novo.",
+ "commands.export.fail.unknown": "Algo estranho aconteceu durante a exportação. Para mais informações, confira seus arquivos de log.",
+ "commands.export.start": "Iniciando exportação, espere lag no servidor e alto uso de RAM...",
+ "commands.export.success": "Exportação concluída! Veja os arquivos aqui: %s",
+ "commands.shape.fail.invalid_id": "Não há nenhuma forma configurada com o ID \"%s\"",
+ "commands.shape.fail.too_complex": "A forma configurada é complexa demais para a memória alocada ao jogo. Tente reduzir a complexidade da forma (como a quantidade de processadores) ou aumentar a memória alocada ao jogo.",
+ "commands.shape.fail.too_much": "A forma configurada retornou posições demais para iterar (máx. %s, especificado %s)",
+ "commands.shape.fill.success": "Forma configurada \"%s\" preenchida com sucesso com %sx %s",
+ "modmenu.descriptionTranslation.dawn": "API que facilita a criação de recursos.\nTambém inclui comandos, entidades e ferramentas úteis para criadores."
+}

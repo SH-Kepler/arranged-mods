@@ -1,0 +1,12 @@
+{
+ "name": "Creme",
+ "icon": "croptopia:crema",
+ "category": "croptopia:meals",
+ "pages": [
+  {
+   "type": "patchouli:crafting",
+   "recipe": "croptopia:crema",
+   "text": "Guia de receita."
+  }
+ ]
+}

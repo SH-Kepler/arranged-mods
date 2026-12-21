@@ -1,0 +1,2363 @@
+{
+	autofocus_id: "103203350DABF6BB"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "main_story"
+	group: "3DBADFFDA1FDAD84"
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "eldritch_end:textures/icon/corruption.png"
+		}
+	}
+	id: "33AB3D787DE6F0E5"
+	images: [
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.5d
+			image: "minecraft:block/campfire_fire"
+			rotation: 0.0d
+			width: 2.5d
+			x: -12.240476190476194d
+			y: 1.928571428571452d
+		}
+		{
+			dependency: "7CBAFED315D614C3"
+			height: 2.0d
+			image: "minecraft:block/cobweb"
+			rotation: 0.0d
+			width: 2.0d
+			x: -13.5d
+			y: -1.5d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 1.5d
+			image: "betterend:textures/particle/jungle_spore_1.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.0d
+			image: "endrem:block/ancient_portal_frame_top"
+			rotation: 0.0d
+			width: 2.0d
+			x: -9.470068027210893d
+			y: 2.5d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.5d
+			image: "bosses_of_mass_destruction:textures/particle/magic_circle_23.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.648639455782323d
+			y: 2.0535714285714164d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.0d
+			image: "betternether:block/blackstone_furnace_front_on"
+			rotation: 0.0d
+			width: 2.0d
+			x: -11.970068027210893d
+			y: 4.0d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.5d
+			image: "minecells:textures/mob_effect/frozen.png"
+			rotation: 0.0d
+			width: 2.5d
+			x: -9.470068027210893d
+			y: 5.0d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 1.4954166666666664d
+			image: "prominent:textures/text/dimensionalthreats.png"
+			rotation: 0.0d
+			width: 9.7d
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependency: "7023C0EC0A4686E2"
+			height: 2.0d
+			image: "endrem:textures/backgrounds/advance_back.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.612585034013591d
+			y: 2.0535714285714306d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 1.0d
+			image: "soulsweapons:item/lord_soul_rose"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.647108843537431d
+			y: 5.17738095238095d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 1.0d
+			image: "soulsweapons:item/lord_soul_day_stalker"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.055272108843546d
+			y: 6.218197278911568d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 1.0d
+			image: "soulsweapons:item/lord_soul_white"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.647108843537431d
+			y: 7.17738095238095d
+		}
+		{
+			dependency: "18E337BC1F3F75FD"
+			height: 20.0d
+			image: "prominent:textures/other/tear_in_space.png"
+			rotation: 0.0d
+			width: 24.48979591836735d
+			x: -7.5d
+			y: 10.5d
+		}
+		{
+			dependency: "245E77F81FB78B58"
+			height: 4.901960784313726d
+			image: "eldritch_end:textures/icon/faceless_head.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -4.6869047619047635d
+			y: 14.392857142857153d
+		}
+		{
+			dependency: "7CBAFED315D614C3"
+			height: 2.0d
+			image: "prominent:item/demonic_essence"
+			rotation: 0.0d
+			width: 2.0d
+			x: -10.948979591836732d
+			y: -1.392857142857146d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/night-lich"
+			dependency: "7CBAFED315D614C3"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -15.0d
+			y: -1.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/decaying-king"
+			dependency: "7CBAFED315D614C3"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: -1.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/nether-gauntlet"
+			dependency: "7023C0EC0A4686E2"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: 2.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/night-lich"
+			dependency: "48AADA398DC4E940"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -13.5d
+			y: 4.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/conjunctivius"
+			dependency: "5063E49140A8BB20"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -11.0d
+			y: 6.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/ender-dragon"
+			dependency: "1B76F8D3B54F3FE6"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: 1.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/old-champions-remains"
+			dependency: "383590146CEEB423"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/obsidilith"
+			dependency: "759AA6DD39277704"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/eldritch-eye"
+			dependency: "103203350DABF6BB"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/null"
+			dependency: "4AEBBAD5C5474582"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: 9.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/magus"
+			dependency: "245E77F81FB78B58"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.5d
+			y: 13.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7023C0EC0A4686E2"]
+			description: [
+				"&eNível Recomendado: 15"
+				""
+				"&7&oO Gauntlet, outrora o vigilante atento e primeiro arauto do Nether, agora sucumbiu ao abraço sombrio do Vazio. Escravizado como um dos arautos do Vazio, ele agora ameaça o próprio reino com sua destruição."
+				""
+				"&7&oVocê encontrará o Gauntlet trancado em uma prisão monolítica. Estilhace o olho dele e libertará a criatura agora corrompida."
+				""
+				""
+				"&8Inglês"
+				"{@pagebreak}"
+				"&eNível Recomendado: 15"
+				""
+				"&7&oO Guantelete, outrora o vigilante e primeiro arauto do Nether, agora sucumbiu ao abraço sombrio do Vazio. Escravizado como um de seus arautos, ele ameaça com a destruição o próprio reino, o Nether."
+				""
+				"&7&oVocê pode encontrar o Guantelete trancado dentro de uma prisão monolítica. Quebre o olho dele e libertará a fera agora corrompida."
+				""
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			id: "1B76F8D3B54F3FE6"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					id: "466ECA697E5C8AD1"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7D169777B9E97386"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "3E8C67962908DCE1"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 3 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:t3_trinket_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02C6DBCB367222B8"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "bosses_of_mass_destruction:nether/gauntlet_defeat"
+					auto: "invisible"
+					criterion: ""
+					id: "483BB4591A5E3C91"
+					title: "Através do Gauntlet"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/guantlet.png"
+					}
+				}
+				id: "0F843C913D775125"
+				title: "Mate o Gauntlet do Nether"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &cGauntlet, Primeiro Arauto do Nether"
+			x: -12.204761904761916d
+			y: 2.3214285714285765d
+		}
+		{
+			dependencies: ["7CBAFED315D614C3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&eNível Recomendado: 10"
+				"&cMais indicado para ataque à distância"
+				""
+				"&7&oAs almas há muito falecidas de todos os reis do Reino de Ly'rell foram ressuscitadas e corrompidas por uma força desconhecida, e agora formam um único monstro chamado Lich Noturno."
+				""
+				"&7&oO Lich Noturno habita a superfície do Overworld. Procure por ele nos biomas mais frios, entre os restos de uma torre quebrada."
+				""
+				"&7&oPara encontrar essa estrutura, use Estrelas de Alma, dropadas por criaturas mortas-vivas, que o guiarão até a torre."
+				""
+				"&eDica: &7Este é um chefão à distância. Use uma montaria voadora se for corpo a corpo, ou um arco como arma secundária!"
+				""
+				"&8Inglês"
+				"{@pagebreak}"
+				"&eNível Recomendado: 10"
+				"&cRecomendado para Arqueiros e Magos."
+				""
+				"&7&oAs almas dos antigos reis do Reino de Ly'rell, falecidos há muito tempo, foram ressuscitadas e corrompidas por uma força desconhecida, formando um grande monstro agora conhecido como o Lich Noturno."
+				""
+				"&7&oNos biomas mais frios, no topo dos restos de uma grande torre quebrada, eles jazem aprisionados."
+				""
+				"&7&oPara encontrar essa estrutura, use as Estrelas de Alma, dropadas por criaturas mortas-vivas, que o guiarão até a torre."
+				""
+				"&eDica: &7Este chefão ataca à distância. Use uma montaria voadora se for corpo a corpo, ou um arco como arma secundária!"
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/boss_icons/night_lich.png"
+				}
+			}
+			id: "49C9DC2F3D131A14"
+			rewards: [
+				{
+					id: "347448D4FD9CD997"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "5F09631C2FF6849A"
+					item: "things:hardening_catalyst"
+					type: "item"
+				}
+				{
+					id: "5B17EB28419D8EE6"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Marium's Weaponry Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:mariums_weaponry_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "bosses_of_mass_destruction:adventure/night_lich_defeat"
+					auto: "invisible"
+					criterion: ""
+					id: "28AB4863E6771A96"
+					title: "Vencedor da Noite"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [
+				{
+					count: 4L
+					id: "3B40E2130DDD7AD3"
+					item: "bosses_of_mass_destruction:soul_star"
+					title: "&dObtenha pelo menos 4 Estrelas de Alma e use-as para encontrar a Torre do Lich Noturno, depois use-as nos Pedestais"
+					type: "item"
+				}
+				{
+					entity: "bosses_of_mass_destruction:lich"
+					icon: "bosses_of_mass_destruction:mob_ward"
+					id: "3B2643FC0AFF3B8B"
+					title: "&9Derrote o Lich Noturno"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "&f &9O Lich Noturno, Rei de Todos os Reis"
+			x: -13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["48AADA398DC4E940"]
+			description: [
+				"&eNível Recomendado: 25"
+				""
+				"&7O Golem de Pedra Negra, o último Arauto do Nether, é uma criatura formidável que pode ser invocada por meio de seu ritual dentro do Nether."
+				""
+				"&7Construa uma plataforma 9x9 de qualquer tipo de Pedra Negra, com Suportes de Pedra Negra Polida Talhada no meio de cada lado."
+				"&7Coloque um fragmento de pedra negra dourada sobre cada suporte para iniciar o ritual."
+				""
+				"[ \"Veja mais na \", { \"text\": \"aba do Nether.\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"5C67FB6AB484E924\" } } ]"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 25"
+				""
+				"&7O Golem de Pedra Negra, o último Arauto do Nether, é um golem formidável que pode ser invocado por meio de seu próprio ritual dentro do Nether."
+				""
+				"&7Construa uma plataforma de 9x9 usando qualquer tipo de Pedra Negra, com suportes de Pedra Negra Polida Talhada no meio de cada lado."
+				"&7Coloque um fragmento de pedra negra dourada sobre cada suporte para iniciar o ritual."
+				""
+				"&8Espanhol"
+			]
+			id: "5063E49140A8BB20"
+			rewards: [
+				{
+					id: "692FA0E0AC7B298F"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "365D3A6A691F099B"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "624F3B98F9A601A1"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "104172CD740809C7"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "adventurez:blackstone_golem_advancement"
+					auto: "invisible"
+					criterion: ""
+					id: "52E6EEDE66A8A92E"
+					title: "Golem de Pedra Negra"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "adventurez:blackstone_golem"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/blackstone_golem.png"
+					}
+				}
+				id: "5663873E5843130D"
+				title: "Mate o Golem de Pedra Negra"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &cO Golem de Pedra Negra"
+			x: -11.949829931972808d
+			y: 4.00595238095238d
+		}
+		{
+			dependencies: ["383590146CEEB423"]
+			description: [
+				"&eNível Recomendado: 35"
+				""
+				"&7Os Restos do Velho Campeão podem ser encontrados em seu túmulo, escondido no subsolo do Overworld. Essa figura esquelética, que já foi um grande campeão, agora foi possuída por outro ser. "
+				""
+				"&8Seus ataques giram em torno de estar protegido, alternando entre posturas de escudo e ataques."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 35"
+				""
+				"&7Os Restos do Velho Campeão são encontrados em seu túmulo, oculto no subsolo do Overworld. Essa figura esquelética, que já foi um grande campeão, foi possuída por outro ser."
+				""
+				"&8Seus ataques giram em torno de estar protegido, alternando entre posturas defensivas e ataques."
+				""
+				"&8Espanhol"
+			]
+			id: "759AA6DD39277704"
+			rewards: [
+				{
+					id: "09826DC6C54E3B82"
+					item: {
+						Count: 1
+						id: "simplyswords:runic_greataxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E37D66FCBBFD2D7"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "52BC5C50CEF6CA0F"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "soulsweapons:draugr_boss"
+					auto: "invisible"
+					criterion: ""
+					id: "5E0A639DFB387CD5"
+					title: "Sonâmbulo Inquieto"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "soulsweapons:draugr_boss"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/the_fallen_icon.png"
+					}
+				}
+				id: "2C3EE780FC4E8C0E"
+				title: "&7Derrote os Restos do Velho Campeão"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &9Os Restos de um Velho Campeão"
+			x: -7.470068027210893d
+			y: 4.0d
+		}
+		{
+			dependencies: ["759AA6DD39277704"]
+			description: [
+				"&eNível Recomendado: 40"
+				""
+				"&7Obsidilith, o monólito vivo, é o pilar da influência do vazio no End."
+				""
+				"&7Localizado em sua própria plataforma, uma estrutura gigantesca e sobrenatural que flutua no End. Para fazê-lo surgir, use um olho de ender no topo da plataforma."
+				""
+				"&eDica:&7 Leve uma picareta!"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 40"
+				""
+				"&7Obsidilith, o monólito vivo, é o pilar da influência do vazio no End."
+				""
+				"&7Localizado em sua própria plataforma, uma estrutura gigantesca e estranha que flutua no End. Para invocá-lo, use um olho de ender no topo da plataforma."
+				""
+				"&eDica: &7Leve uma picareta!"
+				""
+				"&8Espanhol"
+			]
+			id: "103203350DABF6BB"
+			rewards: [
+				{
+					id: "0BCA9A9F79729399"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "40F2B08C36A0CE8B"
+					item: "bosses_of_mass_destruction:mob_ward"
+					type: "item"
+				}
+				{
+					id: "0570B3A44D8F91AA"
+					item: "bosses_of_mass_destruction:levitation_block"
+					type: "item"
+				}
+				{
+					id: "2DDF9907F58C329F"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					advancement: "bosses_of_mass_destruction:end/obsidilith_defeat"
+					auto: "enabled"
+					criterion: ""
+					id: "4E14B5077DDF90C9"
+					title: "Obliterador de Obsidiana"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "bosses_of_mass_destruction:obsidilith"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/obsidilith.png"
+					}
+				}
+				id: "722BFEAA5498B1FC"
+				title: "Mate o &5Obsidilith"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &dPilar do Vazio, Obsidilith"
+			x: -7.470068027210893d
+			y: 2.0d
+		}
+		{
+			dependencies: ["103203350DABF6BB"]
+			description: [
+				"&eNível Recomendado: 50"
+				""
+				"&7A essência bruta do End, o \"Olho de Ender\", foi corrompida pela presença do vazio e transformada em uma criatura horrenda. Agora ela precisa ser salva da influência do vazio para restabelecer o equilíbrio na dimensão agora desolada."
+				""
+				"&7O Olho só pode ser invocado em um Santuário do Olho. O Santuário é construído com uma base de plataforma de obsidiana 5×5 e uma camada central de 3×3 de obsidiana chorosa. Nos quatro cantos, é preciso colocar uma barra do end. No topo do santuário, você deve sacrificar o ovo de dragão. O Olho só pode ser chamado na dimensão do End."
+				""
+				"{image:a_overrides:textures/quests/indication/eye_shrine.png width:200 height:120 align:1}"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 50"
+				""
+				"&7A essência pura do End, o \"Olho de Ender\", foi corrompida pela presença do vazio e transformada em uma criatura horrorosa. Agora ela precisa ser salva dessa influência maligna para restabelecer o equilíbrio na dimensão agora desolada."
+				""
+				"&7O Olho só pode ser invocado em um Santuário do Olho. O Santuário é construído sobre uma plataforma de obsidiana de 5x5 e uma camada central de obsidiana chorosa de 3x3. Em cada um dos quatro cantos, deve-se colocar uma barra do end. No topo do santuário, você deverá sacrificar o ovo de dragão. O Olho só pode ser invocado na dimensão do End."
+				""
+				"{image:a_overrides:textures/quests/indication/eye_shrine.png width:200 height:120 align:1}"
+				""
+				"&8Espanhol"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "a_overrides:textures/quests/icon/the_eldritch_eye.png"
+				}
+			}
+			id: "0E567E587E669BED"
+			rewards: [
+				{
+					id: "5E60883C821CB3E5"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "73120B643C6ABF1C"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "169BCF5304D7C2A1"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					id: "397707E437B10320"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:t4_trinket_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "prominent:voids_invasion/killed_eye"
+					auto: "invisible"
+					criterion: ""
+					id: "0E1DE38FD263B0DE"
+					title: "O Olho Final"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "eldritch_end:eye"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "a_overrides:textures/quests/icon/the_eldritch_eye.png"
+					}
+				}
+				id: "5A3673477EA57892"
+				title: "Mate o Olho Sobrenatural"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &dO Olho Sobrenatural"
+			x: -3.6384353741496867d
+			y: 2.030612244897938d
+		}
+		{
+			dependencies: ["5063E49140A8BB20"]
+			description: [
+				"&eNível Recomendado: 30"
+				""
+				"&7Este olho gigante é o vigia eterno da Prisão dos Condenados, residindo em seu próprio Covil nas profundezas da Prisão."
+				""
+				"&7Para desafiá-lo, você deve primeiro obter uma Runa de Vinha no Passeio dos Condenados. Com essa runa, ganhe acesso ao Covil e enfrente o olho em batalha."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 30"
+				""
+				"&7Este olho gigante serve como o vigia eterno da Prisão dos Condenados, residindo em seu próprio Covil, nas profundezas da Prisão."
+				""
+				"&7Para desafiá-lo, primeiro você deve obter uma Runa de Vinha, obtida no Passeio dos Condenados. Com essa runa, acesse o Covil e enfrente o olho em batalha."
+				""
+				"&8Espanhol"
+			]
+			id: "383590146CEEB423"
+			rewards: [
+				{
+					id: "74C32AE494757CF7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1F3AF87B2C2E9CB1"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "7237C0B7606FEE11"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "minecells:conjunctivius"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/conjuctivius.png"
+					}
+				}
+				id: "009152F0C0BE39FA"
+				title: "Derrote Conjunctivius"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &9Conjuctivius, Vigia da Prisão"
+			x: -9.470068027210893d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1B76F8D3B54F3FE6"]
+			description: [
+				"&eNível Recomendado: 20"
+				""
+				"&7&oJean, outrora uma nobre e grandiosa dragoa esmeralda, sucumbiu aos tentáculos sombrios do Vazio. Agora corrompida e consumida pela ira do Vazio, ela habita o coração do End, e hoje é conhecida como a Dragoa do Ender."
+				""
+				"&7&oEla não é tarefa simples, pois o Vazio lhe concedeu poderes formidáveis, movidos por uma fúria forte e insaciável conhecida como o Ender."
+				""
+				"&7&oPara destravar o antigo portal para o End, você deve procurar doze dos dezesseis olhos únicos. Esses olhos estão espalhados pela vasta extensão do Overworld e pelas profundezas ardentes do Nether."
+				""
+				"&8Inglês"
+				"{@pagebreak}"
+				"&eNível Recomendado: 20"
+				""
+				"&7&oJean, a nobre e grandiosa dragoa esmeralda, sucumbiu às garras sombrias do Vazio. Agora corrompida e consumida pela ira dele, ela ronda o coração do End, hoje conhecida como a Dragoa do Ender."
+				""
+				"&7&oEla não é um desafio simples, pois o Vazio lhe concedeu poderes formidáveis, movidos por uma fúria forte e insaciável conhecida como o Ender."
+				""
+				"&7&oPara destravar o antigo portal para o End, você deve procurar doze dos dezesseis olhos únicos. Esses olhos estão espalhados pela vasta extensão do Overworld e pelas profundezas ardentes do Nether."
+				""
+				"&8Espanhol"
+			]
+			id: "48AADA398DC4E940"
+			rewards: [
+				{
+					id: "544D6EE6AB75D837"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3437FBE6631BF571"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					id: "39AAC0CCD8746B5F"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "05C94CD2F3BBBF9B"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Tier 4 Trinket Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:t4_trinket_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "71E0F64FB8098A44"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "minecraft:end/kill_dragon"
+					auto: "enabled"
+					criterion: ""
+					icon: "prominent:knowledge_scroll"
+					id: "22CAB1338EDA493A"
+					title: "&eDestrave os Níveis 21-50"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:textures/boss_icons/dragon.png"
+					}
+				}
+				id: "028D2778B20852AA"
+				title: "Mate o Dragão do Ender"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &dJean, a Dragoa Caída"
+			x: -9.470068027210893d
+			y: 2.5d
+		}
+		{
+			dependencies: ["214E47AB3004E7D3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&o&7\"Flameborn, desejo-lhe a melhor sorte em sua jornada rumo a esta terra desconhecida."
+				""
+				"&o&7Eu o informarei de qualquer novidade por meio deste livro. Lembre-se também de ler os outros guias e informações escritos pelo Flameborn anterior."
+				""
+				"&o&7Não os procure imediatamente. Certifique-se de estar bem preparado, pois não sabemos a força deles."
+				""
+				"&o&7Não é necessário ir atrás dos dois; basta me trazer informações sobre um deles, e isso será suficiente para saber o que realmente está acontecendo."
+				""
+				"&7&8- S'kellak"
+			]
+			hide_until_deps_complete: false
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "7CBAFED315D614C3"
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "&8[Clique para ler mais]"
+			tasks: [{
+				id: "444189B4E513644B"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&6&lPrólogo: &e&lOs Reis Caídos"
+			x: -12.234693877551024d
+			y: -3.464285714285708d
+		}
+		{
+			dependencies: ["0E567E587E669BED"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&eViaje até Vaaz e encontre S'kellak na Sala do Trono"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eViaje até Vaaz e encontre S'kellak na Sala do Trono."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:item/skellak_spawn_egg"
+				}
+			}
+			id: "63A18694A9470D66"
+			rewards: [{
+				advancement: "prominent:molten_core"
+				auto: "enabled"
+				criterion: ""
+				icon: "prominent:molten_core"
+				id: "1D40A53ECB061059"
+				title: "&6O Núcleo Derretido"
+				type: "advancement"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "&8[Clique para ler mais]"
+			tasks: [{
+				icon: "prominent:flameborn_stone"
+				id: "10A54494875097FE"
+				title: "Use a Pedra Flameborn e encontre S'kellak"
+				type: "custom"
+			}]
+			title: "&eRecompensa de S'kellak"
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0E567E587E669BED"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7A Essência do Ender foi derrotada, mas sua essência escapou do vazio, e uma fenda se formou no End. Algo está chegando."
+				""
+				"&7No fundo do End, vozes estranhas agora sussurram &8&o\"O Rei de Amarelo está próximo\"&r."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&7A Essência do Ender foi derrotada, mas sua essência escapou do vazio, e uma fenda se formou no End. Algo está se aproximando."
+				""
+				"&7No fundo do End, vozes estranhas agora sussurram &8&o\"O Rei de Amarelo se aproxima\"&r."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "18E337BC1F3F75FD"
+			rewards: [{
+				id: "2C782D1FC3BF8165"
+				item: "prominent:music_disc_festivities"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história]"
+			tasks: [{
+				id: "25E42BD5FCDFACD1"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&6&lCapítulo II:&e Um Novo End"
+			x: -2.4676870748299393d
+			y: 5.377380952380989d
+		}
+		{
+			dependencies: ["18E337BC1F3F75FD"]
+			description: [
+				"&eA invasão foi contida, por enquanto.&r"
+				""
+				"&6\"Devemos nos preparar para o que vem pela frente — uma nova forma de magia que desconhecemos, chamada corrupção. Vou em busca de um novo material que possa nos dar uma chance contra ela."
+				""
+				"&6Quanto a você, aquele núcleo derretido não passa de um recipiente. Você precisará das essências de seres ancestrais. Uma vez dominadas, essas essências o capacitarão a forjar os formidáveis artefatos. Sua missão é obtê-las.\" &e&oexplicou S'kellak."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eA invasão foi contida, por enquanto.&r"
+				""
+				"&6\"Devemos nos preparar para o que vem pela frente — uma nova forma de magia que desconhecemos, chamada corrupção. Irei em busca de um novo material que possa nos dar uma chance contra ela."
+				""
+				"&6Quanto a você, aquele Núcleo Derretido não passa de um recipiente. Você precisará das essências de seres ancestrais. Uma vez dominadas, essas essências o capacitarão a forjar armas de artefato. Sua missão é obtê-las.\" &e&oexplicou S'kellak."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "spell_power:textures/mob_effect/critical_damage.png"
+				}
+			}
+			id: "777FC868034D4BA5"
+			rewards: [{
+				id: "14BC34CA5ACF9748"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[Clique para ler a história]"
+			tasks: [{
+				id: "308FF619B83911E7"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&eUm Poder Desconhecido"
+			x: -3.6511904761904717d
+			y: 6.250000000000007d
+		}
+		{
+			dependencies: ["777FC868034D4BA5"]
+			description: [
+				"&eNível Recomendado: 50"
+				""
+				"&7O Monarca do Caos, fonte da maior parte das desgraças, guarda uma poderosa essência demoníaca."
+				""
+				"&7Para invocar o monarca, você deve obter um fragmento de incerteza e usá-lo em um Pedestal de Pedra Negra."
+				""
+				"&7Por sua natureza, ele terá ataques e efeitos imprevisíveis sobre você e o que está ao seu redor."
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:demon_essence"
+			id: "45A926EF078F465E"
+			rewards: [
+				{
+					id: "4FF3029DF16C29F1"
+					item: "prominent:demon_essence"
+					type: "item"
+				}
+				{
+					id: "79CB012999BF6FF3"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&7Cheio de ódio e corrupção."
+			tasks: [
+				{
+					entity: "soulsweapons:chaos_monarch"
+					icon: {
+						Count: 1
+						id: "soulsweapons:chaos_crown"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "277B6B1BC747DB9D"
+					title: "&7Derrote &cO Monarca do Caos"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "75385D410EEB02D4"
+					item: "soulsweapons:blackstone_pedestal"
+					title: "Obtenha um Pedestal de Pedra Negra"
+					type: "item"
+				}
+				{
+					id: "42B1D124D2C1C05C"
+					item: "soulsweapons:shard_of_uncertainty"
+					title: "Obtenha um Fragmento de Incerteza"
+					type: "item"
+				}
+			]
+			title: "&cEssência Demoníaca"
+			x: -5.186904761904778d
+			y: 5.285714285714285d
+		}
+		{
+			dependencies: ["777FC868034D4BA5"]
+			description: [
+				"&eNível Recomendado: 50"
+				""
+				"&7Ao usar a Essence of Eventide no Antigo Altar da Lua, você devolverá o verdadeiro herdeiro ao seu corpo original. Isso resultará na invocação do Ícone Caído, uma versão feroz e fortalecida do Cavaleiro Retornado, com uma segunda fase rápida e perigosa. Quando invocado, ele aplicará Fraqueza, Náusea e Lentidão a quem estiver por perto."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 50"
+				""
+				"&7Ao usar a Essence of Eventide no Antigo Altar Lunar, você devolverá o verdadeiro herdeiro ao seu corpo original. Isso resultará na invocação do Ícone Caído, uma versão feroz e mais forte do Antigo Campeão, com uma segunda fase rápida e perigosa. Quando invocado, ele aplicará Fraqueza, Náusea e Lentidão a quem estiver por perto."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:glory_essence"
+			id: "7C7838CB12D2C972"
+			rewards: [
+				{
+					id: "114FBE48AC53C28D"
+					item: "prominent:glory_essence"
+					type: "item"
+				}
+				{
+					id: "301A8E41E98B7A3D"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&7De quem outrora foi um campeão"
+			tasks: [{
+				entity: "soulsweapons:moonknight"
+				icon: "soulsweapons:iron_skull"
+				id: "433CB31E80566625"
+				title: "Derrote o &dÍcone Caído"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&6Essência da Glória"
+			x: -5.579761904761909d
+			y: 6.214285714285722d
+		}
+		{
+			dependencies: ["777FC868034D4BA5"]
+			description: [
+				"&eNível Recomendado: 50"
+				""
+				"&7É preciso usar a Trompa de Concha, encontrada no Oceano Congelado Profundo. Chame-a no Labirinto de Gelo, perto da água."
+				""
+				"&7Ao lutar, ela deve ser enfraquecida, ou então não morrerá.&r"
+				""
+				"[ \"Siga \", { \"text\": \"esta missão para mais instruções\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"60DC316BF3D62742\" } }, \" para progredir.\" ]"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 50"
+				""
+				"&7Você deve usar a Trompa encontrada no Oceano Congelado Profundo. Chame-a no Labirinto de Gelo, perto da água."
+				""
+				"&7Ao lutar, ela deve ser enfraquecida, ou então não cairá."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:wrath_essence"
+			id: "569B422A5AE03E53"
+			rewards: [
+				{
+					id: "15234597F3615533"
+					item: "prominent:wrath_essence"
+					type: "item"
+				}
+				{
+					id: "4D3FB39B7963C4F1"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&7Do espírito de uma grande líder"
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				icon: "aquamirae:shell_horn"
+				id: "0A7FC00545E75EB6"
+				title: "&7Derrote o &dFantasma da Capitã Cornelia"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&bEssência da Ira"
+			x: -5.1869047619047635d
+			y: 7.142857142857146d
+		}
+		{
+			dependencies: ["5472D472A72B4DB9"]
+			description: [
+				"&7A semente primitiva da criação, o &9Abismo Primordial&7 é a região mais influenciada pelos horrores cósmicos. É uma terra corrompida, com sua própria espécie de vida corrompida, conhecida como as &9aberrações&7."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&7A semente primitiva da criação, o &9Abismo Primordial&7, tem a maior influência dos horrores cósmicos. É uma terra corrompida com sua própria forma de vida corrupta, conhecida como as &9aberrações&7."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_visible: true
+			icon: "eldritch_end:abysmal_fronds"
+			id: "601BDBA6DF073CB0"
+			rewards: [
+				{
+					id: "20AF3FB04172CD7D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7D147DFCB62331BF"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				biome: "eldritch_end:primordial_abyss"
+				icon: "eldritch_end:abysmal_fronds"
+				id: "5849FCE25177F4E9"
+				title: "Visite o Abismo Primordial"
+				type: "biome"
+			}]
+			title: "&9O Abismo Primordial"
+			x: 0.276360544217674d
+			y: 5.945238095238103d
+		}
+		{
+			dependencies: ["5472D472A72B4DB9"]
+			description: [
+				"&7Os ermos hasturianos são uma terra desolada cheia de espinhos conhecidos como &ePicos da Espiral&7. Alguns desses picos contêm um metal desconhecido, abençoado por Hastur. Pode ser a melhor forma de lutar contra a corrupção."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&7O deserto hasturiano é uma terra desolada cheia de picos conhecidos como &ePicos da Espiral&7. Alguns desses picos contêm um metal desconhecido, abençoado por Hastur. Pode ser a melhor forma de lutar contra a corrupção."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_visible: true
+			icon: "eldritch_end:hasturian_moss"
+			id: "2500331DBBD67515"
+			rewards: [
+				{
+					id: "652F23E5179D282C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "26BC7C66C6002DA0"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.2d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				biome: "eldritch_end:hasturian_wastes"
+				icon: "eldritch_end:hasturian_moss"
+				id: "3C7ECD7B595CB560"
+				title: "Visite os Ermos Hasturianos"
+				type: "biome"
+			}]
+			title: "&6Os Ermos Hasturianos"
+			x: 0.2916666666666643d
+			y: 7.034523809523826d
+		}
+		{
+			dependencies: ["18E337BC1F3F75FD"]
+			description: [
+				"&7Com a derrota de O Olho, o end foi afetado pelas forças superiores do vazio, &dos horrores cósmicos&7. Seres sobrenaturais que carregam corrupção pura nas veias."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				""
+				"&7Com a derrota de O Olho, o End foi afetado pelas forças superiores do vazio, &dos horrores cósmicos&7. Seres ancestrais que carregam corrupção pura nas veias."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "eldritch_end:aberration_heart"
+			id: "5472D472A72B4DB9"
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[Clique para ler a história]"
+			tasks: [{
+				id: "07CED6DB48113EC0"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&eA Influência do Vazio"
+			x: -1.0440476190476247d
+			y: 6.250000000000007d
+		}
+		{
+			dependencies: ["601BDBA6DF073CB0"]
+			description: [
+				"&eAs Aberrações.&7 São criaturas horríveis que vivem no Abismo Primordial. Cuidado com elas: quando acertam você, aplicam &9corrupção&7, que é acumulativa. Você não quer ser atingido várias vezes."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eAs Aberrações.&7 São criaturas horríveis que habitam o Abismo Primordial. Cuidado com elas: quando acertam você, aplicam &9corrupção&7, que é acumulativa. Você não quer ser atingido várias vezes."
+				""
+				"&8Espanhol"
+			]
+			id: "250AEC20271670DC"
+			rewards: [
+				{
+					id: "74384560D55D0246"
+					item: "eldritch_end:aberration_heart"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7F7158B6AE0A9C1E"
+					item: "eldritch_end:aberration_limb"
+					type: "item"
+				}
+				{
+					id: "6B18659A64643BC2"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "eldritch_end:aberration"
+				icon: "eldritch_end:aberration_limb"
+				id: "5320BD9556152B9B"
+				title: "&8Elimine as aberrações"
+				type: "kill"
+				value: 50L
+			}]
+			title: "&eEliminando as Aberrações"
+			x: 1.577380952380942d
+			y: 5.932482993197297d
+		}
+		{
+			dependencies: ["2500331DBBD67515"]
+			description: [
+				"&7O metal dos Picos da Espiral, &2Etyr&7, tem um atributo único: é &2resistente à corrupção&7. Poderíamos usar esse metal para impedir que os horrores cósmicos corrompam o end."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&7O metal dos Picos da Espiral, &2Etyr&7, tem uma propriedade única: é &2resistente à corrupção&7. Poderíamos usar esse metal para impedir que os horrores cósmicos corrompam o End."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_visible: true
+			id: "40BF64AA85FF6010"
+			rewards: [
+				{
+					id: "4C9534C42B2996FE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1CDAA49449A21A15"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				id: "3E1F65C1ABAE9FCB"
+				item: "eldritch_end:etyr_ingot"
+				type: "item"
+			}]
+			title: "&2A Luta Contra a Corrupção"
+			x: 1.577380952380942d
+			y: 7.054931972789134d
+		}
+		{
+			dependencies: ["6EEFBD329C02E34A"]
+			description: [
+				"&6\"Vamos começar os preparativos para a invocação."
+				""
+				"&6Primeiro, precisaremos de um pedestal de invocação.\" &e&oexplicou S'kellak."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&6\"Vamos começar os preparativos para a invocação."
+				""
+				"&6Primeiro, precisaremos de um pedestal de invocação.\" &e&oexplicou S'kellak."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "4AEBBAD5C5474582"
+			rewards: [
+				{
+					id: "4FEB878C30483E7D"
+					type: "xp"
+					xp: 175
+				}
+				{
+					id: "0C41207DC801BC52"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				id: "09F7148E11D7AB38"
+				item: "archon:summoning_pedestal"
+				type: "item"
+			}]
+			title: "&eO Aprisionamento do Vazio"
+			x: -3.9700680272108926d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4AEBBAD5C5474582"]
+			description: [
+				"&6\"Não há nada mais durável para isso do que a pedra-cinza, forjada diretamente nas profundezas de Vaaz. Isso deve bastar para aprisionar a essência dele, mas temo não saber o que você poderá desencadear no processo\" &e&odisse S'kellak"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&6\"Não há nada mais durável para isso do que a pedra-cinza, forjada diretamente nas profundezas de Vaaz. Isso deve bastar para aprisionar a essência dele, mas temo não saber o que você poderá desencadear no processo.\" &e&odisse S'kellak."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			icon: "prominent:empty_vessel"
+			id: "3FEF5FC9AB6C6AAE"
+			rewards: [{
+				id: "471E486F532A0EEA"
+				item: "prominent:empty_vessel"
+				type: "item"
+			}]
+			shape: "octagon"
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				id: "28BE3CCC9574A4ED"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&eO Recipiente"
+			x: -6.970068027210893d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3FEF5FC9AB6C6AAE"]
+			description: [
+				"&6\"Ele está esperando por você. Leve aquele pedestal ao End e coloque duas essências do end, uma pérola do ender e um cristal do end. Prepare-se e não se esqueça de aprisioná-lo. Você tem a minha bênção, criança.\" &e&odisse S'kellak"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&6\"Ele está esperando por você. Leve aquele pedestal ao End e coloque duas essências do End, uma pérola do ender e um cristal do End. Prepare-se e não se esqueça de aprisioná-lo. Você tem a minha bênção, meu jovem.\" &e&odisse S'kellak."
+				""
+				"&8Espanhol"
+			]
+			icon: "archon:end_essence"
+			id: "173314BDF690683E"
+			rewards: [
+				{
+					id: "0C4C0CE22BAC24C1"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "08148C17CC7568EA"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [
+				{
+					count: 2L
+					id: "1920BD6A823B9D7E"
+					item: "archon:end_essence"
+					type: "item"
+				}
+				{
+					id: "38594AAF825AD872"
+					item: "minecraft:end_crystal"
+					type: "item"
+				}
+				{
+					id: "6F816197EE03C601"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+			]
+			title: "&eUm Ritual Sinistro"
+			x: -9.470068027210893d
+			y: 11.0d
+		}
+		{
+			dependencies: ["173314BDF690683E"]
+			description: [
+				"&7No fundo da fenda do end, é possível ver um ser do tamanho de um humano lançando um feitiço desconhecido. Seu ritual poderá interrompê-lo e forçá-lo a vir até você."
+				""
+				"&7Null é um chefão poderoso e ágil: ele se teletransporta toda vez que você o acerta e invoca lacaios para atacá-lo. Nunca pare de atacá-lo, ou ele se curará."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&7No fundo da fenda do End, é possível ver uma figura do tamanho de um humano lançando um feitiço desconhecido. Seu ritual poderá interrompê-lo e obrigá-lo a enfrentar você."
+				""
+				"&7Null é um chefão poderoso e ágil: ele se teletransporta toda vez que você o acerta e invoca lacaios para atacá-lo. Não deixe de atacá-lo, ou ele se curará."
+				""
+				"&8Espanhol"
+			]
+			icon: "mcda:upgrade_core_void"
+			id: "67DD847F1737097C"
+			rewards: [
+				{
+					id: "14CE356155EABB81"
+					item: "prominent_ost:music_disc_time_flows"
+					type: "item"
+				}
+				{
+					id: "4B3C8DF6DCE47A91"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "77D96FCD6F20B4E8"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.45d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "archon:null"
+				icon: "powah:ender_core"
+				id: "1A0B9A7E5B466268"
+				title: "&dInvoque e Derrote Null"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &dNull, Essência do Vazio"
+			x: -11.570068027210892d
+			y: 9.975d
+		}
+		{
+			dependencies: ["18E337BC1F3F75FD"]
+			description: [
+				"&6\"Isso ainda não acabou. Aquilo não passava de uma sombra, e agora, com essa fenda, temo que não conseguiremos fazer isso."
+				""
+				"&r&6A menos que... usemos o próprio poder deles contra eles. Poderíamos aprisionar um dos arautos do vazio dentro de um recipiente e, com ele, reunir o poder deles. Mas antes, faça para si uma arma melhor; eu farei o recipiente.\"&e&o disse S'kellak."
+				""
+				"&eSiga a linha de missões &cS'kellak's Forge&e para mais informações sobre a forja de armas de artefato."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&6\"Isso ainda não acabou. Aquilo não passava de uma sombra, e agora, com essa fenda, temo que não conseguiremos fazer isso."
+				""
+				"&r&6A menos que... usemos o próprio poder deles contra eles. Poderíamos aprisionar um dos arautos do vazio dentro de um recipiente e, com ele, obter o poder deles. Mas antes, forje para si uma arma melhor; eu farei o recipiente.\"&e&o disse S'kellak."
+				""
+				"&eSiga a linha de missões &cS'kellak's Forge&e para mais informações sobre a criação de armas de artefato."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "6EEFBD329C02E34A"
+			rewards: [
+				{
+					id: "0C0D89333847D8F0"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "17C60BE7957D6B9B"
+					item: "prominent_ost:music_disc_iv"
+					type: "item"
+				}
+				{
+					id: "3C0A05193B0CF55D"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				id: "27B44E04748B6582"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "prominent:artifacts"
+					}
+				}
+				title: "&6Forje seu Artefato"
+				type: "item"
+			}]
+			title: "&eA Fenda do End"
+			x: -2.4700680272108926d
+			y: 8.5d
+		}
+		{
+			dependencies: ["67DD847F1737097C"]
+			description: [
+				"&7&oLogo antes do aprisionamento de Null, ele lançou o feitiço com sucesso. Uma grande criatura monstruosa surgiu da fenda"
+				""
+				"&6\"O Sem Rosto está aqui, outro dos arautos do vazio e a raiz da corrupção\" &e&odisse S'kellak"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&7&oLogo antes do aprisionamento de Null, ele conseguiu lançar o feitiço com sucesso. Uma grande criatura monstruosa surgiu da fenda."
+				""
+				"&6\"O Ignoto está aqui, outro dos arautos do vazio e a origem da corrupção\" &e&odisse S'kellak."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "245E77F81FB78B58"
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				id: "55B2EEFDAFAC3D0C"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&6&lCapítulo III: &eA Face do Vazio"
+			x: -14.5d
+			y: 10.483333333333348d
+		}
+		{
+			dependencies: ["7CD3D2757242817B"]
+			description: [
+				"&eNível Recomendado: 50"
+				""
+				"&7No coração da influência do vazio, o Abismo Primordial, você pode invocar o arauto do vazio, o rosnante ser sem rosto, com seu ritual sombrio, quebrando o coração de uma aberração no centro."
+				""
+				"&6\"Cuidado: apenas o enfraqueça, e tentarei levá-lo até Vaaz para aprisioná-lo por toda a eternidade. O destino dos reinos está em suas mãos.\" &edisse S'kellak"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 50"
+				""
+				"&7No coração da influência do vazio, o Abismo Primordial, você pode invocar o arauto do vazio, o ser ignoto, com seu ritual sombrio, quebrando o coração de uma aberração no centro."
+				""
+				"&6\"Tenha cuidado: apenas o enfraqueça, e tentarei levá-lo até Vaaz para aprisioná-lo por toda a eternidade. O destino dos reinos está em suas mãos.\" &edisse S'kellak."
+				""
+				"&8Espanhol"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "eldritch_end:textures/icon/faceless_head.png"
+				}
+			}
+			id: "69574BA63A9F05E8"
+			rewards: [
+				{
+					count: 5
+					id: "1F536D989D554373"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "12A95E19A6DDC894"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "21B6E7DC9CD2B786"
+					table_id: 8008058263494883425L
+					title: "Transmog Tocado pelo Vazio"
+					type: "choice"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "eldritch_end:the_faceless"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "eldritch_end:textures/icon/faceless_head.png"
+					}
+				}
+				id: "1FC4C638A5DF2AC0"
+				title: "&9Invoque e lute contra O Sem Rosto"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &9&lO Sem Rosto"
+			x: -4.758333333333333d
+			y: 15.607142857142861d
+		}
+		{
+			dependencies: ["245E77F81FB78B58"]
+			description: [
+				"&eNível Recomendado: 50"
+				""
+				"&7Magus, o líder dos Hex, é uma das chaves para o vazio chegar ao Overworld. Ele não foi corrompido, mas é movido por seus próprios interesses e fez um pacto com o vazio."
+				""
+				"&7Ele é um mago poderoso. Sua barreira pode ser fraca contra certos elementos, e o encantamento Julgamento também ajudará a quebrá-la."
+				""
+				"&eUsar magia ou habilidades chamará a atenção dos Hex. Use uma Hexblade no portal deles para viajar ao Oceano de Vidro e use uma Pérola Prismática para invocá-lo."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 50"
+				""
+				"&7Magus, o líder dos Hex, é uma das chaves para o vazio chegar ao Overworld. Ele não foi corrompido, mas é movido por seus próprios interesses e fez um pacto com o vazio."
+				""
+				"&7Ele é um mago poderoso. Sua barreira pode ser fraca contra certos elementos, e o encantamento Julgamento também ajudará a quebrá-la."
+				""
+				"&eUsar magia ou habilidades vai atrair a atenção dos Hex. Use uma Hexblade no portal deles para viajar ao Oceano de Vidro e use uma Pérola Prismática para invocá-lo."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "spellbladenext:item/magus_chest"
+				}
+			}
+			id: "3A8C4B633BAF1EFF"
+			rewards: [
+				{
+					count: 3
+					id: "16E3270F0CFB0F91"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "7E5B66C9E08C7507"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [
+				{
+					entity: "spellbladenext:magus"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "spellbladenext:item/magus_head"
+						}
+					}
+					id: "0B213F812EBAA325"
+					title: "&bDerrote o Arquimago Magus"
+					type: "kill"
+					value: 1L
+				}
+				{
+					dimension: "spellbladenext:glassocean"
+					icon: "archon:water_essence"
+					id: "781DD5C7F6F464F1"
+					title: "&bVisite o Oceano de Vidro"
+					type: "dimension"
+				}
+			]
+			title: "&f &bMagus, o Arquimago"
+			x: -13.18690476190477d
+			y: 12.714285714285708d
+		}
+		{
+			dependencies: ["3A8C4B633BAF1EFF"]
+			description: [
+				"&6\"Para invocar o último arauto, você terá de atravessar a própria magia sombria deles. Faça uma arma nascida da verdadeira corrupção, a Dreadtide, para enlouquecer e atrair os pensamentos sombrios do vazio, os Olhos Onipresentes; precisaremos de 4 deles para o ritual."
+				""
+				"&6Enquanto você faz isso, buscarei mais conhecimento sobre o ritual. Só tenha cuidado para não cair na loucura, pois não há volta.\" &e&odisse S'kellak."
+				""
+				""
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&6\"Para invocar o último arauto, você terá de usar a própria magia sombria deles. Forje uma arma nascida da verdadeira corrupção, a Dreadtide, para enlouquecer e atrair os pensamentos mais sombrios do vazio, os Olhos Onipresentes; precisaremos de 4 deles para o ritual."
+				""
+				"&6Enquanto você faz isso, buscarei mais conhecimento sobre o ritual. Só tenha cuidado para não cair na loucura, pois não há volta.\" &e&odisse S'kellak."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			icon: "eldritch_end:ominous_eye"
+			id: "0A5F7ABD54251511"
+			rewards: [{
+				id: "50729E9131DFED4A"
+				item: "prominent:molten_remnant"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [
+				{
+					count: 4L
+					id: "0EA07F48C91B6FBF"
+					item: "eldritch_end:ominous_eye"
+					title: "&eObtenha 4 Olhos Sinistros dos Olhos Onipresentes"
+					type: "item"
+				}
+				{
+					id: "1224AAF728FE4299"
+					item: {
+						Count: 1
+						id: "simplyswords:dreadtide"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "Forje uma Dreadtide e segure-a "
+					type: "item"
+				}
+			]
+			title: "&eCaminho para a Corrupção: Os Olhos Onipresentes"
+			x: -9.970068027210893d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"0A5F7ABD54251511"
+				"734EDDD8FFBE8BC9"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6\"Encontrei uma das páginas perdidas do Necronomicon; isso deve ajudá-lo com o ritual.\" &e&odisse S'kellak"
+				"{image:eldritch_end:textures/pages/ritual.png width:250 height:175 align:1}"
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&6\"Encontrei uma das páginas perdidas do Necronomicon; isso deve ajudá-lo com o ritual.\" &e&odisse S'kellak."
+				"{image:eldritch_end:textures/pages/ritual.png width:250 height:175 align:1}"
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			icon: "eldritch_end:eldritch_pedestal"
+			id: "7CD3D2757242817B"
+			rewards: [{
+				id: "5ADEB6806C96F673"
+				item: "prominent:molten_remnant"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [
+				{
+					id: "1415FEE0A0DB5355"
+					item: "eldritch_end:eldritch_pedestal"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "49221E02C7030B22"
+					item: "eldritch_end:abysmal_pedestal"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "184864F46C22A6B7"
+					item: "minecraft:black_candle"
+					type: "item"
+				}
+				{
+					biome: "eldritch_end:primordial_abyss"
+					icon: "eldritch_end:abysmal_fronds"
+					id: "25D8F3A16A5D171E"
+					optional_task: true
+					title: "Construa o Ritual no Abismo Primordial"
+					type: "biome"
+				}
+			]
+			title: "&eCaminho para a Corrupção: Ritual da Danação"
+			x: -8.470068027210893d
+			y: 15.0d
+		}
+		{
+			dependencies: ["69574BA63A9F05E8"]
+			description: [
+				"&7O Sem Rosto foi capturado e aprisionado dentro de Vaaz, e S'kellak o interrogou."
+				""
+				"&9\"C' mgepmgah, llll h', c'den ephaiagl ot e'enhe, ymg' ahorna mgah ahf''s nog, ymg' ahorna mgah uh'eog ph'nglui turor\" &e&odisse O Sem Rosto, em uma língua desconhecida"
+				""
+				"&6\"Meu filho, se o que ele diz for verdade, então nossa guerra acabou de começar.\" &e&odisse S'kellak, preocupado."
+				""
+				"&8&oNo fundo do End, a fenda se fecha e um portal sombrio se abre."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&7O Ignoto foi capturado e aprisionado dentro de Vaaz, e S'kellak o interrogou."
+				""
+				"&9\"C' mgepmgah, llll h', c'den ephaiagl ot e'enhe, ymg' ahorna mgah ahf''s nog, ymg' ahorna mgah uh'eog ph'nglui turor\" &e&odisse o Ignoto, em uma língua desconhecida."
+				""
+				"&6\"Meu jovem, se o que ele diz for verdade, então nossa guerra acabou de começar.\" &e&odisse S'kellak, preocupado."
+				""
+				"&8&oNo fundo do End, a fenda se fecha e um portal sombrio se abre."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "minecraft:writable_book"
+			id: "04AF2E026BB918AE"
+			rewards: [
+				{
+					id: "6E74EE6FA0B3D926"
+					item: "prominent_ost:music_disc_convergence"
+					type: "item"
+				}
+				{
+					advancement: "prominent:end_of_voids_invasion"
+					auto: "enabled"
+					criterion: ""
+					id: "085A183D10962F5D"
+					type: "advancement"
+				}
+			]
+			shape: "diamond"
+			subtitle: "&8[Clique para ler a história]"
+			tasks: [{
+				id: "6CD2D01CFB2304DD"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&eO Fim da Invasão"
+			x: -3.008333333333347d
+			y: 15.678571428571402d
+		}
+		{
+			dependencies: ["7CBAFED315D614C3"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&eNível Recomendado: 10"
+				"&cMais indicado para corpo a corpo."
+				""
+				"&7Encontrado no Nether, ele foi amaldiçoado por aqueles que julgava serem seus aliados. Seu reino foi sitiado e caiu sob o mar de lava, e o Rei só pôde assistir, impotente, enquanto sua mente e seu corpo definhavam lentamente."
+				""
+				"&7Agora, ressuscitado por uma força desconhecida, o antigo rei só consegue pensar em vingança."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&eNível Recomendado: 10"
+				"&cRecomendado para corpo a corpo."
+				""
+				"&7Encontrado no Nether, ele foi amaldiçoado por aqueles que pensava serem seus aliados. Seu reino foi sitiado e caiu sob o mar de lava, e o Rei só pôde observar, impotente, enquanto sua mente e seu corpo se desfaziam lentamente."
+				""
+				"&7Agora ressuscitado por uma força desconhecida, aquele que foi rei só consegue pensar em vingança."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "5B31D4D4029F1891"
+			rewards: [
+				{
+					id: "79B0D3F4FFF9781D"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "46825316B1A4F7BC"
+					item: "things:hardening_catalyst"
+					type: "item"
+				}
+				{
+					id: "295AB7155070AA62"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Marium's Weaponry Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:mariums_weaponry_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "soulsweapons:end_of_reigns"
+					auto: "invisible"
+					criterion: ""
+					id: "04B95AE7147438F2"
+					title: "Ah, Que Miséria"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [{
+				entity: "soulsweapons:accursed_lord_boss"
+				icon: "soulsweapons:withered_demon_heart"
+				id: "0F20389F505FF2D8"
+				title: "&cDerrote O Rei Decadente"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&f &cO Rei Decadente"
+			x: -11.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"&eOs chefões da campanha têm seu próprio nível, assim como você, como mostrado no topo do seu inventário."
+				""
+				"&cIsso significa que, se você não tiver nível alto o bastante, não causará dano suficiente para matá-los."
+				""
+				"&7No total, você causará &c10% a menos de dano por nível de diferença&7. Ou seja, se você é nível 45 e o chefão é nível 50, causará apenas 50% do dano total que deveria causar."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "214E47AB3004E7D3"
+			rewards: [{
+				auto: "enabled"
+				icon: "ftbquests:book"
+				id: "73B06E8111436D07"
+				title: "&eDestrave o Capítulo I"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			subtitle: "&8[Clique para ler as informações]"
+			tasks: [{
+				id: "3A4B95414CAC2233"
+				title: "Ok, entendi!"
+				type: "checkmark"
+			}]
+			title: "&cInformação Importante: &eNíveis dos Chefões"
+			x: -12.234693877551024d
+			y: -4.803571428571431d
+		}
+		{
+			dependencies: [
+				"49C9DC2F3D131A14"
+				"5B31D4D4029F1891"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&eEncontre S'kellak em Vaaz para discutir os eventos após os Reis Caídos."]
+			hide_until_deps_complete: true
+			icon: "prominent:skellak_spawn_egg"
+			id: "7907D42E7950D773"
+			rewards: [{
+				advancement: "prominent:level_10"
+				auto: "no_toast"
+				criterion: ""
+				icon: "prominent:knowledge_scroll"
+				id: "5E6DFE7BBF431E38"
+				title: "&eDestrave os Níveis 11-20"
+				type: "advancement"
+			}]
+			subtitle: "&8[Clique para ler mais]"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "prominent:item/flameborn_stone"
+					}
+				}
+				id: "1A9CFBDF10D14168"
+				title: "Use a Pedra Flameborn e encontre S'kellak"
+				type: "custom"
+			}]
+			title: "&eUm Reencontro Preocupante"
+			x: -12.222789115646236d
+			y: -0.1964285714285623d
+		}
+		{
+			dependencies: ["7907D42E7950D773"]
+			description: [
+				"&o&7S'kellak descobriu uma fonte de desequilíbrio nos reinos. Todas as dimensões agora trazem a mácula da horrenda presença do vazio."
+				""
+				"&o&7Criaturas outrora serenas foram deformadas em poderosas aberrações por seu toque corruptor. O destino dos reinos repousa sobre você."
+				""
+				"&8Inglês"
+				""
+				""
+				"{@pagebreak}"
+				"&o&7S'kellak descobriu uma fonte de desequilíbrio nos reinos. Todas as dimensões agora carregam a mácula da horrenda presença do Vazio."
+				""
+				"&o&7As criaturas que antes eram serenas foram retorcidas em poderosas aberrações por seu toque corruptor. O destino dos reinos repousa sobre você."
+				""
+				"&8Espanhol"
+			]
+			hide_until_deps_complete: true
+			icon: "ftbquests:book"
+			id: "7023C0EC0A4686E2"
+			shape: "diamond"
+			size: 1.25d
+			subtitle: "&8[Clique para ler mais]"
+			tasks: [{
+				id: "74DFFCA773E3AF47"
+				title: "Continuar"
+				type: "checkmark"
+			}]
+			title: "&6&lCapítulo I: &eA Invasão do Vazio"
+			x: -12.225170068027204d
+			y: 0.9880952380952479d
+		}
+		{
+			dependencies: ["63A18694A9470D66"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&7Este presente, iluminado pelo poder de S'kellak, significa tanto o triunfo do herói quanto a promessa de proteção contínua aos reinos."
+				""
+				"&8Inglês"
+				""
+				"{@pagebreak}"
+				"&7Este presente, iluminado pelo poder de S'kellak, significa tanto o triunfo do herói quanto uma promessa de proteção contínua aos reinos."
+				""
+				"&8Espanhol"
+			]
+			disable_toast: true
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "prominent:molten_core"
+			id: "45437B8E9AEEF2E5"
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "&8[Clique para ler as indicações]"
+			tasks: [{
+				id: "40A7C0F467FA6D01"
+				item: "prominent:molten_core"
+				type: "item"
+			}]
+			title: "&eO Núcleo Derretido"
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3A8C4B633BAF1EFF"]
+			description: [
+				"&7Chegou a você a notícia de que cerca de 1 em cada 125 Aberrações sofre alguma mutação. As chances são baixas, mas talvez este seja outro método de obter Olhos Sinistros."
+				""
+				"CUIDADO! Esta é uma Missão repetível! Você poderá repetir esta missão quantas vezes precisar/quiser!"
+			]
+			hide_until_deps_complete: true
+			icon: "eldritch_end:aberration_limb"
+			id: "734EDDD8FFBE8BC9"
+			rewards: [
+				{
+					id: "75B1DFBED2F09A2F"
+					item: "eldritch_end:ominous_eye"
+					type: "item"
+				}
+				{
+					id: "16BCCE18B98B0D5C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "&8[Clique para ler a história e as indicações]"
+			tasks: [
+				{
+					entity: "eldritch_end:aberration"
+					icon: "eldritch_end:aberration_spawn_egg"
+					id: "35AF671A9BE7DA4E"
+					title: "&eMate Aberrações"
+					type: "kill"
+					value: 125L
+				}
+				{
+					biome: "eldritch_end:primordial_abyss"
+					icon: "eldritch_end:aberration_limb"
+					id: "55CE199477957984"
+					optional_task: true
+					title: "Visite o Abismo Primordial e lute contra Aberrações"
+					type: "biome"
+				}
+			]
+			title: "&eEstes Olhos terão que servir..."
+			x: -11.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["6EEFBD329C02E34A"]
+			description: ["&7Redefinir a árvore de habilidades de Artefato pode ser feito com o Pergaminho Primordial, semelhante ao Pergaminho do Conhecimento. Você precisará comprar este item do próprio &6S'kellak&7 usando um Troféu de Pedra-cinza."]
+			id: "70718BBE282CD31E"
+			rewards: [{
+				id: "3907E20CB6E46FB3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "&8[Clique para ler as indicações]"
+			tasks: [{
+				consume_items: false
+				icon: "prominent:primordial_scroll"
+				id: "6A356B39F61C978E"
+				item: "prominent:primordial_scroll"
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "&eRedefinindo seu Conhecimento de Artefato"
+			x: -1.5d
+			y: 9.5d
+		}
+	]
+	title: " Invasão do Vazio"
+}

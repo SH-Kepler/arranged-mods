@@ -1,0 +1,17 @@
+{
+ "name": "Canalizador",
+ "icon": "archon:channeler",
+ "category": "archon:mana",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "item": "archon:channeler",
+   "text": "O Canalizador é um item essencial que permite canalizar mana para blocos, resultando em itens específicos. A canalização exige quantidades diferentes de mana por receita, e os itens produzidos servem para fins diferentes. Para ver todas as receitas de canalização, recomenda-se usar o REI."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "archon:channeler"
+  }
+ ]
+}

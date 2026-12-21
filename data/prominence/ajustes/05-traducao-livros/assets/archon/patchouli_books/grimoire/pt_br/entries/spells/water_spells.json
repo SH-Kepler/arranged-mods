@@ -1,0 +1,37 @@
+{
+ "name": "Magias de Água",
+ "icon": "archon:freeze_tome",
+ "category": "archon:spells",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As magias de água podem ser encontradas em Ruínas Oceânicas ou pescando"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Escudo Aquático",
+   "text": "Concede Resistência 4 ao usuário por 10 segundos + 2 por poder mágico $(li)Custo de Mana: 50"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Congelar",
+   "text": "Dispara um bloco de neve que congela e retarda o alvo $(li)Custo de Mana: 10"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Remendar",
+   "text": "Cura o usuário em 4 corações (mais por poder mágico) e remove todos os efeitos negativos $(li)Custo de Mana: 40"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Sobrecarga",
+   "text": "Permite ao usuário mudar o clima para chuva $(li)Custo de Mana: 90"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Feixe de Bolhas",
+   "text": "Lança uma bolha que causa dano e flutua para cima com o tempo $(li)Custo de Mana: 10"
+  }
+ ]
+}
