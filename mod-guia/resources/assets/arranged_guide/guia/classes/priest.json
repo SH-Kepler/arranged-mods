@@ -1,0 +1,590 @@
+{
+ "id": "priest",
+ "nome": "Sacerdote",
+ "nome_en": "Priest",
+ "grupo": "suporte",
+ "icone": "paladins:holy_staff",
+ "dificuldade": 1,
+ "ordem": 18,
+ "resumo": "Curandeiro do grupo, com luz que também queima inimigos.",
+ "como_joga": "Você fica atrás, vigia a vida de todos e cura com um feixe de luz, um círculo e uma barreira. A mesma luz fere inimigos, principalmente mortos-vivos. É simples de jogar e muito querido em grupo. Sozinho dá para avançar, só que as lutas demoram mais.",
+ "fortes": [
+  "Melhor cura do jogo",
+  "Equipamento barato em Vaaz",
+  "Um livro só do começo ao fim"
+ ],
+ "fracos": [
+  "Pouco dano sozinho",
+  "Precisa de amigos para brilhar",
+  "Frágil se cercado"
+ ],
+ "atributos": [
+  "Poder sagrado",
+  "Velocidade de magia",
+  "Vida máxima"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Quatro gravetos e uma linha",
+   "intro": "O sacerdote mantém o grupo vivo. Sozinho ele também se vira, porque a mesma magia que cura os amigos fere os inimigos.",
+   "passos": [
+    {
+     "id": "varinha",
+     "titulo": "Faça a Varinha do Acólito",
+     "texto": "4 gravetos e 1 linha. É a primeira arma mais barata do jogo. Fere pouco, então de noite prefira cavar ou ficar em casa até ter ouro.",
+     "itens": [
+      "paladins:acolyte_wand",
+      "minecraft:string"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:acolyte_wand",
+       "paladins:holy_wand",
+       "paladins:holy_staff"
+      ],
+      "qtd": 1
+     },
+     "dica": "Leve uma espada de pedra para as primeiras lutas."
+    },
+    {
+     "id": "cajado",
+     "titulo": "Consiga um Cajado Sagrado",
+     "texto": "3 ouros com Alm, ou 3 ouros e 2 ferros na bancada. São 3 de poder de cura. Se só tiver 1 ouro e 1 ferro, faça a Varinha Sagrada no lugar.",
+     "itens": [
+      "paladins:holy_staff",
+      "paladins:holy_wand"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:holy_staff",
+       "paladins:holy_wand",
+       "paladins:diamond_holy_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece pelo Caminho do Protetor",
+     "texto": "Na tecla N: +1 de poder sagrado e mais vida. Gaste os 3 pontos seguintes em Vida Máxima. Sacerdote morto não cura ninguém, então vida vem primeiro.",
+     "itens": [
+      "paladins:holy_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "robe",
+     "titulo": "Vista as vestes de Sacerdote",
+     "texto": "16 ouros com Alm pelas 4 peças. Na bancada, corrente, cobre e lã. 15% de poder sagrado por peça, o melhor começo entre os curandeiros.",
+     "itens": [
+      "paladins:priest_robe_chest",
+      "paladins:priest_robe_head",
+      "paladins:priest_robe_legs",
+      "paladins:priest_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:priest_robe_chest",
+       "paladins:prior_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Livro Sagrado",
+     "texto": "Crie o Livro Sagrado na mesa de magias. Aprenda Choque Sagrado: mire num amigo para curar, num inimigo para ferir, ou no vazio para se curar.",
+     "itens": [
+      "paladins:priest_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:priest_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mesa de magias: 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "grupo",
+     "titulo": "Crie um grupo com seus amigos",
+     "texto": "Aperte P e convide todos. Assim suas curas reconhecem quem é aliado e você vê a vida deles na tela. Jogando sozinho, pule este passo.",
+     "itens": [
+      "paladins:priest_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "reforja",
+     "titulo": "Reforje cajado e vestes",
+     "texto": "No cajado, procure velocidade de magia e chance crítica: cura também dá crítico. Nas vestes, velocidade de movimento. Use Pedaço de Calcário.",
+     "itens": [
+      "tiered:limestone_chunk",
+      "paladins:holy_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Feixe, círculo e barreira",
+   "intro": "Seu livro é o mesmo do começo ao fim. O que muda é quantas magias você domina.",
+   "passos": [
+    {
+     "id": "feixe",
+     "titulo": "Aprenda Luz Sagrada",
+     "texto": "Um feixe contínuo que cura amigos e queima inimigos. É a sua principal fonte de dano sozinho e de cura em grupo. Segure o botão e acompanhe o alvo.",
+     "itens": [
+      "paladins:priest_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "circulo",
+     "titulo": "Aprenda Círculo de Cura e Barreira",
+     "texto": "O Círculo cura todos perto de você e dá absorção. A Barreira segura projéteis, magias e inimigos do lado de fora. Guarde a Barreira para o pior momento do chefe.",
+     "itens": [
+      "paladins:priest_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "cajado_diamante",
+     "titulo": "Faça o Cajado Sagrado de Diamante",
+     "texto": "3 diamantes e 2 ferros. 4 de poder de cura. Alm vende por 3 diamantes depois do primeiro chefe, então fabrique antes: ajuda muito nele.",
+     "itens": [
+      "paladins:diamond_holy_staff",
+      "minecraft:diamond"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:diamond_holy_staff",
+       "paladins:netherite_holy_staff",
+       "paladins:ruby_holy_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Morto-vivo sofre com luz. Siga a Bússola de Moonstone no Nether. Sozinho, feixe de longe e Barreira quando ele avançar. Em grupo, fique atrás do tanque.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "prior",
+     "titulo": "Compre as vestes do Prior",
+     "texto": "São só 16 ouros com Alm depois do primeiro chefe, enquanto as outras classes pagam em diamantes. 25% de poder sagrado por peça. Compre na mesma hora.",
+     "itens": [
+      "paladins:prior_robe_chest",
+      "paladins:prior_robe_head",
+      "paladins:prior_robe_legs",
+      "paladins:prior_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:prior_robe_chest",
+       "paladins:netherite_prior_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "cajado_netherita",
+     "titulo": "Leve o cajado à netherita",
+     "texto": "Modelo, Cajado de Diamante e 1 barra. 5 de poder de cura. Use até achar rubi e cincinnasite no Nether.",
+     "itens": [
+      "paladins:netherite_holy_staff",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:netherite_holy_staff",
+       "paladins:ruby_holy_staff"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Ninguém cai hoje",
+   "intro": "Com destino e cajado de rubi, suas curas enchem a barra dos amigos em um segundo.",
+   "passos": [
+    {
+     "id": "cajado_rubi",
+     "titulo": "Faça o Cajado Sagrado de Rubi",
+     "texto": "2 Rubis do Nether, 1 lágrima de ghast e 2 Barras de Cincinnasite. Tudo do Nether, sem precisar do dragão. 6 de poder e base do artefato.",
+     "itens": [
+      "paladins:ruby_holy_staff",
+      "betternether:nether_ruby",
+      "minecraft:ghast_tear",
+      "betternether:cincinnasite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:ruby_holy_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "destino",
+     "titulo": "Pegue Sumo Sacerdote",
+     "texto": "Perto do nível 23: +10 de poder sagrado, mas -60% de dano físico. Espada deixa de ser opção. Se você joga sozinho a maior parte do tempo, só pegue quando tiver o cajado de rubi.",
+     "itens": [
+      "paladins:ruby_holy_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "prior_netherita",
+     "titulo": "Vista o Prior de netherita",
+     "texto": "1 netherita e o modelo por peça: 30% de poder sagrado em cada. Também é ingrediente da armadura primordial.",
+     "itens": [
+      "paladins:netherite_prior_robe_chest",
+      "paladins:netherite_prior_robe_head",
+      "paladins:netherite_prior_robe_legs",
+      "paladins:netherite_prior_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:netherite_prior_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "dawnquiver",
+     "titulo": "Fique de olho na Dawnquiver",
+     "texto": "Arma única com 12 de dano e +4 de cura. Só vem de baús ou do mestre das runas depois do Olho, por 16 tábuas e 4 estrelas do Nether. Boa para quem quer um pouco mais de ataque.",
+     "itens": [
+      "simplyswords:dawnquiver",
+      "simplyswords:runic_tablet"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Opcional. O cajado continua sendo sua arma principal."
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache o Abraço de Anett",
+     "texto": "Abraço de Anett e Pingente de Adria, nos baús das cidades do End. A primeira joia conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "jewelry:unique_healing_ring",
+      "jewelry:unique_healing_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_healing_ring",
+       "jewelry:unique_healing_necklace"
+      ],
+      "qtd": 1
+     },
+     "dica": "Traga galena e reforje o cajado de rubi até Mítico."
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "O segredo de Ain",
+   "intro": "Ekavar com infusão sagrada é o maior poder de cura do jogo.",
+   "passos": [
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "O Ícone Caído é um morto-vivo: sua luz ajuda. Chame com a Essência do Crepúsculo no Altar da Lua. Sozinho é difícil, então chame amigos.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "ekavar",
+     "titulo": "Forje Ekavar com o cajado de rubi",
+     "texto": "Núcleo Fundido, Cajado Sagrado de Rubi e Essência da Glória na mesa de ferraria. Confira se o cajado já está Mítico.",
+     "itens": [
+      "prominent:ekavar_staff",
+      "prominent:molten_core",
+      "paladins:ruby_holy_staff",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:ekavar_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "infusao",
+     "titulo": "Escolha Ad'anel na árvore",
+     "texto": "É a infusão sagrada: +30% de poder de cura. Na aba do Núcleo, pegue os nós de chance crítica pelo caminho.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chapeu",
+     "titulo": "Troque o colar por um chapéu crítico",
+     "texto": "Com as passivas Potencializar e Pensamento Crítico, o Chapéu do Caçador de Magos pode render mais do que o Colar do Prior. 5 lãs pretas, 1 ametista e 2 couros.",
+     "itens": [
+      "spellbladenext:frozen_head",
+      "paladins:netherite_prior_robe_head"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frozen_head"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Cure antes de precisar",
+     "texto": "Círculo quando o grupo se junta, feixe em quem está apanhando, Choque Sagrado em emergência e Barreira no golpe forte do chefe. Fique sempre a um rolamento de distância.",
+     "itens": [
+      "paladins:priest_spell_book",
+      "prominent:ekavar_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "paladins:acolyte_wand",
+     "como": "4 gravetos e 1 linha. Cura 1."
+    },
+    {
+     "item": "paladins:holy_wand",
+     "como": "1 ouro e 1 ferro. Cura 2."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz",
+   "itens": [
+    {
+     "item": "paladins:holy_staff",
+     "como": "Alm: 3 ouros. Ou 3 ouros e 2 ferros. Cura 3."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "paladins:diamond_holy_staff",
+     "como": "3 diamantes e 2 ferros. Cura 4."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "paladins:netherite_holy_staff",
+     "como": "Modelo + Cajado de Diamante + netherita. Cura 5."
+    },
+    {
+     "item": "paladins:ruby_holy_staff",
+     "como": "2 rubis do Nether, 1 lágrima de ghast e 2 cincinnasite. Cura 6."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do Olho",
+   "itens": [
+    {
+     "item": "simplyswords:dawnquiver",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Só por sorte ou compra."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:ekavar_staff",
+     "como": "Núcleo Fundido + Cajado Sagrado de Rubi + Glória. Infusão Ad'anel."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "paladins:priest_robe_chest",
+     "como": "Alm: conjunto por 16 ouros. 15% de poder sagrado por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "paladins:prior_robe_chest",
+     "como": "Alm: conjunto por 16 ouros. 25% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Netherita",
+   "itens": [
+    {
+     "item": "paladins:netherite_prior_robe_chest",
+     "como": "Peça do Prior + modelo + 1 netherita. 30% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Divine Preacher's",
+   "itens": [
+    {
+     "item": "paladins:netherite_prior_robe_head",
+     "como": "Forja: Prior de netherita, tecido amarelo, estrela angelical, lágrima de ghast e alma do Day Stalker."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Choque Sagrado",
+   "item": "paladins:priest_spell_book",
+   "texto": "Cura imediata em você ou no amigo, ou dano no inimigo. Emergência."
+  },
+  {
+   "nome": "Luz Sagrada",
+   "item": "paladins:priest_spell_book",
+   "texto": "Feixe contínuo que cura e fere. Sua magia principal."
+  },
+  {
+   "nome": "Círculo de Cura",
+   "item": "paladins:priest_spell_book",
+   "texto": "Cura todos em volta e dá absorção. Use com o grupo junto."
+  },
+  {
+   "nome": "Barreira",
+   "item": "paladins:priest_spell_book",
+   "texto": "Área que nenhum projétil, magia ou inimigo atravessa. Guarde para o pior ataque."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Protetor",
+   "texto": "Primeiro ponto: poder sagrado e vida."
+  },
+  {
+   "titulo": "Vida Máxima",
+   "texto": "Três pontos antes do primeiro chefe."
+  },
+  {
+   "titulo": "Poder Sagrado",
+   "texto": "Todo o caminho até o destino. Também aumenta a cura própria."
+  },
+  {
+   "titulo": "Sumo Sacerdote",
+   "texto": "Destino: +10 de poder sagrado e -60% de dano físico. Perto do nível 23."
+  },
+  {
+   "titulo": "Escudo Justo",
+   "texto": "Habilidade ativa ao lado do destino."
+  },
+  {
+   "titulo": "Poder de Fogo",
+   "texto": "Depois do sagrado. Traz chance crítica e leva a Potencializar."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/priest.md",
+  "player-builds/builds/build-high-priest.md",
+  "game-mechanics/primordial-armor/primordial-priest.md",
+  "game-mechanics/artifacts/ekavar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

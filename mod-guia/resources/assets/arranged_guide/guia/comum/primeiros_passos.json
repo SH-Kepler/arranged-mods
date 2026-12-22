@@ -1,0 +1,115 @@
+{
+ "id": "primeiros_passos",
+ "titulo": "Sobreviva ao primeiro dia",
+ "intro": "O Overworld é grande, mas o começo é o de sempre: madeira, pedra, comida e ferro. O diferencial é o ouro: com ele você compra equipamento de classe pronto em Vaaz.",
+ "passos": [
+  {
+   "id": "ferramentas",
+   "titulo": "Pegue madeira e faça ferramentas",
+   "texto": "Quebre árvores, faça uma bancada, depois uma picareta de madeira e troque por pedra. Pegue umas 64 pedras e 32 troncos: quase tudo do começo usa isso.",
+   "itens": [
+    "minecraft:crafting_table",
+    "minecraft:stone_pickaxe"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "minecraft:stone_pickaxe",
+     "minecraft:iron_pickaxe"
+    ],
+    "qtd": 1
+   },
+   "dica": "Passe o mouse num item e aperte R para ver a receita e U para ver onde ele é usado."
+  },
+  {
+   "id": "livro_missoes",
+   "titulo": "Abra o livro de missões",
+   "texto": "No inventário, clique no ícone de livro no canto de cima à esquerda. As missões de Primeiros Passos dão prêmios úteis, como peças de mochila e pergaminhos. Este guia diz o que fazer; o livro paga por isso.",
+   "itens": [
+    "ftbquests:book"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Volte sempre ao livro e clique nas missões prontas para pegar os prêmios."
+  },
+  {
+   "id": "comida_cama",
+   "titulo": "Garanta comida e uma cama",
+   "texto": "Junte comida que não seja só carne crua e faça uma cama com 3 lãs. Dormir pula a noite, que aqui é bem mais perigosa do que no Minecraft comum.",
+   "itens": [
+    "minecraft:white_bed",
+    "minecraft:bread",
+    "minecraft:cooked_beef"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "#minecraft:beds",
+     "minecraft:white_bed"
+    ],
+    "qtd": 1
+   },
+   "dica": "Se a noite cair sem cama, feche-se num buraco com tochas e espere."
+  },
+  {
+   "id": "ferro",
+   "titulo": "Minere ferro e carvão",
+   "texto": "Desça numa caverna rasa e junte 24 ferros. Depois faça picareta de ferro, balde e tesoura. Sem picareta de ferro você não consegue minerar ouro nem diamante.",
+   "itens": [
+    "minecraft:iron_ingot",
+    "minecraft:iron_pickaxe",
+    "minecraft:furnace"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "minecraft:iron_ingot"
+    ],
+    "qtd": 24
+   },
+   "dica": "Os inimigos acompanham o seu nível. Recue se três vierem juntos."
+  },
+  {
+   "id": "ouro",
+   "titulo": "Junte 24 barras de ouro",
+   "texto": "É o dinheiro do começo. Com 16 a 24 barras você compra a armadura inteira da sua classe em Vaaz, e com 1 a 3 barras a arma. Ouro aparece fundo nas cavernas e em abundância nos biomas de Badlands.",
+   "itens": [
+    "minecraft:gold_ingot",
+    "minecraft:raw_gold"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "minecraft:gold_ingot"
+    ],
+    "qtd": 24
+   },
+   "dica": "Em Vaaz o tesoureiro também troca 8 blocos de ferro por 1 bloco de ouro."
+  },
+  {
+   "id": "talentos",
+   "titulo": "Abra a árvore de talentos",
+   "texto": "Aperte N. Você sobe de nível matando criaturas e ganha 1 ponto a cada 2 níveis, a partir do 3. Não gaste ainda sem olhar a próxima etapa: ela diz qual caminho a sua classe escolhe.",
+   "itens": [
+    "prominent:knowledge_scroll"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "O nível da tecla N não é a barra verde de XP. Matar sempre no mesmo lugar para de render."
+  },
+  {
+   "id": "voltar_vaaz",
+   "titulo": "Volte a Vaaz com a pedra",
+   "texto": "Use a Pedra do Flameborn que você ganhou no tutorial: ela leva de volta ao Reino de Vaaz. Lá estão o armeiro, o ferreiro, o bibliotecário e Alm, que vende itens de magia. Guarde essa pedra para sempre.",
+   "itens": [
+    "prominent:flameborn_stone"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Novas mercadorias aparecem conforme você derrota chefes. Passe lá depois de cada um."
+  }
+ ]
+}

@@ -3,5 +3,9 @@
  "lambdynlights.key.toggle_fps_dynamic_lighting": "Alternar Iluminação em Primeira Pessoa",
  "lambdynlights.key.toggle_fps_dynamic_lighting.info": "Iluminação Dinâmica em Primeira Pessoa: %s",
  "lambdynlights.menu.sodium.tab": "%s",
- "modmenu.bluesky": "Bluesky"
+ "modmenu.bluesky": "Bluesky",
+ "lambdynlights.option.light_sources.glowing_effect": "Efeito Brilho",
+ "lambdynlights.option.light_sources.glowing_effect.tooltip": "Ativa a iluminação dinâmica de entidades que têm o efeito Brilho.",
+ "lambdynlights.option.light_sources.sonic_boom": "Explosão Sônica do Warden",
+ "lambdynlights.option.light_sources.sonic_boom.tooltip": "Ativa a iluminação dinâmica das partículas do ataque de explosão sônica do Warden."
 }

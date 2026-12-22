@@ -1,0 +1,113 @@
+{
+ "id": "end",
+ "titulo": "Do Gauntlet até o dragão",
+ "intro": "Com o primeiro chefe morto, seu limite de nível sobe para 20. Agora são dois alvos: o Nether Gauntlet (nível 15) e o Ender Dragon (nível 20).",
+ "passos": [
+  {
+   "id": "falar_skellak",
+   "titulo": "Fale com o S'kellak em Vaaz",
+   "texto": "Depois do primeiro chefe, volte a Vaaz com a Pedra do Flameborn e fale com o S'kellak. Ele continua a história e libera o próximo alvo. Aproveite para comprar o que abriu nas lojas.",
+   "itens": [
+    "prominent:flameborn_stone",
+    "prominent:cinderstone_trophy"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   }
+  },
+  {
+   "id": "gauntlet",
+   "titulo": "Vença o Nether Gauntlet (nível 15)",
+   "texto": "Ache a arena dele no Nether, perto do mar de lava, e quebre o bloco dentro do pilar para acordá-lo. Quando ele abrir a mão para o laser, esconda-se atrás de um pilar. Bata quando o olho aparecer.",
+   "itens": [
+    "bosses_of_mass_destruction:blazing_eye"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "bosses_of_mass_destruction:blazing_eye"
+    ],
+    "qtd": 1
+   },
+   "dica": "Tome a poção de resistência ao fogo antes de começar."
+  },
+  {
+   "id": "olhos",
+   "titulo": "Junte os olhos do portal do End",
+   "texto": "Aqui o portal pede até 12 olhos diferentes, e cada um vem de um lugar. Fáceis: Frio (iglus), Perdido (minas), Antigo (pirâmide do deserto), Velhaco (templo da selva), Nether (fortaleza) e Corrompido (posto de saqueadores).",
+   "itens": [
+    "endrem:lost_eye",
+    "endrem:cold_eye",
+    "endrem:old_eye",
+    "endrem:rogue_eye",
+    "endrem:nether_eye",
+    "endrem:corrupted_eye"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Bruxa e Exótico são feitos na bancada. O do Bastião e o da mesa de encantamento também contam."
+  },
+  {
+   "id": "bussola_explorador",
+   "titulo": "Faça a bússola do explorador",
+   "texto": "São 3 Troféus de Cinderstone, 4 teias, 1 bússola e 1 tijolo de pedra rachado. Primeiro chefe e Gauntlet dão 2 troféus. O terceiro vem do outro chefe de nível 10: Lich da Noite ou Rei Decadente.",
+   "itens": [
+    "explorerscompass:explorerscompass",
+    "prominent:cinderstone_trophy",
+    "minecraft:cobweb",
+    "minecraft:compass"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "explorerscompass:explorerscompass"
+    ],
+    "qtd": 1
+   },
+   "dica": "Teia sai com tesoura em minas abandonadas. Tijolo rachado é tijolo de pedra assado na fornalha."
+  },
+  {
+   "id": "fortaleza",
+   "titulo": "Ache a fortaleza do End",
+   "texto": "Procure Stronghold na Bússola do Explorador e vá até lá com blocos e comida. Deixe uma cama do lado de fora para marcar o retorno. Coloque os olhos na moldura do portal.",
+   "itens": [
+    "explorerscompass:explorerscompass",
+    "minecraft:ender_eye"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   }
+  },
+  {
+   "id": "nivel20",
+   "titulo": "Suba até o nível 20 de talentos",
+   "texto": "Cada nível abaixo do chefe tira 10% do seu dano. Mate criaturas variadas em lugares diferentes, confira o nível na tecla N e gaste os pontos antes de entrar.",
+   "itens": [
+    "prominent:knowledge_scroll"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Este nível é o de talentos (tecla N), não o da barra verde."
+  },
+  {
+   "id": "dragao",
+   "titulo": "Derrote o Ender Dragon",
+   "texto": "Leve arco, 64 flechas, blocos, água e comida boa. Destrua primeiro os cristais das torres, que curam o dragão. Depois mate os blazes e fantasmas que ele chama e bata nele quando pousar.",
+   "itens": [
+    "minecraft:dragon_egg",
+    "minecraft:elytra"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "minecraft:dragon_egg",
+     "minecraft:elytra"
+    ],
+    "qtd": 1
+   },
+   "dica": "A missão do dragão dá elytra e ovo de dragão. Guarde o ovo: ele será usado num ritual."
+  }
+ ]
+}

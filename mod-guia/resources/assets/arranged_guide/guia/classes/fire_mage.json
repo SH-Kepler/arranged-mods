@@ -1,0 +1,605 @@
+{
+ "id": "fire_mage",
+ "nome": "Mago de Fogo",
+ "nome_en": "Fire Mage",
+ "grupo": "magia",
+ "icone": "wizards:staff_fire",
+ "dificuldade": 1,
+ "ordem": 9,
+ "resumo": "Muralha de chamas, sopro ardente e meteoro para fechar.",
+ "como_joga": "Você controla o terreno com fogo. Levanta uma muralha, queima quem está dentro dela com o sopro e termina com um meteoro. É o mago mais fácil de entender e o que mais limpa grupos. Só precisa cuidar do chão em chamas e dos inimigos que não queimam.",
+ "fortes": [
+  "Limpa grupos muito rápido",
+  "Melhor cajado sai do Nether",
+  "Rotação simples"
+ ],
+ "fracos": [
+  "Vários inimigos do Nether resistem",
+  "Frágil de perto",
+  "Pode queimar a própria casa"
+ ],
+ "atributos": [
+  "Poder de fogo",
+  "Chance crítica mágica"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "A primeira faísca",
+   "intro": "O mago de fogo é o mais direto dos magos: acende, explode e segue em frente. Pólvora e ouro já bastam para começar.",
+   "passos": [
+    {
+     "id": "varinha",
+     "titulo": "Faça a Varinha de Novato",
+     "texto": "1 carvão e 1 graveto. Segure o botão direito para lançar. Use à noite contra creepers: cada um pode largar pólvora, que você vai precisar logo.",
+     "itens": [
+      "wizards:wand_novice",
+      "minecraft:coal"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wand_novice",
+       "wizards:wand_fire",
+       "wizards:staff_wizard",
+       "wizards:staff_fire"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "varinha_fogo",
+     "titulo": "Faça a Varinha de Fogo",
+     "texto": "1 pólvora e 1 ouro. É a arma de fogo mais barata do jogo e serve até você entrar no Nether.",
+     "itens": [
+      "wizards:wand_fire",
+      "minecraft:gunpowder",
+      "minecraft:gold_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wand_fire",
+       "wizards:staff_fire",
+       "wizards:staff_netherite_fire"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece por Conhecimento Pirotécnico",
+     "texto": "Na tecla N, abra por este caminho e gaste os 3 pontos seguintes em Poder de Fogo. Cada nó dá 3% de poder de fogo e 1% de chance crítica.",
+     "itens": [
+      "wizards:wand_fire"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "robe",
+     "titulo": "Compre as Vestes de Fogo com Alm",
+     "texto": "24 ouros pelo conjunto. Fabricar pede pó de blaze, que só existe no Nether, então comprar adianta sua vida. São 25% de poder de fogo por peça.",
+     "itens": [
+      "wizards:fire_robe_chest",
+      "wizards:fire_robe_head",
+      "wizards:fire_robe_legs",
+      "wizards:fire_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:fire_robe_chest",
+       "wizards:netherite_fire_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Tomo do Fogo",
+     "texto": "Crie o Tomo do Fogo na mesa de magias e aprenda Bola de Fogo: dano em área e chamas. Não use perto de casa de madeira nem de baú.",
+     "itens": [
+      "wizards:fire_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:fire_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "A mesa custa 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "chapeu",
+     "titulo": "Faça o Chapéu do Caçador de Magos",
+     "texto": "5 lãs pretas, 1 ametista e 2 couros. O Chapéu do Caçador de Magos é o melhor chapéu barato do começo e combina com as outras três peças de fogo.",
+     "itens": [
+      "spellbladenext:frozen_head",
+      "minecraft:black_wool",
+      "minecraft:amethyst_shard"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frozen_head",
+       "wizards:netherite_fire_robe_head"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "reforja",
+     "titulo": "Reforje varinha e roupas",
+     "texto": "Com Pedaço de Calcário, procure poder mágico e chance crítica. Fogo já critica bem, então cada ponto aparece logo.",
+     "itens": [
+      "tiered:limestone_chunk",
+      "wizards:wand_fire"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "O Nether é a sua mina",
+   "intro": "Blaze, tijolo do Nether e rubi: tudo de que o mago de fogo precisa está aqui. Só não conte com queimar os moradores.",
+   "passos": [
+    {
+     "id": "cajado",
+     "titulo": "Faça o Cajado de Fogo",
+     "texto": "1 pó de blaze, 2 tijolos do Nether, 1 ouro e 1 graveto. 5 de poder. Depois do primeiro chefe, Alm também vende por 3 diamantes.",
+     "itens": [
+      "wizards:staff_fire",
+      "minecraft:blaze_powder",
+      "minecraft:nether_brick"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_fire",
+       "wizards:staff_netherite_fire",
+       "wizards:staff_ruby_fire"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "sopro",
+     "titulo": "Aprenda Sopro de Fogo e Muralha",
+     "texto": "A Muralha de Chamas prende e queima quem passa. O Sopro é um jato de perto. Levante a muralha, deixe o inimigo dentro dela e sopre.",
+     "itens": [
+      "wizards:fire_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "meteoro",
+     "titulo": "Aprenda Meteoro",
+     "texto": "A maior magia do livro: cai do céu no ponto que você mira e deixa o chão em chamas. Demora, então use com o inimigo preso na muralha.",
+     "itens": [
+      "wizards:fire_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Lich da Noite (nível 10)",
+     "texto": "Escolha o Lich, não o Gauntlet: inimigos do Nether resistem a fogo. Coloque 4 Estrelas da Alma nos pedestais da torre dele e queime os fantasmas em grupo com Bola de Fogo.",
+     "itens": [
+      "bosses_of_mass_destruction:ancient_anima",
+      "bosses_of_mass_destruction:soul_star"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "orbe",
+     "titulo": "Faça um Orbe Flamejante",
+     "texto": "4 vidros, 2 pós de blaze, 2 varas de blaze e 1 pedra luminosa. O Orbe Flamejante aumenta seu poder de fogo. Leia na descrição onde ele se encaixa.",
+     "itens": [
+      "spellbladenext:fire_orb",
+      "minecraft:glowstone",
+      "minecraft:blaze_rod"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:fire_orb"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "cajado_netherita",
+     "titulo": "Leve o cajado à netherita",
+     "texto": "Modelo, Cajado de Fogo e 1 barra. 6 de poder. Guarde: este é o degrau antes do cajado de rubi.",
+     "itens": [
+      "wizards:staff_netherite_fire",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_netherite_fire",
+       "wizards:staff_ruby_fire"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Rubi e cinzas",
+   "intro": "Seu melhor cajado sai do próprio Nether. Você pode fazê-lo antes mesmo do dragão.",
+   "passos": [
+    {
+     "id": "cajado_rubi",
+     "titulo": "Faça o Cajado de Fogo de Rubi",
+     "texto": "1 pó de blaze, 2 Rubis do Nether e 2 Barras de Cincinnasite. 7 de poder e a base do seu artefato. Os dois minérios estão no Nether.",
+     "itens": [
+      "wizards:staff_ruby_fire",
+      "betternether:nether_ruby",
+      "betternether:cincinnasite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_ruby_fire"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "destino",
+     "titulo": "Pegue Arquimago do Fogo",
+     "texto": "Perto do nível 21: +6 de poder de fogo e +10% de chance crítica. Os outros elementos deixam de valer, o que não importa para você.",
+     "itens": [
+      "wizards:staff_ruby_fire"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "hearthflame",
+     "titulo": "Experimente uma espada de fogo",
+     "texto": "A Emberblade custa só 4 tábuas rúnicas e 32 diamantes no mestre das runas. A Hearthflame dá +4 de poder de fogo: use um Remanescente Contido numa fornalha.",
+     "itens": [
+      "simplyswords:emberblade",
+      "simplyswords:hearthflame",
+      "simplyswords:contained_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Passo opcional, para quem quer algo na mão quando o inimigo encosta."
+    },
+    {
+     "id": "robe_netherita",
+     "titulo": "Vista as Vestes de Fogo de netherita",
+     "texto": "1 netherita e o modelo por peça: 30% de poder de fogo em cada. Guarde o conjunto todo, ele é pedido na armadura primordial.",
+     "itens": [
+      "wizards:netherite_fire_robe_chest",
+      "wizards:netherite_fire_robe_head",
+      "wizards:netherite_fire_robe_legs",
+      "wizards:netherite_fire_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:netherite_fire_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache o Sinete da Chama Solar",
+     "texto": "Sinete da Chama Solar e Pingente do Fogo Solar, nos baús das cidades do End. A primeira joia conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "jewelry:unique_fire_ring",
+      "jewelry:unique_fire_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_fire_ring",
+       "jewelry:unique_fire_necklace"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "mitico",
+     "titulo": "Reforje o cajado até Mítico",
+     "texto": "Use Pedaço de Galena. Procure poder mágico com chance crítica. O resultado vai para o artefato, então não tenha pressa.",
+     "itens": [
+      "tiered:galena_chunk",
+      "wizards:staff_ruby_fire"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A estrela Adassil",
+   "intro": "Com Ekavar infundido em fogo, cada meteoro vira um evento.",
+   "passos": [
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "Use a Essência do Crepúsculo no Altar da Lua e derrote o Ícone Caído. Coloque a Muralha de Chamas entre vocês e ataque de lado.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "ekavar",
+     "titulo": "Forje Ekavar com o cajado de rubi",
+     "texto": "Núcleo Fundido, Cajado de Fogo de Rubi e Essência da Glória na mesa de ferraria.",
+     "itens": [
+      "prominent:ekavar_staff",
+      "prominent:molten_core",
+      "wizards:staff_ruby_fire",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:ekavar_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "infusao",
+     "titulo": "Escolha Adassil na árvore",
+     "texto": "É a infusão de fogo. Na aba do Núcleo, pegue os nós de poder até ela. As outras infusões são para magos arcanos, de gelo ou sacerdotes.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "imunes",
+     "titulo": "Tenha um plano contra imunes ao fogo",
+     "texto": "Blazes, magmas e vários chefes do Nether ignoram chamas. Leve uma arma reserva, como a Frostfall, ou um amigo de outra classe para essas lutas.",
+     "itens": [
+      "simplyswords:frostfall",
+      "minecraft:diamond_sword"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Queime na ordem certa",
+     "texto": "Muralha de Chamas, Sopro de Fogo dentro dela, Bolas de Fogo enquanto recarrega e Meteoro para fechar. Contra chefe, solte o Meteoro logo que ele parar para atacar.",
+     "itens": [
+      "wizards:fire_spell_book",
+      "prominent:ekavar_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "wizards:wand_novice",
+     "como": "1 carvão e 1 graveto. Poder 3."
+    },
+    {
+     "item": "wizards:wand_fire",
+     "como": "1 pólvora e 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz e Nether",
+   "itens": [
+    {
+     "item": "wizards:staff_wizard",
+     "como": "Alm: 3 ouros. Poder 4."
+    },
+    {
+     "item": "wizards:staff_fire",
+     "como": "1 pó de blaze, 2 tijolos do Nether, 1 ouro e 1 graveto. Poder 5."
+    }
+   ]
+  },
+  {
+   "fase": "Nether avançado",
+   "itens": [
+    {
+     "item": "wizards:staff_netherite_fire",
+     "como": "Modelo + Cajado de Fogo + netherita. Poder 6."
+    },
+    {
+     "item": "wizards:staff_ruby_fire",
+     "como": "1 pó de blaze, 2 rubis do Nether e 2 cincinnasite. Poder 7."
+    }
+   ]
+  },
+  {
+   "fase": "Armas únicas",
+   "itens": [
+    {
+     "item": "simplyswords:emberblade",
+     "como": "Mestre das runas de Vaaz: 4 tábuas rúnicas e 32 diamantes. Ou Remanescente Contido em fogueira."
+    },
+    {
+     "item": "simplyswords:hearthflame",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em fornalha."
+    },
+    {
+     "item": "simplyswords:emberlash",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em fogo."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:ekavar_staff",
+     "como": "Núcleo Fundido + Cajado de Rubi + Essência da Glória. Infusão Adassil."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "wizards:fire_robe_chest",
+     "como": "Alm: conjunto por 24 ouros. 25% de poder de fogo por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Reforço barato",
+   "itens": [
+    {
+     "item": "spellbladenext:frozen_head",
+     "como": "5 lãs pretas, 1 ametista e 2 couros."
+    }
+   ]
+  },
+  {
+   "fase": "Netherita",
+   "itens": [
+    {
+     "item": "wizards:netherite_fire_robe_chest",
+     "como": "Peça de fogo + modelo + 1 netherita. 30% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Elder Pyromancer's",
+   "itens": [
+    {
+     "item": "wizards:netherite_fire_robe_head",
+     "como": "Forja: veste de fogo de netherita, alma vermelha, placa de Thallasio, placa flamejante e Núcleo Brasa."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Bola de Fogo",
+   "item": "wizards:fire_spell_book",
+   "texto": "Explosão em área que incendeia. Sua magia padrão entre as outras."
+  },
+  {
+   "nome": "Muralha de Chamas",
+   "item": "wizards:fire_spell_book",
+   "texto": "Barreira que queima quem atravessa. Sempre a primeira contra grupos."
+  },
+  {
+   "nome": "Sopro de Fogo",
+   "item": "wizards:fire_spell_book",
+   "texto": "Jato contínuo de perto. Melhor dano quando o alvo está na muralha."
+  },
+  {
+   "nome": "Meteoro",
+   "item": "wizards:fire_spell_book",
+   "texto": "Cai no ponto mirado. Dano enorme, mas lento. Prenda o alvo antes."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Conhecimento Pirotécnico",
+   "texto": "Primeiro ponto: poder de fogo."
+  },
+  {
+   "titulo": "Poder de Fogo",
+   "texto": "Siga direto até o destino. 3% de poder e 1% de crítico por nó."
+  },
+  {
+   "titulo": "Arquimago do Fogo",
+   "texto": "Destino: +6 de poder de fogo e +10% de chance crítica. Perto do nível 21."
+  },
+  {
+   "titulo": "Cataclismo",
+   "texto": "Habilidade ativa ligada ao destino. Mais uma explosão para o seu combo."
+  },
+  {
+   "titulo": "Potencializar",
+   "texto": "Passiva entre fogo e arcano. Pegue depois do destino."
+  },
+  {
+   "titulo": "Vida Máxima",
+   "texto": "Alguns pontos de vida evitam morrer num golpe só."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/fire-mage.md",
+  "player-builds/builds/build-servant-of-the-scorched-tree.md",
+  "game-mechanics/primordial-armor/primordial-fire-mage.md",
+  "game-mechanics/artifacts/ekavar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

@@ -1,0 +1,626 @@
+{
+ "id": "frost_spellblade",
+ "nome": "Lâmina de Gelo",
+ "nome_en": "Frost Spellblade",
+ "grupo": "lamina_magica",
+ "icone": "spellbladenext:frost_blade",
+ "dificuldade": 1,
+ "ordem": 14,
+ "resumo": "Congela, desliza até o alvo e solta uma rajada de cortes.",
+ "como_joga": "Você desliza pela arena com Correnteza, para em cima do inimigo e solta uma rajada de lâminas geladas. Uma única magia faz quase todo o dano, então é a lâmina mágica mais fácil de jogar. No fim, pode usar túnica para mais poder ou placa de cavaleiro da morte para aguentar mais.",
+ "fortes": [
+  "Combo muito simples",
+  "Boa mobilidade",
+  "Pode usar armadura pesada"
+ ],
+ "fracos": [
+  "Precisa de material do oceano",
+  "Destino longe na árvore",
+  "Artefato exige despertar uma lâmina"
+ ],
+ "atributos": [
+  "Poder de gelo",
+  "Dano físico",
+  "Chance crítica"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Lâmina fria, cabeça fria",
+   "intro": "A lâmina de gelo é a mais fácil das três. Começa com um cajado barato e uma espada de ferro que depois congela.",
+   "passos": [
+    {
+     "id": "varinha",
+     "titulo": "Faça a Varinha de Gelo",
+     "texto": "1 bola de neve e 1 ferro. Junte 16 bolas de neve enquanto está no bioma frio: a sua espada mágica e o seu cajado também pedem.",
+     "itens": [
+      "wizards:wand_frost",
+      "minecraft:snowball"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wand_frost",
+       "wizards:staff_frost",
+       "spellbladenext:frost_blade"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "espada",
+     "titulo": "Faça uma espada de ferro",
+     "texto": "2 ferros e 1 graveto. O gelo deixa o inimigo lento e a espada termina o serviço. Ela vira a sua Spellblade Gélida, então não jogue fora.",
+     "itens": [
+      "minecraft:iron_sword",
+      "minecraft:snowball"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "minecraft:iron_sword",
+       "spellbladenext:frost_blade",
+       "spellbladenext:glacial_gladius"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece por Conhecimento Congelado",
+     "texto": "Na tecla N, ele e mais 3 pontos em Poder de Gelo. A velocidade de magia que vem junto faz seus golpes especiais voltarem mais rápido.",
+     "itens": [
+      "wizards:wand_frost"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "robe",
+     "titulo": "Vista as Vestes de Gelo",
+     "texto": "24 ouros com Alm. Existe outro caminho para depois: a armadura de Cavaleiro da Morte congelado, que protege mais. Por agora, a túnica dá mais dano.",
+     "itens": [
+      "wizards:frost_robe_chest",
+      "wizards:frost_robe_head",
+      "wizards:frost_robe_legs",
+      "wizards:frost_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:frost_robe_chest",
+       "wizards:netherite_frost_robe_chest",
+       "death_knights:frozen_champion_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Tomo do Gelo",
+     "texto": "Crie o Tomo do Gelo e aprenda Raio Gélido e Nova de Gelo. A Nova congela quem encosta e deixa você bater de graça.",
+     "itens": [
+      "wizards:frost_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:frost_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mesa de magias: 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "livro_ladino",
+     "titulo": "Crie o Manual do Ladino",
+     "texto": "O Manual do Ladino vai se juntar ao Tomo do Gelo para virar as Técnicas de Gelo. Deixe-o guardado no baú.",
+     "itens": [
+      "rogues:rogue_spell_book",
+      "spell_engine:spell_binding"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:rogue_spell_book",
+       "spellbladenext:frost_battlemage_spell_book"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Rajada de Lâminas",
+   "intro": "Uma única magia carrega a classe inteira. Consiga-a antes do primeiro chefe.",
+   "passos": [
+    {
+     "id": "lamina",
+     "titulo": "Forje a Spellblade Gélida",
+     "texto": "Espada de ferro, 1 cristal de prismarinho, 1 quartzo e 2 bolas de neve. Cristais de prismarinho vêm de guardiões, em monumentos no oceano. Alm vende por 2 ouros depois do primeiro chefe.",
+     "itens": [
+      "spellbladenext:frost_blade",
+      "minecraft:prismarine_crystals",
+      "minecraft:quartz",
+      "minecraft:snowball"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frost_blade",
+       "spellbladenext:glacial_gladius",
+       "spellbladenext:frost_claymore"
+      ],
+      "qtd": 1
+     },
+     "dica": "Se não quiser ir ao mar agora, mate o chefe primeiro."
+    },
+    {
+     "id": "tecnicas",
+     "titulo": "Faça as Técnicas de Gelo",
+     "texto": "Mesa de ferraria: Tomo do Gelo, Runa de Gelo e Manual do Ladino. A runa de gelo sai de pedra e gelo comum.",
+     "itens": [
+      "spellbladenext:frost_battlemage_spell_book",
+      "runes:frost_stone",
+      "wizards:frost_spell_book",
+      "rogues:rogue_spell_book"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frost_battlemage_spell_book"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rajada",
+     "titulo": "Aprenda Rajada de Lâminas",
+     "texto": "É a quarta magia do livro e o seu maior dano. Correnteza lança você na direção em que olha: use para chegar ou para fugir. Massacre completa o combo.",
+     "itens": [
+      "spellbladenext:frost_battlemage_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Gelo funciona bem no Nether. Siga a Bússola de Moonstone, entre com Correnteza, solte a Rajada e saia. Leve poção de resistência ao fogo.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "gladios",
+     "titulo": "Faça 2 Gládios Glaciais",
+     "texto": "Cada um: runa de gelo, Spellblade Gélida e Lingote de Gelo Rúnico na mesa de ferraria. O lingote leva cristal de prismarinho, 1 bloco de ferro e runa de gelo. 5 de dano e 3 de gelo.",
+     "itens": [
+      "spellbladenext:glacial_gladius",
+      "spellbladenext:frost_blade",
+      "spellbladenext:runefrost_ingot",
+      "minecraft:iron_block"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:glacial_gladius"
+      ],
+      "qtd": 2
+     },
+     "dica": "Alm vende a segunda Spellblade por 1 espada de ferro e 3 ouros."
+    },
+    {
+     "id": "chapeu",
+     "titulo": "Faça o Chapéu do Caçador de Magos",
+     "texto": "5 lãs pretas, 1 ametista e 2 couros. O Chapéu do Caçador de Magos ganha do chapéu de gelo em dano.",
+     "itens": [
+      "spellbladenext:frozen_head",
+      "minecraft:black_wool"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frozen_head"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Túnica ou placa de gelo",
+   "intro": "Aqui você escolhe: mais poder com as vestes, ou mais resistência com a armadura do Cavaleiro da Morte de gelo.",
+   "passos": [
+    {
+     "id": "armadura_escolha",
+     "titulo": "Escolha sua armadura de netherita",
+     "texto": "Vestes de Gelo de netherita: mais poder. Peitoral do Cavaleiro Congelado: mais defesa e velocidade, por 4 netheritas e 1 bloco de diamante no armeiro. As duas levam a uma armadura primordial.",
+     "itens": [
+      "wizards:netherite_frost_robe_chest",
+      "death_knights:icebound_knight_armor_chest"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:netherite_frost_robe_chest",
+       "death_knights:icebound_knight_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "destino",
+     "titulo": "Pegue Arquimago do Gelo",
+     "texto": "O caminho é longo, perto do nível 23. +6 de gelo, +5% de chance e +20% de dano crítico. Antes de lá, pegue Pensamento Crítico.",
+     "itens": [
+      "spellbladenext:glacial_gladius"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "frostfall",
+     "titulo": "Consiga a Frostfall",
+     "texto": "Arma única de gelo com 11 de dano. Remanescente Contido num bloco de gelo, ou 8 tábuas rúnicas e 1 netherita no mestre das runas. Não precisa ter matado o dragão.",
+     "itens": [
+      "simplyswords:frostfall",
+      "simplyswords:icewhisper",
+      "simplyswords:contained_remnant",
+      "minecraft:ice"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:frostfall",
+       "simplyswords:icewhisper"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "mitico",
+     "titulo": "Reforje os gládios até Mítico",
+     "texto": "Com Pedaço de Galena, 30% de dano físico e 10% de chance crítica. São eles que você usa nas pausas do artefato.",
+     "itens": [
+      "tiered:galena_chunk",
+      "spellbladenext:glacial_gladius"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache a Pedra do Gelo Eterno",
+     "texto": "Pedra do Gelo Eterno e Fragmento Glacial ficam nos baús das cidades do End. A primeira joia conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "jewelry:unique_frost_ring",
+      "jewelry:unique_frost_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_frost_ring",
+       "jewelry:unique_frost_necklace"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A espada do rei caído",
+   "intro": "Frostmourne sai de uma lâmina que precisa despertar. Comece cedo a juntar tábuas rúnicas.",
+   "passos": [
+    {
+     "id": "lichblade",
+     "titulo": "Consiga a Lichblade Adormecida",
+     "texto": "Remanescente Contido num fogo de almas, ou 16 Tábuas Rúnicas e 4 estrelas do Nether no mestre das runas depois do Olho.",
+     "itens": [
+      "simplyswords:slumbering_lichblade",
+      "simplyswords:contained_remnant",
+      "minecraft:soul_torch"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:slumbering_lichblade",
+       "simplyswords:waking_lichblade",
+       "simplyswords:awakened_lichblade",
+       "prominent:frostmourne"
+      ],
+      "qtd": 1
+     },
+     "dica": "Fogo de almas: use isqueiro em areia ou solo das almas."
+    },
+    {
+     "id": "despertar",
+     "titulo": "Desperte a lâmina duas vezes",
+     "texto": "Na bancada, ponha a lâmina no centro, 4 Tábuas Rúnicas nos lados e 4 ossos nos cantos. Ela vira Lichblade Despertando. Repita para o nível final. São 8 tábuas e 8 ossos no total.",
+     "itens": [
+      "simplyswords:awakened_lichblade",
+      "simplyswords:waking_lichblade",
+      "simplyswords:runic_tablet",
+      "minecraft:bone"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Só a lâmina totalmente desperta entra no artefato. Reforje até Mítico com galena antes de forjar."
+    },
+    {
+     "id": "ira",
+     "titulo": "Consiga a Essência da Ira",
+     "texto": "Iratus (nível 50) larga a Essência da Ira. O ingresso da luta é do S'kellak. Correnteza ajuda a sair dos ataques largos dele.",
+     "itens": [
+      "prominent:wrath_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:wrath_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "frostmourne",
+     "titulo": "Forje Frostmourne",
+     "texto": "Núcleo Fundido, Lichblade Desperta e Essência da Ira. 12 de dano, +7 de gelo e 1,4 de velocidade.",
+     "itens": [
+      "prominent:frostmourne",
+      "prominent:molten_core",
+      "simplyswords:awakened_lichblade",
+      "prominent:wrath_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:frostmourne"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Massacre, rajada, gládios",
+     "texto": "Com Frostmourne, use Massacre e Rajada de Lâminas. Troque para os gládios, ative a magia deles e bata. Quando acabar, volte para Frostmourne.",
+     "itens": [
+      "prominent:frostmourne",
+      "spellbladenext:glacial_gladius"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "wizards:wand_frost",
+     "como": "1 bola de neve e 1 ferro."
+    },
+    {
+     "item": "minecraft:iron_sword",
+     "como": "2 ferros e 1 graveto. Vira a spellblade."
+    }
+   ]
+  },
+  {
+   "fase": "Antes ou logo após o chefe",
+   "itens": [
+    {
+     "item": "spellbladenext:frost_blade",
+     "como": "Espada de ferro, cristal de prismarinho, quartzo e 2 bolas de neve."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "spellbladenext:glacial_gladius",
+     "como": "Runa de gelo + Spellblade + Gelo Rúnico. 5 + 3. Faça dois."
+    },
+    {
+     "item": "spellbladenext:frost_claymore",
+     "como": "Spellblade, 1 ferro, 2 fragmentos e 3 cristais de prismarinho. 6 + 4."
+    }
+   ]
+  },
+  {
+   "fase": "Armas únicas",
+   "itens": [
+    {
+     "item": "simplyswords:frostfall",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em gelo."
+    },
+    {
+     "item": "simplyswords:icewhisper",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em bloco de neve."
+    }
+   ]
+  },
+  {
+   "fase": "Base do artefato",
+   "itens": [
+    {
+     "item": "simplyswords:slumbering_lichblade",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em fogo de almas."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:frostmourne",
+     "como": "Núcleo Fundido + Lichblade Desperta + Essência da Ira."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "wizards:frost_robe_chest",
+     "como": "Alm: conjunto por 24 ouros. 25% de poder de gelo por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "spellbladenext:frozen_head",
+     "como": "5 lãs pretas, 1 ametista e 2 couros."
+    },
+    {
+     "item": "death_knights:frozen_champion_armor_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. Opção resistente."
+    }
+   ]
+  },
+  {
+   "fase": "Netherita",
+   "itens": [
+    {
+     "item": "wizards:netherite_frost_robe_chest",
+     "como": "Peça de gelo + modelo + 1 netherita."
+    },
+    {
+     "item": "death_knights:icebound_knight_armor_chest",
+     "como": "Armeiro após o dragão: 4 netheritas e 1 bloco de diamante. "
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Elder Cryomancer's",
+   "itens": [
+    {
+     "item": "wizards:netherite_frost_robe_head",
+     "como": "Forja: veste de gelo de netherita, alma branca, placa de Thallasio, placa gélida e Núcleo Gelo."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Lich King's",
+   "itens": [
+    {
+     "item": "death_knights:icebound_knight_armor_head",
+     "como": "Forja: Cavaleiro Congelado, criomármore, tecido azul, aeternium e Núcleo Gelo."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Rajada de Lâminas",
+   "item": "spellbladenext:frost_battlemage_spell_book",
+   "texto": "Golpes que disparam lâminas de gelo, e elas saltam entre inimigos. É o centro da classe."
+  },
+  {
+   "nome": "Correnteza",
+   "item": "spellbladenext:frost_battlemage_spell_book",
+   "texto": "Lança você para onde olha. Entrada e saída."
+  },
+  {
+   "nome": "Massacre",
+   "item": "spellbladenext:frost_battlemage_spell_book",
+   "texto": "Você fica intangível e acerta o inimigo mais próximo cinco vezes. Use antes da Rajada."
+  },
+  {
+   "nome": "Sobrefluxo Gélido",
+   "item": "spellbladenext:frost_battlemage_spell_book",
+   "texto": "Dano de gelo em volta de você. Também dispara sozinho quando você acerta golpes."
+  },
+  {
+   "nome": "Nova de Gelo",
+   "item": "wizards:frost_spell_book",
+   "texto": "Congela em volta. Use no começo do jogo."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Conhecimento Congelado",
+   "texto": "Primeiro ponto: poder de gelo."
+  },
+  {
+   "titulo": "Poder de Gelo",
+   "texto": "Todos os nós até o destino."
+  },
+  {
+   "titulo": "Pensamento Crítico",
+   "texto": "Passiva no caminho. Dá o crítico que falta."
+  },
+  {
+   "titulo": "Arquimago do Gelo",
+   "texto": "Destino: +6 de gelo e muito crítico. Perto do nível 23."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Depois do destino, para os golpes de espada."
+  },
+  {
+   "titulo": "Poder de Fogo",
+   "texto": "Alguns nós dão chance crítica extra."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/frost-spellblade.md",
+  "player-builds/builds/build-the-refrigerator-frost-blademaster.md",
+  "player-builds/builds/build-fury-of-the-glacial-fists.md",
+  "game-mechanics/primordial-armor/primordial-frost-mage.md",
+  "game-mechanics/primordial-armor/primordial-frost-dk.md",
+  "game-mechanics/artifacts/frostmourne.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

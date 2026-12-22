@@ -1,0 +1,97 @@
+{
+ "id": "fim_de_jogo",
+ "titulo": "Fim de jogo: a armadura primordial",
+ "intro": "Com o artefato na mão, faltam os chefes mais duros, a Era Hasturiana e as Cinders, a moeda que paga a armadura primordial da sua classe.",
+ "passos": [
+  {
+   "id": "null_chefe",
+   "titulo": "Vença Null no End (nível 50)",
+   "texto": "Ponha o Pedestal de Invocação no End e use 2 Essências do End, 1 pérola do ender e 1 cristal do End. Não pare de bater: ele se recupera se você der descanso.",
+   "itens": [
+    "archon:soulless_eye",
+    "archon:summoning_pedestal",
+    "archon:end_essence"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "archon:soulless_eye"
+    ],
+    "qtd": 1
+   }
+  },
+  {
+   "id": "magus",
+   "titulo": "Vença Magus no Oceano de Vidro (nível 50)",
+   "texto": "Derrote a Lâmina Amaldiçoada para ganhar a Pérola Prismática, que abre o Oceano de Vidro. Magus larga vestes, a Forja Estelar e o colar Onisciência Cristalizada. Troque de elemento quando ele erguer a barreira.",
+   "itens": [
+    "spellbladenext:prismatic",
+    "spellbladenext:starforge",
+    "spellbladenext:omni"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "spellbladenext:starforge",
+     "spellbladenext:omni",
+     "spellbladenext:ashes",
+     "spellbladenext:magus_chest"
+    ],
+    "qtd": 1
+   },
+   "dica": "O encantamento de Julgamento (Smite) também quebra a barreira."
+  },
+  {
+   "id": "sem_rosto",
+   "titulo": "Faceless e Gu'mas (níveis 50 e 60)",
+   "texto": "Aqui o nível é obrigatório: abaixo dele seu dano é zero. O ritual do Faceless usa Pedestal Eldritch e 4 Olhos Ominosos. Siga as missões principais: depois dele começa a Era Hasturiana e o limite sobe para 65.",
+   "itens": [
+    "eldritch_end:eldritch_pedestal",
+    "eldritch_end:ominous_eye"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   }
+  },
+  {
+   "id": "arachne",
+   "titulo": "Vença Arachne e erga a forja",
+   "texto": "Após o Assalto a Vaaz e o salto de 1000 anos, procure as cavernas de Arachne com a Bússola do Explorador e quebre o ovo dela. Entregue os materiais pedidos em Vaaz até a forja primordial ficar pronta.",
+   "itens": [
+    "explorerscompass:explorerscompass"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "São três fases de entrega. A missão mostra a lista exata de cada uma."
+  },
+  {
+   "id": "ampulheta",
+   "titulo": "Ganhe Cinders na Ampulheta Profana",
+   "texto": "Alm entrega a primeira ampulheta. Use no Overworld para abrir um desafio com tempo contado. Vencer rende de 2 a 10 Cinders e aumenta o nível da ampulheta. Vá em grupo se puder.",
+   "itens": [
+    "prominent:hourglass"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Perder só baixa 1 nível. Suba a dificuldade aos poucos."
+  },
+  {
+   "id": "primordial",
+   "titulo": "Forje a armadura primordial",
+   "texto": "O conjunto completo custa 635 Cinders: elmo 150, peito 185, calça 165 e botas 135. Cada peça usa também a armadura final da sua classe e materiais raros, listados na aba Armaduras. Comece pelo peitoral.",
+   "itens": [
+    "minecraft:netherite_chestplate"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "#prominent:primordial_items"
+    ],
+    "qtd": 1
+   },
+   "dica": "Bônus de conjunto aparecem com 2 peças e com 4. Duas já fazem diferença."
+  }
+ ]
+}

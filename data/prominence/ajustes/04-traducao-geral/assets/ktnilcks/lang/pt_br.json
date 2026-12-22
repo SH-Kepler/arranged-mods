@@ -4,5 +4,7 @@
  "error.key.ktnilcks.lock.toggle": "§6ItemLocks§8: §7A tecla de alternar bloqueio foi restaurada ao padrão para evitar uma falha!",
  "key.categories.ktnilcks": "ItemLocks",
  "key.ktnilcks.lock.bypass.hold": "Ignorar Bloqueios (Segurar)",
- "key.ktnilcks.lock.toggle.hold": "Alternar Bloqueio (Segurar)"
+ "key.ktnilcks.lock.toggle.hold": "Alternar Bloqueio (Segurar)",
+ "key.ktnilcks.options.show": "Mostrar opções",
+ "error.key.ktnilcks.options.show": "§6ItemLocks§8: §7A tecla de mostrar opções foi redefinida para o padrão para evitar um crash!"
 }

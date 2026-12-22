@@ -1,5 +1,9 @@
 {
  "itemGroup.merequester.tab": "ME Requester",
  "tooltip.merequester.missing": "Ingredientes Faltando",
- "tooltip.merequester.missing_desc": "O sistema não tem os ingredientes para fabricar o item ou fluido solicitado. O processo continua quando os ingredientes estiverem disponíveis."
+ "tooltip.merequester.missing_desc": "O sistema não tem os ingredientes para fabricar o item ou fluido solicitado. O processo continua quando os ingredientes estiverem disponíveis.",
+ "merequester.midnightconfig.title": "Configuração do ME Requester",
+ "merequester.midnightconfig.REQUESTS": "Pedidos por Requisitor",
+ "merequester.midnightconfig.IDLE_ENERGY": "Consumo de energia ocioso do Requisitor",
+ "merequester.midnightconfig.REQUIRE_CHANNEL": "Requisitor requer canal"
 }

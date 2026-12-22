@@ -1,0 +1,8 @@
+{
+ "id": "guia",
+ "nome": "Guia do grupo (escolha de classe e caminho passo a passo)",
+ "descricao": "Mod nosso, só no lado do jogador (tecla L). A pessoa escolhe a classe e o guia mostra o caminho dela: etapas, árvore de armas, armaduras, magias e talentos. O código fica em mod-guia/ e o conteúdo em mod-guia/resources/assets/arranged_guide/guia/.",
+ "ativo": true,
+ "versao": 1,
+ "pasta": "06-guia"
+}

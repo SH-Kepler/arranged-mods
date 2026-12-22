@@ -8,5 +8,15 @@
  "msat.tooltip.chestplate_draw_speed.enabled": "§a- Velocidade de Saque Maior",
  "msat.tooltip.jump_boost": " II (∞)",
  "msat.tooltip.skull_multishot": "Ativa Multitiro para Arcos",
- "msat.tooltip.speed": " II (∞)"
+ "msat.tooltip.speed": " II (∞)",
+ "msat.option.enable_skull_multishot": "Ativar Tiro Múltiplo da Caveira",
+ "msat.option.enable_skull_multishot.desc": "Ativa a habilidade de tiro múltiplo ao usar a §6Caveira do Esqueleto Mutante§r.\n\n§7Esta habilidade dá tiro múltiplo a arcos, disparando flechas com uma dispersão menor que a do encantamento de tiro múltiplo das bestas.§r",
+ "msat.option.enable_chestplate_draw_speed": "Ativar Velocidade de Puxada do Peitoral",
+ "msat.option.enable_chestplate_draw_speed.desc": "Ativa a puxada de arco mais rápida ao usar o §6Peitoral do Esqueleto Mutante§r.",
+ "msat.option.enable_chestplate_crossbow_tweak": "Ativar Compatibilidade do Peitoral com Besta",
+ "msat.option.enable_chestplate_crossbow_tweak.desc": "Torna as bestas compatíveis com a puxada mais rápida do §6Peitoral do Esqueleto Mutante§r §c(se ativada)§r ao usá-lo.",
+ "msat.option.enable_leggings_effect": "Ativar Efeito das Calças",
+ "msat.option.enable_leggings_effect.desc": "Ativa Velocidade II ao usar as §6Calças do Esqueleto Mutante§r.",
+ "msat.option.enable_boots_effect": "Ativar Efeito das Botas",
+ "msat.option.enable_boots_effect.desc": "Ativa Super Pulo II ao usar as §6Botas do Esqueleto Mutante§r."
 }

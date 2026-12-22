@@ -1,0 +1,7 @@
+{
+ "despawntweaks.configuration.Structures": "Estruturas",
+ "despawntweaks.configuration.StructuresMods": "Mods de Estruturas",
+ "despawntweaks.configuration.allowEquipmentDrops": "Permitir Queda de Equipamentos",
+ "despawntweaks.configuration.allowMobsSpawnedBySpawnersToDespawn": "Permitir que Criaturas de Geradores Desapareçam",
+ "despawntweaks.configuration.enableLetMeDespawnOptimization": "Ativar Otimização do LetMeDespawn"
+}

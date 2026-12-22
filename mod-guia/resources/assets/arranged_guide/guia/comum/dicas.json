@@ -1,0 +1,82 @@
+[
+ {
+  "titulo": "Segure o botão, não clique",
+  "texto": "Neste modpack você ataca segurando o botão esquerdo. O golpe acerta todos na frente e cada arma tem uma sequência própria. Clicar rápido demais só atrapalha."
+ },
+ {
+  "titulo": "Role para não morrer",
+  "texto": "Aperte R para rolar. Durante o rolamento você sai da área do golpe. Guarde pelo menos um rolamento para o ataque forte do chefe."
+ },
+ {
+  "titulo": "Duas armas batem mais rápido",
+  "texto": "Usar armas de uma mão nas duas mãos dá 20% de velocidade de ataque. Armas de duas mãos, como martelos e arcos, não permitem isso."
+ },
+ {
+  "titulo": "Livro de magias não ocupa a mão",
+  "texto": "O livro vai num espaço próprio de acessório, na tela do inventário. As magias dele aparecem na barra quando você segura uma arma compatível."
+ },
+ {
+  "titulo": "Magias não gastam runas",
+  "texto": "Neste pack as magias não consomem runas. Elas gastam fome e um pouco da durabilidade da arma. Runas servem para fazer livros, armas e armaduras."
+ },
+ {
+  "titulo": "Mesa de magias com estantes",
+  "texto": "Cerque a Mesa de Vinculação de Magias com estantes. Com 18 delas você vê todas as magias do livro. Cada magia custa níveis e lápis-lazúli."
+ },
+ {
+  "titulo": "Nível baixo tira dano",
+  "texto": "Contra chefes você perde 10% de dano por nível que falta. Com 10 ou mais níveis a menos, quase não causa dano. Faceless e Gu'mas exigem o nível exato."
+ },
+ {
+  "titulo": "Não fique farmando num só lugar",
+  "texto": "Cada área rende experiência de talento só para as primeiras dezenas de mortes e leva 12 horas para voltar. Explorar rende mais do que ficar parado num gerador de monstros."
+ },
+ {
+  "titulo": "Limites de nível",
+  "texto": "Nível 10 é o teto até o primeiro chefe. Depois vai a 20, então a 50 com a história do Vazio, e a 65 na Era Hasturiana. Se parou de subir, falta um chefe."
+ },
+ {
+  "titulo": "Reforja: do calcário à galena",
+  "texto": "Calcário vai até Épico, pirita até Lendário e galena até Mítico. Em armas procure dano e chance crítica. Em armaduras, armadura e resistência."
+ },
+ {
+  "titulo": "Reforje antes de evoluir",
+  "texto": "A qualidade continua quando você melhora a peça na mesa de ferraria. Reforjar a versão de diamante custa diamante; reforjar a de netherita custa netherita."
+ },
+ {
+  "titulo": "Para que serve a sorte",
+  "texto": "Sorte aumenta a qualidade dos itens que você fabrica ou compra. Ela não muda a reforja nem a chance de acessórios nas cidades do End."
+ },
+ {
+  "titulo": "Enfeites de armadura dão bônus",
+  "texto": "Diamante reduz 2,5% do dano por peça, redstone dá velocidade, quartzo dá mais experiência, netherita protege do fogo e prata fortalece à noite."
+ },
+ {
+  "titulo": "Corrupção: força com preço",
+  "texto": "Itens corrompidos somam corrupção. A partir de 10 você recebe mais dano; de 25 surgem tentáculos; em 100 você perde vida sem parar. Lingote de Etyr dá resistência."
+ },
+ {
+  "titulo": "Guarde armas únicas repetidas",
+  "texto": "Derreta uma arma única para ter 1 Remanescente Potencializado. Três deles, 4 ferros e 2 vidros fazem o Remanescente Contido, que vira a arma que você escolher."
+ },
+ {
+  "titulo": "Como usar o Remanescente Contido",
+  "texto": "Clique com ele num bloco específico para virar uma arma específica: caldeirão dá Thunderbrand, fogo dá Emberlash, gelo dá Frostfall. A aba Armas da sua classe diz o bloco."
+ },
+ {
+  "titulo": "Joias também contam",
+  "texto": "Dois anéis e um colar somam muito. Comece com cobre e ouro, passe para gemas do joalheiro de Vaaz e, no End, procure as peças únicas: 22% de chance por baú de cidade do End."
+ },
+ {
+  "titulo": "Mude a aparência sem perder força",
+  "texto": "A Mesa de Transmogrificação usa ametista para dar a um item a cara de outro. O Fragmento do Vazio deixa a peça invisível."
+ },
+ {
+  "titulo": "Cinders são só de Vaaz",
+  "texto": "Cinders vêm da Ampulheta Profana e pagam a armadura primordial. A ampulheta reinicia toda quinta-feira às 21h de Brasília."
+ },
+ {
+  "titulo": "Item sem durabilidade perdida",
+  "texto": "O Catalisador de Endurecimento deixa um item inquebrável. É caro, então use primeiro no artefato e na armadura final."
+ }
+]

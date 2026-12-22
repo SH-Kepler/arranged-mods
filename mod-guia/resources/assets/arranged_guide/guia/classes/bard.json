@@ -1,0 +1,631 @@
+{
+ "id": "bard",
+ "nome": "Bardo",
+ "nome_en": "Bard",
+ "grupo": "suporte",
+ "icone": "bards_rpg:wooden_lute",
+ "dificuldade": 2,
+ "ordem": 19,
+ "resumo": "Luta com música, fortalece o grupo e ainda cura.",
+ "como_joga": "Você alterna entre alaúde, lira e rapieira. Cada canção causa dano e deixa todos perto de você mais fortes, mais rápidos ou mais protegidos. Faz de tudo um pouco e melhora muito um grupo. Pede atenção para trocar de instrumento e não deixar os efeitos acabarem.",
+ "fortes": [
+  "Fortalece todo o grupo",
+  "Cura e causa dano",
+  "Primeira arma feita de madeira"
+ ],
+ "fracos": [
+  "Muita troca de instrumento",
+  "Divide pontos em dois poderes",
+  "Dano menor que o dos magos"
+ ],
+ "atributos": [
+  "Poder arcano",
+  "Poder sagrado",
+  "Velocidade de magia"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Um alaúde de bétula",
+   "intro": "O bardo ataca com música e fortalece quem está por perto. Seu primeiro instrumento se faz com madeira.",
+   "passos": [
+    {
+     "id": "alaude",
+     "titulo": "Faça o Alaúde de Madeira",
+     "texto": "3 tábuas de bétula, 2 gravetos e 2 linhas. Alm também vende por 1 ferro. Ele causa dano de verdade quando você bate, então serve de arma nas primeiras noites.",
+     "itens": [
+      "bards_rpg:wooden_lute",
+      "minecraft:birch_planks",
+      "minecraft:string"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:wooden_lute",
+       "bards_rpg:diamond_lute",
+       "bards_rpg:golden_lyre"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rapieira",
+     "titulo": "Compre a Rapieira de Ferro",
+     "texto": "1 ouro com Alm, ou 3 ferros e 1 couro. Rápida e leve, para quando o inimigo encosta. Bardo toca de longe e termina com a rapieira.",
+     "itens": [
+      "bards_rpg:iron_rapier",
+      "minecraft:leather"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:iron_rapier",
+       "bards_rpg:diamond_rapier",
+       "bards_rpg:netherite_rapier"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece por Conhecimento Enigmático",
+     "texto": "Na tecla N, o lado arcano leva ao seu destino, Conto de um Bardo. Você usa poder arcano e sagrado, mas no começo suba só Poder Arcano, que dá dano.",
+     "itens": [
+      "bards_rpg:wooden_lute"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "traje",
+     "titulo": "Vista o traje de Artista",
+     "texto": "16 ouros com Alm pelas 4 peças. Dá 15% dos dois poderes que o bardo usa. É a única linha de roupa feita para arcano e sagrado juntos.",
+     "itens": [
+      "bards_rpg:entertainer_garb_chest",
+      "bards_rpg:entertainer_garb_head",
+      "bards_rpg:entertainer_garb_legs",
+      "bards_rpg:entertainer_garb_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:entertainer_garb_chest",
+       "bards_rpg:troubadour_garb_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Escolha seu livro de canções",
+     "texto": "Crie as Canções do Valor na mesa de magias. Elas têm mais ataque. O outro livro, Canções da Harmonia, é de cura e apoio: escolha esse se você joga com amigos.",
+     "itens": [
+      "bards_rpg:bard2_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:bard2_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mesa de magias: 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "lira",
+     "titulo": "Consiga uma Lira de Ouro",
+     "texto": "5 ouros e 2 linhas, ou 4 ferros e 2 ouros com Alm. A lira cura melhor e o alaúde bate melhor. Tenha os dois na barra e troque conforme a hora.",
+     "itens": [
+      "bards_rpg:golden_lyre",
+      "minecraft:gold_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:golden_lyre",
+       "bards_rpg:diamond_lyre",
+       "bards_rpg:netherite_lyre"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Escolha as músicas do seu show",
+   "intro": "Instrumentos também guardam canções próprias, e você pode trocá-las na mesa de magias.",
+   "passos": [
+    {
+     "id": "conto",
+     "titulo": "Aprenda Conto e Crescendo",
+     "texto": "O Conto do Matador de Dragões aumenta o ataque de todos. Crescendo atordoa quem atravessa e faz o alvo receber mais dano. Primeiro Crescendo, depois Conto.",
+     "itens": [
+      "bards_rpg:bard2_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "No livro da Harmonia, comece por Peã do Exército e Cânticos das Marés."
+    },
+    {
+     "id": "minueto",
+     "titulo": "Grave uma canção no alaúde",
+     "texto": "Ponha o alaúde na mesa de magias e escolha Minueto do Andarilho: dano e mais chance crítica. Assim você ganha uma magia extra além das quatro do livro.",
+     "itens": [
+      "bards_rpg:wooden_lute",
+      "spell_engine:spell_binding",
+      "bards_rpg:diamond_lute"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Lich da Noite (nível 10)",
+     "texto": "Música alcança longe. Junte 4 Estrelas da Alma, coloque nos pedestais da torre dele, em bioma frio, e mantenha Conto sempre ativo. Rapieira só se ele encostar.",
+     "itens": [
+      "bosses_of_mass_destruction:ancient_anima",
+      "bosses_of_mass_destruction:soul_star"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "trovador",
+     "titulo": "Compre o traje de Trovador",
+     "texto": "16 diamantes com Alm depois do primeiro chefe. 20% de poder por peça. É sua roupa até a netherita.",
+     "itens": [
+      "bards_rpg:troubadour_garb_chest",
+      "bards_rpg:troubadour_garb_head",
+      "bards_rpg:troubadour_garb_legs",
+      "bards_rpg:troubadour_garb_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:troubadour_garb_chest",
+       "bards_rpg:netherite_troubadour_garb_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "alaude_diamante",
+     "titulo": "Suba o alaúde para diamante",
+     "texto": "3 diamantes, 2 ouros e 2 linhas. Ou 1 diamante e 6 ouros com Alm. Grave a canção de novo, porque cada instrumento guarda a sua.",
+     "itens": [
+      "bards_rpg:diamond_lute",
+      "bards_rpg:diamond_lyre"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:diamond_lute",
+       "bards_rpg:netherite_lute",
+       "bards_rpg:ruby_lute"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "alaude_netherita",
+     "titulo": "Leve alaúde e lira à netherita",
+     "texto": "Modelo, instrumento de diamante e 1 barra para cada. Faça primeiro o alaúde. A Lira de Diamante leva 5 diamantes e 2 linhas, se você ainda não tem.",
+     "itens": [
+      "bards_rpg:netherite_lute",
+      "bards_rpg:netherite_lyre",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:netherite_lute",
+       "bards_rpg:ruby_lute",
+       "bards_rpg:ender_dragon_lute"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Conto de um bardo",
+   "intro": "O destino do bardo aumenta quase tudo um pouco. A partir daqui você escolhe seus instrumentos finais.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Conto de um Bardo",
+     "texto": "Perto do nível 21: +4,5 arcano, +7,5 sagrado e +10% de velocidade de magia, além de força com arco. Depois divida os pontos entre Poder Arcano e Poder Sagrado.",
+     "itens": [
+      "bards_rpg:netherite_lute"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "alaude_dragao",
+     "titulo": "Faça o Alaúde do Dragão",
+     "texto": "1 cabeça de dragão, Alaúde de Netherita e Dente de Dragão na mesa de ferraria. 10 de dano com 4,7 de poder arcano e de cura. A cabeça fica na proa dos navios do End.",
+     "itens": [
+      "bards_rpg:ender_dragon_lute",
+      "bards_rpg:netherite_lute",
+      "minecraft:dragon_head"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:ender_dragon_lute",
+       "bards_rpg:ruby_lute"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mais simples: Alaúde de Rubi, com modelo de netherita e rubi do Nether."
+    },
+    {
+     "id": "lira_final",
+     "titulo": "Faça a Lira de Aeternium",
+     "texto": "2 Fragmentos de cristal de Esmaragdante e 5 Barras de Aeternio. Grave nela o Hino da Luz Dourada, que cura muito e dá corações extras.",
+     "itens": [
+      "bards_rpg:aeternium_lyre",
+      "betterend:aeternium_ingot",
+      "betterend:smaragdant_crystal_shard"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:aeternium_lyre",
+       "bards_rpg:elder_guardian_lyre"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "traje_netherita",
+     "titulo": "Vista o Trovador de netherita",
+     "texto": "4 netheritas e 1 bloco de diamante com Alm depois do dragão, ou melhore na mesa de ferraria. 25% de poder por peça.",
+     "itens": [
+      "bards_rpg:netherite_troubadour_garb_chest",
+      "bards_rpg:netherite_troubadour_garb_head",
+      "bards_rpg:netherite_troubadour_garb_legs",
+      "bards_rpg:netherite_troubadour_garb_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bards_rpg:netherite_troubadour_garb_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache joias arcanas ou de cura",
+     "texto": "Anel da Onipotência para atacar, Abraço de Anett para apoiar. Saem dos baús das cidades do End. A primeira já conclui o passo.",
+     "itens": [
+      "jewelry:unique_arcane_ring",
+      "jewelry:unique_healing_ring",
+      "jewelry:unique_arcane_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_arcane_ring",
+       "jewelry:unique_healing_ring",
+       "jewelry:unique_arcane_necklace",
+       "jewelry:unique_healing_necklace"
+      ],
+      "qtd": 1
+     },
+     "dica": "Dá para usar um de cada nos dois espaços de anel."
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "O último ato",
+   "intro": "O bardo usa o cajado Ekavar. A infusão decide se o show é de ataque ou de cura.",
+   "passos": [
+    {
+     "id": "cajado_base",
+     "titulo": "Escolha o cajado que vira artefato",
+     "texto": "Para atacar: Cajado Arcano de Cristal (1 pérola, 2 cristais de aurora e 2 aeternium). Para curar: Cajado Sagrado de Rubi (2 rubis do Nether, 1 lágrima de ghast e 2 cincinnasite).",
+     "itens": [
+      "wizards:staff_crystal_arcane",
+      "paladins:ruby_holy_staff"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_crystal_arcane",
+       "paladins:ruby_holy_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "Chame o Ícone Caído com a Essência do Crepúsculo no Altar da Lua. Peã do Guardião remove os efeitos ruins que ele aplica em você.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "ekavar",
+     "titulo": "Forje Ekavar",
+     "texto": "Núcleo Fundido, o cajado escolhido e a Essência da Glória na mesa de ferraria. Reforje o cajado com galena até Mítico antes.",
+     "itens": [
+      "prominent:ekavar_staff",
+      "prominent:molten_core",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:ekavar_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "infusao",
+     "titulo": "Escolha Al Na'ir ou Ad'anel",
+     "texto": "Al Na'ir é a infusão arcana, para dano. Ad'anel é a sagrada, com +30% de cura. Combine com o cajado e as joias que você juntou.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Mantenha a música tocando",
+     "texto": "Crescendo, Minueto do Andarilho no alaúde, Conto do Matador de Dragões, e bata. Precisou curar? Lira com Hino da Luz Dourada. Renove os efeitos antes de acabarem.",
+     "itens": [
+      "bards_rpg:bard2_spell_book",
+      "bards_rpg:aeternium_lyre",
+      "prominent:ekavar_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "bards_rpg:wooden_lute",
+     "como": "3 tábuas de bétula, 2 gravetos e 2 linhas. Ou 1 ferro com Alm."
+    },
+    {
+     "item": "bards_rpg:iron_rapier",
+     "como": "3 ferros e 1 couro. Ou 1 ouro com Alm."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz",
+   "itens": [
+    {
+     "item": "bards_rpg:golden_lyre",
+     "como": "5 ouros e 2 linhas. Lira de cura."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "bards_rpg:diamond_lute",
+     "como": "3 diamantes, 2 ouros e 2 linhas."
+    },
+    {
+     "item": "bards_rpg:diamond_rapier",
+     "como": "3 diamantes e 1 couro."
+    },
+    {
+     "item": "bards_rpg:diamond_lyre",
+     "como": "5 diamantes e 2 linhas."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "bards_rpg:netherite_lute",
+     "como": "Modelo + Alaúde de Diamante + netherita."
+    },
+    {
+     "item": "bards_rpg:ruby_lute",
+     "como": "Modelo de netherita + versão de netherita + Rubi do Nether na mesa de ferraria."
+    }
+   ]
+  },
+  {
+   "fase": "End",
+   "itens": [
+    {
+     "item": "bards_rpg:ender_dragon_lute",
+     "como": "Cabeça de dragão + Alaúde de Netherita + dente de dragão."
+    },
+    {
+     "item": "bards_rpg:aeternium_lyre",
+     "como": "2 cristais de Esmaragdante e 5 aeternium."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:ekavar_staff",
+     "como": "Núcleo Fundido + cajado arcano ou sagrado + Essência da Glória."
+    },
+    {
+     "item": "prominent:supernova",
+     "como": "Alternativa de ataque: Núcleo + Forja Estelar + Glória."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "bards_rpg:entertainer_garb_chest",
+     "como": "Alm: conjunto por 16 ouros. 15% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "bards_rpg:troubadour_garb_chest",
+     "como": "Alm: conjunto por 16 diamantes. 20% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "bards_rpg:netherite_troubadour_garb_chest",
+     "como": "Alm: 4 netheritas e 1 bloco de diamante. 25% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Famous Troubadour's",
+   "itens": [
+    {
+     "item": "bards_rpg:netherite_troubadour_garb_head",
+     "como": "Forja: Trovador de netherita, alma do Night Prowler, pena brilhante, tecido magenta e Núcleo Dourado."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Conto do Matador de Dragões",
+   "item": "bards_rpg:bard2_spell_book",
+   "texto": "Dano e mais ataque para o grupo. Os aliados também batem com magia extra."
+  },
+  {
+   "nome": "Crescendo",
+   "item": "bards_rpg:bard2_spell_book",
+   "texto": "Atordoa quem atravessa e aumenta o dano que ele recebe."
+  },
+  {
+   "nome": "Minueto do Trovador",
+   "item": "bards_rpg:bard2_spell_book",
+   "texto": "Cura aliados e reduz o dano que recebem."
+  },
+  {
+   "nome": "Peã do Guardião",
+   "item": "bards_rpg:bard2_spell_book",
+   "texto": "Tira efeitos ruins dos aliados e bons dos inimigos."
+  },
+  {
+   "nome": "Cânticos das Marés",
+   "item": "bards_rpg:bard_spell_book",
+   "texto": "Do livro da Harmonia. Dano e cura em área que pulsa."
+  },
+  {
+   "nome": "Minueto do Andarilho",
+   "item": "bards_rpg:diamond_lute",
+   "texto": "Gravada no alaúde. Dano e mais chance crítica para todos."
+  },
+  {
+   "nome": "Hino da Luz Dourada",
+   "item": "bards_rpg:aeternium_lyre",
+   "texto": "Gravada na lira. Cura e dá corações de absorção."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Conhecimento Enigmático",
+   "texto": "Primeiro ponto: poder arcano."
+  },
+  {
+   "titulo": "Poder Arcano",
+   "texto": "Caminho até o destino."
+  },
+  {
+   "titulo": "Conto de um Bardo",
+   "texto": "Destino: +4,5 arcano, +7,5 sagrado e +10% de velocidade de magia. Perto do nível 21."
+  },
+  {
+   "titulo": "Dissonância",
+   "texto": "Habilidade ativa do bardo que atordoa. Ao lado do destino."
+  },
+  {
+   "titulo": "Poder Sagrado",
+   "texto": "Depois do destino, para curar melhor."
+  },
+  {
+   "titulo": "Pensamento Crítico",
+   "texto": "Passiva entre arcano e gelo, no seu caminho."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/bard.md",
+  "player-builds/builds/build-ballad-of-bludgeons-and-brands.md",
+  "game-mechanics/primordial-armor/primordial-bard.md",
+  "game-mechanics/artifacts/ekavar.md",
+  "game-mechanics/artifacts/supernova.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

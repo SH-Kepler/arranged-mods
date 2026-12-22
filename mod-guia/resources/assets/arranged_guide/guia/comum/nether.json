@@ -1,0 +1,109 @@
+{
+ "id": "nether",
+ "titulo": "Entre no Nether preparado",
+ "intro": "O Nether dá quartzo, blaze, netherita e rubi. É também onde mora um dos dois primeiros chefes. Entre com armadura completa e comida de sobra.",
+ "passos": [
+  {
+   "id": "armadura_ferro",
+   "titulo": "Vista armadura completa e escudo",
+   "texto": "Não entre sem as 4 peças da sua classe, um escudo ou arma forte e 32 comidas. Leve também um arco: os ghasts atiram de longe.",
+   "itens": [
+    "minecraft:shield",
+    "minecraft:bow",
+    "minecraft:cooked_beef"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "minecraft:shield",
+     "minecraft:bow",
+     "archers:royal_longbow",
+     "archers:composite_longbow"
+    ],
+    "qtd": 1
+   }
+  },
+  {
+   "id": "portal",
+   "titulo": "Monte o portal",
+   "texto": "São 10 obsidianas em moldura e isqueiro para acender. Obsidiana nasce quando água cai em lava parada, e só picareta de diamante a quebra. Portais em ruínas já trazem parte pronta.",
+   "itens": [
+    "minecraft:obsidian",
+    "minecraft:flint_and_steel",
+    "minecraft:diamond_pickaxe"
+   ],
+   "concluir": {
+    "tipo": "dimensao",
+    "id": "minecraft:the_nether"
+   },
+   "dica": "Use 1 peça de armadura de ouro para os piglins não atacarem."
+  },
+  {
+   "id": "quartzo_blaze",
+   "titulo": "Pegue quartzo e varas de blaze",
+   "texto": "Quartzo está nas paredes por toda parte. Varas de blaze vêm dos blazes, na Fortaleza do Nether. As duas coisas entram em cajados, livros, runas e nas poções.",
+   "itens": [
+    "minecraft:blaze_rod",
+    "minecraft:quartz"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "minecraft:blaze_rod"
+    ],
+    "qtd": 1
+   },
+   "dica": "Alm e o bibliotecário de Vaaz vendem vara de blaze por ouro, se você não achar a fortaleza."
+  },
+  {
+   "id": "resistencia_fogo",
+   "titulo": "Prepare resistência ao fogo",
+   "texto": "Faça um suporte de poções e use fungo do Nether na água e depois creme de magma. A poção de resistência ao fogo salva sua vida em qualquer queda na lava e nos chefes de lá.",
+   "itens": [
+    "minecraft:brewing_stand",
+    "minecraft:magma_cream",
+    "minecraft:nether_wart"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "minecraft:brewing_stand"
+    ],
+    "qtd": 1
+   },
+   "dica": "Guarde pelo menos 2 poções na barra rápida."
+  },
+  {
+   "id": "netherita",
+   "titulo": "Minere detritos antigos",
+   "texto": "Cave túneis perto da altura 15 e procure detrito antigo. 4 fragmentos e 4 ouros fazem 1 barra de netherita. Comece com 1 barra para a arma e depois vá para a armadura.",
+   "itens": [
+    "minecraft:netherite_ingot",
+    "minecraft:netherite_scrap",
+    "minecraft:ancient_debris"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "minecraft:netherite_ingot"
+    ],
+    "qtd": 1
+   },
+   "dica": "Explosão não destrói detrito antigo: camas ou TNT abrem túnel rápido, de longe."
+  },
+  {
+   "id": "modelo_netherita",
+   "titulo": "Consiga o modelo de netherita",
+   "texto": "Para melhorar qualquer peça você precisa do modelo de aprimoramento de netherita, que está nos bastiões e em outras estruturas. Copie antes de usar: 7 diamantes, 1 netherrack e o modelo viram 2.",
+   "itens": [
+    "minecraft:smithing_table",
+    "minecraft:diamond",
+    "minecraft:netherrack"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Na mesa de ferraria vão três coisas: modelo, item de diamante e barra de netherita."
+  }
+ ]
+}

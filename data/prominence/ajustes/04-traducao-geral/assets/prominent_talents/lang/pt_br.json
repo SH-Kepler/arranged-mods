@@ -1,0 +1,17 @@
+{
+ "prominent_talents.leveling.level_up": "Parabéns! Você alcançou o nível %s!",
+ "prominent_talents.leveling.level_subtitle": "Nível %s",
+ "prominent_talents.leveling.campaign_locked": "⚠ Você não está ganhando Experiência de Nível porque precisa avançar mais na campanha para liberar os níveis %s+.",
+ "prominent_talents.talent_menu.current_level": "Nível Atual: %s",
+ "prominent_talents.talent_menu.current_points": "Pontos de Talento Atuais: %s",
+ "prominent_talents.talent_menu.point_next_level": "Ponto de Talento concedido no próximo nível",
+ "prominent_talents.talent_menu.point_on_level": "Próximo Ponto de Talento concedido no nível %s",
+ "prominent_talents.talent_menu.locked": "Ganho de experiência bloqueado, continue a Campanha para liberar",
+ "prominent_talents.talent_menu.max_level": "Nível Máximo Alcançado",
+ "prominent_talents.talent_menu.artifact_upgrades": "Aprimoramentos de Artefato",
+ "prominent_talents.talent_menu.artifact_points_left": "Pontos de Aprimoramento de Artefato restantes: ",
+ "prominent_talents.talent_menu.artifact_level": "Nível do Artefato: %s",
+ "prominent_talents.talent_menu.artifact_power": "Poder do Artefato: %s",
+ "prominent_talents.gui.player_level": "Estatísticas",
+ "item.prominent_talents.level_stat_indicator": "Estatísticas"
+}

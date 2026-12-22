@@ -1,0 +1,613 @@
+{
+ "id": "paladin",
+ "nome": "Paladino",
+ "nome_en": "Paladin",
+ "grupo": "corpo",
+ "icone": "paladins:iron_mace",
+ "dificuldade": 1,
+ "ordem": 7,
+ "resumo": "Martelo sagrado que bate, protege e cura o grupo.",
+ "como_joga": "Você fica na frente com armadura pesada, atordoa inimigos com luz e cura quem precisa. Não é o que mais causa dano nem o que mais cura, mas faz as duas coisas sem morrer. Contra mortos-vivos vira uma máquina. Bom para jogar sozinho e muito bem-vindo em grupo.",
+ "fortes": [
+  "Cura a si mesmo e aos amigos",
+  "Muito resistente",
+  "Arrasa mortos-vivos"
+ ],
+ "fracos": [
+  "Ataque lento",
+  "Precisa de dois livros no começo",
+  "Pouca opção à distância"
+ ],
+ "atributos": [
+  "Poder sagrado",
+  "Dano físico"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Martelo na mão, fé no peito",
+   "intro": "O paladino bate, cura e protege. No começo ele é um guerreiro com martelo; a parte sagrada chega com o livro.",
+   "passos": [
+    {
+     "id": "martelo",
+     "titulo": "Faça um martelo de madeira ou pedra",
+     "texto": "4 pedregulhos e 1 graveto viram o Grande Martelo de Pedra, com 8,5 de dano. Ele é lento, então espere o inimigo entrar no alcance e acerte um golpe de cada vez.",
+     "itens": [
+      "paladins:stone_great_hammer",
+      "paladins:wooden_great_hammer"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:stone_great_hammer",
+       "paladins:wooden_great_hammer",
+       "paladins:iron_great_hammer",
+       "paladins:diamond_great_hammer"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "martelo_ferro",
+     "titulo": "Compre o martelo de ferro",
+     "texto": "1 ouro no ferreiro de Vaaz: 10,3 de dano. Se preferir lutar com escudo, a Maça de Ferro custa o mesmo e usa uma mão só.",
+     "itens": [
+      "paladins:iron_great_hammer",
+      "paladins:iron_mace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:iron_great_hammer",
+       "paladins:iron_mace",
+       "paladins:diamond_great_hammer"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Escolha o Caminho do Protetor",
+     "texto": "Na tecla N: +2,5% de vida, +1 de poder sagrado e 10% a mais de cura própria. Depois 2 pontos em Dano Físico e 1 em Lethality, na direção do seu destino.",
+     "itens": [
+      "paladins:iron_great_hammer"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "armadura",
+     "titulo": "Vista o conjunto do Paladino",
+     "texto": "16 ouros no armeiro. Na bancada leva cobre, ferro e couro. Cada peça já aumenta seu poder sagrado, ou seja, sua cura.",
+     "itens": [
+      "paladins:paladin_armor_chest",
+      "paladins:paladin_armor_head",
+      "paladins:paladin_armor_legs",
+      "paladins:paladin_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:paladin_armor_chest",
+       "paladins:crusader_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Livro Sagrado",
+     "texto": "Na mesa de magias crie o Livro Sagrado e aprenda Choque Sagrado: cura você ou fere o inimigo, dependendo da mira. Guarde o livro, ele entra na receita do próximo.",
+     "itens": [
+      "paladins:priest_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:priest_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Olhe para o chão ou para o vazio para curar a si mesmo."
+    },
+    {
+     "id": "livro_guerreiro",
+     "titulo": "Crie também o Códice do Guerreiro",
+     "texto": "Faça o Códice do Guerreiro na mesma mesa. Você não vai usá-lo por muito tempo: junto com o Livro Sagrado e uma runa de cura, ele vira o Libram do Paladino.",
+     "itens": [
+      "rogues:warrior_spell_book",
+      "spell_engine:spell_binding"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:warrior_spell_book"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "O Libram e o primeiro chefe",
+   "intro": "Junte seus dois livros em um só e enfrente o Rei Decadente, um morto-vivo que odeia dano sagrado.",
+   "passos": [
+    {
+     "id": "libram",
+     "titulo": "Faça o Libram do Paladino",
+     "texto": "Na mesa de ferraria: Runa de Cura, Códice do Guerreiro e Livro Sagrado. A runa se faz no Altar de Criação de Runas com pedregulho e ouro ou favo de mel.",
+     "itens": [
+      "paladins:paladin_spell_book",
+      "runes:healing_stone",
+      "rogues:warrior_spell_book",
+      "paladins:priest_spell_book"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:paladin_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "O altar usa 5 pedras lisas ou polidas e 2 ouros."
+    },
+    {
+     "id": "protecao",
+     "titulo": "Aprenda Proteção Divina",
+     "texto": "Ela anula os próximos golpes que você receberia. Depois pegue Cura Rápida e Julgamento, que cai do céu e atordoa o grupo inteiro.",
+     "itens": [
+      "paladins:paladin_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Siga a Bússola de Moonstone no Nether. Ative Proteção Divina, bata e cure-se quando ela acabar. Coloque o encantamento Julgamento no martelo: ele é morto-vivo e sofre muito com isso.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "cruzado",
+     "titulo": "Compre o conjunto do Cruzado",
+     "texto": "16 diamantes no armeiro. Na bancada pede ouro, ferro e lágrima de ghast. Sobe seu poder sagrado para 15% por peça e aguenta bem o Gauntlet.",
+     "itens": [
+      "paladins:crusader_armor_chest",
+      "paladins:crusader_armor_head",
+      "paladins:crusader_armor_legs",
+      "paladins:crusader_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:crusader_armor_chest",
+       "paladins:netherite_crusader_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "martelo_diamante",
+     "titulo": "Suba o martelo para diamante",
+     "texto": "1 diamante e 4 ouros no ferreiro, 12,2 de dano. Reforje com calcário até Épico com dano físico e crítico.",
+     "itens": [
+      "paladins:diamond_great_hammer",
+      "tiered:limestone_chunk"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:diamond_great_hammer",
+       "paladins:netherite_great_hammer"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "martelo_netherita",
+     "titulo": "Leve o martelo à netherita",
+     "texto": "Modelo, martelo de diamante e 1 barra: 14,1 de dano. Ele é o degrau para o de rubi, que será a base do seu artefato.",
+     "itens": [
+      "paladins:netherite_great_hammer",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:netherite_great_hammer",
+       "paladins:ruby_great_hammer"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Martelo de rubi e bênçãos",
+   "intro": "Entre o dragão e o Olho você define o estilo: mais dano e provocação, ou mais apoio ao grupo.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Bênção de S'kellak",
+     "texto": "Perto do nível 17: +100 de vida, menos dano recebido e acesso a Martelos Justos, que cresce com poder sagrado e armadura. Se joga só como apoio, Conto de um Bardo é a alternativa.",
+     "itens": [
+      "paladins:netherite_great_hammer"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "martelo_rubi",
+     "titulo": "Faça o Grande Martelo de Rubi",
+     "texto": "Modelo, martelo de netherita e Rubi do Nether: 16 de dano. É a base exata de Apophis, o artefato do paladino. Reforje com galena até Mítico.",
+     "itens": [
+      "paladins:ruby_great_hammer",
+      "betternether:nether_ruby",
+      "tiered:galena_chunk"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:ruby_great_hammer"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "hiveheart",
+     "titulo": "Compre a Hiveheart",
+     "texto": "Martelo único de 13 de dano e +2 de cura, que solta abelhas. O mestre das runas vende por 4 Tábuas Rúnicas e 32 diamantes, sem exigir chefe. Remanescente Contido: colmeia natural.",
+     "itens": [
+      "simplyswords:hiveheart",
+      "simplyswords:runic_tablet",
+      "simplyswords:dawnquiver"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:hiveheart",
+       "simplyswords:dawnquiver"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "vinganca",
+     "titulo": "Experimente o Juramento de Vingança",
+     "texto": "Prefere bater a curar? Na mesa de ferraria una Escudo Ogival de Ouro, 1 bloco de ouro e o Livro Sagrado. O Juramento de Vingança fortalece seus golpes e provoca inimigos.",
+     "itens": [
+      "spellbladenext:vengeance_spell_book",
+      "paladins:golden_kite_shield",
+      "minecraft:gold_block"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:vengeance_spell_book",
+       "paladins:paladin_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Quem joga em grupo pode ficar só com o Libram."
+    },
+    {
+     "id": "cruzado_netherita",
+     "titulo": "Vista o Cruzado de netherita",
+     "texto": "4 netheritas e o modelo, uma por peça, na mesa de ferraria. 20% de poder sagrado em cada uma. Também é pedido na armadura primordial.",
+     "itens": [
+      "paladins:netherite_crusader_armor_chest",
+      "paladins:netherite_crusader_armor_head"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:netherite_crusader_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache as joias de cura",
+     "texto": "Abraço de Anett e Pingente de Adria saem dos baús das cidades do End. A primeira já conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "jewelry:unique_healing_ring",
+      "jewelry:unique_healing_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_healing_ring",
+       "jewelry:unique_healing_necklace"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A Mão Divina",
+   "intro": "Apophis é o martelo sagrado definitivo. Quem joga na linha de frente do grupo pode preferir o escudo Vaazkar.",
+   "passos": [
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "Use a Essência do Crepúsculo no Altar da Lua, derrote o Ícone Caído e pegue o prêmio da missão. Proteção Divina segura o começo da segunda fase.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "apophis",
+     "titulo": "Forje Apophis",
+     "texto": "Núcleo Fundido, Grande Martelo de Rubi e Essência da Glória. 19 de dano e +8 de poder sagrado. O golpe ativo atinge todos à frente e dói mais em mortos-vivos.",
+     "itens": [
+      "prominent:apophis",
+      "prominent:molten_core",
+      "paladins:ruby_great_hammer",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:apophis",
+       "prominent:vaazkar"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "juramento",
+     "titulo": "Escolha o juramento do martelo",
+     "texto": "Na árvore de Apophis, pegue os nós de poder sagrado e siga até o final. Juramento de Cura é melhor em grupo. Juramento de Proteção é melhor sozinho.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Use a sequência do paladino",
+     "texto": "Estandarte de Batalha no chão, Proteção Divina, Julgamento para atordoar, golpe de Apophis e martelos giratórios. Cura Rápida entra quando alguém cair abaixo da metade.",
+     "itens": [
+      "paladins:paladin_spell_book",
+      "prominent:apophis"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "paladins:stone_great_hammer",
+     "como": "4 pedregulhos e 1 graveto. Dano 8,5."
+    },
+    {
+     "item": "paladins:iron_great_hammer",
+     "como": "Dano 10,3. Ferreiro de Vaaz: 1 ouro."
+    },
+    {
+     "item": "paladins:iron_mace",
+     "como": "Dano 7, uma mão, combina com escudo. Ferreiro de Vaaz: 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "paladins:diamond_great_hammer",
+     "como": "Dano 12,2. Ferreiro de Vaaz após o 1º chefe: 1 diamante e 4 ouros."
+    },
+    {
+     "item": "simplyswords:hiveheart",
+     "como": "Mestre das runas de Vaaz: 4 tábuas rúnicas e 32 diamantes. Ou Remanescente Contido em colmeia natural."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "paladins:netherite_great_hammer",
+     "como": "Dano 14,1. Ferreiro após o dragão: 1 netherita e 3 diamantes. Ou diamante + netherita na mesa de ferraria."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "paladins:ruby_great_hammer",
+     "como": "Dano 16. Modelo de netherita + versão de netherita + Rubi do Nether na mesa de ferraria."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do Olho",
+   "itens": [
+    {
+     "item": "simplyswords:dawnquiver",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Não aceita bloco de remanescente."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:apophis",
+     "como": "Núcleo Fundido + Grande Martelo de Rubi + Essência da Glória."
+    },
+    {
+     "item": "prominent:vaazkar",
+     "como": "Alternativa defensiva: Núcleo + Escudo Ogival de Rubi + Glória."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "paladins:paladin_armor_chest",
+     "como": "Armeiro de Vaaz: conjunto por 16 ouros. 10% de poder sagrado."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "paladins:crusader_armor_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. 15% de poder sagrado."
+    }
+   ]
+  },
+  {
+   "fase": "Nether avançado",
+   "itens": [
+    {
+     "item": "paladins:netherite_crusader_armor_chest",
+     "como": "Peça de Cruzado + modelo + netherita. 20% de poder sagrado."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Lightbringer's",
+   "itens": [
+    {
+     "item": "paladins:netherite_crusader_armor_head",
+     "como": "Forja: Cruzado de netherita, Pena Brilhante, bloco de Cincinnasite, tecido amarelo e Núcleo Dourado."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Choque Sagrado",
+   "item": "paladins:priest_spell_book",
+   "texto": "Primeira magia. Cura aliado ou fere inimigo."
+  },
+  {
+   "nome": "Proteção Divina",
+   "item": "paladins:paladin_spell_book",
+   "texto": "Anula os próximos golpes. Ative antes de encostar no chefe."
+  },
+  {
+   "nome": "Julgamento",
+   "item": "paladins:paladin_spell_book",
+   "texto": "Dano e atordoamento em área. Interrompe ataques perigosos de grupo."
+  },
+  {
+   "nome": "Cura Rápida",
+   "item": "paladins:paladin_spell_book",
+   "texto": "Cura imediata em você ou no amigo mirado."
+  },
+  {
+   "nome": "Estandarte de Batalha",
+   "item": "paladins:paladin_spell_book",
+   "texto": "Área que acelera ataques e evita empurrões. Coloque onde a luta vai acontecer."
+  },
+  {
+   "nome": "Golpe Divino",
+   "item": "spellbladenext:vengeance_spell_book",
+   "texto": "Do Juramento de Vingança. Seus ataques acumulam Fervor, que vira poder de cura e dano."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Protetor",
+   "texto": "Primeiro ponto: vida, poder sagrado e cura própria."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Leva ao destino e aumenta o martelo."
+  },
+  {
+   "titulo": "Bênção de S'kellak",
+   "texto": "Destino: +100 de vida e menos dano recebido. Perto do nível 17."
+  },
+  {
+   "titulo": "Martelos Justos",
+   "texto": "Martelos giratórios que crescem com poder sagrado e armadura."
+  },
+  {
+   "titulo": "Chamado de S'kellak",
+   "texto": "Passiva feita para martelos."
+  },
+  {
+   "titulo": "Poder Sagrado",
+   "texto": "Depois do dano físico, complete todos os nós sagrados. Melhora cura e dano."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/paladin.md",
+  "player-builds/builds/build-sanctus-bellator-the-anvil-of-god.md",
+  "game-mechanics/primordial-armor/primordial-paladin.md",
+  "game-mechanics/artifacts/apophis.md",
+  "game-mechanics/artifacts/vaazkar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

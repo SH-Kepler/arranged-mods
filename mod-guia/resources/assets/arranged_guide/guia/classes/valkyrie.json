@@ -1,0 +1,613 @@
+{
+ "id": "valkyrie",
+ "nome": "Valquíria",
+ "nome_en": "Valkyrie",
+ "grupo": "corpo",
+ "icone": "simplyswords:mjolnir",
+ "dificuldade": 2,
+ "ordem": 3,
+ "resumo": "Guerreira do trovão: alcance longo, raios e martelos girando.",
+ "como_joga": "Você luta de perto com armas longas carregadas de raio. A velocidade é média e o alcance ajuda a bater sem ser atingido. O destino coloca martelos girando ao seu redor, que crescem com poder de raio. O começo é de guerreira comum; a identidade de trovão chega depois do primeiro chefe.",
+ "fortes": [
+  "Alcance longo",
+  "Resistente graças ao destino",
+  "Dano de raio que poucos resistem"
+ ],
+ "fracos": [
+  "Armas de raio demoram a aparecer",
+  "Precisa de tábuas rúnicas",
+  "Armadura do Herói é cara"
+ ],
+ "atributos": [
+  "Dano físico",
+  "Velocidade de ataque",
+  "Poder de raio"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Escudo de lado, machado na mão",
+   "intro": "A valquíria usa armas com raio, que só aparecem mais tarde. No começo você monta uma base de guerreira rápida, sem gastar com o que vai trocar logo.",
+   "passos": [
+    {
+     "id": "machado",
+     "titulo": "Faça um machado duplo de pedra",
+     "texto": "4 pedregulhos e 3 gravetos fazem o Machado Duplo de Pedra: 5,6 de dano com boa velocidade. Treina o ritmo das armas de duas mãos que você vai usar o jogo inteiro.",
+     "itens": [
+      "rogues:stone_double_axe",
+      "minecraft:cobblestone"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:stone_double_axe",
+       "rogues:iron_double_axe",
+       "rogues:iron_glaive",
+       "rogues:diamond_glaive"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "gladio",
+     "titulo": "Troque por um gládio de ferro",
+     "texto": "O Gládio de Ferro usa 2 gravetos e 3 ferros. Tem 5,8 de dano, alcance longo e 1,4 de velocidade, quase o mesmo ritmo da Stormscale e da Thunderbrand.",
+     "itens": [
+      "rogues:iron_glaive",
+      "minecraft:iron_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:iron_glaive",
+       "rogues:diamond_glaive",
+       "rogues:netherite_glaive"
+      ],
+      "qtd": 1
+     },
+     "dica": "Use a ponta: fique a 3 blocos e o inimigo não alcança você."
+    },
+    {
+     "id": "caminho",
+     "titulo": "Abra pelo Caminho do Protetor",
+     "texto": "Na tecla N, este caminho dá +2,5% de vida e fica a 8 pontos do destino da valquíria. Os próximos pontos vão em Dano Físico. Você chega ao destino mais cedo do que qualquer outra classe.",
+     "itens": [
+      "rogues:iron_glaive"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "armadura",
+     "titulo": "Vista o conjunto do Guerreiro",
+     "texto": "O armeiro de Vaaz vende por 16 ouros. Protege como ferro e dá 3% de dano físico por peça. Serve até a armadura do Herói, que só abre depois do dragão.",
+     "itens": [
+      "rogues:warrior_armor_chest",
+      "rogues:warrior_armor_head",
+      "rogues:warrior_armor_legs",
+      "rogues:warrior_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:warrior_armor_chest",
+       "rogues:berserker_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Manual do Ladino",
+     "texto": "Crie o Manual do Ladino na mesa de magias com um livro, níveis e lápis. A valquíria usa o livro do ladino por causa de Fatiar e Picar, que aumenta o dano a cada golpe.",
+     "itens": [
+      "rogues:rogue_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:rogue_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "A mesa custa 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "reforja",
+     "titulo": "Reforje o gládio",
+     "texto": "Use Pedaço de Calcário e ferro na bigorna até sair Raro ou Épico com dano físico. O gládio vai acompanhar você até o primeiro chefe.",
+     "itens": [
+      "tiered:limestone_chunk",
+      "rogues:iron_glaive"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "O primeiro trovão",
+   "intro": "Mate o primeiro chefe para liberar a Mjolnir, a primeira arma de raio que dá para comprar.",
+   "passos": [
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Ele fica no Nether; a Bússola de Moonstone mostra o caminho. Seu alcance ajuda: bata na ponta do golpe e saia. Leve leite, resistência ao fogo e um escudo na mochila.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "berserker",
+     "titulo": "Vista o Berserker",
+     "texto": "16 diamantes no armeiro compram as 4 peças, com 4% de dano cada. Mais tarde você não usa netherita aqui: guarde as barras para comprar o conjunto do Campeão.",
+     "itens": [
+      "rogues:berserker_armor_chest",
+      "rogues:berserker_armor_head"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:berserker_armor_chest",
+       "rogues:netherite_berserker_armor_chest",
+       "mcda:champions_armor_chestplate"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "mjolnir",
+     "titulo": "Consiga a Mjolnir",
+     "texto": "O mestre das runas vende por 8 Tábuas Rúnicas e 1 netherita. Tem 9 de dano, +2 de raio e chama uma tempestade. Com um Remanescente Contido, clique num bloco de ferro.",
+     "itens": [
+      "simplyswords:mjolnir",
+      "simplyswords:runic_tablet",
+      "simplyswords:contained_remnant",
+      "minecraft:iron_block"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:mjolnir",
+       "soulsweapons:mjolnir",
+       "simplyswords:stormscale"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "mjolnir_alma",
+     "titulo": "Ou fabrique a outra Mjölnir",
+     "texto": "Existe uma segunda versão que se faz na bancada: 4 blocos de ferro, 1 Verglas, 1 graveto e a alma do Rei Decadente. É ótima se você não achou tábuas rúnicas.",
+     "itens": [
+      "soulsweapons:mjolnir",
+      "soulsweapons:verglas",
+      "soulsweapons:lord_soul_red"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "soulsweapons:mjolnir",
+       "simplyswords:mjolnir",
+       "simplyswords:stormscale"
+      ],
+      "qtd": 1
+     },
+     "dica": "O tesoureiro de Vaaz vende verglas por 1 diamante."
+    },
+    {
+     "id": "gladio_netherita",
+     "titulo": "Tenha um gládio de netherita",
+     "texto": "Gládio de diamante, modelo e 1 barra: 8,1 de dano com alcance. Serve de reserva para inimigos imunes a raio e para guardar durabilidade da arma única.",
+     "itens": [
+      "rogues:netherite_glaive",
+      "rogues:diamond_glaive",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:netherite_glaive",
+       "rogues:ruby_glaive",
+       "rogues:aeternium_glaive"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Vista a armadura do Herói",
+   "intro": "O dragão abre o conjunto do Campeão no armeiro, e dele nasce a armadura do Herói, que soma dano físico e raio.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Bênção de S'kellak",
+     "texto": "Fica a 8 pontos, por volta do nível 17. Dá +100 de vida e reduz 30% do dano recebido. A habilidade Martelos Justos gira martelos à sua volta e cresce muito com poder de raio.",
+     "itens": [
+      "simplyswords:mjolnir"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "campeao",
+     "titulo": "Compre o conjunto do Campeão",
+     "texto": "O armeiro cobra 4 netheritas e 1 bloco de diamante pelas 4 peças. Não achei receita de bancada para ele: a loja é o caminho certo. Não venda, ele vira a armadura do Herói.",
+     "itens": [
+      "mcda:champions_armor_chestplate",
+      "mcda:champions_armor_helmet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "mcda:champions_armor_chestplate",
+       "mcda:heros_armor_chestplate"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "heroi",
+     "titulo": "Transforme em armadura do Herói",
+     "texto": "Na mesa de ferraria: pó de blaze, peça do Campeão e Núcleo de Aprimoramento - Metálico. O núcleo sai de um Núcleo de Aprimoramento - Base com placa de ferro. Faça uma peça por vez, peitoral primeiro.",
+     "itens": [
+      "mcda:heros_armor_chestplate",
+      "mcda:heros_armor_helmet",
+      "mcda:upgrade_core_metal",
+      "mcda:upgrade_core"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "mcda:heros_armor_chestplate"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "storms_edge",
+     "titulo": "Teste uma arma de raio rápida",
+     "texto": "O Gume da Tempestade é uma lâmina dupla de 9 de dano e 2,0 de velocidade. Custa 8 tábuas e 1 netherita, ou um Remanescente Contido numa lâmpada de redstone. Ótima com Fatiar e Picar.",
+     "itens": [
+      "simplyswords:storms_edge",
+      "simplyswords:stormbringer",
+      "simplyswords:runic_tablet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:storms_edge",
+       "simplyswords:stormbringer",
+       "simplyswords:stormscale",
+       "simplyswords:thunderbrand"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "aneis",
+     "titulo": "Procure Anéis da Fúria no End",
+     "texto": "Dois Anéis da Fúria e um Amuleto da Tortura saem dos baús das cidades do End, com 22% de chance por baú. A primeira já conclui o passo.",
+     "itens": [
+      "jewelry:unique_attack_ring",
+      "jewelry:unique_attack_necklace",
+      "tiered:galena_chunk"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_attack_ring",
+       "jewelry:unique_attack_necklace"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "Cavalgue a tempestade",
+   "intro": "O artefato é Thunderwrath. Para a valquíria ele vale pelo raio: cada golpe pode repetir como dano elétrico.",
+   "passos": [
+    {
+     "id": "stormscale",
+     "titulo": "Pegue a Stormscale para o caminho",
+     "texto": "Finca uma lança espectral no chão, e cada golpe seu manda raio até ela. Custa 16 Tábuas Rúnicas e 4 estrelas do Nether, ou um Remanescente Contido num para-raios. Use até ter o artefato.",
+     "itens": [
+      "simplyswords:stormscale",
+      "simplyswords:ionbound_stormscale",
+      "minecraft:lightning_rod"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:stormscale",
+       "simplyswords:thunderbrand",
+       "prominent:thunderwrath"
+      ],
+      "qtd": 1
+     },
+     "dica": "Com 3 tábuas, 4 para-raios e 1 tridente ela vira a versão Ionizada."
+    },
+    {
+     "id": "thunderbrand",
+     "titulo": "Consiga e reforje a Thunderbrand",
+     "texto": "Remanescente Contido num caldeirão ou 16 tábuas e 4 estrelas no mestre das runas. Reforje com galena até Mítico antes de seguir: dano físico e chance crítica passam para o artefato.",
+     "itens": [
+      "simplyswords:thunderbrand",
+      "minecraft:cauldron",
+      "tiered:galena_chunk"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:thunderbrand"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "gloria",
+     "titulo": "Derrote o Ícone Caído",
+     "texto": "Use a Essência do Crepúsculo no Altar da Lua. Ele aplica fraqueza e lentidão em quem está perto: afaste-se, espere passar e volte. A missão entrega a Essência da Glória.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "thunderwrath",
+     "titulo": "Forje Thunderwrath",
+     "texto": "Núcleo Fundido, Thunderbrand e Essência da Glória. Ganha 18 de dano físico e +5 de raio. Os martelos do seu destino também ficam mais fortes.",
+     "itens": [
+      "prominent:thunderwrath",
+      "prominent:molten_core",
+      "simplyswords:thunderbrand"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:thunderwrath"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Combine martelos e golpes",
+     "texto": "Fatiar e Picar, depois Martelos Justos, e entre batendo. Os martelos giram enquanto você acumula golpes. Pó de Choque segura o grupo dentro do círculo.",
+     "itens": [
+      "rogues:rogue_spell_book",
+      "prominent:thunderwrath"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Aperte V para a habilidade ativa dos talentos."
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "rogues:stone_double_axe",
+     "como": "4 pedregulhos e 3 gravetos. Dano 5,6."
+    },
+    {
+     "item": "rogues:iron_glaive",
+     "como": "3 ferros e 2 gravetos. Dano 5,8 com alcance."
+    }
+   ]
+  },
+  {
+   "fase": "Primeiro raio",
+   "itens": [
+    {
+     "item": "soulsweapons:mjolnir",
+     "como": "4 blocos de ferro, 1 verglas, 1 graveto e a alma do Rei Decadente."
+    },
+    {
+     "item": "simplyswords:mjolnir",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em bloco de ferro."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "rogues:netherite_glaive",
+     "como": "Dano 8,1. Modelo + gládio de diamante + netherita."
+    },
+    {
+     "item": "simplyswords:stormbringer",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em bigorna."
+    },
+    {
+     "item": "simplyswords:storms_edge",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em lâmpada de redstone."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do Olho",
+   "itens": [
+    {
+     "item": "simplyswords:stormscale",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em para-raios."
+    },
+    {
+     "item": "simplyswords:ionbound_stormscale",
+     "como": "Bancada: Stormscale, 3 tábuas rúnicas, 4 para-raios e 1 tridente."
+    }
+   ]
+  },
+  {
+   "fase": "Base do artefato",
+   "itens": [
+    {
+     "item": "simplyswords:thunderbrand",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em caldeirão."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:thunderwrath",
+     "como": "Núcleo Fundido + Thunderbrand + Essência da Glória."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "rogues:warrior_armor_chest",
+     "como": "Armeiro de Vaaz: conjunto por 16 ouros. 3% de dano por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "rogues:berserker_armor_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. 4% de dano."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "mcda:champions_armor_chestplate",
+     "como": "Armeiro após o dragão: 4 netheritas e 1 bloco de diamante. Vira o Herói."
+    },
+    {
+     "item": "mcda:heros_armor_chestplate",
+     "como": "Pó de blaze + peça do Campeão + Núcleo Metálico."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Valkyrie's",
+   "itens": [
+    {
+     "item": "mcda:heros_armor_helmet",
+     "como": "Forja: peça do Herói, Núcleo Dourado, Essência do Céu, tecido branco e Arkenstone."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Fatiar e Picar",
+   "item": "rogues:rogue_spell_book",
+   "texto": "Cada golpe aumenta o dano dos próximos. Mantenha ligada sempre que estiver batendo."
+  },
+  {
+   "nome": "Pó de Choque",
+   "item": "rogues:rogue_spell_book",
+   "texto": "Atordoa em volta. Use quando os martelos estiverem girando para ninguém sair do alcance."
+  },
+  {
+   "nome": "Passo das Sombras",
+   "item": "rogues:rogue_spell_book",
+   "texto": "Leva você às costas do alvo. Excelente contra arqueiros."
+  },
+  {
+   "nome": "Desaparecer",
+   "item": "rogues:rogue_spell_book",
+   "texto": "Saída de emergência para se curar."
+  },
+  {
+   "nome": "Martelos Justos (talento)",
+   "texto": "Habilidade ativa do destino Bênção de S'kellak. Martelos orbitam você e crescem com poder de raio e armadura."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Protetor",
+   "texto": "Começo mais curto até o seu destino. Dá vida e cura própria."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Caminho principal, 4 nós seguidos na direção do destino."
+  },
+  {
+   "titulo": "Bênção de S'kellak",
+   "texto": "Destino: +100 de vida, -30% de dano recebido, com armadura menos eficiente. Por volta do nível 17."
+  },
+  {
+   "titulo": "Martelos Justos",
+   "texto": "Pegue logo depois do destino. É a maior fonte de dano em área da classe."
+  },
+  {
+   "titulo": "Celeridade",
+   "texto": "Todos os nós de velocidade. Golpe rápido repete mais raios."
+  },
+  {
+   "titulo": "Onivampirismo",
+   "texto": "2% do dano vira cura. Fecha bem com luta corpo a corpo."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/valkyrie.md",
+  "game-mechanics/primordial-armor/primordial-valkyrie.md",
+  "game-mechanics/artifacts/thunderwrath.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

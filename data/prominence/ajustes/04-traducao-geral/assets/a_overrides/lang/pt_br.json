@@ -48,5 +48,7 @@
  "sortilege.enchantments.limit.7.8": "",
  "sortilege.enchantments.limit.8.10": "",
  "sortilege.enchantments.limit.8.8": "",
- "sortilege.enchantments.limit.9.10": ""
+ "sortilege.enchantments.limit.9.10": "",
+ "attribute.name.death_knights.blood": "§f肋§r Poder de Sangue",
+ "attribute.name.death_knights.unholy": "§f凜§r Poder Profano"
 }

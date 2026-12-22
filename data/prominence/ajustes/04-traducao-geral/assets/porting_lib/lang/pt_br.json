@@ -1,0 +1,3 @@
+{
+ "commands.porting_lib.arguments.enum.invalid": "A constante enum deve ser uma de {0}, mas foi encontrado {1}"
+}

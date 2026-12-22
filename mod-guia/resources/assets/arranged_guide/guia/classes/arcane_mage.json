@@ -1,0 +1,599 @@
+{
+ "id": "arcane_mage",
+ "nome": "Mago Arcano",
+ "nome_en": "Arcane Mage",
+ "grupo": "magia",
+ "icone": "wizards:staff_arcane",
+ "dificuldade": 2,
+ "ordem": 8,
+ "resumo": "Carrega poder e solta um feixe roxo que derrete chefes.",
+ "como_joga": "Você fica longe, acumula cargas arcanas com Explosão Arcana e gasta tudo em um feixe contínuo. Mísseis atravessam quem está em fila e Piscar teleporta você para longe do perigo. É o mago de alvo único: excelente contra chefes, mais fraco contra multidões.",
+ "fortes": [
+  "Dano altíssimo em um alvo só",
+  "Teleporte para fugir",
+  "Carrega o dano antes da luta"
+ ],
+ "fracos": [
+  "Morre com poucos golpes",
+  "Precisa carregar antes de bater forte",
+  "Parado enquanto usa o feixe"
+ ],
+ "atributos": [
+  "Poder arcano",
+  "Dano crítico mágico",
+  "Velocidade de magia"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Da varinha ao tomo roxo",
+   "intro": "O mago arcano vive de ametista, pérola do Ender e lã. Você ataca de longe desde o primeiro minuto, mas qualquer golpe dói.",
+   "passos": [
+    {
+     "id": "varinha",
+     "titulo": "Faça a Varinha de Novato",
+     "texto": "1 carvão e 1 graveto, só isso. Segure o botão direito para lançar magia. É fraca, com 3 de poder, mas já deixa você matar zumbi sem encostar nele.",
+     "itens": [
+      "wizards:wand_novice",
+      "minecraft:coal"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wand_novice",
+       "wizards:wand_arcane",
+       "wizards:staff_wizard",
+       "wizards:staff_arcane"
+      ],
+      "qtd": 1
+     },
+     "dica": "Ande para trás enquanto carrega a magia."
+    },
+    {
+     "id": "varinha_arcana",
+     "titulo": "Ache ametista e faça a Varinha Arcana",
+     "texto": "1 fragmento de ametista e 1 ouro. Ametista cresce em geodos, bolhas de pedra lisa e calcita no subsolo. Pegue pelo menos 10: ela entra em quase tudo da sua classe.",
+     "itens": [
+      "wizards:wand_arcane",
+      "minecraft:amethyst_shard",
+      "minecraft:gold_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wand_arcane",
+       "wizards:staff_arcane",
+       "wizards:staff_netherite_arcane"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece por Conhecimento Enigmático",
+     "texto": "Na tecla N, escolha este caminho. Passe pelos dois nós de Magic Resistance e siga por Poder Arcano. Cada nó arcano dá 3% de poder e 1% de dano crítico, tudo o que você quer.",
+     "itens": [
+      "wizards:wand_arcane"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "robe",
+     "titulo": "Vista as Vestes Arcanas",
+     "texto": "Alm vende o conjunto por 24 ouros em Vaaz. Na bancada, a parte de cima leva 3 pérolas do Ender e 5 lãs. Cada peça dá 25% de poder arcano, muito mais que a roupa de mago comum.",
+     "itens": [
+      "wizards:arcane_robe_chest",
+      "wizards:arcane_robe_head",
+      "wizards:arcane_robe_legs",
+      "wizards:arcane_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:arcane_robe_chest",
+       "wizards:netherite_arcane_robe_chest"
+      ],
+      "qtd": 1
+     },
+     "dica": "Sem ouro? A roupa de mago comum custa 16 ouros."
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Tomo do Arcano",
+     "texto": "Na mesa de magias crie o Tomo do Arcano. Aprenda Mísseis Arcanos: raios que atravessam o alvo e acertam quem está atrás.",
+     "itens": [
+      "wizards:arcane_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:arcane_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "As magias deste modpack não gastam runas, só um pouco de fome."
+    },
+    {
+     "id": "cajado",
+     "titulo": "Troque a varinha pelo Cajado Arcano",
+     "texto": "1 pérola do Ender, 2 ametistas, 1 ouro e 1 graveto. São 5 de poder. Ainda não achou pérola? O Cajado de Mago custa 3 ouros com Alm e tem 4.",
+     "itens": [
+      "wizards:staff_arcane",
+      "wizards:staff_wizard",
+      "minecraft:ender_pearl"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_arcane",
+       "wizards:staff_netherite_arcane",
+       "wizards:staff_crystal_arcane"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "reforja",
+     "titulo": "Reforje o cajado",
+     "texto": "Com Pedaço de Calcário na bigorna, procure poder mágico, dano crítico e velocidade de magia. Nas roupas, poder arcano. Pare no Épico por enquanto.",
+     "itens": [
+      "tiered:limestone_chunk",
+      "wizards:staff_arcane"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Carregue e dispare o feixe",
+   "intro": "Você vai aprender o combo que define a classe e usá-lo no primeiro chefe.",
+   "passos": [
+    {
+     "id": "feixe",
+     "titulo": "Aprenda Explosão e Feixe Arcano",
+     "texto": "Com estantes em volta da mesa, pegue os dois. Explosão Arcana acumula cargas que aumentam seu dano. Feixe Arcano gasta tudo num raio contínuo. Carregue 3 vezes e solte o feixe.",
+     "itens": [
+      "wizards:arcane_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "piscar",
+     "titulo": "Aprenda Piscar",
+     "texto": "Teleporta você para onde olha. É a sua fuga: use quando o chefe pular em cima, nunca só para andar. Com ela o mago deixa de morrer fácil.",
+     "itens": [
+      "wizards:arcane_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chapeu",
+     "titulo": "Faça o Chapéu do Caçador de Magos",
+     "texto": "5 lãs pretas, 1 ametista e 2 couros fazem o Chapéu do Caçador de Magos. É barato e muito forte para esta hora, com poder mágico que serve a qualquer elemento.",
+     "itens": [
+      "spellbladenext:frozen_head",
+      "minecraft:black_wool"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frozen_head",
+       "wizards:netherite_arcane_robe_head"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Lich da Noite (nível 10)",
+     "texto": "Junte 4 Estrelas da Alma de mortos-vivos e coloque nos pedestais da torre dele, em bioma frio. Ele luta de longe, como você: ande para os lados e use o feixe quando ele parar.",
+     "itens": [
+      "bosses_of_mass_destruction:ancient_anima",
+      "bosses_of_mass_destruction:soul_star"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     },
+     "dica": "Se não achar a torre, o Rei Decadente no Nether também serve."
+    },
+    {
+     "id": "orbe",
+     "titulo": "Faça um Orbe Arcano",
+     "texto": "4 vidros, 2 esmeraldas, 1 diamante e 2 ametistas. O Orbe Arcano dá poder arcano extra. Veja na descrição dele em qual mão ou espaço usar.",
+     "itens": [
+      "spellbladenext:arcane_orb",
+      "minecraft:emerald"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:arcane_orb"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "cajado_netherita",
+     "titulo": "Leve o cajado à netherita",
+     "texto": "Modelo, Cajado Arcano e 1 barra na mesa de ferraria. Sobe para 6 de poder e é o caminho do cajado de cristal. Depois do dragão, Alm também vende.",
+     "itens": [
+      "wizards:staff_netherite_arcane",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_netherite_arcane",
+       "wizards:staff_crystal_arcane"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Cristal, anéis e destino",
+   "intro": "O End é a casa do mago arcano: cristais de aurora para o cajado e joias arcanas nas cidades.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Arquimago Arcano",
+     "texto": "Fica por volta do nível 19. +6 de poder arcano e +25% de dano crítico. Você abre mão dos outros elementos, então não misture livros de fogo ou gelo depois disso.",
+     "itens": [
+      "wizards:staff_netherite_arcane"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "cristais",
+     "titulo": "Junte 2 cristais de aurora",
+     "texto": "Nas Montanhas de Cristal do End. Quebre os cristais grandes e guarde os Fragmentos de Cristal de Aurora. Traga alguns a mais para outras receitas.",
+     "itens": [
+      "betterend:crystal_shards",
+      "betterend:aurora_crystal"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "betterend:crystal_shards"
+      ],
+      "qtd": 2
+     }
+    },
+    {
+     "id": "cajado_cristal",
+     "titulo": "Faça o Cajado Arcano de Cristal",
+     "texto": "1 pérola do Ender, 2 cristais de aurora e 2 Barras de Aeternio. É o melhor cajado comum, com 7 de poder, e também a base do seu artefato.",
+     "itens": [
+      "wizards:staff_crystal_arcane",
+      "betterend:aeternium_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_crystal_arcane"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "robe_netherita",
+     "titulo": "Vista as Vestes Arcanas de netherita",
+     "texto": "1 netherita e o modelo por peça. 30% de poder arcano em cada uma e bem mais proteção. Elas também entram na armadura primordial.",
+     "itens": [
+      "wizards:netherite_arcane_robe_chest",
+      "wizards:netherite_arcane_robe_head",
+      "wizards:netherite_arcane_robe_legs",
+      "wizards:netherite_arcane_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:netherite_arcane_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "arcanethyst",
+     "titulo": "Considere a Arcanethyst",
+     "texto": "Prefere uma espada que também dá magia? A Arcanethyst tem +4 de poder arcano. Use um Remanescente Contido num bloco de ametista, ou 8 tábuas rúnicas e 1 netherita.",
+     "itens": [
+      "simplyswords:arcanethyst",
+      "simplyswords:contained_remnant",
+      "minecraft:amethyst_block"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "É opcional. O cajado continua melhor para ficar longe."
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache o Anel da Onipotência",
+     "texto": "Anel da Onipotência e Amuleto das Magias Desenfreadas estão nos baús das cidades do End. A primeira joia conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "jewelry:unique_arcane_ring",
+      "jewelry:unique_arcane_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_arcane_ring",
+       "jewelry:unique_arcane_necklace"
+      ],
+      "qtd": 1
+     },
+     "dica": "Leve galena para casa e reforje o cajado até Mítico."
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "Ekavar em violeta",
+   "intro": "O artefato dos magos é o cajado Ekavar. O que faz dele um cajado arcano é a infusão certa.",
+   "passos": [
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "Chame o Ícone Caído com a Essência do Crepúsculo no Altar da Lua. Guarde Piscar para a segunda fase, quando ele fica muito mais rápido.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "ekavar",
+     "titulo": "Forje Ekavar",
+     "texto": "Núcleo Fundido, Cajado Arcano de Cristal e Essência da Glória na mesa de ferraria. Reforje o cajado até Mítico antes, porque a qualidade passa para o artefato.",
+     "itens": [
+      "prominent:ekavar_staff",
+      "prominent:molten_core",
+      "wizards:staff_crystal_arcane",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:ekavar_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "infusao",
+     "titulo": "Escolha Al Na'ir na árvore",
+     "texto": "Na aba do Núcleo (tecla N), Al Na'ir é a infusão arcana de Ekavar. Escolher outra desperdiça seu destino e suas roupas. Depois dela, siga pelos nós de poder.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Repita o combo do arquimago",
+     "texto": "Mísseis para começar, Explosão Arcana até encher as cargas e Feixe Arcano até o fim. Piscar sempre guardado para fugir. Com muito crítico, um feixe apaga um grupo.",
+     "itens": [
+      "wizards:arcane_spell_book",
+      "prominent:ekavar_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "wizards:wand_novice",
+     "como": "1 carvão e 1 graveto. Poder 3."
+    },
+    {
+     "item": "wizards:wand_arcane",
+     "como": "1 ametista e 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz",
+   "itens": [
+    {
+     "item": "wizards:staff_wizard",
+     "como": "Alm: 3 ouros. Ou 1 quartzo e 2 gravetos. Poder 4."
+    },
+    {
+     "item": "wizards:staff_arcane",
+     "como": "1 pérola do Ender, 2 ametistas, 1 ouro e 1 graveto. Poder 5."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "wizards:staff_netherite_arcane",
+     "como": "Modelo + Cajado Arcano + netherita. Poder 6."
+    }
+   ]
+  },
+  {
+   "fase": "End",
+   "itens": [
+    {
+     "item": "wizards:staff_crystal_arcane",
+     "como": "1 pérola, 2 cristais de aurora e 2 aeternium. Poder 7."
+    }
+   ]
+  },
+  {
+   "fase": "Armas únicas",
+   "itens": [
+    {
+     "item": "simplyswords:arcanethyst",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em bloco de ametista."
+    },
+    {
+     "item": "simplyswords:whisperwind",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em estandarte ciano."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:ekavar_staff",
+     "como": "Núcleo Fundido + Cajado de Cristal + Essência da Glória. Infusão Al Na'ir."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "wizards:arcane_robe_chest",
+     "como": "Alm: conjunto por 24 ouros. Ou lã e pérolas do Ender. 25% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Reforço barato",
+   "itens": [
+    {
+     "item": "spellbladenext:frozen_head",
+     "como": "5 lãs pretas, 1 ametista e 2 couros."
+    }
+   ]
+  },
+  {
+   "fase": "Netherita",
+   "itens": [
+    {
+     "item": "wizards:netherite_arcane_robe_chest",
+     "como": "Peça arcana + modelo + 1 netherita. 30% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Elder Arcanist's",
+   "itens": [
+    {
+     "item": "wizards:netherite_arcane_robe_head",
+     "como": "Forja: veste arcana de netherita, alma roxa, placa de Thallasio, placa brilhante e tecido roxo."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Mísseis Arcanos",
+   "item": "wizards:arcane_spell_book",
+   "texto": "Raios que atravessam vários alvos em linha. Sua magia de abertura."
+  },
+  {
+   "nome": "Explosão Arcana",
+   "item": "wizards:arcane_spell_book",
+   "texto": "Dano e uma carga arcana. As cargas aumentam as próximas magias."
+  },
+  {
+   "nome": "Feixe Arcano",
+   "item": "wizards:arcane_spell_book",
+   "texto": "Raio contínuo que gasta as cargas. Use sempre com o máximo delas."
+  },
+  {
+   "nome": "Piscar",
+   "item": "wizards:arcane_spell_book",
+   "texto": "Teleporta para frente. Guarde para escapar."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Conhecimento Enigmático",
+   "texto": "Primeiro ponto: poder arcano e resistência mágica."
+  },
+  {
+   "titulo": "Poder Arcano",
+   "texto": "Todos os pontos até o destino e depois também."
+  },
+  {
+   "titulo": "Arquimago Arcano",
+   "texto": "Destino: +6 de poder arcano e +25% de dano crítico. Perto do nível 19."
+  },
+  {
+   "titulo": "Potencializar",
+   "texto": "Passiva entre arcano e fogo. Aumenta suas magias."
+  },
+  {
+   "titulo": "Pensamento Crítico",
+   "texto": "Passiva entre arcano e gelo. Combina com o crítico do destino."
+  },
+  {
+   "titulo": "Onivampirismo",
+   "texto": "2% do dano vira cura. Ótima com o feixe."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/arcane-mage.md",
+  "game-mechanics/primordial-armor/primordial-arcane-mage.md",
+  "game-mechanics/artifacts/ekavar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

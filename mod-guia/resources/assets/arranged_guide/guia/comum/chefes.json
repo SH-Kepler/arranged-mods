@@ -1,0 +1,102 @@
+{
+ "id": "chefes",
+ "titulo": "A rota dos chefes até o Olho",
+ "intro": "Faça nesta ordem. Suba até o nível indicado antes de cada um e volte a Vaaz depois, porque a loja cresce. O final desta etapa libera o seu artefato.",
+ "passos": [
+  {
+   "id": "golem",
+   "titulo": "Golem de Blackstone (nível 25)",
+   "texto": "No Nether, faça um piso 9x9 de blackstone e ponha 4 Suportes de Pedregulho Negro Polido Cinzelado um bloco para fora, no meio de cada lado. Em cada suporte vai 1 Fragmento de Pedregulho Dourado, que cai de piglins.",
+   "itens": [
+    "adventurez:blackstone_golem_heart",
+    "adventurez:gilded_blackstone_shard",
+    "adventurez:chiseled_polished_blackstone_holder"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "adventurez:blackstone_golem_heart"
+    ],
+    "qtd": 1
+   },
+   "dica": "Fique longe quando ele pular. Quem ataca à distância tem vida fácil aqui."
+  },
+  {
+   "id": "conjunctivius",
+   "titulo": "Conjunctivius (nível 30)",
+   "texto": "Entre pelo Portal dos Aposentos dos Prisioneiros, passe pelos aposentos e pela Promenade. Lá, pegue a Runa da Videira do arqueiro de elite: ela abre a cripta onde está o olho gigante. Corte os tentáculos primeiro.",
+   "itens": [
+    "minecells:prison_doorway",
+    "minecells:vine_rune"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Essa missão rende anéis e colares fortes. Explore os baús do caminho."
+  },
+  {
+   "id": "campeao",
+   "titulo": "Restos do Antigo Campeão (nível 35)",
+   "texto": "Use a Bússola de Moonstone para achar o túmulo no Overworld e acorde o chefe. Depois de 3 golpes iguais ele fica imune: alterne com socos ou magia. Use a espada Draugr dele no Altar da Lua para a segunda fase.",
+   "itens": [
+    "soulsweapons:essence_of_eventide",
+    "soulsweapons:draugr",
+    "soulsweapons:boss_compass"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "soulsweapons:essence_of_eventide"
+    ],
+    "qtd": 1
+   },
+   "dica": "Lute em campo aberto, em cima da terra, não dentro do túmulo."
+  },
+  {
+   "id": "obsidilith",
+   "titulo": "Obsidilith (nível 40)",
+   "texto": "Está numa arena no End. Coloque 1 olho de ender no altar para começar. Leve picareta: quando ela erguer pilares com runas, quebre as runas para tirar o escudo.",
+   "itens": [
+    "bosses_of_mass_destruction:obsidian_heart"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "bosses_of_mass_destruction:obsidian_heart"
+    ],
+    "qtd": 1
+   },
+   "dica": "Olhe para o chão. O sinal luminoso mostra onde vem o próximo ataque."
+  },
+  {
+   "id": "olho",
+   "titulo": "O Olho Eldritch (nível 50)",
+   "texto": "Monte o santuário no End: piso 5x5 de obsidiana, 9 obsidianas chorosas, 8 varas do End e o ovo de dragão no centro. Veja o desenho exato na missão. Suba ao nível 50 antes: ele fica no ar, então leve arco, magia ou asas.",
+   "itens": [
+    "minecraft:dragon_egg",
+    "minecraft:crying_obsidian",
+    "minecraft:end_rod",
+    "minecraft:obsidian"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   }
+  },
+  {
+   "id": "nucleo",
+   "titulo": "Receba o Núcleo Fundido",
+   "texto": "Com o Olho morto, fale com o S'kellak. A recompensa é o Núcleo Fundido, a peça que transforma uma arma comum no artefato da sua classe. Você escolhe só um por vez, e a próxima etapa diz qual.",
+   "itens": [
+    "prominent:molten_core"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "prominent:molten_core"
+    ],
+    "qtd": 1
+   },
+   "dica": "Agora as lojas também vendem as essências e quase todas as armas únicas."
+  }
+ ]
+}

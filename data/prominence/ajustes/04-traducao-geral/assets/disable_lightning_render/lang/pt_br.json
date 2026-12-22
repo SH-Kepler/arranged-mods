@@ -1,3 +1,5 @@
 {
- "disable_lightning_render.category.general": "Geral"
+ "disable_lightning_render.category.general": "Geral",
+ "disable_lightning_render.option.hide_lightning": "Ocultar Raios",
+ "disable_lightning_render.option.hide_lightning.desc": "Impede que os raios sejam renderizados. O raio ainda cai e ainda faz som."
 }

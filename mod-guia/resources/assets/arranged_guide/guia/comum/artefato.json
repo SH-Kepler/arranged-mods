@@ -1,0 +1,112 @@
+{
+ "id": "artefato",
+ "titulo": "Entenda reforja e artefatos",
+ "intro": "Reforja melhora a qualidade de qualquer peça. O artefato é a arma final da classe, feita com o Núcleo Fundido. Faça a reforja da arma base antes de virar artefato.",
+ "passos": [
+  {
+   "id": "calcario",
+   "titulo": "Reforje com calcário no começo",
+   "texto": "Quatro dioritos viram 4 Pedaços de Calcário. Na segunda aba da bigorna, junte o item, o material dele e o pedaço. Chega até a qualidade Épica.",
+   "itens": [
+    "tiered:limestone_chunk",
+    "minecraft:diorite",
+    "minecraft:anvil"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "tiered:limestone_chunk"
+    ],
+    "qtd": 1
+   }
+  },
+  {
+   "id": "pirita",
+   "titulo": "Reforje com pirita no Nether",
+   "texto": "O Pedaço de Pirita chega até Lendário. Sai de 4 pós de pirita ou de detrito antigo no cortador de pedra. Não gaste detrito nisso antes de ter a sua netherita.",
+   "itens": [
+    "tiered:pyrite_chunk",
+    "minecraft:stonecutter"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "tiered:pyrite_chunk"
+    ],
+    "qtd": 1
+   }
+  },
+  {
+   "id": "galena",
+   "titulo": "Reforje com galena no End",
+   "texto": "O Pedaço de Galena é o melhor e o único que chega a Mítico. Junte 2 pedras do End e 2 frutas do coro assadas. Plante flores do coro para ter estoque.",
+   "itens": [
+    "tiered:galena_chunk",
+    "minecraft:popped_chorus_fruit",
+    "minecraft:end_stone"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "tiered:galena_chunk"
+    ],
+    "qtd": 1
+   },
+   "dica": "Sorte não muda a reforja, só a qualidade de itens fabricados ou comprados."
+  },
+  {
+   "id": "essencia",
+   "titulo": "Consiga a essência certa",
+   "texto": "Glória vem do Ícone Caído, Demoníaca do Monarca do Caos e Ira do Iratus. Também dá para comprar de Alm por 2 estrelas do Nether e 8 Tábuas Rúnicas depois de matar o Olho.",
+   "itens": [
+    "prominent:glory_essence",
+    "prominent:demon_essence",
+    "prominent:wrath_essence"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "prominent:glory_essence",
+     "prominent:demon_essence",
+     "prominent:wrath_essence"
+    ],
+    "qtd": 1
+   }
+  },
+  {
+   "id": "forjar",
+   "titulo": "Forje o artefato",
+   "texto": "Na mesa de ferraria coloque o Núcleo Fundido, a arma base e a essência. Clique no nome do artefato no guia para ver qual é a arma base.",
+   "itens": [
+    "prominent:molten_core",
+    "minecraft:smithing_table"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "#prominent:artifacts"
+    ],
+    "qtd": 1
+   },
+   "dica": "A qualidade e os encantamentos da arma base continuam, então capriche antes."
+  },
+  {
+   "id": "melhorar",
+   "titulo": "Gaste resquícios na árvore dele",
+   "texto": "Aperte N e abra a aba com ícone do Núcleo. Cada Resquício Fundido ou Resquício Fundido Infundido libera um nó, até 7. O S'kellak vende um pergaminho para refazer as escolhas.",
+   "itens": [
+    "prominent:molten_remnant",
+    "prominent:infused_molten_remnant",
+    "prominent:primordial_scroll"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "prominent:molten_remnant",
+     "prominent:infused_molten_remnant"
+    ],
+    "qtd": 1
+   }
+  }
+ ]
+}

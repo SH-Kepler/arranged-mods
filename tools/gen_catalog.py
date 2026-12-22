@@ -9,7 +9,7 @@ REVISION (ou APP_VERSION, quando o programa mudar).
 import zipfile
 import hashlib, json, os, sys
 
-APP_VERSION = "1.0.6"
+APP_VERSION = "1.0.7"
 REVISION = 3
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
@@ -96,7 +96,8 @@ for d in sorted(os.listdir(os.path.join(root, "data"))):
         entry["ajustes"] = [json.load(open(os.path.join(aj, f), encoding="utf-8")) for f in sorted(os.listdir(aj)) if f.endswith(".json")]
         for a in entry["ajustes"]:
             # "pasta": os arquivos do ajuste ficam em data/<id>/ajustes/<pasta>/ e viram um .zip no site
-            # (docs/ajustes/). config/... vai para a pasta config do jogo; o resto, para o pacote de recursos.
+            # (docs/ajustes/). config/... vai para a pasta config do jogo, mods/arranged-*.jar para a pasta mods;
+            # o resto, para o pacote de recursos.
             if a.get("pasta"):
                 base = os.path.join(aj, a.pop("pasta"))
                 zname = "%s-%s.zip" % (d, a["id"])
@@ -110,7 +111,7 @@ for d in sorted(os.listdir(os.path.join(root, "data"))):
                         data = open(full, "rb").read()
                         if rel.endswith(".json"):
                             data = json.dumps(json.loads(data.decode("utf-8")), ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode("utf-8")
-                        entries.append((rel if rel.startswith("config/") else "pacote/" + rel, data))
+                        entries.append((rel if rel.startswith(("config/", "mods/")) else "pacote/" + rel, data))
                 with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
                     for name, data in sorted(entries):
                         zi = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0)); zi.compress_type = zipfile.ZIP_DEFLATED

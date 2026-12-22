@@ -1,0 +1,14 @@
+{
+ "widget.libgui.item_slot.narration.title": "Slot de item %s de %s",
+ "widget.libgui.labeled_slider.narration.title": "Controle deslizante %s: em %s entre %s e %s",
+ "widget.libgui.scroll_bar.narration.title": "Barra de rolagem",
+ "widget.libgui.slider.narration.title": "Controle deslizante: em %s entre %s e %s",
+ "widget.libgui.slider.narration.usage": "Mova arrastando ou com as setas do teclado",
+ "widget.libgui.tab.narration.title": "Aba %s",
+ "widget.libgui.tab.narration.position": "Aba %s de %s",
+ "widget.libgui.text_field.narration.title": "Campo de texto: %s",
+ "widget.libgui.text_field.narration.suggestion": "Sugestão: %s",
+ "widget.libgui.toggle_button.narration.unnamed": "Botão de alternância: %s",
+ "widget.libgui.toggle_button.narration.named": "Botão de alternância: %s (%s)",
+ "widget.libgui.toggle_button.narration.off": "Desligado"
+}

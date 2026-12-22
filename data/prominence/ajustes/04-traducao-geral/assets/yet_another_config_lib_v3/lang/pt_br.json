@@ -1,0 +1,14 @@
+{
+ "yacl.control.color.color_picker_title": "Seletor de Cores",
+ "yacl.control.dropdown.dropdown_widget_title": "Seletor Suspenso",
+ "yacl.control.text.blank": "<blank>",
+ "yacl.list.move_up": "Mover para cima",
+ "yacl.list.move_down": "Mover para baixo",
+ "yacl.list.remove": "Remover",
+ "yacl.list.add_top": "Nova entrada",
+ "yacl.list.empty": "A lista está vazia",
+ "yacl.restart.title": "A config requer reinício!",
+ "yacl.restart.message": "Uma ou mais opções exigem que você reinicie o jogo para aplicar as alterações.",
+ "yacl.restart.yes": "Fechar o Minecraft",
+ "yacl.restart.no": "Ignorar"
+}

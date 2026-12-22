@@ -1,4 +1,6 @@
 {
  "unrestricted_enchanting.category.allowed": "Compatibilidades Permitidas",
- "unrestricted_enchanting.category.restricted": "Compatibilidades Restritas"
+ "unrestricted_enchanting.category.restricted": "Compatibilidades Restritas",
+ "unrestricted_enchanting.option.allowed.desc": "Força os seguintes IDs de encantamento §7(ex.: §6minecraft:sharpness§7)§f a serem §acompatíveis§f com o encantamento selecionado.",
+ "unrestricted_enchanting.option.restricted.desc": "Força os seguintes IDs de encantamento §7(ex.: §6minecraft:sharpness§7)§f a serem §cincompatíveis§f com o encantamento selecionado, com prioridade sobre as §6listas de compatibilidade Padrão e Permitidas§f."
 }

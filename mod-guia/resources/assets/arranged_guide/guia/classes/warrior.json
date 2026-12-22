@@ -1,0 +1,643 @@
+{
+ "id": "warrior",
+ "nome": "Guerreiro",
+ "nome_en": "Warrior",
+ "grupo": "corpo",
+ "icone": "paladins:iron_great_hammer",
+ "dificuldade": 1,
+ "ordem": 2,
+ "resumo": "Martelo enorme, armadura pesada e golpes que esmagam tudo.",
+ "como_joga": "Você anda na frente do grupo com uma arma de duas mãos. Cada golpe é lento, então espere a hora certa, acerte em cheio e role para fora. Arremesso Estilhaçante quebra a armadura do alvo e Redemoinho limpa grupos. É a classe mais simples para quem está começando.",
+ "fortes": [
+  "Dano enorme por golpe",
+  "Armadura pesada perdoa erros",
+  "Fácil de aprender"
+ ],
+ "fracos": [
+  "Ataque lento, errar custa caro",
+  "Pouco alcance contra voadores",
+  "Depende de rolar na hora certa"
+ ],
+ "atributos": [
+  "Dano físico",
+  "Dano crítico"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Pegue o martelo e vista o ferro",
+   "intro": "O guerreiro bate devagar e muito forte. Um martelo grande já resolve quase todo inimigo do começo com um ou dois golpes.",
+   "passos": [
+    {
+     "id": "martelo_pedra",
+     "titulo": "Faça um martelo grande de pedra",
+     "texto": "4 pedregulhos e 1 graveto fazem o Grande Martelo de Pedra: 8,5 de dano, mais do que uma espada de diamante comum. Faça antes de qualquer espada e use até ter ferro.",
+     "itens": [
+      "paladins:stone_great_hammer",
+      "paladins:wooden_great_hammer",
+      "minecraft:cobblestone"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:stone_great_hammer",
+       "paladins:iron_great_hammer",
+       "paladins:diamond_great_hammer"
+      ],
+      "qtd": 1
+     },
+     "dica": "O golpe demora. Comece a bater um pouco antes do inimigo chegar."
+    },
+    {
+     "id": "martelo_ferro",
+     "titulo": "Passe para o martelo de ferro",
+     "texto": "O ferreiro de Vaaz vende o Grande Martelo de Ferro por 1 ouro. Fabricar gasta 4 ferros. São 10,3 de dano. Quer algo mais rápido? O Machado Duplo de Ferro custa o mesmo e bate mais vezes.",
+     "itens": [
+      "paladins:iron_great_hammer",
+      "rogues:iron_double_axe"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:iron_great_hammer",
+       "rogues:iron_double_axe",
+       "paladins:diamond_great_hammer"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece pelo Caminho do Ladino",
+     "texto": "Parece estranho, mas é o início certo do guerreiro na tecla N: dá +1 de dano físico e velocidade, e fica ao lado dos nós de dano. Gaste os 3 pontos seguintes em Dano Físico.",
+     "itens": [
+      "paladins:iron_great_hammer"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "O destino do guerreiro, Devoção do Guerreiro, fica nesse mesmo lado da árvore."
+    },
+    {
+     "id": "armadura",
+     "titulo": "Vista o conjunto do Guerreiro",
+     "texto": "O armeiro de Vaaz vende as 4 peças por 16 ouros. Fabricando, é ferro, couro e linha. Cada peça dá 3% de dano físico e protege como ferro.",
+     "itens": [
+      "rogues:warrior_armor_chest",
+      "rogues:warrior_armor_head",
+      "rogues:warrior_armor_legs",
+      "rogues:warrior_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:warrior_armor_chest",
+       "rogues:berserker_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Códice do Guerreiro",
+     "texto": "Com a mesa de magias (4 ouros no bibliotecário) e um livro comum, crie o Códice do Guerreiro. Aprenda primeiro Arremesso Estilhaçante: ele joga a arma e reduz a armadura do alvo.",
+     "itens": [
+      "rogues:warrior_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:warrior_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Abra a luta com o arremesso e só depois chegue perto."
+    },
+    {
+     "id": "reforja",
+     "titulo": "Reforje martelo e peitoral",
+     "texto": "Na aba de reforja da bigorna, use Pedaço de Calcário e o material da peça. No martelo procure dano físico com chance crítica: em golpe tão pesado, um crítico decide a luta. No peitoral, resistência.",
+     "itens": [
+      "tiered:limestone_chunk",
+      "minecraft:anvil"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Derrube o Rei e vire berserker",
+   "intro": "Com armadura pesada você pode encarar o Rei Decadente de frente. A alma que ele larga abre várias receitas de arma.",
+   "passos": [
+    {
+     "id": "magias_guerreiro",
+     "titulo": "Aprenda Investida e Redemoinho",
+     "texto": "Volte à mesa com mais estantes. Investida tira lentidão e aproxima você; Redemoinho gira a arma enquanto você segura o botão. Grito Desmoralizante reduz o dano que você recebe do chefe.",
+     "itens": [
+      "rogues:warrior_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "rei",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Siga a Bússola de Moonstone até o reino dele no Nether. Grite para enfraquecer, arremesse e bata entre os golpes. Beba leite se ele aplicar murchidão e use resistência ao fogo.",
+     "itens": [
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     },
+     "dica": "A bússola leva 8 pedras da lua. O tesoureiro vende cada uma por 1 diamante."
+    },
+    {
+     "id": "berserker",
+     "titulo": "Compre o conjunto do Berserker",
+     "texto": "Agora o armeiro vende as 4 peças por 16 diamantes. São 4% de dano por peça e muita proteção. Reforje cada uma com fragmento ou lingote do material dela.",
+     "itens": [
+      "rogues:berserker_armor_chest",
+      "rogues:berserker_armor_head",
+      "rogues:berserker_armor_legs",
+      "rogues:berserker_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:berserker_armor_chest",
+       "rogues:netherite_berserker_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "martelo_diamante",
+     "titulo": "Suba o martelo para diamante",
+     "texto": "O ferreiro vende o Grande Martelo de Diamante por 1 diamante e 4 ouros, enquanto fabricar gasta 4 diamantes. São 12,2 de dano. Reforje antes de ir para netherita.",
+     "itens": [
+      "paladins:diamond_great_hammer"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:diamond_great_hammer",
+       "paladins:netherite_great_hammer"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "pilar",
+     "titulo": "Faça o Pilar do Rei Macaco",
+     "texto": "2 totens da imortalidade e 1 madeira de mangue descascada fazem o Pilar do Rei Macaco. Ele traz magias próprias que usam seu dano físico. Fica na barra como segunda arma.",
+     "itens": [
+      "spellbladenext:monkeystaff",
+      "minecraft:totem_of_undying"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:monkeystaff"
+      ],
+      "qtd": 1
+     },
+     "dica": "Totens caem de evocadores, em mansões e ataques a vilas."
+    },
+    {
+     "id": "martelo_netherita",
+     "titulo": "Leve o martelo à netherita",
+     "texto": "Modelo, martelo de diamante e 1 barra na mesa de ferraria: 14,1 de dano. É a arma que vai derrubar o dragão com você.",
+     "itens": [
+      "paladins:netherite_great_hammer",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:netherite_great_hammer",
+       "paladins:ruby_great_hammer",
+       "paladins:aeternium_great_hammer"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Duas mãos, um golpe só",
+   "intro": "O destino do guerreiro premia armas de duas mãos. Agora você troca o martelo por armas únicas e monta a armadura do Titã.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Devoção do Guerreiro",
+     "texto": "Siga os nós de dano físico até ele, perto do nível 21. São +10 de dano e +80% de dano com armas de duas mãos, em troca de menos velocidade. É o destino que faz o guerreiro.",
+     "itens": [
+      "paladins:netherite_great_hammer"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Com este destino, nunca use duas armas de uma mão."
+    },
+    {
+     "id": "soulkeeper",
+     "titulo": "Compre a Soulkeeper",
+     "texto": "Martelo único de 14 de dano e +4 de alma. O mestre das runas vende por 4 Tábuas Rúnicas e 32 diamantes, sem exigir chefe. O Remanescente Contido também vira ela numa lanterna de alma.",
+     "itens": [
+      "simplyswords:soulkeeper",
+      "simplyswords:runic_tablet",
+      "simplyswords:contained_remnant"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:soulkeeper",
+       "simplyswords:thunderbrand"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "martelo_rubi",
+     "titulo": "Tenha um martelo de rubi",
+     "texto": "O Grande Martelo de Rubi chega a 16 de dano: modelo de netherita, martelo de netherita e Rubi do Nether. Se ainda não achou arma única, esta é a melhor que dá para fabricar.",
+     "itens": [
+      "paladins:ruby_great_hammer",
+      "betternether:nether_ruby",
+      "paladins:aeternium_great_hammer"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:ruby_great_hammer",
+       "paladins:aeternium_great_hammer"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "berserker_netherita",
+     "titulo": "Vista o Berserker de netherita",
+     "texto": "4 netheritas e 1 bloco de diamante no armeiro, depois do dragão. Ou melhore o seu na mesa de ferraria, 1 barra por peça. São 5% de dano por peça, e ele é a base direta do Manto do Titã.",
+     "itens": [
+      "rogues:netherite_berserker_armor_chest",
+      "rogues:netherite_berserker_armor_head",
+      "rogues:netherite_berserker_armor_legs",
+      "rogues:netherite_berserker_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:netherite_berserker_armor_chest",
+       "mcda:titans_shroud_chestplate"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "tita",
+     "titulo": "Evolua para o Manto do Titã",
+     "texto": "Mesa de ferraria: pó de blaze, a peça de Berserker de netherita e 1 Núcleo de Aprimoramento - Metálico. O núcleo leva netherita, 8 rolos de tecido coloridos e placa de ferro. Comece pelo peitoral.",
+     "itens": [
+      "mcda:titans_shroud_chestplate",
+      "mcda:upgrade_core_metal",
+      "mcda:upgrade_core"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "mcda:titans_shroud_chestplate"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "furia",
+     "titulo": "Procure os Anéis da Fúria",
+     "texto": "São 2 Anéis da Fúria e 1 Amuleto da Tortura, nos baús das cidades do End. A primeira joia já conclui o passo. Junte galena no caminho.",
+     "itens": [
+      "jewelry:unique_attack_ring",
+      "jewelry:unique_attack_necklace",
+      "tiered:galena_chunk"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_attack_ring",
+       "jewelry:unique_attack_necklace"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A Tempestade de Lava",
+   "intro": "O artefato do guerreiro é Thunderwrath, a arma de maior dano físico entre os que batem em duas mãos com alcance.",
+   "passos": [
+    {
+     "id": "thunderbrand",
+     "titulo": "Consiga a Thunderbrand",
+     "texto": "É a base do artefato: alabarda de 13 de dano e 1,3 de velocidade. O mestre das runas vende por 16 Tábuas Rúnicas e 4 estrelas do Nether depois do Olho. Ou use o Remanescente Contido num caldeirão.",
+     "itens": [
+      "simplyswords:thunderbrand",
+      "simplyswords:contained_remnant",
+      "minecraft:cauldron"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:thunderbrand"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "mitica",
+     "titulo": "Reforje a Thunderbrand até Mítico",
+     "texto": "Use Pedaço de Galena. Pare quando sair 30% de dano físico e 10% de chance crítica. Esses números passam inteiros para o artefato, então vale gastar uns bons pedaços aqui.",
+     "itens": [
+      "tiered:galena_chunk",
+      "simplyswords:thunderbrand"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "Use a Essência do Crepúsculo no Altar da Lua para chamar o Ícone Caído e pegue o prêmio da missão. Ele fica rápido na segunda fase: guarde rolamentos.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "thunderwrath",
+     "titulo": "Forje Thunderwrath",
+     "texto": "Núcleo Fundido, Thunderbrand e Essência da Glória na mesa de ferraria. São 18 de dano e chance de o golpe repetir como raio: 25%, ou 35% com Devoção do Guerreiro.",
+     "itens": [
+      "prominent:thunderwrath",
+      "prominent:molten_core",
+      "simplyswords:thunderbrand",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:thunderwrath"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Use a sequência completa",
+     "texto": "Arremesso Estilhaçante primeiro. Troque para o Pilar e solte as magias dele. Volte para Thunderwrath e use Redemoinho. Se achar muita coisa, só Thunderwrath já dá conta.",
+     "itens": [
+      "spellbladenext:monkeystaff",
+      "rogues:warrior_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "paladins:stone_great_hammer",
+     "como": "4 pedregulhos e 1 graveto. Dano 8,5."
+    },
+    {
+     "item": "paladins:iron_great_hammer",
+     "como": "Dano 10,3. 4 ferros e 1 graveto. Ferreiro de Vaaz: 1 ouro."
+    },
+    {
+     "item": "rogues:iron_double_axe",
+     "como": "Dano 7 e mais rápido. 3 gravetos e 4 ferros."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "paladins:diamond_great_hammer",
+     "como": "Dano 12,2. Ferreiro de Vaaz após o 1º chefe: 1 diamante e 4 ouros."
+    },
+    {
+     "item": "spellbladenext:monkeystaff",
+     "como": "2 totens da imortalidade e madeira de mangue descascada."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "paladins:netherite_great_hammer",
+     "como": "Dano 14,1. Ferreiro após o dragão: 1 netherita e 3 diamantes. Ou diamante + netherita na mesa de ferraria."
+    },
+    {
+     "item": "simplyswords:soulkeeper",
+     "como": "Mestre das runas de Vaaz: 4 tábuas rúnicas e 32 diamantes. Ou Remanescente Contido em lanterna de alma."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "paladins:ruby_great_hammer",
+     "como": "Dano 16. Modelo de netherita + versão de netherita + Rubi do Nether na mesa de ferraria."
+    },
+    {
+     "item": "paladins:aeternium_great_hammer",
+     "como": "Dano 16. 4 barras de aeternium e 1 graveto."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do Olho",
+   "itens": [
+    {
+     "item": "simplyswords:thunderbrand",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em caldeirão."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:thunderwrath",
+     "como": "Núcleo Fundido + Thunderbrand + Essência da Glória. Dano 18."
+    },
+    {
+     "item": "prominent:azhar",
+     "como": "Alternativa com roubo de vida: Núcleo + Soulrender + Essência Demoníaca."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "rogues:warrior_armor_chest",
+     "como": "Armeiro de Vaaz: conjunto por 16 ouros. 3% de dano por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "rogues:berserker_armor_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. 4% de dano."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "rogues:netherite_berserker_armor_chest",
+     "como": "Armeiro após o dragão: 4 netheritas e 1 bloco de diamante. 5% de dano."
+    }
+   ]
+  },
+  {
+   "fase": "Fim do End",
+   "itens": [
+    {
+     "item": "mcda:titans_shroud_chestplate",
+     "como": "Pó de blaze + Berserker de netherita + Núcleo Metálico."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Berserkers King's",
+   "itens": [
+    {
+     "item": "mcda:titans_shroud_helmet",
+     "como": "Forja: Manto do Titã, ouro, Coroa do Caos, aeternium, cristal de rubi e etyr."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Arremesso Estilhaçante",
+   "item": "rogues:warrior_spell_book",
+   "texto": "Joga a arma, causa dano e reduz a armadura do alvo. Sempre a primeira magia da luta."
+  },
+  {
+   "nome": "Redemoinho",
+   "item": "rogues:warrior_spell_book",
+   "texto": "Segure para girar e bater em todos ao redor. Sua resposta para grupos."
+  },
+  {
+   "nome": "Investida",
+   "item": "rogues:warrior_spell_book",
+   "texto": "Corre mais, ignora empurrões e tira lentidão. Para alcançar ou fugir."
+  },
+  {
+   "nome": "Grito Desmoralizante",
+   "item": "rogues:warrior_spell_book",
+   "texto": "Reduz o dano de quem está perto. Use antes do golpe forte do chefe."
+  },
+  {
+   "nome": "Magias do Pilar do Rei Macaco",
+   "item": "spellbladenext:monkeystaff",
+   "texto": "Um golpe que leva você até o inimigo, um giro de vários acertos e um salto em que você fica invulnerável. Tudo usa dano físico."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Ladino",
+   "texto": "Ponto inicial. Dá dano físico e encosta nos nós certos."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Três pontos antes do primeiro chefe e todos os outros depois. 3,5% cada."
+  },
+  {
+   "titulo": "Devoção do Guerreiro",
+   "texto": "Destino: +10 de dano, +80% com arma de duas mãos e -55% de velocidade. Pegue perto do nível 21."
+  },
+  {
+   "titulo": "Chamado de S'kellak",
+   "texto": "Passiva feita para martelos, com efeito dobrado se você tem Devoção do Guerreiro."
+  },
+  {
+   "titulo": "Estilhaço Celeste",
+   "texto": "Habilidade ativa ligada ao destino. Mais um golpe pesado para usar entre as magias."
+  },
+  {
+   "titulo": "Vida Máxima",
+   "texto": "Com o dano completo, gaste o resto em vida e em Eficiência da Armadura para aguentar a linha de frente."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/warrior.md",
+  "player-builds/builds/build-the-unstoppable-berserker.md",
+  "player-builds/builds/build-fiery-warrior.md",
+  "game-mechanics/primordial-armor/primordial-warrior.md",
+  "game-mechanics/artifacts/thunderwrath.md",
+  "game-mechanics/artifacts/azhar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

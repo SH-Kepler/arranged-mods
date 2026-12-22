@@ -1,0 +1,594 @@
+{
+ "id": "forcemaster",
+ "nome": "Mestre da Força",
+ "nome_en": "Forcemaster",
+ "grupo": "corpo",
+ "icone": "forcemaster_rpg:iron_knuckle",
+ "dificuldade": 3,
+ "ordem": 4,
+ "resumo": "Soqueiras, poder da alma e um soco final devastador.",
+ "como_joga": "Você luta com duas soqueiras, muito perto e muito rápido. As magias enchem um acúmulo chamado Transbordamento de Alma, que aumenta seu poder. Quando ele está cheio, você gasta tudo em um soco carregado. Exige coragem para ficar colado e atenção para encher antes de gastar.",
+ "fortes": [
+  "Explosão de dano altíssima",
+  "Primeira arma custa 5 troncos",
+  "Atordoa enquanto bate"
+ ],
+ "fracos": [
+  "Alcance muito curto",
+  "Precisa controlar o acúmulo de alma",
+  "Sofre contra inimigos que voam"
+ ],
+ "atributos": [
+  "Poder da alma",
+  "Dano físico",
+  "Velocidade de ataque"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Lute com os punhos",
+   "intro": "O Mestre da Força usa soqueiras e poder da alma. Elas são baratas, rápidas e você faz a primeira só com madeira.",
+   "passos": [
+    {
+     "id": "soqueira_madeira",
+     "titulo": "Faça duas soqueiras de madeira",
+     "texto": "5 troncos fazem uma Soqueira de Madeira. São só 2 de dano, mas 2,5 de velocidade. Faça duas, uma por mão, e você já luta no estilo certo antes de achar ferro.",
+     "itens": [
+      "forcemaster_rpg:wooden_knuckle",
+      "forcemaster_rpg:stone_knuckle",
+      "minecraft:oak_log"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:wooden_knuckle",
+       "forcemaster_rpg:stone_knuckle",
+       "forcemaster_rpg:iron_knuckle",
+       "forcemaster_rpg:diamond_knuckle"
+      ],
+      "qtd": 2
+     },
+     "dica": "4 pedregulhos e 1 tábua fazem a de pedra, com 3 de dano."
+    },
+    {
+     "id": "soqueira_ferro",
+     "titulo": "Compre duas soqueiras de ferro",
+     "texto": "O ferreiro de Vaaz vende a Soqueira de Ferro por 1 ouro. Na bancada ela pede 3 ferros, 1 cobre e 1 ametista, então comprar é mais fácil. Dano 4 e a primeira gota de poder da alma.",
+     "itens": [
+      "forcemaster_rpg:iron_knuckle",
+      "minecraft:amethyst_shard"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:iron_knuckle",
+       "forcemaster_rpg:diamond_knuckle",
+       "forcemaster_rpg:netherite_knuckle"
+      ],
+      "qtd": 2
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Escolha o Caminho do Ladino",
+     "texto": "Na tecla N, comece nele: +1 de dano físico e +5% de velocidade. Depois, 3 pontos em Dano Físico. O destino que dá poder da alma, Técnicas das Sombras, fica nesse lado.",
+     "itens": [
+      "forcemaster_rpg:iron_knuckle"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "oriene",
+     "titulo": "Vista o traje Oriene",
+     "texto": "O armeiro vende as 4 peças por 16 ouros. Na bancada é lã e couro. É roupa de lutador: leve, e com um pouco do que a classe precisa em cada peça.",
+     "itens": [
+      "forcemaster_rpg:oriene_chest",
+      "forcemaster_rpg:oriene_head",
+      "forcemaster_rpg:oriene_legs",
+      "forcemaster_rpg:oriene_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:oriene_chest",
+       "forcemaster_rpg:phasleb_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Faça o livro do Punho Espiritual",
+     "texto": "O Caminho do Punho Espiritual sai na bancada comum: 1 livro, 1 couro, 1 ametista e 1 lápis-lazúli. Leve à mesa de magias e aprenda Mão de Pedra, que dá chance de atordoar com soqueira.",
+     "itens": [
+      "forcemaster_rpg:forcemaster_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:amethyst_shard"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:forcemaster_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "A mesa custa 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "combo",
+     "titulo": "Aprenda a encher a alma",
+     "texto": "Rachadura Explosiva bate no chão e enche 5 níveis de Transbordamento de Alma de uma vez. Esse acúmulo aumenta seu poder. Encha primeiro e gaste depois: esse é o ritmo da classe.",
+     "itens": [
+      "forcemaster_rpg:forcemaster_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Soco que derruba rei",
+   "intro": "O Rei Decadente rebate flechas, mas não socos. Vença-o e troque tudo por diamante.",
+   "passos": [
+    {
+     "id": "sonica",
+     "titulo": "Aprenda Mão Sônica e Asalraalaikum",
+     "texto": "Com mais estantes em volta da mesa, complete o livro. Mão Sônica soca o ar em sequência e enche a alma. Asalraalaikum é o soco final carregado: caro, mas é o maior golpe da classe.",
+     "itens": [
+      "forcemaster_rpg:forcemaster_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Use a Bússola de Moonstone no Nether. Entre com Mão de Pedra ativa, encha a alma e solte o soco carregado logo após um ataque dele. Seu alcance é curto: role para dentro, não para trás.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "soqueira_diamante",
+     "titulo": "Suba para duas soqueiras de diamante",
+     "texto": "1 diamante e 4 ouros cada, no ferreiro. Dano 5 e +3 de alma. Reforje o par com calcário buscando dano físico e velocidade.",
+     "itens": [
+      "forcemaster_rpg:diamond_knuckle",
+      "tiered:limestone_chunk"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:diamond_knuckle",
+       "forcemaster_rpg:netherite_knuckle",
+       "forcemaster_rpg:ruby_knuckle"
+      ],
+      "qtd": 2
+     }
+    },
+    {
+     "id": "phasleb",
+     "titulo": "Compre o traje Phasleb",
+     "texto": "São 16 diamantes no armeiro pelas 4 peças. Na bancada pede ouro, couro e ametista ou areia das almas. É a base direta do traje Aken, então reforje já.",
+     "itens": [
+      "forcemaster_rpg:phasleb_chest",
+      "forcemaster_rpg:phasleb_head",
+      "forcemaster_rpg:phasleb_legs",
+      "forcemaster_rpg:phasleb_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:phasleb_chest",
+       "forcemaster_rpg:aken_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "soqueira_netherita",
+     "titulo": "Melhore o par para netherita",
+     "texto": "Modelo, soqueira de diamante e 1 barra na mesa de ferraria: 6 de dano e +4 de alma cada. Quase toda soqueira especial nasce desta, por isso você precisa de duas.",
+     "itens": [
+      "forcemaster_rpg:netherite_knuckle",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:netherite_knuckle",
+       "forcemaster_rpg:ruby_knuckle",
+       "forcemaster_rpg:ender_dragon_knuckle",
+       "forcemaster_rpg:aeternium_knuckle"
+      ],
+      "qtd": 2
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Garras de dragão",
+   "intro": "Depois do dragão, a soqueira de netherita se transforma em várias versões especiais. Você escolhe a que combina com seu jeito.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Técnicas das Sombras",
+     "texto": "Perto do nível 21. +6 de poder da alma, +35% de velocidade e 30% de chance de golpe duplo com duas armas. Tudo o que a classe usa, num ponto só.",
+     "itens": [
+      "forcemaster_rpg:netherite_knuckle"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "garra",
+     "titulo": "Faça a Garra do Wyrm",
+     "texto": "Modelo de aeternium, soqueira de netherita e 1 dente de dragão fazem a Garra do Wyrm: 9 de dano, a mais forte de todas em dano puro. O modelo está nas vilas do End.",
+     "itens": [
+      "forcemaster_rpg:ender_dragon_knuckle",
+      "forcemaster_rpg:netherite_knuckle",
+      "ends_delight:dragon_tooth"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:ender_dragon_knuckle"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rubi",
+     "titulo": "Faça a segunda soqueira de rubi",
+     "texto": "Rubi do Nether, modelo e soqueira de netherita: 7 de dano e +5 de alma. Use na outra mão. Quem quer roubo de vida pode trocar pela Soqueira Sangrenta.",
+     "itens": [
+      "forcemaster_rpg:ruby_knuckle",
+      "betternether:nether_ruby",
+      "forcemaster_rpg:bloody_knuckle"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:ruby_knuckle",
+       "forcemaster_rpg:aeternium_knuckle",
+       "forcemaster_rpg:bloody_knuckle"
+      ],
+      "qtd": 1
+     },
+     "dica": "O artefato exige uma soqueira na outra mão. Guarde esta."
+    },
+    {
+     "id": "aken",
+     "titulo": "Evolua para o traje Aken",
+     "texto": "Cada peça Phasleb vira Aken com 1 netherita e o modelo. É a melhor armadura da classe antes da primordial: alma, dano e velocidade juntos.",
+     "itens": [
+      "forcemaster_rpg:aken_chest",
+      "forcemaster_rpg:aken_head",
+      "forcemaster_rpg:aken_legs",
+      "forcemaster_rpg:aken_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:aken_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Procure joias de velocidade",
+     "texto": "Angelista's Revenge favorece quem bate rápido, e Anel da Fúria aumenta o soco. Saem dos baús das cidades do End. A primeira já conclui o passo, mas o ideal é encher os dois espaços de anel.",
+     "itens": [
+      "jewelry:unique_dex_ring",
+      "jewelry:unique_attack_ring",
+      "tiered:galena_chunk"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_dex_ring",
+       "jewelry:unique_attack_ring",
+       "jewelry:unique_dex_necklace"
+      ],
+      "qtd": 1
+     },
+     "dica": "Pegue galena na viagem e reforje as soqueiras até Mítico."
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "Mil punhos por segundo",
+   "intro": "O artefato é a Fúria dos Mil Punhos. Ela dispara a velocidade de ataque, mas só funciona com outra soqueira na mão secundária.",
+   "passos": [
+    {
+     "id": "punho_furia",
+     "titulo": "Faça o Punho da Fúria",
+     "texto": "4 Essências de Terra, 2 ferros e 1 cobre na bancada fazem o Punho da Fúria, base do artefato. A essência vem do mod Archon: abra as missões dele para ver como canalizar.",
+     "itens": [
+      "archon:fist_of_fury",
+      "archon:earth_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "archon:fist_of_fury"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "ira",
+     "titulo": "Consiga a Essência da Ira",
+     "texto": "Iratus (nível 50) sempre larga a Essência da Ira. O convite para a luta é vendido pelo S'kellak. Ou compre a essência de Alm por 2 estrelas do Nether e 8 tábuas rúnicas.",
+     "itens": [
+      "prominent:wrath_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:wrath_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Dá para fabricar também: veja a receita com tripas e essências profanas."
+    },
+    {
+     "id": "mil_punhos",
+     "titulo": "Forje a Fúria dos Mil Punhos",
+     "texto": "Núcleo Fundido, Punho da Fúria e Essência da Ira na mesa de ferraria. Ela pode chegar a 500% de velocidade por 2 segundos. Reforje o Punho da Fúria antes.",
+     "itens": [
+      "prominent:fury_of_a_thousand_fists",
+      "prominent:molten_core",
+      "archon:fist_of_fury"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:fury_of_a_thousand_fists"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "par",
+     "titulo": "Mantenha a soqueira na outra mão",
+     "texto": "Sem uma soqueira na mão secundária o artefato perde o grande efeito. Deixe lá a Garra do Wyrm ou a de rubi, já reforjada até Mítico.",
+     "itens": [
+      "forcemaster_rpg:ruby_knuckle",
+      "forcemaster_rpg:ender_dragon_knuckle"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "forcemaster_rpg:ruby_knuckle",
+       "forcemaster_rpg:ender_dragon_knuckle",
+       "forcemaster_rpg:aeternium_knuckle"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Decore a ordem dos golpes",
+     "texto": "Mão de Pedra, Rachadura Explosiva para encher a alma, artefato para acelerar e bater. Com a alma cheia, Asalraalaikum no fim. Mão Sônica cobre as esperas.",
+     "itens": [
+      "forcemaster_rpg:forcemaster_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "forcemaster_rpg:wooden_knuckle",
+     "como": "5 troncos. Dano 2, velocidade 2,5."
+    },
+    {
+     "item": "forcemaster_rpg:stone_knuckle",
+     "como": "4 pedregulhos e 1 tábua. Dano 3."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz",
+   "itens": [
+    {
+     "item": "forcemaster_rpg:iron_knuckle",
+     "como": "Dano 4. Ferreiro de Vaaz: 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "forcemaster_rpg:diamond_knuckle",
+     "como": "Dano 5, +3 de alma. Ferreiro de Vaaz após o 1º chefe: 1 diamante e 4 ouros."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "forcemaster_rpg:netherite_knuckle",
+     "como": "Dano 6, +4 de alma. Ferreiro após o dragão: 1 netherita e 3 diamantes. Ou diamante + netherita na mesa de ferraria."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "forcemaster_rpg:ruby_knuckle",
+     "como": "Dano 7, +5 de alma. Modelo de netherita + versão de netherita + Rubi do Nether na mesa de ferraria."
+    },
+    {
+     "item": "forcemaster_rpg:ender_dragon_knuckle",
+     "como": "Dano 9. Modelo de aeternium + netherita + dente de dragão."
+    },
+    {
+     "item": "forcemaster_rpg:bloody_knuckle",
+     "como": "Rouba vida. Runa de sangue + netherita + lingote carmesim."
+    }
+   ]
+  },
+  {
+   "fase": "Base do artefato",
+   "itens": [
+    {
+     "item": "archon:fist_of_fury",
+     "como": "4 Essências de Terra, 2 ferros e 1 cobre."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:fury_of_a_thousand_fists",
+     "como": "Núcleo Fundido + Punho da Fúria + Essência da Ira."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "forcemaster_rpg:oriene_chest",
+     "como": "Armeiro de Vaaz: conjunto por 16 ouros. "
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "forcemaster_rpg:phasleb_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. "
+    }
+   ]
+  },
+  {
+   "fase": "Netherita",
+   "itens": [
+    {
+     "item": "forcemaster_rpg:aken_chest",
+     "como": "Peça Phasleb + modelo + 1 netherita na mesa de ferraria."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Soulweaver's",
+   "itens": [
+    {
+     "item": "forcemaster_rpg:aken_head",
+     "como": "Forja: peça Aken, tecido marrom, lingote de alma, alma branca e pétala amarela."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Mão de Pedra",
+   "item": "forcemaster_rpg:forcemaster_spell_book",
+   "texto": "Por alguns segundos seus socos têm 10% de chance de atordoar. Use antes de entrar."
+  },
+  {
+   "nome": "Rachadura Explosiva",
+   "item": "forcemaster_rpg:forcemaster_spell_book",
+   "texto": "Bate no chão, joga inimigos para o alto e dá 5 níveis de Transbordamento de Alma na hora."
+  },
+  {
+   "nome": "Mão Sônica",
+   "item": "forcemaster_rpg:forcemaster_spell_book",
+   "texto": "Segure para socar o ar. Dano de alma e físico, com 1 nível de alma por acerto, até 3."
+  },
+  {
+   "nome": "Asalraalaikum",
+   "item": "forcemaster_rpg:forcemaster_spell_book",
+   "texto": "Soco carregado final. Use com a alma cheia. Depois você fica exausto por um tempo, então garanta o acerto."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Ladino",
+   "texto": "Primeiro ponto: dano físico e velocidade."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Caminho até o destino, 3,5% por nó."
+  },
+  {
+   "titulo": "Técnicas das Sombras",
+   "texto": "Destino: +6 de poder da alma, +35% de velocidade e golpe duplo. Perto do nível 21."
+  },
+  {
+   "titulo": "Onivampirismo",
+   "texto": "2% do dano vira cura. Vale ouro para quem fica colado."
+  },
+  {
+   "titulo": "Celeridade",
+   "texto": "Todos os nós de velocidade depois do destino."
+  },
+  {
+   "titulo": "Golpe Ciclônico",
+   "texto": "Habilidade ativa em área para quando vier grupo."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/forcemaster.md",
+  "game-mechanics/primordial-armor/primordial-monk.md",
+  "game-mechanics/artifacts/foatf.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

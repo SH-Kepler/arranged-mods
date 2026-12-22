@@ -1,9 +1,9 @@
 {
  "id": "traducao-geral",
  "nome": "Tradução PT-BR (todo o resto dos mods)",
- "descricao": "Tradução do restante dos mods (23.323 frases): blocos decorativos (Chipped, Stoneworks), trens (Steam Rails), mapas (Xaero), proteção de terreno, máquinas (Create, Tech Reborn, Modern Industrialization), Botania, estruturas, interface das missões etc. Ficaram de fora só as telas de configuração e o editor de menus (FancyMenu). Nomes de blocos repetitivos foram montados com regras e podem soar literais em alguns casos.",
+ "descricao": "Tradução do restante dos mods (24.603 frases, com a árvore de talentos): blocos decorativos (Chipped, Stoneworks), trens (Steam Rails), mapas (Xaero), proteção de terreno, máquinas (Create, Tech Reborn, Modern Industrialization), Botania, estruturas, interface das missões etc. Ficaram de fora só as telas de configuração e o editor de menus (FancyMenu). Nomes de blocos repetitivos foram montados com regras e podem soar literais em alguns casos.",
  "ativo": true,
- "versao": 1,
+ "versao": 2,
  "pacote": "Arranged-Traducao-Geral",
  "pasta": "04-traducao-geral"
 }

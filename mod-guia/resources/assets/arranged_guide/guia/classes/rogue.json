@@ -1,0 +1,657 @@
+{
+ "id": "rogue",
+ "nome": "Ladino",
+ "nome_en": "Rogue",
+ "grupo": "corpo",
+ "icone": "rogues:diamond_dagger",
+ "dificuldade": 2,
+ "ordem": 1,
+ "resumo": "Duas adagas, golpes muito rápidos e sumiço nas sombras.",
+ "como_joga": "Você cola no inimigo, enche de golpes rápidos com duas adagas e sai antes do contra-ataque. Fatiar e Picar aumenta o dano a cada acerto, Passo das Sombras leva às costas do alvo e Desaparecer salva sua vida. Rende muito contra um inimigo só. Precisa rolar bastante e nunca ficar parado.",
+ "fortes": [
+  "Maior velocidade de ataque do jogo",
+  "Começo muito barato: 2 ferros já resolvem",
+  "Foge de quase tudo"
+ ],
+ "fracos": [
+  "Aguenta poucos golpes",
+  "Precisa ficar colado no chefe",
+  "Fraco contra grupos grandes no começo"
+ ],
+ "atributos": [
+  "Dano físico",
+  "Velocidade de ataque"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Vire um ladino de verdade",
+   "intro": "O ladino usa duas adagas e vive de velocidade. Aqui você faz a primeira faca, veste a roupa certa e aprende a primeira magia. Tudo barato.",
+   "passos": [
+    {
+     "id": "faca_silex",
+     "titulo": "Faça duas facas de sílex",
+     "texto": "Quebre cascalho até cair sílex. 1 graveto e 1 sílex fazem uma Adaga de Sílex. Faça duas, uma em cada mão: com duas armas você já ataca mais rápido desde o primeiro dia.",
+     "itens": [
+      "rogues:flint_dagger",
+      "minecraft:flint",
+      "minecraft:stick"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:flint_dagger",
+       "rogues:iron_dagger",
+       "rogues:diamond_dagger"
+      ],
+      "qtd": 2
+     },
+     "dica": "Segure o botão esquerdo para atacar. As duas mãos batem sozinhas, alternando."
+    },
+    {
+     "id": "faca_ferro",
+     "titulo": "Troque por adagas de ferro",
+     "texto": "Cada Adaga de Ferro usa só 1 graveto e 1 ferro. O dano sobe de 2,6 para 3,3 e a velocidade continua alta. É o melhor uso para os seus 2 primeiros ferros.",
+     "itens": [
+      "rogues:iron_dagger",
+      "minecraft:iron_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:iron_dagger",
+       "rogues:diamond_dagger",
+       "rogues:netherite_dagger"
+      ],
+      "qtd": 2
+     },
+     "dica": "O ferreiro de Vaaz vende por 1 ouro, já com qualidade sorteada."
+    },
+    {
+     "id": "caminho",
+     "titulo": "Escolha o Caminho do Ladino",
+     "texto": "Na tecla N, comece por Caminho do Ladino: +1 de dano físico e +5% de velocidade de ataque. Só dá para escolher um caminho inicial. Os próximos 3 pontos vão em dano físico.",
+     "itens": [
+      "rogues:iron_dagger"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Procure os nós de Dano Físico: são eles que dão dano físico."
+    },
+    {
+     "id": "roupa",
+     "titulo": "Vista o conjunto do Ladino",
+     "texto": "O armeiro de Vaaz vende as 4 peças por 16 ouros. Se preferir fabricar, é lã, couro e corante vermelho. Cada peça dá 3% de velocidade de ataque e pesa pouco.",
+     "itens": [
+      "rogues:rogue_armor_chest",
+      "rogues:rogue_armor_head",
+      "rogues:rogue_armor_legs",
+      "rogues:rogue_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:rogue_armor_chest",
+       "rogues:assassin_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Faça o seu livro de magias",
+     "texto": "Compre a Mesa de Vinculação de Magias do bibliotecário por 4 ouros. Ponha um livro comum nela, escolha o Manual do Ladino e pague em níveis e lápis. Depois coloque-o de volta para aprender Fatiar e Picar.",
+     "itens": [
+      "rogues:rogue_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:rogue_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Equipe o livro no espaço de livro do inventário. Ele não ocupa a mão."
+    },
+    {
+     "id": "reforja",
+     "titulo": "Reforje as duas adagas até Épico",
+     "texto": "Na segunda aba da bigorna, use a adaga, 1 ferro e Pedaço de Calcário. Pare quando vier dano físico com chance crítica. Em arma rápida, cada bônus conta em dobro porque são duas.",
+     "itens": [
+      "tiered:limestone_chunk",
+      "rogues:iron_dagger",
+      "minecraft:anvil"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "treino",
+     "titulo": "Treine o bate e corre",
+     "texto": "Ative Fatiar e Picar, bata 4 ou 5 vezes, role para trás com R e volte. Ladino aguenta poucos golpes. Treine em zumbis até sair ileso antes de procurar um chefe.",
+     "itens": [
+      "rogues:rogue_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Nunca fique parado na frente do inimigo."
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Sombra, veneno e o primeiro chefe",
+   "intro": "Hora de derrubar o primeiro chefe e trocar tudo por diamante. O Rei Decadente é o melhor alvo para quem luta de perto.",
+   "passos": [
+    {
+     "id": "magias_ladino",
+     "titulo": "Complete as 4 magias do Manual",
+     "texto": "Cerque a mesa de magias com estantes e coloque o Manual do Ladino. Pegue Pó de Choque para atordoar grupos e Desaparecer para fugir. Passo das Sombras leva você às costas do alvo.",
+     "itens": [
+      "rogues:rogue_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "18 estantes liberam todas as magias."
+    },
+    {
+     "id": "rei",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Faça a Bússola de Moonstone com 8 Pedras da Lua e 1 bússola; ela aponta o reino dele no Nether. Leve resistência ao fogo e balde de leite. Ele rebate flechas, mas não as suas adagas.",
+     "itens": [
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:boss_compass",
+      "minecraft:milk_bucket"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     },
+     "dica": "O tesoureiro de Vaaz vende pedra da lua por 1 diamante cada."
+    },
+    {
+     "id": "assassino",
+     "titulo": "Compre o conjunto do Assassino",
+     "texto": "De volta a Vaaz, o armeiro agora vende as 4 peças por 16 diamantes. Sobe para 2% de dano e 4% de velocidade por peça. Reforje e coloque proteção antes do próximo chefe.",
+     "itens": [
+      "rogues:assassin_armor_chest",
+      "rogues:assassin_armor_head",
+      "rogues:assassin_armor_legs",
+      "rogues:assassin_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:assassin_armor_chest",
+       "rogues:netherite_assassin_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "adaga_assassino",
+     "titulo": "Compre a Adaga do Assassino",
+     "texto": "O ferreiro vende a Adaga do Assassino por 1 diamante e 4 ouros. Ela acerta forte pelas costas e, mais importante, é a base do artefato do ladino. Compre uma e guarde para sempre.",
+     "itens": [
+      "minecells:assassins_dagger",
+      "rogues:diamond_dagger"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "minecells:assassins_dagger"
+      ],
+      "qtd": 1
+     },
+     "dica": "Na outra mão use uma adaga de diamante."
+    },
+    {
+     "id": "lamina_furia",
+     "titulo": "Faça a Guinsoo's Rageblade",
+     "texto": "A alma vermelha que o Rei Decadente larga, 3 varas de blaze e 1 ouro fazem a Guinsoo's Rageblade. Ela acelera conforme você acerta, ideal para luta longa contra chefe.",
+     "itens": [
+      "soulsweapons:rageblade",
+      "soulsweapons:lord_soul_red",
+      "minecraft:blaze_rod"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "soulsweapons:rageblade"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "adaga_netherita",
+     "titulo": "Suba as adagas para netherita",
+     "texto": "Na mesa de ferraria: modelo de netherita, adaga de diamante e 1 barra. O dano vai a 4,7 e a qualidade reforjada continua. Faça o par.",
+     "itens": [
+      "rogues:netherite_dagger",
+      "rogues:diamond_dagger",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:netherite_dagger",
+       "rogues:ruby_dagger",
+       "rogues:aeternium_dagger"
+      ],
+      "qtd": 2
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Fogo e rubi nas suas mãos",
+   "intro": "O dragão caiu. Agora entram as adagas únicas, os anéis do End e o talento que define o ladino.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Técnicas das Sombras",
+     "texto": "Siga os nós de dano físico até o destino Técnicas das Sombras, perto do nível 21. Ele dá +35% de velocidade e 30% de chance de golpe duplo com duas armas. É o maior salto de poder da classe.",
+     "itens": [
+      "rogues:netherite_dagger"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Só cabe um destino. Este combina com duas adagas."
+    },
+    {
+     "id": "emberlash",
+     "titulo": "Consiga a Emberlash",
+     "texto": "É uma adaga única: 6 de dano, 2,5 de velocidade e um fogo que acumula a cada golpe. O mestre das runas vende por 8 Tábuas Rúnicas e 2 estrelas do Nether. Ou use um Remanescente Contido no fogo.",
+     "itens": [
+      "simplyswords:emberlash",
+      "simplyswords:contained_remnant",
+      "simplyswords:runic_tablet",
+      "minecraft:nether_star"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:emberlash"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "adaga_rubi",
+     "titulo": "Faça uma adaga de rubi ou aeternium",
+     "texto": "Para a segunda mão, melhore a netherita com Rubi do Nether ou fabrique direto com Barra de Aeternio. As duas têm 5,5 de dano. O rubi é minerado no Nether.",
+     "itens": [
+      "rogues:ruby_dagger",
+      "rogues:aeternium_dagger",
+      "betternether:nether_ruby",
+      "betterend:aeternium_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:ruby_dagger",
+       "rogues:aeternium_dagger"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "assassino_netherita",
+     "titulo": "Vista o Assassino de netherita",
+     "texto": "O armeiro cobra 4 netheritas e 1 bloco de diamante pelo conjunto completo. Cada peça dá 4% de dano e 5% de velocidade. Ele também é usado para fazer a próxima armadura.",
+     "itens": [
+      "rogues:netherite_assassin_armor_chest",
+      "rogues:netherite_assassin_armor_head"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:netherite_assassin_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "dancarino",
+     "titulo": "Faça o Dançarino de Almas",
+     "texto": "Cada peça junta 1 Núcleo de Aprimoramento - Sombras, a peça de Assassino de netherita e a mesma peça do Manto das Almas. Sem pele de oncélote negro? Há uma receita com pó de blaze e núcleo de alma.",
+     "itens": [
+      "mcda:souldancer_robe_chestplate",
+      "mcda:soul_robe_chestplate",
+      "mcda:upgrade_core_shadows",
+      "mcda:upgrade_core_soul",
+      "mcda:upgrade_core"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "mcda:souldancer_robe_chestplate"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "aneis_dex",
+     "titulo": "Cace os anéis Angelista's Revenge",
+     "texto": "Abra os baús das cidades do End atrás de 2 Angelista's Revenge e do Medalhão do Desdém. Cada baú tem 22% de chance de trazer uma joia desse nível. A primeira que achar já conclui o passo.",
+     "itens": [
+      "jewelry:unique_dex_ring",
+      "jewelry:unique_dex_necklace",
+      "tiered:galena_chunk"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_dex_ring",
+       "jewelry:unique_dex_necklace"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A Lâmina Viva",
+   "intro": "Seu artefato é Gh'aj, a Lâmina Viva, uma adaga que cresce com a corrupção. Prefere fogo e magia nas lâminas? A alternativa é o par Ash e Edar.",
+   "passos": [
+    {
+     "id": "coracao",
+     "titulo": "Pegue um Coração da Aberração",
+     "texto": "Aberrações vivem no Abismo Primordial, uma região corrompida do End, e largam o Coração da Aberração. Lute perto da saída: elas deixam você corrompido e puxam com tentáculos.",
+     "itens": [
+      "eldritch_end:aberration_heart"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "eldritch_end:aberration_heart"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "ghaj",
+     "titulo": "Forje Gh'aj na mesa de ferraria",
+     "texto": "Junte Núcleo Fundido, Adaga do Assassino e Coração da Aberração. Reforje a adaga até Mítico antes, porque a qualidade continua. O artefato nasce com 37 de corrupção.",
+     "itens": [
+      "prominent:ghaj",
+      "prominent:molten_core",
+      "minecells:assassins_dagger",
+      "eldritch_end:aberration_heart"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:ghaj",
+       "prominent:ash",
+       "prominent:edar"
+      ],
+      "qtd": 1
+     },
+     "dica": "Use uma adaga na outra mão para manter o bônus de duas armas."
+    },
+    {
+     "id": "corrupcao",
+     "titulo": "Passe de 38 de corrupção",
+     "texto": "Gh'aj já dá 37. Some só mais um pouco com infusões de corrupção e seus talentos ativos ganham efeitos extras. Fique abaixo de 50 enquanto aprende: daí para cima surgem penalidades fortes.",
+     "itens": [
+      "eldritch_end:aberration_limb",
+      "prominent:ghaj"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Lingote de Etyr em armadura dá resistência para equilibrar."
+    },
+    {
+     "id": "arvore_ghaj",
+     "titulo": "Melhore Gh'aj até o nível 4",
+     "texto": "Gaste os resquícios na aba do Núcleo, na tecla N. Só a partir do nível 4 vale usar Passo das Sombras toda hora: a lâmina passa a curar você o bastante para ficar colado no chefe.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Decore a sequência de ataque",
+     "texto": "Fatiar e Picar primeiro, Passo das Sombras depois, e então bata sem parar até as magias voltarem. Contra grupo, abra com Pó de Choque. Desaparecer fica guardado para emergência.",
+     "itens": [
+      "rogues:rogue_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "rogues:flint_dagger",
+     "como": "1 graveto e 1 sílex. Dano 2,6. Faça duas."
+    },
+    {
+     "item": "rogues:iron_dagger",
+     "como": "1 graveto e 1 ferro. Dano 3,3. Ferreiro de Vaaz: 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "rogues:diamond_dagger",
+     "como": "Dano 4,0. Ferreiro de Vaaz após o 1º chefe: 1 diamante e 4 ouros."
+    },
+    {
+     "item": "minecells:assassins_dagger",
+     "como": "Ferreiro de Vaaz após o 1º chefe: 1 diamante e 4 ouros. Base do artefato, não jogue fora."
+    },
+    {
+     "item": "simplyswords:shadowsting",
+     "como": "Mestre das runas de Vaaz: 4 tábuas rúnicas e 32 diamantes. Ou Remanescente Contido em grito de sculk."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "rogues:netherite_dagger",
+     "como": "Dano 4,7. Ferreiro após o dragão: 1 netherita e 3 diamantes. Ou diamante + netherita na mesa de ferraria."
+    },
+    {
+     "item": "soulsweapons:rageblade",
+     "como": "3 varas de blaze, 1 ouro e 1 Alma do Senhor (cai do Rei Decadente)."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "simplyswords:emberlash",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em fogo."
+    },
+    {
+     "item": "simplyswords:bramblethorn",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em arbusto de frutas doces."
+    }
+   ]
+  },
+  {
+   "fase": "Fim do End",
+   "itens": [
+    {
+     "item": "rogues:ruby_dagger",
+     "como": "Dano 5,5. Modelo de netherita + versão de netherita + Rubi do Nether na mesa de ferraria."
+    },
+    {
+     "item": "rogues:aeternium_dagger",
+     "como": "Dano 5,5. 1 graveto e 1 barra de aeternium."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:ghaj",
+     "como": "Núcleo Fundido + Adaga do Assassino + Coração da Aberração."
+    },
+    {
+     "item": "prominent:ash",
+     "como": "Alternativa: Núcleo + Glória + Ira faz a essência que vira Ash e Edar."
+    },
+    {
+     "item": "prominent:edar",
+     "como": "Vem junto com Ash. Uma em cada mão."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "rogues:rogue_armor_chest",
+     "como": "Armeiro de Vaaz: conjunto por 16 ouros. 3% de velocidade por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "rogues:assassin_armor_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. 2% dano e 4% velocidade."
+    },
+    {
+     "item": "mcda:thief_armor_chestplate",
+     "como": "2 ferros e 6 rolos de tecido preto. Bate mais, protege menos."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "rogues:netherite_assassin_armor_chest",
+     "como": "Armeiro após o dragão: 4 netheritas e 1 bloco de diamante. 4% dano, 5% velocidade."
+    },
+    {
+     "item": "mcda:souldancer_robe_chestplate",
+     "como": "Núcleo Sombras + Assassino de netherita + Manto das Almas."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Shadowalker's",
+   "itens": [
+    {
+     "item": "mcda:souldancer_robe_helmet",
+     "como": "Forja: Dançarino de Almas, aeternium, tecido cinza, cristal de rubi e pele de coelho."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Fatiar e Picar",
+   "item": "rogues:rogue_spell_book",
+   "texto": "A cada golpe seu dano aumenta por alguns segundos. Use antes de toda luta. Com duas adagas acumula em um instante."
+  },
+  {
+   "nome": "Pó de Choque",
+   "item": "rogues:rogue_spell_book",
+   "texto": "Atordoa quem está em volta. Serve para respirar quando três inimigos cercam você."
+  },
+  {
+   "nome": "Passo das Sombras",
+   "item": "rogues:rogue_spell_book",
+   "texto": "Teleporta para trás do alvo. Bom contra arqueiros e magos. Espere o artefato melhorado para usar em chefes sem medo."
+  },
+  {
+   "nome": "Desaparecer",
+   "item": "rogues:rogue_spell_book",
+   "texto": "Você some até atacar ou levar dano. Fuja, coma, beba poção e volte."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Ladino",
+   "texto": "Primeiro ponto. +1 de dano físico e +5% de velocidade de ataque."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Gaste os próximos pontos aqui. Cada nó dá 3,5% e eles levam até o destino."
+  },
+  {
+   "titulo": "Onivampirismo",
+   "texto": "Passiva que cura 2% do dano causado. Com ataque rápido, vira cura constante."
+  },
+  {
+   "titulo": "Técnicas das Sombras",
+   "texto": "Destino: Pegue assim que chegar, perto do nível 21. +35% de velocidade, +6 de alma e golpe duplo de 30% com duas armas."
+  },
+  {
+   "titulo": "Golpe Ciclônico",
+   "texto": "Habilidade ativa ligada ao destino. Dá o ataque em área que falta ao ladino."
+  },
+  {
+   "titulo": "Celeridade",
+   "texto": "Do nível 25 ao 50, pegue todos os nós de velocidade, e depois os de dano, que faltarem."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/rogue.md",
+  "player-builds/builds/build-embrace-the-whispers.md",
+  "game-mechanics/primordial-armor/primordial-rogue.md",
+  "game-mechanics/artifacts/ghaj.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

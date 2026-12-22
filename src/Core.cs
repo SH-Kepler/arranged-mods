@@ -208,7 +208,7 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.0.6";
+        public const string AppVersion = "1.0.7";
         public const int CatalogFormat = 2;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";
@@ -525,9 +525,25 @@ namespace ArrangedMods
             RequireClosed();
             if (!p.Main) EnsureLinks(p.Dir);
             if (p.Catalog != null) HealMods(p.Dir);
-            var pairs = new Dictionary<string, string> { { "minecraft.gamedir", p.Dir } };
+            FixLang(p.Dir);
+            var pairs = new Dictionary<string, string> { { "minecraft.gamedir", p.Dir }, { "minecraft.language", "false" } };
             if (!string.IsNullOrEmpty(p.Version)) pairs["login.version.game"] = p.Version;
             TLauncherProps.Set(pairs);
+        }
+
+        // O TLauncher vem com "usar o idioma do launcher no jogo" ligado: a cada abertura ele troca o jogo para
+        // portugues de Portugal (pt_pt) e as traducoes brasileiras somem. O app desliga essa opcao
+        // (minecraft.language=false) e, na primeira vez, poe pt_br de volta. Depois vale o que a pessoa escolher no jogo.
+        static void FixLang(string dir)
+        {
+            try
+            {
+                if (TLauncherProps.Get("minecraft.language") == "false") return;
+                string opt = Path.Combine(dir, "options.txt");
+                if (ReadOptions(opt).Any(kv => kv.Key == "lang" && kv.Value == "pt_pt"))
+                    SetLines(opt, ':', new Dictionary<string, string> { { "lang", "pt_br" } });
+            }
+            catch { }
         }
 
         // Se alguem escolher no TLauncher uma versao "de fabrica" (ex.: Fabric 1.20.1) enquanto a pasta do jogo
@@ -781,6 +797,8 @@ namespace ArrangedMods
                     foreach (var f in Directory.GetFiles(mods))
                     {
                         if (expected.Contains(Path.GetFileName(f))) continue;
+                        // mods nossos (ajustes): sao refeitos logo abaixo se estiverem ligados
+                        if (Path.GetFileName(f).StartsWith("arranged-")) { ClearAttr(f); File.Delete(f); continue; }
                         MoveTo(f, rem);
                         log("Removido da pasta mods (não faz mais parte do modpack): " + Path.GetFileName(f));
                     }
@@ -797,6 +815,7 @@ namespace ArrangedMods
                 }
                 // ajustes do grupo (traducao etc.): ligados/desligados pela lista do site
                 ApplyAjustes(p, dir, ajustesAntes, log);
+                FixLang(dir);
 
                 // 8. versao no TLauncher
                 log("Criando a versão \"" + vname + "\" no TLauncher...");
@@ -811,7 +830,7 @@ namespace ArrangedMods
                 int ram = ramGB >= 14 ? 6144 : ramGB >= 11 ? 5120 : 4096;
                 TLauncherProps.Set(new Dictionary<string, string> {
                     { "minecraft.gamedir", dir }, { "login.version.game", vname },
-                    { "minecraft.memory.ram3", ram.ToString() }, { "minecraft.versions.modified", "true" } });
+                    { "minecraft.language", "false" }, { "minecraft.memory.ram3", ram.ToString() }, { "minecraft.versions.modified", "true" } });
                 log("Memória do jogo: " + (ram / 1024) + " GB (seu PC tem " + ramGB + " GB)");
                 if (ramGB < 8) log("Aviso: seu PC tem menos de 8 GB de RAM. O jogo pode ficar pesado.");
             }
@@ -924,9 +943,10 @@ namespace ArrangedMods
             return r;
         }
         // muda quando um ajuste e ligado, desligado ou ganha versao nova: o programa mostra "Atualizar"
+        // ("m" = ajuste que e um mod; o app 1.0.6 nao sabia instalar esses, entao o "m" faz ele oferecer de novo)
         public static string AjustesAssinatura(Dictionary<string, object> p)
         {
-            return string.Join(",", AjustesLigados(p).Select(a => Json.Str(a, "id") + ":" + Json.Int(a, "versao", 1)));
+            return string.Join(",", AjustesLigados(p).Select(a => Json.Str(a, "id") + ":" + Json.Int(a, "versao", 1) + (Json.Str(a, "pacote") == null ? "m" : "")));
         }
 
         static List<string> ReadPackList(List<KeyValuePair<string, string>> opts, string key)
@@ -958,6 +978,12 @@ namespace ArrangedMods
                 bool on = on0 is bool && (bool)on0;
                 string pasta = Json.Str(a, "pacote");
                 if (pasta != null && (!SafeName(pasta) || !pasta.StartsWith("Arranged-"))) pasta = null;
+                // ajuste que e um mod (ex.: o guia): so um .zip com mods/arranged-*.jar, sem pacote de recursos
+                if (Json.Str(a, "pacote") == null && on && Json.ObjAt(a, "zip") != null)
+                {
+                    log("Ajuste do grupo: " + (Json.Str(a, "nome") ?? id));
+                    ExtrairAjuste(Json.ObjAt(a, "zip"), dir, null, log);
+                }
                 if (pasta != null)
                 {
                     // sempre refaz do zero: o que estiver no pacote e exatamente o que a lista manda
@@ -1016,8 +1042,9 @@ namespace ArrangedMods
                 {
                     if (en.FullName.EndsWith("/")) continue;
                     string dest = null;
-                    if (en.FullName.StartsWith("pacote/") && SafeRel(en.FullName.Substring(7))) dest = Combine(pd, en.FullName.Substring(7));
+                    if (pd != null && en.FullName.StartsWith("pacote/") && SafeRel(en.FullName.Substring(7))) dest = Combine(pd, en.FullName.Substring(7));
                     else if (en.FullName.StartsWith("config/") && SafeRel(en.FullName)) dest = Combine(dir, en.FullName);
+                    else if (Regex.IsMatch(en.FullName, @"^mods/arranged-[a-z0-9\-]+\.jar$")) dest = Combine(dir, en.FullName);
                     if (dest == null) continue;
                     Directory.CreateDirectory(Path.GetDirectoryName(dest));
                     ClearAttr(dest);

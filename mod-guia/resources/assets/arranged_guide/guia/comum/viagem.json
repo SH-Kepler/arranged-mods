@@ -1,0 +1,92 @@
+{
+ "id": "viagem",
+ "titulo": "Monte sua base e viaje sem sofrer",
+ "intro": "O mundo é enorme e os baús são muitos. Meia hora arrumando mochila, mapa e viagem rápida agora economiza muitas horas depois.",
+ "passos": [
+  {
+   "id": "mochila",
+   "titulo": "Faça a mochila do viajante",
+   "texto": "Junte 4 couros, 1 baú, 1 saco de dormir, linha e 2 Tanques de Mochila para fazer a Mochila do Viajante Padrão. A missão do baú no livro dá os 2 tanques de graça.",
+   "itens": [
+    "travelersbackpack:standard",
+    "travelersbackpack:backpack_tank"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "travelersbackpack:standard"
+    ],
+    "qtd": 1
+   },
+   "dica": "Vista a mochila e aperte B para abrir. Ela tem muito espaço e ainda leva água ou lava."
+  },
+  {
+   "id": "mapa",
+   "titulo": "Use o mapa para não se perder",
+   "texto": "Aperte M para abrir o mapa grande. Marque sua casa, vilas e torres de chefe. Clicando com o botão direito numa área do mapa você protege o terreno da sua base.",
+   "itens": [
+    "minecraft:map"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Jogando com amigos, aperte P para criar um grupo."
+  },
+  {
+   "id": "obelisco",
+   "titulo": "Ative um obelisco de viagem",
+   "texto": "Os obeliscos (Waystone) ficam em vilas. Clique em cada um que encontrar: depois dá para viajar de um para outro. Você também pode fazer um para a sua casa, com pedra, obsidiana, esmeralda e Vigia do Abismo.",
+   "itens": [
+    "fwaystones:waystone",
+    "fwaystones:waystone_scroll",
+    "fwaystones:abyss_watcher"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   }
+  },
+  {
+   "id": "trofeus",
+   "titulo": "Guarde os troféus dos chefes",
+   "texto": "Cada chefe principal rende 1 Troféu de Cinderstone pela missão. Não gaste os três primeiros: com eles você faz a Bússola do Explorador, que acha qualquer estrutura pelo nome.",
+   "itens": [
+    "prominent:cinderstone_trophy",
+    "explorerscompass:explorerscompass"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Os troféus chegam com o primeiro chefe. Por enquanto, só saiba que valem muito."
+  },
+  {
+   "id": "bigorna",
+   "titulo": "Faça uma bigorna para reforjar",
+   "texto": "A bigorna tem uma segunda aba, a de reforja. Com Pedaço de Calcário (4 dioritos) e o material do item você sorteia uma qualidade melhor. Suba arma e armadura até Raro ou Épico.",
+   "itens": [
+    "minecraft:anvil",
+    "tiered:limestone_chunk"
+   ],
+   "concluir": {
+    "tipo": "item",
+    "qualquer": [
+     "minecraft:anvil"
+    ],
+    "qtd": 1
+   },
+   "dica": "A primeira bigorna dá uma pilha de pedaços de calcário como prêmio de missão."
+  },
+  {
+   "id": "baus",
+   "titulo": "Saqueie estruturas pelo caminho",
+   "texto": "Cada baú de estrutura tem prêmio próprio para cada jogador. Eles trazem armas de classe, modelos de ferraria e, com sorte, armas únicas e Tábua Rúnica. Quanto mais baús novos, maior a chance.",
+   "itens": [
+    "simplyswords:runic_tablet",
+    "minecraft:chest"
+   ],
+   "concluir": {
+    "tipo": "manual"
+   },
+   "dica": "Não venda nem jogue fora arma única repetida: derretendo 3 delas dá para escolher outra."
+  }
+ ]
+}

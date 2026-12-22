@@ -1,0 +1,670 @@
+{
+ "id": "archer",
+ "nome": "Arqueiro",
+ "nome_en": "Archer",
+ "grupo": "distancia",
+ "icone": "archers:royal_longbow",
+ "dificuldade": 2,
+ "ordem": 5,
+ "resumo": "Dano alto de longe, sempre correndo e sem deixar chegar perto.",
+ "como_joga": "Você mantém distância, marca o alvo e atira em movimento. Raízes e gelo seguram quem se aproxima; Saraivada e flechas explosivas acabam com grupos. Escolhe um de três estilos: fogo para dano, gelo para controle ou veneno para truques. Sofre se for cercado, então posição é tudo.",
+ "fortes": [
+  "Ataca sem ser alcançado",
+  "Arco forte custa 1 ouro",
+  "Três estilos: fogo, gelo ou veneno"
+ ],
+ "fracos": [
+  "Morre rápido se cercado",
+  "Precisa carregar muitas flechas",
+  "Rei Decadente rebate flechas"
+ ],
+ "atributos": [
+  "Dano à distância",
+  "Velocidade de puxada",
+  "Vida"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Arco na mão, distância no pé",
+   "intro": "O arqueiro ganha a luta antes do inimigo chegar. O seu primeiro arco bom custa 1 ouro em Vaaz, e flecha se faz com o que cai no chão.",
+   "passos": [
+    {
+     "id": "arco_flechas",
+     "titulo": "Faça um arco e 64 flechas",
+     "texto": "3 linhas e 3 gravetos fazem o arco. Sílex, graveto e pena fazem 4 flechas. Mate aranhas de dia pela linha e galinhas pela pena. Guarde sempre pelo menos 64 flechas.",
+     "itens": [
+      "minecraft:arrow",
+      "minecraft:bow",
+      "minecraft:flint",
+      "minecraft:feather"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "minecraft:arrow"
+      ],
+      "qtd": 64
+     }
+    },
+    {
+     "id": "arco_real",
+     "titulo": "Compre o Arco Longo Real",
+     "texto": "O ferreiro de Vaaz cobra só 1 ouro pelo Arco Longo Real, que na bancada gasta 2 diamantes. Ele tem 10 de dano e serve até o Nether. É a melhor compra do começo do jogo.",
+     "itens": [
+      "archers:royal_longbow",
+      "archers:composite_longbow",
+      "archers:mechanic_shortbow"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "archers:royal_longbow",
+       "archers:netherite_longbow",
+       "archers:crystal_longbow"
+      ],
+      "qtd": 1
+     },
+     "dica": "Sem ouro ainda? O arco composto pede 2 gravetos, 1 osso e 3 linhas."
+    },
+    {
+     "id": "caminho",
+     "titulo": "Escolha o Caminho do Patrulheiro",
+     "texto": "Na tecla N, comece por ele: +1 de dano à distância. Os 3 pontos seguintes vão em Dano à Distância, que leva direto ao destino do arqueiro.",
+     "itens": [
+      "archers:royal_longbow"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "roupa",
+     "titulo": "Vista o conjunto do Arqueiro",
+     "texto": "O armeiro vende as 4 peças por 16 ouros. Na bancada é corrente e couro. Dá dano à distância em cada peça, coisa que armadura de ferro não dá.",
+     "itens": [
+      "archers:archer_armor_chest",
+      "archers:archer_armor_head",
+      "archers:archer_armor_legs",
+      "archers:archer_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "archers:archer_armor_chest",
+       "archers:ranger_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Manual de Arquearia",
+     "texto": "Na mesa de magias, crie o Manual de Arquearia com um livro comum. Aprenda Tiro Poderoso, uma passiva que marca o alvo e aumenta o dano que ele recebe a cada flecha.",
+     "itens": [
+      "archers:archer_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "archers:archer_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "A mesa custa 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "aljava",
+     "titulo": "Faça uma aljava",
+     "texto": "5 couros e 2 linhas fazem a Aljava. Ela guarda várias pilhas de flecha em um só espaço e você ainda escolhe qual usar.",
+     "itens": [
+      "supplementaries:quiver",
+      "minecraft:leather"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "supplementaries:quiver"
+      ],
+      "qtd": 1
+     },
+     "dica": "Deixe flecha comum na aljava: algumas magias só funcionam com ela."
+    },
+    {
+     "id": "reforja",
+     "titulo": "Reforje o arco até Épico",
+     "texto": "Use Pedaço de Calcário na bigorna e procure dano à distância com velocidade de puxada. Faça isso antes do primeiro chefe: a diferença é enorme.",
+     "itens": [
+      "tiered:limestone_chunk",
+      "archers:royal_longbow"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Caçada ao Lich da Noite",
+   "intro": "O primeiro chefe do arqueiro é o Lich, que luta de longe. O Rei Decadente rebate flechas, então deixe-o para depois.",
+   "passos": [
+    {
+     "id": "saraivada",
+     "titulo": "Aprenda Raízes e Saraivada",
+     "texto": "Com estantes em volta da mesa, pegue Raízes Enredantes para segurar quem chega perto e Saraivada para despejar várias flechas de uma vez.",
+     "itens": [
+      "archers:archer_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "estrelas",
+     "titulo": "Junte 4 Estrelas da Alma",
+     "texto": "A cada 50 mortos-vivos cai uma Estrela da Alma. Mate zumbis e esqueletos à noite até ter 4. Jogar uma mostra a direção da torre do Lich, que fica em biomas frios.",
+     "itens": [
+      "bosses_of_mass_destruction:soul_star"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:soul_star"
+      ],
+      "qtd": 4
+     },
+     "dica": "Funciona como o olho do Ender na busca da fortaleza."
+    },
+    {
+     "id": "lich",
+     "titulo": "Mate o Lich da Noite (nível 10)",
+     "texto": "No segundo andar da torre, ponha as 4 estrelas nos pedestais. Ele surge na hora. Ande para os lados, desvie dos projéteis e mate os fantasmas que ele chama antes de voltar a atirar.",
+     "itens": [
+      "bosses_of_mass_destruction:ancient_anima",
+      "bosses_of_mass_destruction:soul_star"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     },
+     "dica": "Leve 128 flechas. Ele tem muita vida."
+    },
+    {
+     "id": "mutante",
+     "titulo": "Cace Esqueletos Mutantes",
+     "texto": "São esqueletos gigantes raros, que largam ossos especiais. Com eles você faz a armadura de Esqueleto Mutante, a melhor do arqueiro nesta fase. Atire de longe e nunca o deixe chegar perto.",
+     "itens": [
+      "mutantmonsters:mutant_skeleton_chestplate",
+      "mutantmonsters:mutant_skeleton_skull",
+      "mutantmonsters:mutant_skeleton_leggings",
+      "mutantmonsters:mutant_skeleton_boots"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "mutantmonsters:mutant_skeleton_chestplate"
+      ],
+      "qtd": 1
+     },
+     "dica": "Peitoral: caixa torácica e braços dele. Comece por esta peça."
+    },
+    {
+     "id": "patrulheiro",
+     "titulo": "Compre o conjunto do Patrulheiro",
+     "texto": "Enquanto caça o mutante, use este: 16 diamantes no armeiro. Dobra o bônus de dano à distância do conjunto anterior. Você também vai precisar dele no fim do jogo.",
+     "itens": [
+      "archers:ranger_armor_chest",
+      "archers:ranger_armor_head"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "archers:ranger_armor_chest",
+       "archers:netherite_ranger_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro_elemento",
+     "titulo": "Evolua o livro para um elemento",
+     "texto": "Mesa de ferraria: seu manual, 1 item e 1 Alma do Senhor (o Rei Decadente larga uma). Vara de blaze dá Poder de Alnitak, de fogo. Cristal de Gelo dá Pavor de Mintaka, de gelo.",
+     "itens": [
+      "archers_expansion:war_archer_spell_book",
+      "archers_expansion:tundra_hunter_spell_book",
+      "archers_expansion:deadeye_spell_book",
+      "soulsweapons:lord_soul_red"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "archers_expansion:war_archer_spell_book",
+       "archers_expansion:tundra_hunter_spell_book",
+       "archers_expansion:deadeye_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Fogo é o mais simples. O cristal de gelo sai ao quebrar gelo azul, 20% de chance. Com Estrela da Alma, o livro fica de veneno."
+    },
+    {
+     "id": "arco_netherita",
+     "titulo": "Leve o arco à netherita",
+     "texto": "Melhore o Arco Longo Real na mesa de ferraria com o modelo e 1 netherita. São 12 de dano. Depois do dragão o ferreiro também vende pronto, por 1 netherita e 3 diamantes.",
+     "itens": [
+      "archers:netherite_longbow",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "archers:netherite_longbow",
+       "archers:netherite_shortbow",
+       "archers:crystal_longbow",
+       "archers:crystal_shortbow"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Arcos de cristal do End",
+   "intro": "Os cristais de aurora do End fazem os dois arcos que depois viram o artefato. Colete para ambos.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Herança Sin'dorei",
+     "texto": "É o destino do arqueiro, por volta do nível 19. +5 e +10% de dano à distância e +50% de velocidade de puxada. Em troca sua armadura vale metade, então não deixe ninguém encostar.",
+     "itens": [
+      "archers:netherite_longbow"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "cristais",
+     "titulo": "Minere 6 cristais de aurora",
+     "texto": "No End, procure o bioma Montanhas de Cristal e quebre os cristais para pegar Fragmentos de Cristal de Aurora. Você precisa de pelo menos 6 para os dois arcos.",
+     "itens": [
+      "betterend:crystal_shards",
+      "betterend:aurora_crystal"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "betterend:crystal_shards"
+      ],
+      "qtd": 6
+     }
+    },
+    {
+     "id": "aeternium",
+     "titulo": "Faça 2 barras de aeternium",
+     "texto": "É a liga de Barra de Terminita com netherita. A terminita vem de ferro com pó do Ender. Veja no guia qual forno usar. Baús do End também trazem barras prontas.",
+     "itens": [
+      "betterend:aeternium_ingot",
+      "betterend:terminite_ingot",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "betterend:aeternium_ingot"
+      ],
+      "qtd": 2
+     }
+    },
+    {
+     "id": "arcos_cristal",
+     "titulo": "Faça os dois arcos de cristal",
+     "texto": "Arco Longo de Cristal: 4 cristais, 1 aeternium e 3 linhas, 13,5 de dano. Arco Curto de Cristal: 2 cristais, 1 aeternium e 3 linhas. O longo vira sua arma principal já.",
+     "itens": [
+      "archers:crystal_longbow",
+      "archers:crystal_shortbow"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "archers:crystal_longbow",
+       "archers:crystal_shortbow"
+      ],
+      "qtd": 2
+     }
+    },
+    {
+     "id": "mitico",
+     "titulo": "Reforje o arco longo até Mítico",
+     "texto": "Com Pedaço de Galena, procure 30% de dano à distância e 10% de puxada. Essa qualidade segue para o artefato.",
+     "itens": [
+      "tiered:galena_chunk",
+      "archers:crystal_longbow"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache as joias de patrulheiro",
+     "texto": "O ideal são 2 Alianças do Patrulheiro Thalassiano e 1 Amuleto do Andarilho Darnassiano, dos baús das cidades do End. Cada baú tem 22% de chance de trazer uma joia desse nível. A primeira já conclui o passo.",
+     "itens": [
+      "jewelry:unique_archer_ring",
+      "jewelry:unique_archer_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_archer_ring",
+       "jewelry:unique_archer_necklace"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "Orion, o caçador de estrelas",
+   "intro": "Seu artefato não pede essência de chefe: basta o Núcleo Fundido e os dois arcos de cristal.",
+   "passos": [
+    {
+     "id": "orion",
+     "titulo": "Forje Orion",
+     "texto": "Núcleo Fundido, Arco Longo de Cristal e Arco Curto de Cristal na mesa de ferraria. São 20 de dano à distância e flechas 25% mais rápidas.",
+     "itens": [
+      "prominent:orion",
+      "prominent:molten_core",
+      "archers:crystal_longbow",
+      "archers:crystal_shortbow"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:orion"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "arvore_orion",
+     "titulo": "Escolha uma estrela para Orion",
+     "texto": "Na aba do Núcleo (tecla N), gaste resquícios nos nós de dano e jure lealdade a uma estrela. Cada uma muda o efeito das flechas. Escolha a que combina com o elemento do seu livro.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "O pergaminho primordial do S'kellak refaz as escolhas."
+    },
+    {
+     "id": "encantos",
+     "titulo": "Encante para nunca parar de atirar",
+     "texto": "Procure Força no nível máximo e os encantamentos que soltam flechas extras, ricocheteiam ou explodem. Um arqueiro vive do arco: gaste seus melhores livros aqui.",
+     "itens": [
+      "prominent:orion",
+      "minecraft:enchanting_table"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "patrulheiro_netherita",
+     "titulo": "Tenha o Patrulheiro de netherita",
+     "texto": "4 netheritas e 1 bloco de diamante no armeiro, ou melhore na mesa de ferraria. É peça obrigatória da armadura primordial do arqueiro.",
+     "itens": [
+      "archers:netherite_ranger_armor_chest",
+      "archers:netherite_ranger_armor_head"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "archers:netherite_ranger_armor_chest"
+      ],
+      "qtd": 1
+     },
+     "dica": "Misture com peças do Esqueleto Mutante até forjar a primordial."
+    },
+    {
+     "id": "postura",
+     "titulo": "Lute sempre em movimento",
+     "texto": "Fogo: atire sem parar. Gelo: Rajada Ártica, depois Flecha de Cristal, depois Pacto Congelado, e atire enquanto recarrega. Nunca dispare dois tiros seguidos do mesmo lugar.",
+     "itens": [
+      "archers_expansion:war_archer_spell_book",
+      "archers_expansion:tundra_hunter_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "minecraft:bow",
+     "como": "3 gravetos e 3 linhas. Só até ter 1 ouro."
+    },
+    {
+     "item": "archers:composite_longbow",
+     "como": "2 gravetos, 1 osso e 3 linhas. Dano 8."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz",
+   "itens": [
+    {
+     "item": "archers:royal_longbow",
+     "como": "Dano 10. Ferreiro de Vaaz: 1 ouro."
+    },
+    {
+     "item": "archers:rapid_crossbow",
+     "como": "Besta de tiro rápido, 8,5. Ferreiro de Vaaz: 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "archers:heavy_crossbow",
+     "como": "Dano 13, recarga lenta. Ferreiro de Vaaz após o 1º chefe: 1 diamante e 4 ouros."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "archers:netherite_longbow",
+     "como": "Dano 12. Ferreiro após o dragão: 1 netherita e 3 diamantes. Ou diamante + netherita na mesa de ferraria."
+    },
+    {
+     "item": "archers:ruby_heavy_crossbow",
+     "como": "Dano 17, bem lenta. Versão de netherita + rubi do Nether."
+    }
+   ]
+  },
+  {
+   "fase": "End",
+   "itens": [
+    {
+     "item": "archers:crystal_longbow",
+     "como": "Dano 13,5. 4 cristais de aurora, 1 aeternium e 3 linhas."
+    },
+    {
+     "item": "archers:crystal_shortbow",
+     "como": "Dano 10 e rápido. 2 cristais, 1 aeternium e 3 linhas."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do Olho",
+   "itens": [
+    {
+     "item": "mcdw:crossbow_veiled_crossbow",
+     "como": "Ferreiro: Besta Pesada de Rubi e 1 tábua rúnica."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:orion",
+     "como": "Núcleo Fundido + Arco Longo de Cristal + Arco Curto de Cristal. Dano 20."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "archers:archer_armor_chest",
+     "como": "Armeiro de Vaaz: conjunto por 16 ouros. "
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "archers:ranger_armor_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. "
+    },
+    {
+     "item": "mutantmonsters:mutant_skeleton_chestplate",
+     "como": "Braços e caixa torácica do Esqueleto Mutante."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "archers:netherite_ranger_armor_chest",
+     "como": "Armeiro após o dragão: 4 netheritas e 1 bloco de diamante. "
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Deadly Arrow's",
+   "itens": [
+    {
+     "item": "archers:netherite_ranger_armor_head",
+     "como": "Forja: Patrulheiro de netherita, crânio de ferro, placa de Thallasio, caixa torácica e Núcleo Arqueiro."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Tiro Poderoso",
+   "item": "archers:archer_spell_book",
+   "texto": "Passiva. Cada flecha marca o alvo, que passa a receber 5% a mais de dano, e a marca acumula."
+  },
+  {
+   "nome": "Raízes Enredantes",
+   "item": "archers:archer_spell_book",
+   "texto": "Raízes nascem em volta e deixam todos lentos. Use quando alguém furar sua distância."
+  },
+  {
+   "nome": "Saraivada",
+   "item": "archers:archer_spell_book",
+   "texto": "Várias flechas em sequência. Melhor dano do primeiro livro."
+  },
+  {
+   "nome": "Flecha Mágica",
+   "item": "archers:archer_spell_book",
+   "texto": "Atravessa todos em linha reta. Ótima em corredor."
+  },
+  {
+   "nome": "Flecha Brasa (fogo)",
+   "item": "archers_expansion:war_archer_spell_book",
+   "texto": "Passiva: toda flecha explode e queima em volta. É por isso que o fogo é o caminho mais fácil."
+  },
+  {
+   "nome": "Flecha de Cristal (gelo)",
+   "item": "archers_expansion:tundra_hunter_spell_book",
+   "texto": "Flecha gigante que congela o alvo. Junte com Pacto Congelado logo depois."
+  },
+  {
+   "nome": "Gás Sufocante (veneno)",
+   "item": "archers_expansion:deadeye_spell_book",
+   "texto": "Nuvem venenosa no ponto de impacto. Boa contra quem fica parado."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Patrulheiro",
+   "texto": "Primeiro ponto, +1 de dano à distância."
+  },
+  {
+   "titulo": "Dano à Distância",
+   "texto": "Todos os pontos até o destino. 3% por nó."
+  },
+  {
+   "titulo": "Herança Sin'dorei",
+   "texto": "Destino: Dano e puxada muito maiores, armadura pela metade. Perto do nível 19."
+  },
+  {
+   "titulo": "Tiro Rápido",
+   "texto": "Habilidade ativa ligada ao destino. Dispara muito rápido por alguns segundos."
+  },
+  {
+   "titulo": "Zona de Foco",
+   "texto": "Passiva que combina com Saraivada. Pegue assim que alcançar."
+  },
+  {
+   "titulo": "Poder de Fogo",
+   "texto": "Sobrou ponto e você usa flecha de fogo? Vá para cá. No estilo gelo, prefira Poder de Gelo."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/archer.md",
+  "player-builds/builds/build-molten-arrow-of-the-apocalypse.md",
+  "player-builds/builds/build-apostle-of-ashe-the-frozen-arrow.md",
+  "game-mechanics/primordial-armor/primordial-archer.md",
+  "game-mechanics/artifacts/orion.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

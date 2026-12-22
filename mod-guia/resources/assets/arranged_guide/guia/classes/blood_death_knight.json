@@ -1,0 +1,633 @@
+{
+ "id": "blood_death_knight",
+ "nome": "Cavaleiro da Morte Sangrento",
+ "nome_en": "Blood Death Knight",
+ "grupo": "tanque",
+ "icone": "death_knights:blood_spell_book",
+ "dificuldade": 2,
+ "ordem": 16,
+ "resumo": "Tanque vampiro: apanha, bate e se cura sem parar.",
+ "como_joga": "Você entra no meio dos inimigos, infecta todos com praga de sangue e se cura a cada golpe. Não usa escudo por obrigação: sua defesa é a própria cura. Quanto maior a vida máxima, mais você recupera. É ótimo para jogar sozinho, porque aguenta erros que matariam outras classes.",
+ "fortes": [
+  "Cura enorme e constante",
+  "Livro final antes do primeiro chefe",
+  "Forte sozinho e em grupo"
+ ],
+ "fracos": [
+  "Dano mediano",
+  "Precisa estar batendo para se curar",
+  "Runas exigem vários ingredientes"
+ ],
+ "atributos": [
+  "Vida máxima",
+  "Dano físico",
+  "Poder de sangue"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Sangue, osso e gelo na pedra",
+   "intro": "A arma desta classe nasce de quatro runas em uma pedra. Os ingredientes vêm de monstros comuns da primeira noite.",
+   "passos": [
+    {
+     "id": "espada",
+     "titulo": "Faça uma espada de ferro",
+     "texto": "2 ferros e 1 graveto. Ela é a base da sua espada rúnica, então vá direto ao ferro. Até lá, use uma espada de pedra.",
+     "itens": [
+      "minecraft:iron_sword",
+      "minecraft:stone_sword"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "minecraft:iron_sword",
+       "death_knights:initiate_runeblade",
+       "death_knights:great_iron_runeblade"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "pedra",
+     "titulo": "Faça a Pedra Talhada com Runas",
+     "texto": "1 Runa de Sangue (pedra e olho de aranha), 1 Runa Profana (pedra e bloco de osso), 1 Runa de Gelo (pedra e gelo) e 1 pedra lisa, na bancada.",
+     "itens": [
+      "death_knights:runecarved_stone",
+      "death_knights:blood_stone",
+      "death_knights:unholy_stone",
+      "runes:frost_stone"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:runecarved_stone"
+      ],
+      "qtd": 1
+     },
+     "dica": "Faça 3 de uma vez: espada, livro e versão grande pedem mais."
+    },
+    {
+     "id": "espada_runica",
+     "titulo": "Grave a Espada Rúnica de Ferro",
+     "texto": "Mesa de ferraria: Pedra Talhada, espada de ferro e 1 runa de gelo. Ou compre com o ferreiro por 1 ouro. Prefere duas mãos? O Grande Machado Rúnico de Ferro custa o mesmo.",
+     "itens": [
+      "death_knights:initiate_runeblade",
+      "death_knights:great_iron_runeaxe",
+      "minecraft:smithing_table"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:initiate_runeblade",
+       "death_knights:great_iron_runeaxe",
+       "death_knights:great_iron_runeblade",
+       "death_knights:diamond_runeblade"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece pelo Caminho do Protetor",
+     "texto": "Na tecla N, este início dá vida, e metade das suas curas usa vida máxima. Os 3 pontos seguintes vão em Vida Máxima. Dano vem depois.",
+     "itens": [
+      "death_knights:initiate_runeblade"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "armadura",
+     "titulo": "Vista o Chamado da Morte",
+     "texto": "16 ouros no armeiro pelas 4 peças. Vista o conjunto inteiro antes de enfrentar qualquer grupo: você é um tanque que luta no meio deles.",
+     "itens": [
+      "death_knights:initiate_armor_chest",
+      "death_knights:initiate_armor_head",
+      "death_knights:initiate_armor_legs",
+      "death_knights:initiate_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:initiate_armor_chest",
+       "death_knights:crimson_guard_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Códice do Guerreiro",
+     "texto": "Crie o Códice do Guerreiro na mesa de magias. Ele ajuda com Redemoinho por enquanto, mas o motivo é outro: vira o seu livro de sangue no próximo passo.",
+     "itens": [
+      "rogues:warrior_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:warrior_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mesa de magias: 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "livro_sangue",
+     "titulo": "Faça o livro de sangue",
+     "texto": "Mesa de ferraria: Códice do Guerreiro, 1 runa de sangue e 1 Pedra Talhada. O resultado, Tomos de Conhecimento Vampírico, é o livro definitivo, e dá para ter antes do primeiro chefe.",
+     "itens": [
+      "death_knights:blood_spell_book",
+      "death_knights:blood_stone",
+      "death_knights:runecarved_stone"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:blood_spell_book"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Quanto mais bate, mais vive",
+   "intro": "Seu combo cura você. Aprenda a ordem certa e o primeiro chefe vira uma luta de resistência que você ganha.",
+   "passos": [
+    {
+     "id": "golpe_mortal",
+     "titulo": "Aprenda Golpe Mortal",
+     "texto": "Cura 10% da sua vida máxima a cada uso. Se você já está cheio, vira escudo de absorção. Nunca deixe essa magia parada.",
+     "itens": [
+      "death_knights:blood_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "ferver",
+     "titulo": "Aprenda Ferver o Sangue e Rasgamento",
+     "texto": "Ferver o Sangue aplica uma praga em todos a 8 blocos, e bater neles cura você. Rasgamento de Medula dá 3 cargas de resistência. Use os dois antes de Golpe Mortal.",
+     "itens": [
+      "death_knights:blood_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Siga a Bússola de Moonstone no Nether. Mantenha Rasgamento ativo e guarde Golpe Mortal para depois de um golpe forte dele. Leve leite contra murchidão.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "guarda",
+     "titulo": "Compre a Guarda Carmesim",
+     "texto": "16 diamantes no armeiro. Dá vida e poder de sangue, os seus dois atributos. Não confunda com o conjunto da Praga, que é o do cavaleiro profano.",
+     "itens": [
+      "death_knights:crimson_guard_armor_chest",
+      "death_knights:crimson_guard_armor_head",
+      "death_knights:crimson_guard_armor_legs",
+      "death_knights:crimson_guard_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:crimson_guard_armor_chest",
+       "death_knights:crimson_knight_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "arma_diamante",
+     "titulo": "Suba a arma rúnica para diamante",
+     "texto": "O Grande Machado Rúnico de Diamante pede 4 diamantes, 2 gravetos e 1 Pedra Talhada. A Espada Rúnica de Diamante usa espada de diamante, Pedra Talhada e runa de gelo, e deixa a outra mão livre para escudo.",
+     "itens": [
+      "death_knights:great_diamond_runeaxe",
+      "death_knights:diamond_runeblade"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:great_diamond_runeaxe",
+       "death_knights:great_diamond_runeblade",
+       "death_knights:diamond_runeblade",
+       "death_knights:great_netherite_runeaxe",
+       "death_knights:netherite_runeblade"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "arma_netherita",
+     "titulo": "Leve a arma rúnica à netherita",
+     "texto": "Modelo, a arma de diamante e 1 barra na mesa de ferraria. Reforje com Pedaço de Calcário buscando vida ou dano físico.",
+     "itens": [
+      "death_knights:great_netherite_runeaxe",
+      "death_knights:netherite_runeblade",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:great_netherite_runeaxe",
+       "death_knights:great_netherite_runeblade",
+       "death_knights:netherite_runeblade",
+       "death_knights:ruby_runeblade"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Cavaleiro Carmesim",
+   "intro": "Vida, vida e mais vida. Cada coração a mais aumenta também a sua cura.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Escolha entre dois destinos",
+     "texto": "Bênção de S'kellak, perto do nível 17, dá +100 de vida: cura maior e martelos giratórios. Devoção Decadente, perto do 21, dá +10 de poder de sangue e dano físico. Para começar, vá de Bênção de S'kellak.",
+     "itens": [
+      "death_knights:great_netherite_runeaxe"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "cavaleiro",
+     "titulo": "Vista o Cavaleiro Carmesim",
+     "texto": "4 netheritas e 1 bloco de diamante no armeiro depois do dragão, ou melhore a Guarda na mesa de ferraria. Entra na armadura primordial.",
+     "itens": [
+      "death_knights:crimson_knight_armor_chest",
+      "death_knights:crimson_knight_armor_head",
+      "death_knights:crimson_knight_armor_legs",
+      "death_knights:crimson_knight_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:crimson_knight_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rubi",
+     "titulo": "Faça uma arma rúnica de rubi",
+     "texto": "Grande: modelo de netherita, versão de netherita e Rubi do Nether. De uma mão: Pedra Talhada no lugar do modelo. A cor combina, e o dano também.",
+     "itens": [
+      "death_knights:great_ruby_runeaxe",
+      "death_knights:ruby_runeblade",
+      "betternether:nether_ruby"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:great_ruby_runeaxe",
+       "death_knights:great_ruby_runeblade",
+       "death_knights:ruby_runeblade",
+       "death_knights:great_aeternium_runeaxe"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "bloodwake",
+     "titulo": "Teste a Bloodwake",
+     "texto": "Sabre único de sangue, rápido, que faz os inimigos sangrarem e deixa poças que curam. Remanescente Contido num bloco de verruga do Nether, ou 16 tábuas e 4 estrelas do Nether depois do Olho.",
+     "itens": [
+      "simplyswords:bloodwake",
+      "simplyswords:contained_remnant",
+      "minecraft:nether_wart_block"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Opcional, mas divertida."
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache o Anel da Sede de Sangue",
+     "texto": "Anel da Sede de Sangue e Colar da Rainha Sangrenta estão nos baús de bastião, no Nether. A primeira joia conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "death_knights:blood_dk_ring",
+      "death_knights:blood_dk_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:blood_dk_ring",
+       "death_knights:blood_dk_necklace"
+      ],
+      "qtd": 1
+     },
+     "dica": "Entre com ouro no corpo e cave até os baús sem abrir na frente dos piglins."
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "Herdeiro de Frostmourne",
+   "intro": "Todos os cavaleiros da morte disputam a mesma espada. Na sua mão, ela dá +7 de poder de sangue.",
+   "passos": [
+    {
+     "id": "lichblade",
+     "titulo": "Consiga a Lichblade Adormecida",
+     "texto": "Remanescente Contido em fogo de almas, ou 16 Tábuas Rúnicas e 4 estrelas do Nether no mestre das runas depois do Olho.",
+     "itens": [
+      "simplyswords:slumbering_lichblade",
+      "simplyswords:contained_remnant"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:slumbering_lichblade",
+       "simplyswords:waking_lichblade",
+       "simplyswords:awakened_lichblade",
+       "prominent:frostmourne"
+      ],
+      "qtd": 1
+     },
+     "dica": "Acenda o isqueiro em cima de areia das almas para ter esse fogo."
+    },
+    {
+     "id": "despertar",
+     "titulo": "Desperte a lâmina duas vezes",
+     "texto": "Na bancada, ponha a lâmina no centro, 4 Tábuas Rúnicas nos lados e 4 ossos nos cantos. Ela vira Lichblade Despertando. Repita para o nível final. São 8 tábuas e 8 ossos no total.",
+     "itens": [
+      "simplyswords:awakened_lichblade",
+      "simplyswords:waking_lichblade",
+      "simplyswords:runic_tablet",
+      "minecraft:bone"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Só a lâmina totalmente desperta vira artefato. Reforje até Mítico com galena antes de forjar."
+    },
+    {
+     "id": "ira",
+     "titulo": "Consiga a Essência da Ira",
+     "texto": "Iratus (nível 50) larga sempre a Essência da Ira. O ingresso vem do S'kellak. Com o seu livro, dá para vencer no cansaço: cure mais do que ele tira.",
+     "itens": [
+      "prominent:wrath_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:wrath_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "frostmourne",
+     "titulo": "Forje Frostmourne",
+     "texto": "Núcleo Fundido, Lichblade Desperta e Essência da Ira na mesa de ferraria. Com ela, as magias de cavaleiro da morte causam mais dano.",
+     "itens": [
+      "prominent:frostmourne",
+      "prominent:molten_core",
+      "prominent:wrath_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:frostmourne"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Mantenha o sangue correndo",
+     "texto": "Ferver o Sangue ao entrar, Rasgamento de Medula para a resistência, Golpe Mortal sempre que perder vida. Comando Sombrio puxa para você quem atacar seus amigos.",
+     "itens": [
+      "death_knights:blood_spell_book",
+      "prominent:frostmourne"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "minecraft:iron_sword",
+     "como": "2 ferros e 1 graveto. Vira a espada rúnica."
+    },
+    {
+     "item": "death_knights:initiate_runeblade",
+     "como": "Pedra Talhada + espada de ferro + runa de gelo. Ferreiro de Vaaz: 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz",
+   "itens": [
+    {
+     "item": "death_knights:great_iron_runeaxe",
+     "como": "4 ferros, 2 gravetos e 1 Pedra Talhada. Ferreiro de Vaaz: 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "death_knights:great_diamond_runeaxe",
+     "como": "4 diamantes, 2 gravetos e 1 Pedra Talhada. Ferreiro de Vaaz após o 1º chefe: 1 diamante e 4 ouros."
+    },
+    {
+     "item": "death_knights:diamond_runeblade",
+     "como": "Pedra Talhada + espada de diamante + runa de gelo."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "death_knights:great_netherite_runeaxe",
+     "como": "Ferreiro após o dragão: 1 netherita e 3 diamantes. Ou diamante + netherita na mesa de ferraria."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "death_knights:great_ruby_runeaxe",
+     "como": "Modelo de netherita + versão de netherita + Rubi do Nether na mesa de ferraria."
+    },
+    {
+     "item": "death_knights:great_aeternium_runeaxe",
+     "como": "Modelo de netherita + versão de netherita + barra de aeternium."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do Olho",
+   "itens": [
+    {
+     "item": "simplyswords:bloodwake",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em bloco de verruga do Nether."
+    },
+    {
+     "item": "simplyswords:slumbering_lichblade",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em fogo de almas. Base do artefato."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:frostmourne",
+     "como": "Núcleo Fundido + Lichblade Desperta + Essência da Ira."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "death_knights:initiate_armor_chest",
+     "como": "Armeiro de Vaaz: conjunto por 16 ouros. "
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "death_knights:crimson_guard_armor_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. "
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "death_knights:crimson_knight_armor_chest",
+     "como": "Armeiro após o dragão: 4 netheritas e 1 bloco de diamante. "
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Crimson Lord's",
+   "itens": [
+    {
+     "item": "death_knights:crimson_knight_armor_head",
+     "como": "Forja: Cavaleiro Carmesim, frasco de sangue, obsidiana carmesim, tecido vermelho e aeternium."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Golpe Mortal",
+   "item": "death_knights:blood_spell_book",
+   "texto": "Dano e cura de 10% da vida máxima. Com a vida cheia, vira absorção."
+  },
+  {
+   "nome": "Rasgamento de Medula",
+   "item": "death_knights:blood_spell_book",
+   "texto": "Dano e 3 cargas de resistência, até 4. Cada golpe recebido gasta uma."
+  },
+  {
+   "nome": "Ferver o Sangue",
+   "item": "death_knights:blood_spell_book",
+   "texto": "Praga em todos a 8 blocos. Causar dano de sangue neles cura você."
+  },
+  {
+   "nome": "Comando Sombrio",
+   "item": "death_knights:blood_spell_book",
+   "texto": "Obriga o alvo a atacar você, e ele causa 20% menos dano."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Protetor",
+   "texto": "Primeiro ponto: vida e cura própria."
+  },
+  {
+   "titulo": "Vida Máxima",
+   "texto": "Antes do primeiro chefe. Aumenta também o Golpe Mortal."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Ponte até o destino."
+  },
+  {
+   "titulo": "Bênção de S'kellak",
+   "texto": "Destino: +100 de vida e menos dano recebido. O mais seguro, perto do nível 17."
+  },
+  {
+   "titulo": "Devoção Decadente",
+   "texto": "O outro destino possível: +5 de dano físico e +10 de poder de sangue, perto do nível 21. Só dá para ter um."
+  },
+  {
+   "titulo": "Armadura de Ossos",
+   "texto": "Habilidade ativa de defesa, perto de Bênção de S'kellak."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/blood-death-knight.md",
+  "game-mechanics/primordial-armor/primordial-blood-dk.md",
+  "game-mechanics/artifacts/frostmourne.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

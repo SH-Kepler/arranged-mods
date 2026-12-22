@@ -1,0 +1,13 @@
+{
+ "modmenu.descriptionTranslation.trender": "Biblioteca de renderização multiversão baseada no LibGui da CottonMC",
+ "text.trender.name": "Trender",
+ "text.trender.tab.general_options": "Opções",
+ "text.trender.style": "Estilo da Interface",
+ "text.trender.style.tooltip": "Altera o estilo da interface de todos os mods de tr7zw.",
+ "text.trender.style.MODERN": "Moderno",
+ "text.trender.style.MODERN_DARK": "Moderno Escuro",
+ "text.trender.style.VANILLA_OLD": "Vanilla Antigo",
+ "text.trender.style.VANILLA_MODERN": "Vanilla Moderno",
+ "text.trender.sendstacktraces": "Enviar Stacktraces",
+ "text.trender.sendstacktraces.tooltip": "Quando ativado, stacktraces no log ou crashes do jogo que mencionem mods de tr7zw serão enviados ao autor do mod pelo Sentry (Sentry.io) para ajudar a corrigir bugs mais rápido. Nenhuma informação pessoal é coletada ou enviada. (Reinicie o jogo após ativar)"
+}

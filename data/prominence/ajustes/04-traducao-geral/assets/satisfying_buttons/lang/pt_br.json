@@ -1,0 +1,12 @@
+{
+ "satisfying_buttons.configuration.AnimationEnabled": "Animação Ativada",
+ "satisfying_buttons.configuration.DarkenButtonOnHover": "Escurecer Botão ao Passar o Mouse",
+ "satisfying_buttons.configuration.DarkenButtonOnHoverTime": "Tempo de Escurecimento",
+ "satisfying_buttons.configuration.DarkenButtonColor": "Cor de Escurecimento",
+ "satisfying_buttons.configuration.FadeInVanillaWidgetTexture": "Surgir Gradualmente a Textura Vanilla",
+ "satisfying_buttons.configuration.FadeInVanillaWidgetTextureOnHoverTime": "Tempo de Surgimento Vanilla",
+ "satisfying_buttons.configuration.SoundEnabled": "Som Ativado",
+ "satisfying_buttons.configuration.ButtonUnhoverSoundEnabled": "Som ao Tirar o Mouse Ativado",
+ "satisfying_buttons.configuration.ButtonSoundVolume": "Volume do Som",
+ "satisfying_buttons.configuration.ButtonSoundPitch": "Tom do Som"
+}

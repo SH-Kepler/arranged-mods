@@ -1,0 +1,596 @@
+{
+ "id": "arcane_spellblade",
+ "nome": "Lâmina Arcana",
+ "nome_en": "Arcane Spellblade",
+ "grupo": "lamina_magica",
+ "icone": "spellbladenext:arcane_blade",
+ "dificuldade": 2,
+ "ordem": 12,
+ "resumo": "Duas cimitarras de cristal e teleportes cortantes.",
+ "como_joga": "Você aparece ao lado do inimigo, dispara ametistas nele e continua batendo com duas espadas mágicas. Seu dano soma força física e poder arcano. Usa túnica, então depende de rolar e teleportar para não apanhar. É rápida e bonita de jogar, boa para quem não sabe se quer ser mago ou espadachim.",
+ "fortes": [
+  "Espada mágica já no começo",
+  "Muita mobilidade",
+  "Funciona de perto e de longe"
+ ],
+ "fracos": [
+  "Armadura fraca para quem luta perto",
+  "Precisa subir dois atributos",
+  "Artefato depende de chefe nível 50"
+ ],
+ "atributos": [
+  "Poder arcano",
+  "Dano físico",
+  "Dano crítico"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Espada na frente, magia atrás",
+   "intro": "A lâmina arcana corta de perto com poder mágico. Você consegue sua espada mágica logo no começo, com 1 diamante. Um cajado barato cobre a distância.",
+   "passos": [
+    {
+     "id": "varinha",
+     "titulo": "Faça uma Varinha Arcana",
+     "texto": "1 fragmento de ametista e 1 ouro. Ache um geodo de ametista no subsolo e leve pelo menos 12 fragmentos: a sua espada, o seu orbe e o seu livro pedem ametista.",
+     "itens": [
+      "wizards:wand_arcane",
+      "wizards:wand_novice",
+      "minecraft:amethyst_shard"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wand_arcane",
+       "wizards:staff_arcane",
+       "spellbladenext:arcane_blade"
+      ],
+      "qtd": 1
+     },
+     "dica": "Sem ametista? 1 carvão e 1 graveto fazem a Varinha de Novato."
+    },
+    {
+     "id": "lamina",
+     "titulo": "Forje a Spellblade Arcana",
+     "texto": "1 espada de ouro, 2 ouros, 1 diamante e 1 ametista. A Spellblade Arcana dá 3 de dano físico e 2 de poder arcano. É a sua identidade: metade espada, metade magia.",
+     "itens": [
+      "spellbladenext:arcane_blade",
+      "minecraft:golden_sword",
+      "minecraft:diamond"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:arcane_blade",
+       "spellbladenext:crystal_cutlass",
+       "spellbladenext:arcane_claymore"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece por Conhecimento Enigmático",
+     "texto": "Na tecla N, este início dá poder arcano e resistência mágica. Passe pelos dois nós de Magic Resistance e siga por Poder Arcano. Dano físico fica para depois do destino.",
+     "itens": [
+      "spellbladenext:arcane_blade"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "robe",
+     "titulo": "Compre as Vestes Arcanas",
+     "texto": "24 ouros com Alm. Parece estranho lutar de perto de túnica, mas são 25% de poder arcano por peça, e é daí que sai seu dano. Compense rolando com a tecla R.",
+     "itens": [
+      "wizards:arcane_robe_chest",
+      "wizards:arcane_robe_head",
+      "wizards:arcane_robe_legs",
+      "wizards:arcane_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:arcane_robe_chest",
+       "wizards:netherite_arcane_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Tomo do Arcano",
+     "texto": "Crie o Tomo do Arcano na mesa de magias e aprenda Mísseis Arcanos e Explosão Arcana. Ele será ingrediente do seu livro de verdade.",
+     "itens": [
+      "wizards:arcane_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:arcane_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mesa de magias: 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "livro_ladino",
+     "titulo": "Crie o Manual do Ladino",
+     "texto": "Na mesma mesa, com outro livro comum. O Manual do Ladino é a segunda metade das Técnicas Arcanas. Se quiser, aprenda Passo das Sombras nele para fugir enquanto isso.",
+     "itens": [
+      "rogues:rogue_spell_book",
+      "spell_engine:spell_binding"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:rogue_spell_book",
+       "spellbladenext:arcane_battlemage_spell_book"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Técnicas Arcanas",
+   "intro": "Junte os dois livros, pegue duas cimitarras e aprenda a dançar em volta do inimigo.",
+   "passos": [
+    {
+     "id": "tecnicas",
+     "titulo": "Faça as Técnicas Arcanas",
+     "texto": "Mesa de ferraria: Tomo do Arcano, Runa Arcana e Manual do Ladino. A runa sai de pedra com ametista ou pérola do Ender. Troque o livro no espaço de acessório.",
+     "itens": [
+      "spellbladenext:arcane_battlemage_spell_book",
+      "runes:arcane_stone",
+      "wizards:arcane_spell_book",
+      "rogues:rogue_spell_book"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:arcane_battlemage_spell_book"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "explosao",
+     "titulo": "Aprenda Explosão de Ametista",
+     "texto": "Você gira a arma e dispara ametistas que atravessam tudo: é o maior dano do livro. Cintilar Arcano põe você atrás do inimigo. Golpe Sônico corta todos em linha reta.",
+     "itens": [
+      "spellbladenext:arcane_battlemage_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Lich da Noite (nível 10)",
+     "texto": "Junte 4 Estrelas da Alma e chame-o no segundo andar da torre, em bioma frio. Ele foge muito: Cintilar Arcano cola você nele de novo.",
+     "itens": [
+      "bosses_of_mass_destruction:ancient_anima",
+      "bosses_of_mass_destruction:soul_star"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "lingote",
+     "titulo": "Faça 2 lingotes de Brilho Rúnico",
+     "texto": "Cada Lingote de Brilho Rúnico leva ametista, 1 bloco de ouro e 1 runa arcana. O bloco de ouro é o caro: o tesoureiro de Vaaz troca 8 blocos de ferro por 1 de ouro.",
+     "itens": [
+      "spellbladenext:runegleam_ingot",
+      "minecraft:gold_block",
+      "runes:arcane_stone"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:runegleam_ingot"
+      ],
+      "qtd": 2
+     }
+    },
+    {
+     "id": "cimitarras",
+     "titulo": "Faça duas Cimitarras de Cristal",
+     "texto": "Mesa de ferraria: runa arcana, Spellblade Arcana e lingote de Brilho Rúnico. 5 de dano e 3 de poder cada. Uma em cada mão: a da mão esquerda também soma poder.",
+     "itens": [
+      "spellbladenext:crystal_cutlass",
+      "spellbladenext:arcane_blade",
+      "spellbladenext:runegleam_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:crystal_cutlass"
+      ],
+      "qtd": 2
+     },
+     "dica": "A segunda Spellblade custa 1 espada de ferro e 3 ouros com Alm após o primeiro chefe."
+    },
+    {
+     "id": "chapeu",
+     "titulo": "Faça o Chapéu do Caçador de Magos",
+     "texto": "5 lãs pretas, 1 ametista e 2 couros. O Chapéu do Caçador de Magos supera o chapéu arcano em dano e custa quase nada.",
+     "itens": [
+      "spellbladenext:frozen_head",
+      "minecraft:black_wool"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frozen_head"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Violeta e afiado",
+   "intro": "Com o End aberto, você troca reforja, joias e roupa pelo melhor nível.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Arquimago Arcano",
+     "texto": "Perto do nível 19: +6 de poder arcano e +25% de dano crítico. A partir daqui, divida os pontos entre Poder Arcano e Dano Físico.",
+     "itens": [
+      "spellbladenext:crystal_cutlass"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Pegue também Potencializar e Pensamento Crítico no caminho."
+    },
+    {
+     "id": "mitico",
+     "titulo": "Reforje as cimitarras até Mítico",
+     "texto": "Com Pedaço de Galena, procure 30% de dano físico e 10% de chance crítica. Faça nas duas: elas ficam com você até o artefato e continuam na barra depois.",
+     "itens": [
+      "tiered:galena_chunk",
+      "spellbladenext:crystal_cutlass"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "robe_netherita",
+     "titulo": "Vista as Vestes Arcanas de netherita",
+     "texto": "1 netherita e o modelo por peça. Dá mais armadura, que faz falta para quem luta colado, e entra na armadura primordial.",
+     "itens": [
+      "wizards:netherite_arcane_robe_chest",
+      "wizards:netherite_arcane_robe_legs",
+      "wizards:netherite_arcane_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:netherite_arcane_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "whisperwind",
+     "titulo": "Considere uma arma única arcana",
+     "texto": "A Arcanethyst dá +4 de poder arcano, e a Whisperwind é um pouco mais rápida. Cada uma custa 8 tábuas rúnicas e 1 netherita no mestre das runas.",
+     "itens": [
+      "simplyswords:arcanethyst",
+      "simplyswords:whisperwind",
+      "simplyswords:runic_tablet"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Opcional. Use na mão principal com a cimitarra na outra."
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache o Anel da Onipotência",
+     "texto": "Anel da Onipotência e Amuleto das Magias Desenfreadas saem dos baús das cidades do End. A primeira joia conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "jewelry:unique_arcane_ring",
+      "jewelry:unique_arcane_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_arcane_ring",
+       "jewelry:unique_arcane_necklace"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A morte de uma estrela",
+   "intro": "Seu artefato nasce da arma de um mago. Você precisa vencer Magus para tê-la.",
+   "passos": [
+    {
+     "id": "starforge",
+     "titulo": "Tome a Forja Estelar de Magus",
+     "texto": "Magus (nível 50) aparece no Oceano de Vidro, chamado com uma Pérola Prismática. A barreira muda de cor e só quebra com o elemento certo ou com o encantamento Julgamento. Ele larga a Forja Estelar.",
+     "itens": [
+      "spellbladenext:starforge",
+      "minecraft:enchanted_book"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:starforge"
+      ],
+      "qtd": 1
+     },
+     "dica": "Coloque um Waystone lá antes de chamar. Você pode ter de repetir a luta."
+    },
+    {
+     "id": "onisciencia",
+     "titulo": "Consiga uma Onisciência com arcano",
+     "texto": "A Onisciência Cristalizada transforma parte do dano físico em poder arcano. Procure 30% ou mais. Magus larga, ou faça com 3 Fios da Esperança e 1 totem da imortalidade.",
+     "itens": [
+      "spellbladenext:omni",
+      "spellbladenext:thread",
+      "minecraft:totem_of_undying"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:omni"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "Chame o Ícone Caído com a Essência do Crepúsculo no Altar da Lua. Role quando ele saltar e responda com Explosão de Ametista.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "supernova",
+     "titulo": "Forje Supernova",
+     "texto": "Núcleo Fundido, Forja Estelar e Essência da Glória. 11 de dano e +6 em cada elemento, com quatro magias próprias. Reforje a Forja Estelar até Mítico antes.",
+     "itens": [
+      "prominent:supernova",
+      "prominent:molten_core",
+      "spellbladenext:starforge",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:supernova"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Solte tudo e volte às cimitarras",
+     "texto": "Com Supernova na mão, Golpe Sônico e Explosão de Ametista. Troque para as cimitarras, ative a magia delas e bata. Quando o efeito acabar, volte para Supernova.",
+     "itens": [
+      "prominent:supernova",
+      "spellbladenext:crystal_cutlass"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Se ficar confuso, só use Explosão de Ametista sempre que puder."
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "wizards:wand_arcane",
+     "como": "1 ametista e 1 ouro."
+    },
+    {
+     "item": "spellbladenext:arcane_blade",
+     "como": "Espada de ouro, 2 ouros, 1 diamante e 1 ametista. 3 de dano + 2 arcano."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "spellbladenext:crystal_cutlass",
+     "como": "Runa arcana + Spellblade + Brilho Rúnico. 5 + 3. Faça duas."
+    },
+    {
+     "item": "spellbladenext:arcane_claymore",
+     "como": "Spellblade, 1 bloco de ouro, 2 ouros e 3 ametistas. 6 + 4, duas mãos."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "simplyswords:arcanethyst",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em bloco de ametista."
+    },
+    {
+     "item": "simplyswords:whisperwind",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em estandarte ciano."
+    }
+   ]
+  },
+  {
+   "fase": "Oceano de Vidro",
+   "itens": [
+    {
+     "item": "spellbladenext:starforge",
+     "como": "Vem de Magus, nível 50. 9 de dano e +4 em cada elemento."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:supernova",
+     "como": "Núcleo Fundido + Forja Estelar + Essência da Glória."
+    },
+    {
+     "item": "prominent:ashedar_essence",
+     "como": "Alternativa: Núcleo + Essência da Glória + Essência da Ira. Dá duas lâminas."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "wizards:arcane_robe_chest",
+     "como": "Alm: conjunto por 24 ouros. 25% de poder arcano por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Reforço barato",
+   "itens": [
+    {
+     "item": "spellbladenext:frozen_head",
+     "como": "5 lãs pretas, 1 ametista e 2 couros."
+    }
+   ]
+  },
+  {
+   "fase": "Netherita",
+   "itens": [
+    {
+     "item": "wizards:netherite_arcane_robe_chest",
+     "como": "Peça arcana + modelo + 1 netherita. 30% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Elder Arcanist's",
+   "itens": [
+    {
+     "item": "wizards:netherite_arcane_robe_head",
+     "como": "Forja: veste arcana de netherita, alma roxa, placa de Thallasio, placa brilhante e tecido roxo."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Explosão de Ametista",
+   "item": "spellbladenext:arcane_battlemage_spell_book",
+   "texto": "Golpes rápidos que disparam ametistas perfurantes. Seu maior dano: use toda vez que recarregar."
+  },
+  {
+   "nome": "Cintilar Arcano",
+   "item": "spellbladenext:arcane_battlemage_spell_book",
+   "texto": "Teleporta você para trás do inimigo e corta. Serve para alcançar quem foge."
+  },
+  {
+   "nome": "Golpe Sônico",
+   "item": "spellbladenext:arcane_battlemage_spell_book",
+   "texto": "Carrega e corta todos em linha reta, parando atrás do último. Boa abertura."
+  },
+  {
+   "nome": "Sobrefluxo Arcano",
+   "item": "spellbladenext:arcane_battlemage_spell_book",
+   "texto": "Dano arcano em volta de você. Também dispara sozinho quando você acerta golpes."
+  },
+  {
+   "nome": "Mísseis Arcanos",
+   "item": "wizards:arcane_spell_book",
+   "texto": "Só no começo, até fazer as Técnicas Arcanas."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Conhecimento Enigmático",
+   "texto": "Primeiro ponto: poder arcano e resistência mágica."
+  },
+  {
+   "titulo": "Poder Arcano",
+   "texto": "Todos os pontos até o destino."
+  },
+  {
+   "titulo": "Arquimago Arcano",
+   "texto": "Destino: +6 de poder arcano e +25% de dano crítico. Perto do nível 19."
+  },
+  {
+   "titulo": "Pensamento Crítico",
+   "texto": "Passiva entre arcano e gelo. Muito dano crítico."
+  },
+  {
+   "titulo": "Potencializar",
+   "texto": "Passiva entre arcano e fogo."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Depois do destino. A Onisciência transforma isso em poder arcano."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/arcane-spellblade.md",
+  "player-builds/builds/build-grandmaster-of-amethyst-blades.md",
+  "player-builds/builds/build-echoes-of-al-nair.md",
+  "game-mechanics/primordial-armor/primordial-arcane-mage.md",
+  "game-mechanics/artifacts/supernova.md",
+  "game-mechanics/artifacts/ashedar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

@@ -1,0 +1,642 @@
+{
+ "id": "fire_spellblade",
+ "nome": "Lâmina de Fogo",
+ "nome_en": "Fire Spellblade",
+ "grupo": "lamina_magica",
+ "icone": "spellbladenext:fire_blade",
+ "dificuldade": 2,
+ "ordem": 13,
+ "resumo": "Cai do céu em chamas e corta tudo em brasa.",
+ "como_joga": "Você salta, cai como um meteoro e emenda cortes flamejantes. Mistura dano físico e poder de fogo, e tem quatro artefatos possíveis, mais do que qualquer outra classe. O início é simples, com espada e varinha; a partir do Nether ela pega fogo de verdade.",
+ "fortes": [
+  "Dano enorme em área ao cair",
+  "Quatro artefatos para escolher",
+  "Materiais quase todos do Nether"
+ ],
+ "fracos": [
+  "Só vira spellblade no Nether",
+  "Alguns inimigos não queimam",
+  "Armadura fraca de perto"
+ ],
+ "atributos": [
+  "Poder de fogo",
+  "Dano físico",
+  "Chance crítica"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Ferro hoje, fogo amanhã",
+   "intro": "A espada de fogo pede vara de blaze e pedra luminosa, que são do Nether. Até lá, você junta uma espada comum com uma varinha.",
+   "passos": [
+    {
+     "id": "espada",
+     "titulo": "Faça uma espada de ferro",
+     "texto": "2 ferros e 1 graveto. Guarde bem: ela não é só arma de começo, é o ingrediente principal da sua Spellblade Flamejante. Faça duas se tiver ferro.",
+     "itens": [
+      "minecraft:iron_sword",
+      "minecraft:iron_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "minecraft:iron_sword",
+       "spellbladenext:fire_blade",
+       "spellbladenext:flaming_falchion"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "varinha",
+     "titulo": "Faça a Varinha de Fogo",
+     "texto": "1 pólvora e 1 ouro. Atire enquanto o inimigo se aproxima e troque para a espada quando ele chegar. É o ritmo básico da classe.",
+     "itens": [
+      "wizards:wand_fire",
+      "minecraft:gunpowder"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wand_fire",
+       "wizards:staff_fire",
+       "spellbladenext:fire_blade"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece por Conhecimento Pirotécnico",
+     "texto": "Na tecla N, ele e mais 3 pontos em Poder de Fogo. Dano físico vem depois do destino. Cada nó de fogo também dá chance crítica, que vale para os dois lados.",
+     "itens": [
+      "wizards:wand_fire"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "robe",
+     "titulo": "Compre as Vestes de Fogo",
+     "texto": "24 ouros com Alm: 25% de poder de fogo por peça. Se você morre muito, use o peitoral de ferro e só as outras três peças de fogo.",
+     "itens": [
+      "wizards:fire_robe_chest",
+      "wizards:fire_robe_head",
+      "wizards:fire_robe_legs",
+      "wizards:fire_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:fire_robe_chest",
+       "wizards:netherite_fire_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Tomo do Fogo",
+     "texto": "Crie o Tomo do Fogo na mesa de magias e aprenda Bola de Fogo e Sopro de Fogo. O Sopro combina com quem já está de perto.",
+     "itens": [
+      "wizards:fire_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:fire_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mesa de magias: 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "livro_ladino",
+     "titulo": "Crie o Manual do Ladino",
+     "texto": "O Manual do Ladino é o segundo ingrediente das Técnicas de Fogo. Basta criar na mesa, sem gastar níveis nas magias dele.",
+     "itens": [
+      "rogues:rogue_spell_book",
+      "spell_engine:spell_binding"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "rogues:rogue_spell_book",
+       "spellbladenext:fire_battlemage_spell_book"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "A lâmina acende",
+   "intro": "Entre no Nether, faça sua primeira spellblade e aprenda a cair do céu em chamas.",
+   "passos": [
+    {
+     "id": "lamina",
+     "titulo": "Forje a Spellblade Flamejante",
+     "texto": "Sua espada de ferro, 1 vara de blaze, 1 pedra luminosa e 2 tijolos do Nether. A Spellblade Flamejante dá 3 de dano e 2 de fogo. Tudo se acha na mesma viagem ao Nether.",
+     "itens": [
+      "spellbladenext:fire_blade",
+      "minecraft:blaze_rod",
+      "minecraft:glowstone",
+      "minecraft:nether_brick"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:fire_blade",
+       "spellbladenext:flaming_falchion",
+       "spellbladenext:fire_claymore"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "tecnicas",
+     "titulo": "Faça as Técnicas de Fogo",
+     "texto": "Mesa de ferraria: Tomo do Fogo, Runa de Fogo e Manual do Ladino. A runa de fogo sai de pedra e pó de blaze.",
+     "itens": [
+      "spellbladenext:fire_battlemage_spell_book",
+      "runes:fire_stone",
+      "wizards:fire_spell_book",
+      "rogues:rogue_spell_book"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:fire_battlemage_spell_book"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "impacto",
+     "titulo": "Aprenda Impacto do Dragão",
+     "texto": "Pule e use no ar: você é lançado e cai causando dano em área. Depois pegue Laceração Flamejante, o seu ataque principal contra um alvo só.",
+     "itens": [
+      "spellbladenext:fire_battlemage_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Lich da Noite (nível 10)",
+     "texto": "Deixe o Gauntlet para depois, porque criaturas do Nether aguentam fogo. No Lich, use 4 Estrelas da Alma nos pedestais da torre e Chama Cintilante para grudar nele.",
+     "itens": [
+      "bosses_of_mass_destruction:ancient_anima",
+      "bosses_of_mass_destruction:soul_star"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "claymore",
+     "titulo": "Escolha: claymore ou falchion",
+     "texto": "A Claymore Flamejante pede a spellblade, 2 magmas, 1 tijolo e 3 varas de blaze: 6 de dano e 4 de fogo, lenta. O Falchion Flamejante usa runa de fogo e lingote de Chama Rúnica: 5 e 3, rápido.",
+     "itens": [
+      "spellbladenext:fire_claymore",
+      "spellbladenext:flaming_falchion",
+      "spellbladenext:runeblaze_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:fire_claymore",
+       "spellbladenext:flaming_falchion"
+      ],
+      "qtd": 1
+     },
+     "dica": "Falchion é melhor em par. Claymore é melhor sozinha."
+    },
+    {
+     "id": "chapeu",
+     "titulo": "Faça o Chapéu do Caçador de Magos",
+     "texto": "5 lãs pretas, 1 ametista e 2 couros. O Chapéu do Caçador de Magos rende mais dano do que o chapéu de fogo.",
+     "itens": [
+      "spellbladenext:frozen_head",
+      "minecraft:black_wool"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frozen_head"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Chamas de verdade",
+   "intro": "Você já tem espada e livro. Agora prepare a arma que vira artefato e as joias.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Arquimago do Fogo",
+     "texto": "Perto do nível 21. +6 de poder de fogo e +10% de chance crítica. Depois, alterne Poder de Fogo e Dano Físico.",
+     "itens": [
+      "spellbladenext:flaming_falchion",
+      "spellbladenext:fire_claymore"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "emberlash",
+     "titulo": "Ganhe uma lâmina que cura",
+     "texto": "A Emberlash recua e cura 15% da sua vida. Remanescente Contido num fogo aceso, ou 8 tábuas rúnicas e 2 estrelas do Nether depois do dragão. Ótima na segunda mão.",
+     "itens": [
+      "simplyswords:emberlash",
+      "simplyswords:contained_remnant",
+      "simplyswords:emberblade"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:emberlash",
+       "simplyswords:emberblade",
+       "simplyswords:hearthflame"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mais barata: Emberblade, por 4 tábuas e 32 diamantes."
+    },
+    {
+     "id": "robe_netherita",
+     "titulo": "Vista as Vestes de Fogo de netherita",
+     "texto": "1 netherita e o modelo por peça. 30% de poder de fogo em cada, com armadura bem melhor.",
+     "itens": [
+      "wizards:netherite_fire_robe_chest",
+      "wizards:netherite_fire_robe_legs",
+      "wizards:netherite_fire_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:netherite_fire_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "mitico",
+     "titulo": "Reforje as armas até Mítico",
+     "texto": "Pedaço de Galena e paciência: 30% de dano físico e 10% de chance crítica. Faça na claymore ou nos dois falchions.",
+     "itens": [
+      "tiered:galena_chunk"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache o Sinete da Chama Solar",
+     "texto": "Sinete da Chama Solar e Pingente do Fogo Solar, nos baús das cidades do End. A primeira joia conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "jewelry:unique_fire_ring",
+      "jewelry:unique_fire_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_fire_ring",
+       "jewelry:unique_fire_necklace"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A foice dos condenados",
+   "intro": "A'zhar é o artefato mais usado por esta classe: bate com fogo e devolve vida. Existem outros três caminhos na árvore de armas.",
+   "passos": [
+    {
+     "id": "soulrender",
+     "titulo": "Consiga a Soulrender",
+     "texto": "Remanescente Contido em areia das almas, ou 16 tábuas rúnicas e 4 estrelas do Nether no mestre das runas depois do Olho. Reforje até Mítico: ela vira o artefato.",
+     "itens": [
+      "simplyswords:soulrender",
+      "simplyswords:contained_remnant",
+      "minecraft:soul_sand"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:soulrender"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "demonio",
+     "titulo": "Vença o Monarca do Caos",
+     "texto": "Use o Fragmento da Incerteza num pedestal de blackstone. A missão entrega a Essência Demoníaca. Leve a melhor comida que tiver e guarde rolamentos para os golpes em área.",
+     "itens": [
+      "prominent:demon_essence",
+      "soulsweapons:shard_of_uncertainty"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:demon_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende a essência por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "azhar",
+     "titulo": "Forje A'zhar",
+     "texto": "Núcleo Fundido, Soulrender e Essência Demoníaca na mesa de ferraria. Você passa a se curar batendo, o que resolve o problema da armadura fina.",
+     "itens": [
+      "prominent:azhar",
+      "prominent:molten_core",
+      "simplyswords:soulrender",
+      "prominent:demon_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:azhar",
+       "prominent:fyralath",
+       "prominent:fury_of_a_thousand_fists",
+       "prominent:ashedar_essence"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "onisciencia",
+     "titulo": "Consiga uma Onisciência com fogo",
+     "texto": "Magus (nível 50, no Oceano de Vidro) larga Onisciência Cristalizada. Fique com uma que passe pelo menos 30% do dano físico para poder de fogo.",
+     "itens": [
+      "spellbladenext:omni",
+      "spellbladenext:thread"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:omni"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Gire, caia e corte",
+     "texto": "Chama Cintilante para entrar. Durante ela, olhe para baixo e use Impacto do Dragão. Caindo, Laceração Flamejante. Depois bata até tudo recarregar.",
+     "itens": [
+      "spellbladenext:fire_battlemage_spell_book",
+      "prominent:azhar"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Na dúvida, use Laceração sempre que estiver pronta."
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "minecraft:iron_sword",
+     "como": "2 ferros e 1 graveto. Vira a spellblade depois."
+    },
+    {
+     "item": "wizards:wand_fire",
+     "como": "1 pólvora e 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Primeira ida ao Nether",
+   "itens": [
+    {
+     "item": "spellbladenext:fire_blade",
+     "como": "Espada de ferro, vara de blaze, pedra luminosa e 2 tijolos do Nether."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "spellbladenext:flaming_falchion",
+     "como": "Runa de fogo + Spellblade + Chama Rúnica. 5 + 3. Faça duas."
+    },
+    {
+     "item": "spellbladenext:fire_claymore",
+     "como": "Spellblade, 2 magmas, 1 tijolo e 3 varas de blaze. 6 + 4."
+    }
+   ]
+  },
+  {
+   "fase": "Armas únicas",
+   "itens": [
+    {
+     "item": "simplyswords:emberblade",
+     "como": "Mestre das runas de Vaaz: 4 tábuas rúnicas e 32 diamantes. Ou Remanescente Contido em fogueira."
+    },
+    {
+     "item": "simplyswords:emberlash",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em fogo aceso."
+    },
+    {
+     "item": "simplyswords:tempest",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em bloco de coral de fogo."
+    }
+   ]
+  },
+  {
+   "fase": "Bases de artefato",
+   "itens": [
+    {
+     "item": "simplyswords:soulrender",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em areia das almas."
+    },
+    {
+     "item": "simplyswords:molten_edge",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em caldeirão com lava."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:azhar",
+     "como": "Núcleo Fundido + Soulrender + Essência Demoníaca."
+    },
+    {
+     "item": "prominent:fyralath",
+     "como": "Núcleo Fundido + 2 Gumes Fundidos. Sem essência."
+    },
+    {
+     "item": "prominent:fury_of_a_thousand_fists",
+     "como": "Núcleo Fundido + Punho da Fúria + Essência da Ira."
+    },
+    {
+     "item": "prominent:ashedar_essence",
+     "como": "Núcleo Fundido + Essência da Glória + Essência da Ira."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "wizards:fire_robe_chest",
+     "como": "Alm: conjunto por 24 ouros. 25% de poder de fogo por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Reforço barato",
+   "itens": [
+    {
+     "item": "spellbladenext:frozen_head",
+     "como": "5 lãs pretas, 1 ametista e 2 couros."
+    }
+   ]
+  },
+  {
+   "fase": "Netherita",
+   "itens": [
+    {
+     "item": "wizards:netherite_fire_robe_chest",
+     "como": "Peça de fogo + modelo + 1 netherita."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Elder Pyromancer's",
+   "itens": [
+    {
+     "item": "wizards:netherite_fire_robe_head",
+     "como": "Forja: veste de fogo de netherita, alma vermelha, placa de Thallasio, placa flamejante e Núcleo Brasa."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Forge Guard's (resistente)",
+   "itens": [
+    {
+     "item": "spellbladenext:runeblazing_chest",
+     "como": "Forja: peça de Chama Rúnica, placas flamejantes, alma vermelha, Núcleo Brasa e netherita dourada."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Laceração Flamejante",
+   "item": "spellbladenext:fire_battlemage_spell_book",
+   "texto": "Golpes que disparam projéteis explosivos. Seu principal dano: use sempre que recarregar."
+  },
+  {
+   "nome": "Impacto do Dragão",
+   "item": "spellbladenext:fire_battlemage_spell_book",
+   "texto": "Usada no ar, lança você e explode ao cair. Dano em área e fuga."
+  },
+  {
+   "nome": "Chama Cintilante",
+   "item": "spellbladenext:fire_battlemage_spell_book",
+   "texto": "16 golpes teleportando entre os inimigos próximos. Boa para entrar na luta."
+  },
+  {
+   "nome": "Sobrefluxo Flamejante",
+   "item": "spellbladenext:fire_battlemage_spell_book",
+   "texto": "Dano de fogo em volta de você. Também dispara sozinho quando você acerta golpes."
+  },
+  {
+   "nome": "Sopro de Fogo",
+   "item": "wizards:fire_spell_book",
+   "texto": "Do primeiro tomo. Use de perto até ter as Técnicas de Fogo."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Conhecimento Pirotécnico",
+   "texto": "Primeiro ponto: poder de fogo."
+  },
+  {
+   "titulo": "Poder de Fogo",
+   "texto": "Direto até o destino. Também dá chance crítica."
+  },
+  {
+   "titulo": "Arquimago do Fogo",
+   "texto": "Destino: +6 de fogo e +10% de chance crítica. Perto do nível 21."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Metade dos pontos depois do destino."
+  },
+  {
+   "titulo": "Potencializar",
+   "texto": "Passiva entre fogo e arcano."
+  },
+  {
+   "titulo": "Onivampirismo",
+   "texto": "2% do dano vira cura, ótimo para quem luta de túnica."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/fire-spellblade.md",
+  "player-builds/builds/build-blades-of-ignis-diplomat-of-vaaz.md",
+  "player-builds/builds/build-where-are-my-oven-mitts.md",
+  "player-builds/builds/build-blade-flurry-of-sun-moon.md",
+  "game-mechanics/primordial-armor/primordial-fire-mage.md",
+  "game-mechanics/primordial-armor/primordial-forge-guard.md",
+  "game-mechanics/artifacts/azhar.md",
+  "game-mechanics/artifacts/fyralath.md",
+  "game-mechanics/artifacts/foatf.md",
+  "game-mechanics/artifacts/ashedar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

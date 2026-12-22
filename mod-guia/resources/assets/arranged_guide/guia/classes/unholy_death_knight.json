@@ -1,0 +1,618 @@
+{
+ "id": "unholy_death_knight",
+ "nome": "Cavaleiro da Morte Profano",
+ "nome_en": "Unholy Death Knight",
+ "grupo": "lamina_magica",
+ "icone": "death_knights:unholy_spell_book",
+ "dificuldade": 2,
+ "ordem": 17,
+ "resumo": "Adoece um inimigo, espalha a praga e explode todos.",
+ "como_joga": "Você infecta um alvo, espalha a doença para o grupo e depois explode tudo de uma vez. Luta de perto com armadura pesada, mas metade do dano vem de magia. Brilha contra muitos inimigos juntos. Contra um chefe sozinho o ciclo é mais curto, e as armas únicas profanas ajudam bastante.",
+ "fortes": [
+  "Destrói grupos grandes",
+  "Arma única barata e forte",
+  "Armadura pesada"
+ ],
+ "fracos": [
+  "Mais fraco contra alvo único",
+  "Precisa manter a doença ativa",
+  "Runas pedem vários ingredientes"
+ ],
+ "atributos": [
+  "Dano físico",
+  "Velocidade de ataque",
+  "Poder profano"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Espalhe a primeira praga",
+   "intro": "O cavaleiro profano adoece os inimigos e depois faz a doença explodir. Suas foices e lâminas começam simples, com ferro.",
+   "passos": [
+    {
+     "id": "foice",
+     "titulo": "Faça uma foice de ferro",
+     "texto": "3 ferros e 1 graveto na bancada fazem a Foice, leve e rápida. Ela ensina o ritmo da classe: vários golpes curtos, nunca um só pesado.",
+     "itens": [
+      "mcdw:sickle_sickle",
+      "rogues:iron_sickle",
+      "minecraft:iron_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "mcdw:sickle_sickle",
+       "rogues:iron_sickle",
+       "minecraft:iron_sword",
+       "death_knights:initiate_runeblade"
+      ],
+      "qtd": 1
+     },
+     "dica": "Uma Foice de Ferro também serve e gasta só 2 ferros."
+    },
+    {
+     "id": "ossos",
+     "titulo": "Junte 9 ossos e um olho de aranha",
+     "texto": "Esqueletos e aranhas à noite. 3 ossos viram farinha e 1 bloco de osso, que faz a runa profana. O olho faz a runa de sangue. Gelo faz a terceira.",
+     "itens": [
+      "minecraft:bone",
+      "minecraft:spider_eye",
+      "minecraft:bone_block"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "minecraft:bone"
+      ],
+      "qtd": 9
+     }
+    },
+    {
+     "id": "pedra",
+     "titulo": "Faça a Pedra Talhada com Runas",
+     "texto": "Bancada: Runa Profana, Runa de Sangue, Runa de Gelo e 1 pedra lisa. Cada runa é 1 pedra com o ingrediente. Faça 2 pedras talhadas.",
+     "itens": [
+      "death_knights:runecarved_stone",
+      "death_knights:unholy_stone",
+      "death_knights:blood_stone",
+      "runes:frost_stone"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:runecarved_stone"
+      ],
+      "qtd": 2
+     }
+    },
+    {
+     "id": "espada_runica",
+     "titulo": "Grave a Espada Rúnica de Ferro",
+     "texto": "Espada de ferro, Pedra Talhada e runa de gelo na mesa de ferraria. O ferreiro também vende por 1 ouro, o que poupa uma pedra para o seu livro.",
+     "itens": [
+      "death_knights:initiate_runeblade",
+      "minecraft:iron_sword",
+      "minecraft:smithing_table"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:initiate_runeblade",
+       "death_knights:great_iron_runeblade",
+       "death_knights:diamond_runeblade"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece pelo Caminho do Ladino",
+     "texto": "Na tecla N: dano físico e velocidade, os dois atributos que você procura. Depois, 3 pontos em Dano Físico. Seu destino, Devoção Decadente, fica desse lado.",
+     "itens": [
+      "death_knights:initiate_runeblade"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "armadura",
+     "titulo": "Vista o Chamado da Morte",
+     "texto": "16 ouros no armeiro. É o mesmo conjunto inicial dos três cavaleiros da morte. A diferença entre vocês começa depois do primeiro chefe.",
+     "itens": [
+      "death_knights:initiate_armor_chest",
+      "death_knights:initiate_armor_head",
+      "death_knights:initiate_armor_legs",
+      "death_knights:initiate_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:initiate_armor_chest",
+       "death_knights:plaguebringer_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Faça o livro profano",
+     "texto": "Primeiro crie o Códice do Guerreiro na mesa de magias. Depois, na mesa de ferraria, junte-o com 1 runa profana e 1 Pedra Talhada. O resultado são os Tomos de Ensinamentos Profanos.",
+     "itens": [
+      "death_knights:unholy_spell_book",
+      "rogues:warrior_spell_book",
+      "spell_engine:spell_binding",
+      "death_knights:unholy_stone"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:unholy_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mesa de magias: 4 ouros com o bibliotecário de Vaaz."
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Doença, explosão, repetição",
+   "intro": "Três magias formam o ciclo da classe. Com ele, um inimigo doente vira cinco.",
+   "passos": [
+    {
+     "id": "golpe_podre",
+     "titulo": "Aprenda Golpe Podre",
+     "texto": "Cada uso põe 2 acúmulos de uma doença no alvo. Se ele já está doente, aumenta a mesma. É sempre a sua primeira magia.",
+     "itens": [
+      "death_knights:unholy_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "bobina",
+     "titulo": "Aprenda Bobina de Morte e Epidemia",
+     "texto": "Bobina explode a doença de um alvo e passa para os vizinhos. Epidemia explode a de todos em volta. Adoeça um, espalhe com a Bobina e termine com Epidemia.",
+     "itens": [
+      "death_knights:unholy_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Siga a Bússola de Moonstone no Nether. Ele fica sozinho, então o ciclo é curto: Golpe Podre duas vezes, Bobina, e bata entre elas. Leve leite e resistência ao fogo.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "praga",
+     "titulo": "Compre o Portador da Praga",
+     "texto": "16 diamantes no armeiro. O Peitoral do Portador da Praga dá dano físico e poder profano. É a primeira roupa feita só para você.",
+     "itens": [
+      "death_knights:plaguebringer_armor_chest",
+      "death_knights:plaguebringer_armor_head",
+      "death_knights:plaguebringer_armor_legs",
+      "death_knights:plaguebringer_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:plaguebringer_armor_chest",
+       "death_knights:blightbringer_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "longsword_praga",
+     "titulo": "Compre a Longsword of the Plague",
+     "texto": "Só 4 Tábuas Rúnicas e 32 diamantes no mestre das runas. Dá +3,75 de poder profano e, a cada 5 golpes, um sino espalha febre. Vale mais que qualquer lâmina de diamante.",
+     "itens": [
+      "simplyswords:toxic_longsword",
+      "simplyswords:runic_tablet",
+      "simplyswords:contained_remnant"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:toxic_longsword",
+       "simplyswords:slumbering_lichblade",
+       "simplyswords:soulrender"
+      ],
+      "qtd": 1
+     },
+     "dica": "Com Remanescente Contido: clique numa flor de esporos, das cavernas exuberantes."
+    },
+    {
+     "id": "reserva",
+     "titulo": "Leve a lâmina rúnica à netherita",
+     "texto": "Diamante primeiro, com Pedra Talhada e runa de gelo. Depois modelo e 1 barra. Fica na barra como segunda arma, para quando a única estiver gasta.",
+     "itens": [
+      "death_knights:netherite_runeblade",
+      "death_knights:diamond_runeblade",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:netherite_runeblade",
+       "death_knights:great_netherite_runeblade",
+       "death_knights:ruby_runeblade"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Portador da corrupção",
+   "intro": "Seu destino é o que mais dá poder profano no jogo. A partir dele, cada explosão dói de verdade.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Devoção Decadente",
+     "texto": "Perto do nível 21: +5 de dano físico, +10 de poder profano e +10 de sangue. Depois complete os nós de Celeridade. Velocidade aplica febre e doença mais rápido.",
+     "itens": [
+      "simplyswords:toxic_longsword"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "blight",
+     "titulo": "Vista o Portador da Corrupção",
+     "texto": "4 netheritas e 1 bloco de diamante no armeiro depois do dragão, ou melhore a armadura da Praga na mesa de ferraria. É pedido na armadura primordial.",
+     "itens": [
+      "death_knights:blightbringer_armor_chest",
+      "death_knights:blightbringer_armor_head",
+      "death_knights:blightbringer_armor_legs",
+      "death_knights:blightbringer_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:blightbringer_armor_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "puxar",
+     "titulo": "Aprenda Aperto da Morte",
+     "texto": "Puxa um inimigo até você e o deixa lento. Use para juntar arqueiros ao grupo antes da Epidemia. É a magia que separa um cavaleiro bom de um ótimo.",
+     "itens": [
+      "death_knights:unholy_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "mitico",
+     "titulo": "Reforje a lâmina até Mítico",
+     "texto": "Pedaço de Galena, buscando 30% de dano físico com 10% de chance crítica. Boa parte do dano das suas magias vem do físico.",
+     "itens": [
+      "tiered:galena_chunk",
+      "simplyswords:toxic_longsword"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache o Sinal de Morte",
+     "texto": "Sinal de Morte e Ecos dos Condenados estão em baús da mansão da floresta. A primeira joia conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "death_knights:unholy_dk_ring",
+      "death_knights:unholy_dk_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "death_knights:unholy_dk_ring",
+       "death_knights:unholy_dk_necklace"
+      ],
+      "qtd": 1
+     },
+     "dica": "Ache a mansão com a bússola do explorador. Lá também há totens."
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A lâmina que devora almas",
+   "intro": "A Lichblade já é profana e já é sua arma. Transformá-la em Frostmourne é o passo natural.",
+   "passos": [
+    {
+     "id": "lichblade",
+     "titulo": "Troque para a Lichblade Adormecida",
+     "texto": "13 de dano e +4 de poder profano, com almas que atacam em volta. Remanescente Contido em fogo de almas, ou 16 tábuas rúnicas e 4 estrelas do Nether depois do Olho.",
+     "itens": [
+      "simplyswords:slumbering_lichblade",
+      "simplyswords:contained_remnant",
+      "simplyswords:runic_tablet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:slumbering_lichblade",
+       "simplyswords:waking_lichblade",
+       "simplyswords:awakened_lichblade",
+       "prominent:frostmourne"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "despertar",
+     "titulo": "Desperte a lâmina duas vezes",
+     "texto": "Na bancada, ponha a lâmina no centro, 4 Tábuas Rúnicas nos lados e 4 ossos nos cantos. Ela vira Lichblade Despertando. Repita para o nível final. São 8 tábuas e 8 ossos no total.",
+     "itens": [
+      "simplyswords:awakened_lichblade",
+      "simplyswords:waking_lichblade",
+      "simplyswords:runic_tablet",
+      "minecraft:bone"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "A Forja Rúnica também desperta a lâmina, nos níveis 4 e 8. Reforje até Mítico antes do artefato."
+    },
+    {
+     "id": "ira",
+     "titulo": "Consiga a Essência da Ira",
+     "texto": "Iratus (nível 50) larga sempre a Essência da Ira. O ingresso vem do S'kellak. Espalhe doença nos ajudantes dele e exploda perto do chefe.",
+     "itens": [
+      "prominent:wrath_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:wrath_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "frostmourne",
+     "titulo": "Forje Frostmourne",
+     "texto": "Núcleo Fundido, Lichblade Desperta e Essência da Ira. 12 de dano, +7 de poder profano, e magias de cavaleiro da morte mais fortes.",
+     "itens": [
+      "prominent:frostmourne",
+      "prominent:molten_core",
+      "prominent:wrath_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:frostmourne"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Feche o ciclo da praga",
+     "texto": "Aperto da Morte para juntar, Golpe Podre duas vezes, Bobina para espalhar, bata alguns segundos e Epidemia. Comece de novo.",
+     "itens": [
+      "death_knights:unholy_spell_book",
+      "prominent:frostmourne"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "mcdw:sickle_sickle",
+     "como": "3 ferros e 1 graveto."
+    },
+    {
+     "item": "rogues:iron_sickle",
+     "como": "2 ferros e 1 graveto. Dano 4,1."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz",
+   "itens": [
+    {
+     "item": "death_knights:initiate_runeblade",
+     "como": "Pedra Talhada + espada de ferro + runa de gelo. Ferreiro de Vaaz: 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Primeira arma única",
+   "itens": [
+    {
+     "item": "simplyswords:toxic_longsword",
+     "como": "Mestre das runas de Vaaz: 4 tábuas rúnicas e 32 diamantes. Ou Remanescente Contido em flor de esporos. +3,75 profano."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "death_knights:netherite_runeblade",
+     "como": "Modelo + versão de diamante + netherita."
+    },
+    {
+     "item": "death_knights:great_netherite_runeblade",
+     "como": "Versão de duas mãos. Ferreiro após o dragão: 1 netherita e 3 diamantes. Ou diamante + netherita na mesa de ferraria."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "death_knights:ruby_runeblade",
+     "como": "Pedra Talhada + versão de netherita + rubi do Nether."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do Olho",
+   "itens": [
+    {
+     "item": "simplyswords:slumbering_lichblade",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em fogo de almas."
+    },
+    {
+     "item": "simplyswords:soulrender",
+     "como": "Mestre das runas após o Olho: 16 tábuas e 4 estrelas do Nether. Ou Remanescente Contido em areia das almas."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:frostmourne",
+     "como": "Núcleo Fundido + Lichblade Desperta + Essência da Ira."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "death_knights:initiate_armor_chest",
+     "como": "Armeiro de Vaaz: conjunto por 16 ouros. "
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "death_knights:plaguebringer_armor_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. "
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "death_knights:blightbringer_armor_chest",
+     "como": "Armeiro após o dragão: 4 netheritas e 1 bloco de diamante. "
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Plague Lord's",
+   "itens": [
+    {
+     "item": "death_knights:blightbringer_armor_head",
+     "como": "Forja: Portador da Corrupção, tecido verde, aeternium, raiz de mandrágora e Mal Refinado."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Golpe Podre",
+   "item": "death_knights:unholy_spell_book",
+   "texto": "Dano e 2 acúmulos de doença. Primeira magia de toda luta."
+  },
+  {
+   "nome": "Bobina de Morte",
+   "item": "death_knights:unholy_spell_book",
+   "texto": "Explode até 4 acúmulos do alvo e passa a doença para os vizinhos."
+  },
+  {
+   "nome": "Epidemia",
+   "item": "death_knights:unholy_spell_book",
+   "texto": "Explode até 2 acúmulos de todos os doentes próximos. Final do ciclo."
+  },
+  {
+   "nome": "Aperto da Morte",
+   "item": "death_knights:unholy_spell_book",
+   "texto": "Puxa o alvo até você e deixa lento."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Ladino",
+   "texto": "Primeiro ponto: dano físico e velocidade."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Caminho até o destino."
+  },
+  {
+   "titulo": "Devoção Decadente",
+   "texto": "Destino: +5 de dano físico, +10 profano e +10 sangue. Perto do nível 21."
+  },
+  {
+   "titulo": "Celeridade",
+   "texto": "Todos os nós depois do destino."
+  },
+  {
+   "titulo": "Golpe Ciclônico",
+   "texto": "Habilidade ativa em área, ao lado do destino."
+  },
+  {
+   "titulo": "Onivampirismo",
+   "texto": "2% do dano vira cura. Explosões em grupo curam bastante."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/unholy-death-knight.md",
+  "game-mechanics/primordial-armor/primordial-unholy-dk.md",
+  "game-mechanics/artifacts/frostmourne.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

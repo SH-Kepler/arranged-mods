@@ -1,0 +1,609 @@
+{
+ "id": "astral_spellblade",
+ "nome": "Lâmina Astral",
+ "nome_en": "Astral Spellblade",
+ "grupo": "lamina_magica",
+ "icone": "spellbladenext:starforge",
+ "dificuldade": 3,
+ "ordem": 15,
+ "resumo": "Repete magias em eco e termina como uma estrela explodindo.",
+ "como_joga": "Você luta com espadas que têm fogo, gelo e arcano ao mesmo tempo. Seu livro junta ecos com o tempo e repete a próxima magia várias vezes. É a classe que mais demora para ficar pronta: joga como lâmina arcana até vencer Magus, e aí dispara. Escolha se gosta de combos rápidos e de um objetivo longo.",
+ "fortes": [
+  "Explosão de dano enorme",
+  "Usa os três elementos",
+  "Livro final já no primeiro chefe"
+ ],
+ "fracos": [
+  "Só fica completa depois do nível 50",
+  "Combo rápido e difícil",
+  "Precisa vencer Magus várias vezes"
+ ],
+ "atributos": [
+  "Poder astral",
+  "Poder arcano",
+  "Dano físico",
+  "Chance crítica"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Aprenda a espada antes das estrelas",
+   "intro": "A lâmina astral só se completa depois do Magus, no fim do jogo. Até lá você joga como lâmina arcana, que é o caminho mais curto.",
+   "passos": [
+    {
+     "id": "cajado",
+     "titulo": "Compre o Cajado de Mago",
+     "texto": "3 ouros com Alm. O Cajado de Mago tem poder dos três elementos e guarda distância. Antes de ter ouro, use uma Varinha de Novato, feita com carvão e graveto.",
+     "itens": [
+      "wizards:staff_wizard",
+      "wizards:wand_novice"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_wizard",
+       "wizards:wand_novice"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "lamina",
+     "titulo": "Forje a Spellblade Arcana",
+     "texto": "1 espada de ouro, 2 ouros, 1 diamante e 1 ametista. É a única spellblade que dá para fazer sem Nether e sem oceano. Comece a treinar combate de perto com ela.",
+     "itens": [
+      "spellbladenext:arcane_blade",
+      "minecraft:golden_sword",
+      "minecraft:amethyst_shard"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:arcane_blade",
+       "spellbladenext:crystal_cutlass"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece por Conhecimento Enigmático",
+     "texto": "Na tecla N, siga só pelo lado arcano. O seu destino fica a 9 pontos daqui, menos do que pelo fogo ou pelo gelo. Não espalhe pontos ainda.",
+     "itens": [
+      "spellbladenext:arcane_blade"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "robe",
+     "titulo": "Compre as Vestes Arcanas",
+     "texto": "24 ouros com Alm. Você só vai trocar por algo de três elementos no fim do jogo, então invista em um elemento agora e reforje sem medo.",
+     "itens": [
+      "wizards:arcane_robe_chest",
+      "wizards:arcane_robe_head",
+      "wizards:arcane_robe_legs",
+      "wizards:arcane_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:arcane_robe_chest",
+       "wizards:netherite_arcane_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livros",
+     "titulo": "Crie os 2 livros do começo",
+     "texto": "Na mesa de magias, faça o Tomo do Arcano e o Manual do Ladino. Os dois viram as Técnicas Arcanas, que por sua vez viram o seu livro final. Aprenda Explosão Arcana.",
+     "itens": [
+      "wizards:arcane_spell_book",
+      "rogues:rogue_spell_book",
+      "spell_engine:spell_binding"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:arcane_spell_book",
+       "rogues:rogue_spell_book"
+      ],
+      "qtd": 2
+     },
+     "dica": "Mesa de magias: 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "reforja",
+     "titulo": "Reforje a spellblade",
+     "texto": "Pedaço de Calcário na bigorna, até sair dano físico com chance crítica. Crítico vale para os três elementos e para a espada.",
+     "itens": [
+      "tiered:limestone_chunk",
+      "spellbladenext:arcane_blade"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Do arcano aos ecos",
+   "intro": "Dois livros em sequência: primeiro as Técnicas Arcanas, depois os Ecos Libertados.",
+   "passos": [
+    {
+     "id": "tecnicas",
+     "titulo": "Faça as Técnicas Arcanas",
+     "texto": "Mesa de ferraria: Tomo do Arcano, Runa Arcana e Manual do Ladino. Aprenda Explosão de Ametista e Cintilar Arcano.",
+     "itens": [
+      "spellbladenext:arcane_battlemage_spell_book",
+      "runes:arcane_stone",
+      "wizards:arcane_spell_book",
+      "rogues:rogue_spell_book"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:arcane_battlemage_spell_book",
+       "spellbladenext:runic_echoes_spell_book"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Este chefe, e não o Lich, porque ele larga a Alma do Senhor do seu próximo livro. Siga a Bússola de Moonstone no Nether.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "ecos",
+     "titulo": "Faça os Ecos Libertados",
+     "texto": "Mesa de ferraria: Técnicas Arcanas, 1 fragmento de ametista e a Alma do Senhor. O livro Ecos Libertados é o livro final da classe, e você já o tem no começo do jogo.",
+     "itens": [
+      "spellbladenext:runic_echoes_spell_book",
+      "spellbladenext:arcane_battlemage_spell_book",
+      "soulsweapons:lord_soul_red",
+      "minecraft:amethyst_shard"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:runic_echoes_spell_book"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "acumular",
+     "titulo": "Aprenda a acumular Ecos Rúnicos",
+     "texto": "A cada 4 segundos você ganha 1 acúmulo, até 3. A próxima magia se repete uma vez por acúmulo e gasta todos. Então espere encher e só depois lance a sua magia mais forte.",
+     "itens": [
+      "spellbladenext:runic_echoes_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "cimitarras",
+     "titulo": "Faça duas Cimitarras de Cristal",
+     "texto": "Cada uma: runa arcana, Spellblade Arcana e Lingote de Brilho Rúnico. O lingote leva ametista, bloco de ouro e runa arcana. Elas seguram até Magus.",
+     "itens": [
+      "spellbladenext:crystal_cutlass",
+      "spellbladenext:arcane_blade",
+      "spellbladenext:runegleam_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:crystal_cutlass"
+      ],
+      "qtd": 2
+     }
+    },
+    {
+     "id": "chapeu",
+     "titulo": "Faça o Chapéu do Caçador de Magos",
+     "texto": "5 lãs pretas, 1 ametista e 2 couros. O Chapéu do Caçador de Magos serve para qualquer elemento, então vai com você até o conjunto do Magus.",
+     "itens": [
+      "spellbladenext:frozen_head",
+      "minecraft:black_wool"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frozen_head",
+       "spellbladenext:magus_head"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Três elementos na mão",
+   "intro": "Agora comece a somar fogo e gelo ao arcano, sem perder a força da espada.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Conhecimento das Runas e Estrelas",
+     "texto": "Perto do nível 19. +3 de poder astral, que sobe os três elementos, e muito crítico. Depois abra Poder de Fogo, Poder de Gelo e, por fim, Dano Físico.",
+     "itens": [
+      "spellbladenext:crystal_cutlass"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "tempest",
+     "titulo": "Consiga a Tempest",
+     "texto": "A Tempest dá fogo e gelo, e os golpes grudam elementos no alvo que viram um vórtice em volta de você. Remanescente Contido num bloco de coral de fogo, ou 8 tábuas rúnicas e 2 estrelas do Nether.",
+     "itens": [
+      "simplyswords:tempest",
+      "simplyswords:contained_remnant",
+      "minecraft:fire_coral_block"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:tempest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "robe_netherita",
+     "titulo": "Vista as Vestes Arcanas de netherita",
+     "texto": "1 netherita e o modelo por peça. É roupa de passagem, mas você precisa dela para sobreviver ao Olho e ao Magus.",
+     "itens": [
+      "wizards:netherite_arcane_robe_chest",
+      "wizards:netherite_arcane_robe_legs"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:netherite_arcane_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache o Anel da Onipotência",
+     "texto": "Anel da Onipotência e Amuleto das Magias Desenfreadas saem dos baús das cidades do End. A primeira joia conclui o passo. O colar será trocado mais tarde pela Onisciência.",
+     "itens": [
+      "jewelry:unique_arcane_ring",
+      "jewelry:unique_arcane_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_arcane_ring",
+       "jewelry:unique_arcane_necklace"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "magus_preparo",
+     "titulo": "Chegue ao nível 50 para Magus",
+     "texto": "Você vai lutar com ele várias vezes. Suba de nível com chefes e com o Mundo Profano, leve comida forte e o encantamento Julgamento, que quebra a barreira dele.",
+     "itens": [
+      "spellbladenext:magus_chest",
+      "spellbladenext:starforge"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Este nível é o de talentos, na tecla N."
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "Supernova",
+   "intro": "Tudo que falta sai do Oceano de Vidro: armas, roupa e colar.",
+   "passos": [
+    {
+     "id": "starforge",
+     "titulo": "Consiga duas Forjas Estelares",
+     "texto": "Magus aparece no Oceano de Vidro com uma Pérola Prismática. A Forja Estelar dá +4 em cada elemento. Uma vira o artefato, e a outra continua na barra.",
+     "itens": [
+      "spellbladenext:starforge"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:starforge",
+       "prominent:supernova"
+      ],
+      "qtd": 2
+     },
+     "dica": "Repita a luta até ter duas. Uma forja que sobrar vira Fio da Esperança no alto-forno."
+    },
+    {
+     "id": "magus",
+     "titulo": "Junte as 4 peças do Magus",
+     "texto": "Cada vitória dá 1 peça. Repetidas viram Fio da Esperança com tesoura, e os fios fazem as que faltam. É a única roupa com os três poderes.",
+     "itens": [
+      "spellbladenext:magus_chest",
+      "spellbladenext:magus_head",
+      "spellbladenext:magus_legs",
+      "spellbladenext:magus_feet",
+      "spellbladenext:thread"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:magus_chest",
+       "spellbladenext:magus_head",
+       "spellbladenext:magus_legs",
+       "spellbladenext:magus_feet"
+      ],
+      "qtd": 4
+     },
+     "dica": "São capuz, túnica, calça e botas. Confira se não sobrou repetida."
+    },
+    {
+     "id": "onisciencia",
+     "titulo": "Escolha uma Onisciência equilibrada",
+     "texto": "A Onisciência Cristalizada passa dano físico para magia. Para você, o bom é ter pelo menos 10% em cada um dos três elementos, não 30% em um só.",
+     "itens": [
+      "spellbladenext:omni",
+      "spellbladenext:thread",
+      "minecraft:totem_of_undying"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:omni"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "supernova",
+     "titulo": "Forje Supernova",
+     "texto": "Núcleo Fundido, Forja Estelar Mítica e Essência da Glória, que vem do Ícone Caído ou de Alm. Tem magias próprias de arcano, gelo e fogo.",
+     "itens": [
+      "prominent:supernova",
+      "prominent:molten_core",
+      "spellbladenext:starforge",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:supernova"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Tempestade, troca e estrela",
+     "texto": "Junte 3 cargas do livro, use Tempestade de Ecos e troque na hora para a Forja Estelar para usar a magia dela. Depois Supernova. A velocidade da troca é o segredo.",
+     "itens": [
+      "spellbladenext:runic_echoes_spell_book",
+      "spellbladenext:starforge",
+      "prominent:supernova"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "wizards:staff_wizard",
+     "como": "Alm: 3 ouros. Poder 4 nos três elementos."
+    },
+    {
+     "item": "spellbladenext:arcane_blade",
+     "como": "Espada de ouro, 2 ouros, 1 diamante e 1 ametista."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "spellbladenext:crystal_cutlass",
+     "como": "Runa arcana + Spellblade + Brilho Rúnico. Faça duas."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "simplyswords:arcanethyst",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em bloco de ametista."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "simplyswords:tempest",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em bloco de coral de fogo."
+    }
+   ]
+  },
+  {
+   "fase": "Oceano de Vidro",
+   "itens": [
+    {
+     "item": "spellbladenext:starforge",
+     "como": "Vem de Magus, nível 50. 9 de dano e +4 em cada elemento. Consiga duas."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:supernova",
+     "como": "Núcleo Fundido + Forja Estelar + Essência da Glória."
+    },
+    {
+     "item": "prominent:ekavar_staff",
+     "como": "Alternativa: Núcleo + Cajado de Mago + Glória, com infusão Singularidade."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "wizards:arcane_robe_chest",
+     "como": "Alm: conjunto por 24 ouros."
+    }
+   ]
+  },
+  {
+   "fase": "Reforço barato",
+   "itens": [
+    {
+     "item": "spellbladenext:frozen_head",
+     "como": "5 lãs pretas, 1 ametista e 2 couros."
+    }
+   ]
+  },
+  {
+   "fase": "Netherita",
+   "itens": [
+    {
+     "item": "wizards:netherite_arcane_robe_chest",
+     "como": "Peça arcana + modelo + 1 netherita."
+    }
+   ]
+  },
+  {
+   "fase": "Oceano de Vidro",
+   "itens": [
+    {
+     "item": "spellbladenext:magus_chest",
+     "como": "Vença Magus. Ou 8 Fios da Esperança."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Celestial Weaver's",
+   "itens": [
+    {
+     "item": "spellbladenext:magus_head",
+     "como": "Forja: peça do Magus, ametista abissal, placa de Thallasio, Cinzas das Estrelas e Núcleo Vazio."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Ecos Rúnicos e Colapso",
+   "item": "spellbladenext:runic_echoes_spell_book",
+   "texto": "Passiva: ganha 1 acúmulo a cada 4 segundos, e a próxima magia repete uma vez por acúmulo. Ativa: marca um inimigo, que sofre dano após 2 segundos."
+  },
+  {
+   "nome": "Tempestade de Ecos",
+   "item": "spellbladenext:runic_echoes_spell_book",
+   "texto": "Um vórtice que persegue o alvo. Use com os acúmulos cheios."
+  },
+  {
+   "nome": "Raio Reverberante",
+   "item": "spellbladenext:runic_echoes_spell_book",
+   "texto": "Acerta todos em linha reta. Para quem está longe."
+  },
+  {
+   "nome": "Queda Estelar",
+   "item": "spellbladenext:runic_echoes_spell_book",
+   "texto": "Quatro meteoros pequenos de ametista na área que você mira."
+  },
+  {
+   "nome": "Explosão de Ametista",
+   "item": "spellbladenext:arcane_battlemage_spell_book",
+   "texto": "Das Técnicas Arcanas. Seu dano principal antes dos Ecos."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Conhecimento Enigmático",
+   "texto": "Primeiro ponto. Caminho mais curto até o destino."
+  },
+  {
+   "titulo": "Poder Arcano",
+   "texto": "Só arcano até o destino."
+  },
+  {
+   "titulo": "Conhecimento das Runas e Estrelas",
+   "texto": "Destino: +3 de poder astral, +8% de chance e +15% de dano crítico. Perto do nível 19."
+  },
+  {
+   "titulo": "Poder de Fogo",
+   "texto": "Segundo elemento a completar."
+  },
+  {
+   "titulo": "Poder de Gelo",
+   "texto": "Terceiro elemento."
+  },
+  {
+   "titulo": "Pensamento Crítico",
+   "texto": "Passiva entre arcano e gelo."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Por último. A Onisciência transforma em magia."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/astral-spellblade.md",
+  "player-builds/builds/build-invoker-of-elemental-echoes.md",
+  "player-builds/builds/build-nere-stella-herald-of-the-cosmic-tornado.md",
+  "game-mechanics/primordial-armor/primordial-astral-mage.md",
+  "game-mechanics/artifacts/supernova.md",
+  "game-mechanics/artifacts/ekavar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

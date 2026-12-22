@@ -1,0 +1,573 @@
+{
+ "id": "astral_mage",
+ "nome": "Mago Astral",
+ "nome_en": "Astral Mage",
+ "grupo": "magia",
+ "icone": "invoke:invoker_spell_book",
+ "dificuldade": 3,
+ "ordem": 11,
+ "resumo": "Mistura fogo, gelo e arcano em dezenas de magias.",
+ "como_joga": "Você guarda três runas de elementos e as funde em uma única magia, que muda conforme a combinação. São dezenas de efeitos para descobrir. No começo é um mago comum e fica atrás dos especialistas; no fim, tem resposta para qualquer inimigo. Escolha se gosta de estudar e testar.",
+ "fortes": [
+  "Resposta para todo tipo de inimigo",
+  "Mais de 30 magias em um livro",
+  "Quebra a barreira do Magus fácil"
+ ],
+ "fracos": [
+  "Começo mais fraco que os outros magos",
+  "Muita coisa para decorar",
+  "Armadura vem de um chefe nível 50"
+ ],
+ "atributos": [
+  "Poder arcano, de fogo e de gelo",
+  "Poder astral",
+  "Chance crítica mágica"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Três elementos, um passo por vez",
+   "intro": "O mago astral usa arcano, fogo e gelo juntos. Isso só funciona mais tarde. No início, jogue como um mago comum e vá juntando os três tomos.",
+   "passos": [
+    {
+     "id": "varinha",
+     "titulo": "Faça a Varinha de Novato",
+     "texto": "1 carvão e 1 graveto. Serve para as primeiras noites e não prende você a nenhum elemento.",
+     "itens": [
+      "wizards:wand_novice",
+      "minecraft:coal"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wand_novice",
+       "wizards:wand_arcane",
+       "wizards:wand_fire",
+       "wizards:wand_frost",
+       "wizards:staff_wizard"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "cajado_mago",
+     "titulo": "Compre o Cajado de Mago",
+     "texto": "3 ouros com Alm. O Cajado de Mago dá poder aos três elementos ao mesmo tempo, por isso é seu melhor amigo no começo. Guarde-o: ele serve até como base do artefato.",
+     "itens": [
+      "wizards:staff_wizard"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_wizard"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Escolha um elemento para começar",
+     "texto": "Na tecla N, comece por Conhecimento Enigmático e só siga Poder Arcano até o destino. Espalhar pontos cedo deixa você fraco em tudo. A mistura vem depois.",
+     "itens": [
+      "wizards:staff_wizard"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "roupa",
+     "titulo": "Vista a roupa de mago comum",
+     "texto": "16 ouros com Alm, ou lã e lápis-lazúli na bancada. Dá um pouco de poder dos três elementos. As vestes de um só elemento parecem melhores, mas valem só para um terço das suas magias.",
+     "itens": [
+      "wizards:wizard_robe_chest",
+      "wizards:wizard_robe_head",
+      "wizards:wizard_robe_legs",
+      "wizards:wizard_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wizard_robe_chest",
+       "spellbladenext:magus_chest",
+       "wizards:arcane_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Tomo do Arcano",
+     "texto": "Comece pelo Tomo do Arcano e aprenda Mísseis Arcanos. Você vai criar os outros dois tomos logo depois, na mesma mesa.",
+     "itens": [
+      "wizards:arcane_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:arcane_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Mesa de magias: 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "tomos",
+     "titulo": "Crie os tomos de Fogo e Gelo",
+     "texto": "Um livro comum e níveis para cada um. Não precisa aprender todas as magias: Tomo do Fogo e Tomo do Gelo são ingredientes do seu livro definitivo.",
+     "itens": [
+      "wizards:fire_spell_book",
+      "wizards:frost_spell_book"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:fire_spell_book",
+       "wizards:frost_spell_book"
+      ],
+      "qtd": 2
+     },
+     "dica": "Aprenda Nova de Gelo no terceiro tomo. Ela salva vidas."
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Runas que viram um livro só",
+   "intro": "Agora você junta os três tomos em um só livro. O material vem do Nether e do fundo do mar.",
+   "passos": [
+    {
+     "id": "chapeu",
+     "titulo": "Faça o Chapéu do Caçador de Magos",
+     "texto": "5 lãs pretas, 1 ametista e 2 couros. Para você o Chapéu do Caçador de Magos vale em dobro, porque o poder mágico dele serve aos três elementos.",
+     "itens": [
+      "spellbladenext:frozen_head",
+      "minecraft:black_wool"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frozen_head",
+       "spellbladenext:magus_head"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "É a porta para as lojas boas de Vaaz. Siga a Bússola de Moonstone no Nether e lute com Mísseis de longe e Nova de Gelo quando ele chegar perto.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:boss_compass",
+      "soulsweapons:withered_demon_heart"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "lingotes",
+     "titulo": "Prepare 3 lingotes rúnicos",
+     "texto": "Lingote de Brilho Rúnico usa ametista, bloco de ouro e runa arcana. Lingote de Chama Rúnica usa pó de blaze, bloco de cobre e runa de fogo. Lingote de Gelo Rúnico usa prismarinho, bloco de ferro e runa de gelo.",
+     "itens": [
+      "spellbladenext:runegleam_ingot",
+      "spellbladenext:runeblaze_ingot",
+      "spellbladenext:runefrost_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:runegleam_ingot",
+       "spellbladenext:runeblaze_ingot",
+       "spellbladenext:runefrost_ingot"
+      ],
+      "qtd": 3
+     }
+    },
+    {
+     "id": "invocacoes",
+     "titulo": "Faça as Invocações Astrais",
+     "texto": "Junte os três tomos e os três lingotes rúnicos na bancada. Confira a posição de cada um no guia de receitas. O livro Invocações Astrais é o centro da classe.",
+     "itens": [
+      "invoke:invoker_spell_book",
+      "spellbladenext:runegleam_ingot",
+      "spellbladenext:runeblaze_ingot",
+      "spellbladenext:runefrost_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "invoke:invoker_spell_book"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "combinar",
+     "titulo": "Aprenda a combinar três runas",
+     "texto": "Rah ataca com fogo, Heo com gelo e Gon com arcano, e cada um guarda uma runa. Invocação Astral gasta as três e solta outra magia. A ordem também conta. Escolha 3 combinações, treine num mob fraco e esqueça o resto por enquanto.",
+     "itens": [
+      "invoke:invoker_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "A lista tem mais de 30 magias. Ninguém decora tudo no primeiro dia."
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Nobreza do Magus",
+   "intro": "O conjunto do Magus é o único com os três poderes. Ele vem de um chefe do Oceano de Vidro.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Conhecimento das Runas e Estrelas",
+     "texto": "Perto do nível 19 pelo lado arcano. +3 de poder astral, que vale para os três elementos, +8% de chance e +15% de dano crítico. Só agora abra Poder de Fogo e Poder de Gelo.",
+     "itens": [
+      "wizards:staff_wizard"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "elementos_cajado",
+     "titulo": "Use um cajado de três elementos",
+     "texto": "Mantenha o Cajado de Mago Mítico ou procure a Tempest, que dá fogo e gelo juntos. Remanescente Contido num bloco de coral de fogo, ou 8 tábuas e 2 estrelas do Nether.",
+     "itens": [
+      "simplyswords:tempest",
+      "wizards:staff_wizard",
+      "simplyswords:contained_remnant"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "simplyswords:tempest",
+       "wizards:staff_wizard"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "perola",
+     "titulo": "Prepare a luta contra Magus",
+     "texto": "Magus é nível 50 e só aparece no Oceano de Vidro, chamado com uma Pérola Prismática. Deixe esta luta para depois do Olho do Vazio, no capítulo 3 das missões.",
+     "itens": [
+      "spellbladenext:magus_chest"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Coloque um Waystone no Oceano de Vidro antes de chamar."
+    },
+    {
+     "id": "magus",
+     "titulo": "Vença Magus e pegue uma peça",
+     "texto": "A barreira dele muda de cor. Ataque com o mesmo elemento da cor para quebrá-la: você é a única classe com os três na mão. Cada vitória dá 1 peça do conjunto.",
+     "itens": [
+      "spellbladenext:magus_chest",
+      "spellbladenext:magus_head",
+      "spellbladenext:magus_legs",
+      "spellbladenext:magus_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:magus_chest",
+       "spellbladenext:magus_head",
+       "spellbladenext:magus_legs",
+       "spellbladenext:magus_feet"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "conjunto",
+     "titulo": "Complete o conjunto do Magus",
+     "texto": "Peça repetida? Corte com uma tesoura para virar Fio da Esperança. Com os fios você faz a peça que falta: 5 para o capuz, 8 para a túnica, 7 para a calça e 4 para as botas.",
+     "itens": [
+      "spellbladenext:magus_chest",
+      "spellbladenext:magus_head",
+      "spellbladenext:magus_legs",
+      "spellbladenext:magus_feet",
+      "spellbladenext:thread"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:magus_chest",
+       "spellbladenext:magus_head",
+       "spellbladenext:magus_legs",
+       "spellbladenext:magus_feet"
+      ],
+      "qtd": 4
+     },
+     "dica": "O passo termina com as 4 peças diferentes ou repetidas. Confira se tem todas."
+    },
+    {
+     "id": "onisciencia",
+     "titulo": "Ganhe uma Onisciência Cristalizada",
+     "texto": "A Onisciência Cristalizada dá poder aos três elementos. Faça com 3 Fios da Esperança e 1 totem da imortalidade. Só guarde os que têm pelo menos 10% de cada elemento.",
+     "itens": [
+      "spellbladenext:omni",
+      "spellbladenext:thread",
+      "minecraft:totem_of_undying"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:omni"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A Singularidade",
+   "intro": "Ekavar tem uma infusão só para você. Ela é um pouco menor que as outras, mas vale para tudo.",
+   "passos": [
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "Chame o Ícone Caído com a Essência do Crepúsculo no Altar da Lua e pegue o prêmio da missão. Combinações de gelo ajudam a manter distância.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "ekavar",
+     "titulo": "Forje Ekavar com o Cajado de Mago",
+     "texto": "Núcleo Fundido, Cajado de Mago e Essência da Glória na mesa de ferraria. Reforje o cajado com galena até Mítico antes. Sim, aquele cajado de 3 ouros serve.",
+     "itens": [
+      "prominent:ekavar_staff",
+      "prominent:molten_core",
+      "wizards:staff_wizard",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:ekavar_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "infusao",
+     "titulo": "Escolha Singularidade na árvore",
+     "texto": "Dá 20% de poder nos três elementos. As outras dão mais, mas em um só. Na aba do Núcleo, siga os nós até ela.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Monte seu próprio trio de magias",
+     "texto": "Uma combinação para grupo, uma para chefe e uma para fugir. Guarde as três runas antes de a luta começar, assim a primeira Invocação sai na hora.",
+     "itens": [
+      "invoke:invoker_spell_book",
+      "prominent:ekavar_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "wizards:wand_novice",
+     "como": "1 carvão e 1 graveto. Poder 3."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz",
+   "itens": [
+    {
+     "item": "wizards:staff_wizard",
+     "como": "Alm: 3 ouros. Ou 1 quartzo e 2 gravetos. Poder 4 nos três elementos."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "wizards:staff_netherite_arcane",
+     "como": "Se ficou só no arcano por enquanto. Poder 6."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "simplyswords:tempest",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em bloco de coral de fogo."
+    }
+   ]
+  },
+  {
+   "fase": "Oceano de Vidro",
+   "itens": [
+    {
+     "item": "spellbladenext:starforge",
+     "como": "Arma do Magus. +4 em cada elemento."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:ekavar_staff",
+     "como": "Núcleo Fundido + Cajado de Mago + Glória. Infusão Singularidade."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "wizards:wizard_robe_chest",
+     "como": "Alm: conjunto por 16 ouros. Poder dos três elementos."
+    }
+   ]
+  },
+  {
+   "fase": "Reforço barato",
+   "itens": [
+    {
+     "item": "spellbladenext:frozen_head",
+     "como": "5 lãs pretas, 1 ametista e 2 couros."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do Olho",
+   "itens": [
+    {
+     "item": "spellbladenext:magus_chest",
+     "como": "Vença Magus. Ou 8 Fios da Esperança."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Celestial Weaver's",
+   "itens": [
+    {
+     "item": "spellbladenext:magus_head",
+     "como": "Forja: peça do Magus, ametista abissal, placa de Thallasio, Cinzas das Estrelas e Núcleo Vazio."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Mísseis Arcanos",
+   "item": "wizards:arcane_spell_book",
+   "texto": "Sua magia principal até fazer as Invocações Astrais."
+  },
+  {
+   "nome": "Nova de Gelo",
+   "item": "wizards:frost_spell_book",
+   "texto": "Congela em volta. Aprenda cedo para sobreviver."
+  },
+  {
+   "nome": "Rah, Heo e Gon",
+   "item": "invoke:invoker_spell_book",
+   "texto": "Ataques de fogo, gelo e arcano. Cada um guarda uma runa e aumenta seu poder naquele elemento, até 3 vezes."
+  },
+  {
+   "nome": "Invocação Astral",
+   "item": "invoke:invoker_spell_book",
+   "texto": "Gasta as runas e lança a magia da combinação. As runas e a ordem delas decidem o efeito."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Conhecimento Enigmático",
+   "texto": "Primeiro ponto. O lado arcano chega ao destino mais cedo."
+  },
+  {
+   "titulo": "Poder Arcano",
+   "texto": "Só arcano até o destino. Não divida pontos antes disso."
+  },
+  {
+   "titulo": "Conhecimento das Runas e Estrelas",
+   "texto": "Destino: +3 de poder astral, +8% de chance e +15% de dano crítico. Perto do nível 19."
+  },
+  {
+   "titulo": "Poder de Fogo",
+   "texto": "Depois do destino. Dá também chance crítica."
+  },
+  {
+   "titulo": "Poder de Gelo",
+   "texto": "Junto com fogo. Dá também velocidade de magia."
+  },
+  {
+   "titulo": "Pensamento Crítico",
+   "texto": "Passiva entre arcano e gelo. Fica no seu caminho."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/astral-mage.md",
+  "player-builds/builds/build-horizon-of-singularity-grand-archinvoker.md",
+  "game-mechanics/primordial-armor/primordial-astral-mage.md",
+  "game-mechanics/artifacts/ekavar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

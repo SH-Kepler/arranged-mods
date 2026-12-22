@@ -1,10 +1,10 @@
 {
  "format": 2,
  "app": {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "download": "https://sh-kepler.github.io/arranged-mods/",
-  "exe": "https://github.com/SH-Kepler/arranged-mods/releases/download/v1.0.6/ArrangedMods.exe",
-  "sha512": "5523643c85fb833a8ecfb82458afbe33432c88443d56e3a123263bd62846a07678a58ee05e605c3492b33c32450d57850ae15f64c196ce2b157c4be343d70774"
+  "exe": "https://github.com/SH-Kepler/arranged-mods/releases/download/v1.0.7/ArrangedMods.exe",
+  "sha512": "fb8cc07647461c1d16fb93e582c4b6127db439a73f93391ba477d0a16c78aa700af03c05f9c9cc05f4b2967a63dcb58bd77801467296c4ade84384e844ee2d62"
  },
  "packs": [
   {
@@ -829,13 +829,13 @@
     {
      "id": "traducao-geral",
      "nome": "Tradução PT-BR (todo o resto dos mods)",
-     "descricao": "Tradução do restante dos mods (23.323 frases): blocos decorativos (Chipped, Stoneworks), trens (Steam Rails), mapas (Xaero), proteção de terreno, máquinas (Create, Tech Reborn, Modern Industrialization), Botania, estruturas, interface das missões etc. Ficaram de fora só as telas de configuração e o editor de menus (FancyMenu). Nomes de blocos repetitivos foram montados com regras e podem soar literais em alguns casos.",
+     "descricao": "Tradução do restante dos mods (24.603 frases, com a árvore de talentos): blocos decorativos (Chipped, Stoneworks), trens (Steam Rails), mapas (Xaero), proteção de terreno, máquinas (Create, Tech Reborn, Modern Industrialization), Botania, estruturas, interface das missões etc. Ficaram de fora só as telas de configuração e o editor de menus (FancyMenu). Nomes de blocos repetitivos foram montados com regras e podem soar literais em alguns casos.",
      "ativo": true,
-     "versao": 1,
+     "versao": 2,
      "pacote": "Arranged-Traducao-Geral",
      "zip": {
       "url": "https://sh-kepler.github.io/arranged-mods/ajustes/prominence-traducao-geral.zip",
-      "sha512": "5cf9554db48298e047145424480e6737503aa16c90b20b3e932512f422df8b50d5b8f75e8689f1e3fecdb3891f9ae8d703f256b30485a6757a3332030af0773b"
+      "sha512": "b848dbff31182fb79f010cb6f206f8d489a1b8896b7fcb7ed342bea34ef4435d2444c63987a928856e3c2d47c0728caedf4addf4a4d080712a7f0faea168d0ae"
      }
     },
     {
@@ -848,6 +848,17 @@
      "zip": {
       "url": "https://sh-kepler.github.io/arranged-mods/ajustes/prominence-traducao-livros.zip",
       "sha512": "7aa3c7c8d5bafc4caaad312a3165294a5fa896367c82b2b08349e6eb06aceae3bdbdc2d07ee89a13ba821d8e3eb2fcbd8bbff1115212471e9cd97d64231e3403"
+     }
+    },
+    {
+     "id": "guia",
+     "nome": "Guia do grupo (escolha de classe e caminho passo a passo)",
+     "descricao": "Mod nosso, só no lado do jogador (tecla L). A pessoa escolhe a classe e o guia mostra o caminho dela: etapas, árvore de armas, armaduras, magias e talentos. O código fica em mod-guia/ e o conteúdo em mod-guia/resources/assets/arranged_guide/guia/.",
+     "ativo": true,
+     "versao": 1,
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/prominence-guia.zip",
+      "sha512": "dc0a61db41a0a8067c4269f329b1e7373e789c6308f4c200b2e90e358edfd3e4c617f617f3c17039153d95a379c511c336ff5d5bce4cabf15a611df5a4b5edab"
      }
     }
    ]

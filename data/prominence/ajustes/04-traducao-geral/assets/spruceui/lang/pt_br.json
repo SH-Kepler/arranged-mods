@@ -1,0 +1,11 @@
+{
+ "spruceui.reset": "Redefinir",
+ "spruceui.gui.unbind": "Desvincular",
+ "spruceui.narrator.separator": "Separador de %s",
+ "spruceui.narration.toggle_switch": "Alternador: %s, com estado %s",
+ "spruceui.options.generic.fancy": "Bonito",
+ "spruceui.options.generic.fast": "Rápido",
+ "spruceui.options.generic.fastest": "Mais Rápido",
+ "spruceui.options.generic.simple": "Simples",
+ "spruceui.widget.separator": "Separador"
+}

@@ -1,0 +1,609 @@
+{
+ "id": "frost_mage",
+ "nome": "Mago de Gelo",
+ "nome_en": "Frost Mage",
+ "grupo": "magia",
+ "icone": "wizards:staff_frost",
+ "dificuldade": 1,
+ "ordem": 10,
+ "resumo": "Congela a arena inteira e fica quase intocável.",
+ "como_joga": "Você decide quem anda e quem fica parado. A Nova congela, a Nevasca machuca todos na área e o Escudo de Gelo segura os golpes mais fortes. É o mago mais seguro para aprender. Mata um pouco mais devagar no começo, mas quase nunca é pego.",
+ "fortes": [
+  "Controle total de grupos",
+  "Escudo muito forte",
+  "Cajado bom já no primeiro dia"
+ ],
+ "fracos": [
+  "Dano demora a crescer",
+  "Destino longe na árvore",
+  "Alguns chefes não congelam"
+ ],
+ "atributos": [
+  "Poder de gelo",
+  "Velocidade de magia",
+  "Chance crítica mágica"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Bola de neve vira varinha",
+   "intro": "O mago de gelo começa num bioma nevado. Ele segura os inimigos no lugar e quase não apanha quando joga bem.",
+   "passos": [
+    {
+     "id": "varinha",
+     "titulo": "Faça a Varinha de Gelo",
+     "texto": "1 bola de neve e 1 ferro. Vá a um bioma com neve e use uma pá para juntar 16 bolas. Se a neve estiver longe, comece com a Varinha de Novato: 1 carvão e 1 graveto.",
+     "itens": [
+      "wizards:wand_frost",
+      "wizards:wand_novice",
+      "minecraft:snowball"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:wand_frost",
+       "wizards:wand_novice",
+       "wizards:staff_frost"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Comece por Conhecimento Congelado",
+     "texto": "Na tecla N, abra por ele e gaste os próximos 3 pontos em Poder de Gelo. Cada nó dá 3% de poder de gelo e 1% de velocidade de magia.",
+     "itens": [
+      "wizards:wand_frost"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "robe",
+     "titulo": "Vista as Vestes de Gelo",
+     "texto": "Alm vende o conjunto por 24 ouros. Fabricar pede fragmento de prismarinho, de templos no mar. Outro jeito: transforme a roupa de mago com lã branca e bola de neve na mesa de ferraria.",
+     "itens": [
+      "wizards:frost_robe_chest",
+      "wizards:frost_robe_head",
+      "wizards:frost_robe_legs",
+      "wizards:frost_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:frost_robe_chest",
+       "wizards:netherite_frost_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Tomo do Gelo",
+     "texto": "Crie o Tomo do Gelo na mesa de magias. Aprenda Raio Gélido, seu tiro básico, que deixa o alvo lento e dá tempo de recuar.",
+     "itens": [
+      "wizards:frost_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:frost_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "A mesa custa 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "cajado_mago",
+     "titulo": "Compre o Cajado de Mago",
+     "texto": "3 ouros com Alm. O Cajado de Mago tem 4 de poder e vira Cajado de Gelo na mesa de ferraria com 1 ferro e 1 bola de neve. É o caminho mais barato de todos os magos.",
+     "itens": [
+      "wizards:staff_wizard",
+      "wizards:staff_frost"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_wizard",
+       "wizards:staff_frost",
+       "wizards:staff_netherite_frost"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "cajado",
+     "titulo": "Transforme em Cajado de Gelo",
+     "texto": "Mesa de ferraria: 1 ferro, o Cajado de Mago e 1 bola de neve. Passa a 5 de poder, todo no seu elemento. Você já pode fazer isso no primeiro dia.",
+     "itens": [
+      "wizards:staff_frost",
+      "minecraft:iron_ingot",
+      "minecraft:snowball"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_frost",
+       "wizards:staff_netherite_frost",
+       "wizards:staff_smaragdant_frost"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "reforja",
+     "titulo": "Reforje o cajado e a parte de cima",
+     "texto": "Com Pedaço de Calcário, procure poder mágico com velocidade de magia. Magias mais rápidas deixam seu escudo disponível mais vezes.",
+     "itens": [
+      "tiered:limestone_chunk",
+      "wizards:staff_frost"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "Congele tudo, depois a nevasca",
+   "intro": "O combo do gelo é prender primeiro e machucar depois. Aprendido isso, o primeiro chefe fica tranquilo.",
+   "passos": [
+    {
+     "id": "nova",
+     "titulo": "Aprenda Nova de Gelo e Nevasca",
+     "texto": "A Nova congela todos ao seu redor. A Nevasca cobre uma área com dano contínuo e lentidão. Use nessa ordem: preso no gelo, ninguém sai da nevasca.",
+     "itens": [
+      "wizards:frost_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "escudo",
+     "titulo": "Aprenda Escudo de Gelo",
+     "texto": "Enquanto dura, você quase não leva dano. Decore o tempo de recarga: um bom mago de gelo sempre tem o escudo pronto para o golpe mais forte do chefe.",
+     "itens": [
+      "wizards:frost_spell_book"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chapeu",
+     "titulo": "Faça o Chapéu do Caçador de Magos",
+     "texto": "5 lãs pretas, 1 ametista e 2 couros. Use o Chapéu do Caçador de Magos com as três peças de gelo até ter netherita.",
+     "itens": [
+      "spellbladenext:frozen_head",
+      "minecraft:black_wool"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frozen_head",
+       "wizards:netherite_frost_robe_head"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "O Nether não protege ninguém do gelo. Use a Bússola de Moonstone, comece com Nevasca e guarde o Escudo para a investida dele. Leve poção de resistência ao fogo.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     },
+     "dica": "Água não existe no Nether, mas suas magias funcionam normalmente."
+    },
+    {
+     "id": "orbe",
+     "titulo": "Faça um Orbe Gélido",
+     "texto": "4 vidros, 2 fragmentos de prismarinho, 2 cristais de prismarinho e 1 quartzo. Alm vende cristais por 2 ouros depois do primeiro chefe. Mais poder de gelo sem trocar de arma.",
+     "itens": [
+      "spellbladenext:frost_orb",
+      "minecraft:prismarine_crystals",
+      "minecraft:quartz"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:frost_orb"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "cajado_netherita",
+     "titulo": "Leve o cajado à netherita",
+     "texto": "Modelo, Cajado de Gelo e 1 barra: 6 de poder. É também o ponto de partida do cajado de Smaragdant, no End.",
+     "itens": [
+      "wizards:staff_netherite_frost",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_netherite_frost",
+       "wizards:staff_smaragdant_frost"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Esmeraldas do End, frio absoluto",
+   "intro": "O destino do gelo é o mais distante da árvore. Enquanto não chega nele, procure cristais verdes no End.",
+   "passos": [
+    {
+     "id": "smaragdant",
+     "titulo": "Junte 2 cristais de Esmaragdante",
+     "texto": "São os Fragmentos de cristal de Esmaragdante, cristais verdes do End. Quebre os cristais grandes nas cavernas e ilhas. Pegue também material para aeternium.",
+     "itens": [
+      "betterend:smaragdant_crystal_shard",
+      "betterend:smaragdant_crystal"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "betterend:smaragdant_crystal_shard"
+      ],
+      "qtd": 2
+     }
+    },
+    {
+     "id": "cajado_smaragdant",
+     "titulo": "Faça o Cajado de Smaragdant",
+     "texto": "1 cristal de prismarinho, 2 cristais de Esmaragdante e 2 Barras de Aeternio. 7 de poder. É o melhor cajado de gelo e a base do artefato.",
+     "itens": [
+      "wizards:staff_smaragdant_frost",
+      "betterend:aeternium_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:staff_smaragdant_frost"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "destino",
+     "titulo": "Pegue Arquimago do Gelo",
+     "texto": "Chega por volta do nível 23. +6 de poder de gelo, +5% de chance e +20% de dano crítico. Falta crítico? Alguns nós de Poder de Fogo dão chance crítica a caminho.",
+     "itens": [
+      "wizards:staff_smaragdant_frost"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "icewhisper",
+     "titulo": "Tente conseguir a Icewhisper",
+     "texto": "A Icewhisper dá +4 de poder de gelo. Remanescente Contido num bloco de neve, ou 8 tábuas rúnicas e 2 estrelas do Nether. Ela substitui o cajado se você gosta de lutar perto.",
+     "itens": [
+      "simplyswords:icewhisper",
+      "simplyswords:frostfall",
+      "simplyswords:contained_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Opcional."
+    },
+    {
+     "id": "robe_netherita",
+     "titulo": "Vista as Vestes de Gelo de netherita",
+     "texto": "1 netherita e o modelo por peça. 30% de poder de gelo em cada. O conjunto é parte da armadura primordial.",
+     "itens": [
+      "wizards:netherite_frost_robe_chest",
+      "wizards:netherite_frost_robe_head",
+      "wizards:netherite_frost_robe_legs",
+      "wizards:netherite_frost_robe_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "wizards:netherite_frost_robe_chest"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache a Pedra do Gelo Eterno",
+     "texto": "Pedra do Gelo Eterno e Fragmento Glacial saem dos baús das cidades do End. A primeira conclui o passo; o ideal são dois anéis e o colar. Antes disso, joias de tanzanita quebram o galho.",
+     "itens": [
+      "jewelry:unique_frost_ring",
+      "jewelry:unique_frost_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_frost_ring",
+       "jewelry:unique_frost_necklace"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "O inverno de Khaz'el",
+   "intro": "Ekavar com infusão de gelo fecha a classe. Você congela a arena e anda protegido no meio dela.",
+   "passos": [
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "Chame o Ícone Caído com a Essência do Crepúsculo no Altar da Lua. Escudo de Gelo logo no início da segunda fase salva sua vida.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Alm vende por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "ekavar",
+     "titulo": "Forje Ekavar com o cajado verde",
+     "texto": "Núcleo Fundido, Cajado de Gelo de Smaragdant e Essência da Glória. Reforje o cajado com galena até Mítico antes de forjar.",
+     "itens": [
+      "prominent:ekavar_staff",
+      "prominent:molten_core",
+      "wizards:staff_smaragdant_frost",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:ekavar_staff"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "infusao",
+     "titulo": "Escolha Khaz'el na árvore",
+     "texto": "É a infusão de gelo de Ekavar. Na aba do Núcleo, gaste resquícios até chegar nela e depois nos nós de poder e velocidade.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "refazer",
+     "titulo": "Refaça seus talentos perto do nível 33",
+     "texto": "Com pontos de sobra vale redistribuir: mantenha gelo e destino, e pegue os nós de fogo que dão chance crítica. S'kellak vende o item que limpa a árvore.",
+     "itens": [
+      "prominent:ekavar_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Congele, cubra, proteja",
+     "texto": "Nova de Gelo (alvo congelado sofre mais com gelo), Nevasca por cima, Escudo quando o inimigo reagir e Raio Gélido até tudo recarregar. Se o escudo não estiver pronto, afaste-se.",
+     "itens": [
+      "wizards:frost_spell_book",
+      "prominent:ekavar_staff"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "wizards:wand_frost",
+     "como": "1 bola de neve e 1 ferro."
+    },
+    {
+     "item": "wizards:wand_novice",
+     "como": "1 carvão e 1 graveto. Poder 3."
+    }
+   ]
+  },
+  {
+   "fase": "Vaaz",
+   "itens": [
+    {
+     "item": "wizards:staff_wizard",
+     "como": "Alm: 3 ouros. Poder 4."
+    },
+    {
+     "item": "wizards:staff_frost",
+     "como": "Cajado de Mago + 1 ferro + 1 bola de neve na ferraria. Poder 5."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "wizards:staff_netherite_frost",
+     "como": "Modelo + Cajado de Gelo + netherita. Poder 6."
+    }
+   ]
+  },
+  {
+   "fase": "End",
+   "itens": [
+    {
+     "item": "wizards:staff_smaragdant_frost",
+     "como": "1 cristal de prismarinho, 2 de Esmaragdante e 2 aeternium. Poder 7."
+    }
+   ]
+  },
+  {
+   "fase": "Armas únicas",
+   "itens": [
+    {
+     "item": "simplyswords:frostfall",
+     "como": "Mestre das runas após o 1º chefe: 8 tábuas e 1 netherita. Ou Remanescente Contido em gelo."
+    },
+    {
+     "item": "simplyswords:icewhisper",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em bloco de neve."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:ekavar_staff",
+     "como": "Núcleo Fundido + Cajado de Smaragdant + Glória. Infusão Khaz'el."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "wizards:frost_robe_chest",
+     "como": "Alm: conjunto por 24 ouros. 25% de poder de gelo por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Reforço barato",
+   "itens": [
+    {
+     "item": "spellbladenext:frozen_head",
+     "como": "5 lãs pretas, 1 ametista e 2 couros."
+    }
+   ]
+  },
+  {
+   "fase": "Netherita",
+   "itens": [
+    {
+     "item": "wizards:netherite_frost_robe_chest",
+     "como": "Peça de gelo + modelo + 1 netherita. 30% por peça."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Elder Cryomancer's",
+   "itens": [
+    {
+     "item": "wizards:netherite_frost_robe_head",
+     "como": "Forja: veste de gelo de netherita, alma branca, placa de Thallasio, placa gélida e Núcleo Gelo."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Raio Gélido",
+   "item": "wizards:frost_spell_book",
+   "texto": "Tiro básico que deixa lento. Use enquanto as outras recarregam."
+  },
+  {
+   "nome": "Nova de Gelo",
+   "item": "wizards:frost_spell_book",
+   "texto": "Congela quem está em volta. Alvo congelado fica fraco contra gelo: emende a Nevasca."
+  },
+  {
+   "nome": "Nevasca",
+   "item": "wizards:frost_spell_book",
+   "texto": "Chuva de gelo em área com lentidão. Maior dano do livro."
+  },
+  {
+   "nome": "Escudo de Gelo",
+   "item": "wizards:frost_spell_book",
+   "texto": "Protege de golpes, projéteis e fogo por alguns segundos, mas deixa você lento."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Conhecimento Congelado",
+   "texto": "Primeiro ponto: poder de gelo."
+  },
+  {
+   "titulo": "Poder de Gelo",
+   "texto": "Caminho inteiro até o destino. 3% de poder e 1% de velocidade."
+  },
+  {
+   "titulo": "Pensamento Crítico",
+   "texto": "Passiva entre gelo e arcano. Pegue no caminho."
+  },
+  {
+   "titulo": "Arquimago do Gelo",
+   "texto": "Destino: +6 de gelo, +5% de chance e +20% de dano crítico. Perto do nível 23."
+  },
+  {
+   "titulo": "Poder de Fogo",
+   "texto": "Alguns nós de fogo dão a chance crítica que falta ao gelo."
+  },
+  {
+   "titulo": "Cataclismo",
+   "texto": "Habilidade ativa em área junto do destino."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/frost-mage.md",
+  "player-builds/builds/build-white-dwarfs-heartbeat.md",
+  "game-mechanics/primordial-armor/primordial-frost-mage.md",
+  "game-mechanics/artifacts/ekavar.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

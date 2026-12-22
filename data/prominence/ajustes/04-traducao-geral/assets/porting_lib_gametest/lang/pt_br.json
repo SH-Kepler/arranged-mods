@@ -1,0 +1,15 @@
+{
+ "item.porting_lib.area_selector": "Seletor de Área",
+ "area_selector.tooltip.no_selection": "Nenhuma área selecionada no momento.",
+ "area_selector.tooltip.partial_selection": "Primeira posição: %s",
+ "area_selector.tooltip.complete_selection": "Seleção: %s até %s",
+ "area_selector.use.feedback.requires_op": "Este item requer permissões de operador.",
+ "area_selector.use.feedback.success_first": "Primeira posição selecionada com sucesso.",
+ "area_selector.use.feedback.success_second": "Segunda posição selecionada com sucesso.",
+ "area_selector.use.feedback.to_reset": "Shift + clique para desmarcar.",
+ "area_selector.use.feedback.reset": "Seleção limpa.",
+ "quickexport.command.feedback.hold_selector": "Você precisa estar segurando um Seletor de Área com uma área selecionada.",
+ "quickexport.command.feedback.exported": "Exportado para %s",
+ "quickexport.command.feedback.failed": "Falha ao exportar a área; veja o log para detalhes.",
+ "quickexport.command.feedback.escape": "Caminhos não podem conter '..', pois isso poderia ser usado para sair do diretório de exportação."
+}

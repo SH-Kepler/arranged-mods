@@ -1,0 +1,23 @@
+{
+ "text.configuration.value.true": "Verdadeiro",
+ "text.configuration.value.false": "Falso",
+ "text.configuration.value.edit": "Editar",
+ "text.configuration.value.back": "Voltar",
+ "text.configuration.value.revert.default": "Usar config padrão",
+ "text.configuration.value.revert.default.dialog": "Tem certeza de que deseja redefinir a config para os valores padrão?",
+ "text.configuration.value.revert.changes": "Reverter alterações",
+ "text.configuration.value.revert.changes.dialog": "Tem certeza de que deseja descartar as alterações feitas?",
+ "text.configuration.value.add_element": "Adicionar elemento",
+ "text.configuration.screen.select_config": "Selecionar config",
+ "text.configuration.screen.dialog.confirm": "Confirmar",
+ "text.configuration.screen.dialog.cancel": "Cancelar",
+ "text.configuration.screen.color_dialog": "Selecionar cor",
+ "text.configuration.screen.color.red": "Vermelho: %s",
+ "text.configuration.screen.color.green": "Verde: %s",
+ "text.configuration.screen.color.blue": "Azul: %s",
+ "text.configuration.screen.color.alpha": "Alfa: %s",
+ "text.configuration.error.character_value_empty": "O campo de caractere não pode ficar vazio!",
+ "text.configuration.error.nan": "O valor '%s' não é um número válido!",
+ "text.configuration.error.num_bounds": "O valor '%s' não está no intervalo <%s;%s>!",
+ "text.configuration.error.pattern_mismatch": "O valor '%s' não corresponde ao padrão \\%s\\!"
+}

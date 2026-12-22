@@ -19,5 +19,6 @@ entram no pacote; é o jeito mais fácil de guardar traduções).
 | 01-traducao-base.json | Jogo em PT-BR + junta as 37 traduções que vêm no pack | sim |
 | 02-traducao-rpg.json (+ pasta 02-traducao-rpg/) | Nossa tradução: armas, talentos, classes, magias, Prominence (6.939 frases) | sim |
 | 03-traducao-missoes.json (+ pasta) | Livro de missões (FTB Quests) inteiro em PT-BR (3.751 textos) | sim |
-| 04-traducao-geral.json (+ pasta) | Resto dos mods: blocos, trens, mapas, máquinas, Botania etc. (23.323 frases) | sim |
+| 04-traducao-geral.json (+ pasta) | Resto dos mods: blocos, trens, mapas, máquinas, Botania, árvore de talentos etc. (24.603 frases) | sim |
 | 05-traducao-livros.json (+ pasta) | Livros-guia dentro do jogo (Botania, Enchanted, MI, Croptopia, Ad Astra…) | sim |
+| 06-guia.json (+ pasta) | O guia do grupo: mod nosso com escolha de classe e caminho passo a passo (tecla L) | sim |

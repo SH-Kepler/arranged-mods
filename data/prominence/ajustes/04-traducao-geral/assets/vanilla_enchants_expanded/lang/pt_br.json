@@ -3,5 +3,13 @@
  "enchantment.vanilla_enchants_expanded.enchanted_tip.desc": "Flechas e virotes ainda ferem chefões que ignoram flechas, com parte do dano: até dois terços, metade para flechas com efeito.",
  "enchantment.vanilla_enchants_expanded.ender_trick": "Truque do Ender",
  "enchantment.vanilla_enchants_expanded.ender_trick.desc": "Flechas e virotes acertam Endermen em vez de fazê-los se teletransportar.",
- "vanilla_enchants_expanded.category.general": "Armas Excluídas"
+ "vanilla_enchants_expanded.category.general": "Armas Excluídas",
+ "vanilla_enchants_expanded.option.looting_excluded": "Excluídos da Pilhagem",
+ "vanilla_enchants_expanded.option.looting_excluded.desc": "Itens que nunca podem receber Pilhagem e cuja Pilhagem não faz nada. IDs de itens, #tags ou namespace:*.",
+ "vanilla_enchants_expanded.option.smite_excluded": "Excluídos do Julgamento",
+ "vanilla_enchants_expanded.option.smite_excluded.desc": "Itens que nunca podem receber Julgamento e cujo Julgamento não faz nada. IDs de itens, #tags ou namespace:*.",
+ "vanilla_enchants_expanded.option.scavenger_excluded": "Excluídos do Saqueador",
+ "vanilla_enchants_expanded.option.scavenger_excluded.desc": "Itens que nunca podem receber o Saqueador do Zenith e cujo Saqueador não faz nada. IDs de itens, #tags ou namespace:*.",
+ "vanilla_enchants_expanded.option.knowledge_excluded": "Excluídos do Conhecimento das Eras",
+ "vanilla_enchants_expanded.option.knowledge_excluded.desc": "Itens que nunca podem receber o Conhecimento das Eras do Zenith e cujo Conhecimento não faz nada. IDs de itens, #tags ou namespace:*."
 }

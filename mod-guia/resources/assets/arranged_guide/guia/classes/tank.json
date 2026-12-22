@@ -1,0 +1,640 @@
+{
+ "id": "tank",
+ "nome": "Tanque",
+ "nome_en": "Tank",
+ "grupo": "tanque",
+ "icone": "paladins:iron_kite_shield",
+ "dificuldade": 1,
+ "ordem": 6,
+ "resumo": "Escudo gigante, muita vida e cura ao apanhar.",
+ "como_joga": "Você entra primeiro, chama a atenção e não cai. O escudo dá defesa até quando está abaixado, e o Juramento de Desafio cura você a cada pancada. Causa menos dano que os outros no começo, mas no fim do jogo seu escudo queima tudo em volta. Ótimo para quem joga em grupo.",
+ "fortes": [
+  "Difícil de matar",
+  "Protege os amigos",
+  "Perdoa muitos erros"
+ ],
+ "fracos": [
+  "Dano baixo no começo",
+  "Lutas mais demoradas",
+  "Armadura final pede muita safira"
+ ],
+ "atributos": [
+  "Vida máxima",
+  "Eficiência de armadura"
+ ],
+ "etapas": [
+  {
+   "usar": "primeiros_passos"
+  },
+  {
+   "id": "inicio",
+   "titulo": "Escudo antes da espada",
+   "intro": "O tanque segura os inimigos para o grupo e se cura enquanto apanha. Seu primeiro ferro vira escudo, não espada.",
+   "passos": [
+    {
+     "id": "escudo_ferro",
+     "titulo": "Faça um Escudo Ogival de ferro",
+     "texto": "6 ferros e 1 couro fazem o Escudo Ogival de Ferro. Além de bloquear, ele dá armadura só por estar na mão. É a primeira peça do tanque e a que você mais vai melhorar.",
+     "itens": [
+      "paladins:iron_kite_shield",
+      "minecraft:iron_ingot",
+      "minecraft:leather"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:iron_kite_shield",
+       "paladins:diamond_kite_shield",
+       "paladins:netherite_kite_shield"
+      ],
+      "qtd": 1
+     },
+     "dica": "Segure o botão direito para levantar o escudo."
+    },
+    {
+     "id": "maca",
+     "titulo": "Compre uma maça de ferro",
+     "texto": "A Maça de Ferro sai por 1 ouro no ferreiro, ou 2 ferros e 1 graveto na bancada. São 7 de dano com uma mão só, deixando a outra livre para o escudo.",
+     "itens": [
+      "paladins:iron_mace",
+      "minecraft:iron_sword"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:iron_mace",
+       "paladins:diamond_mace",
+       "paladins:netherite_mace"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "caminho",
+     "titulo": "Escolha o Caminho do Protetor",
+     "texto": "Na tecla N ele dá mais vida e cura própria. Daqui o destino do tanque está a só 8 pontos: siga por Dano Físico e Lethality, que são a ponte até ele.",
+     "itens": [
+      "paladins:iron_kite_shield"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "armadura",
+     "titulo": "Vista o conjunto do Paladino",
+     "texto": "16 ouros no armeiro de Vaaz. Ou cobre, ferro e couro na bancada. Protege mais do que os outros conjuntos iniciais e combina com o livro sagrado que você vai precisar.",
+     "itens": [
+      "paladins:paladin_armor_chest",
+      "paladins:paladin_armor_head",
+      "paladins:paladin_armor_legs",
+      "paladins:paladin_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:paladin_armor_chest",
+       "paladins:crusader_armor_chest",
+       "minecraft:diamond_chestplate"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "livro",
+     "titulo": "Crie o Livro Sagrado",
+     "texto": "Crie primeiro o Livro Sagrado na mesa de magias. Ele cura você nas primeiras lutas e, na próxima etapa, vira o livro definitivo do tanque.",
+     "itens": [
+      "paladins:priest_spell_book",
+      "spell_engine:spell_binding",
+      "minecraft:book",
+      "minecraft:lapis_lazuli"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:priest_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "A mesa custa 4 ouros com o bibliotecário de Vaaz."
+    },
+    {
+     "id": "bloqueio",
+     "titulo": "Treine levantar e bater",
+     "texto": "Levante o escudo quando o inimigo armar o golpe, abaixe, bata uma ou duas vezes e levante de novo. Em grupo, fique entre os monstros e os amigos.",
+     "itens": [
+      "paladins:iron_kite_shield"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Não segure o escudo o tempo todo: você não ataca assim."
+    }
+   ]
+  },
+  {
+   "usar": "viagem"
+  },
+  {
+   "usar": "nether"
+  },
+  {
+   "id": "subir",
+   "titulo": "O livro que transforma dano em vida",
+   "intro": "O Juramento de Desafio é o coração da classe: apanhar enche cargas que curam você.",
+   "passos": [
+    {
+     "id": "juramento",
+     "titulo": "Faça o Juramento de Desafio",
+     "texto": "Na mesa de ferraria: 1 Escudo Ogival de Ouro (6 ouros e 1 couro), 1 bloco de ferro e o Livro Sagrado. O resultado é o Juramento de Desafio. Equipe no lugar do anterior.",
+     "itens": [
+      "spellbladenext:defiance_spell_book",
+      "paladins:golden_kite_shield",
+      "paladins:priest_spell_book",
+      "minecraft:iron_block"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "spellbladenext:defiance_spell_book"
+      ],
+      "qtd": 1
+     },
+     "dica": "Dá para fazer antes do primeiro chefe. Faça!"
+    },
+    {
+     "id": "magias_desafio",
+     "titulo": "Aprenda Postura Desafiadora",
+     "texto": "É a magia que cura quando você apanha. Depois pegue Fortificação, que acumula armadura, e Escudo Estilhaçado, que gasta essas cargas num arremesso que ricocheteia.",
+     "itens": [
+      "spellbladenext:defiance_spell_book",
+      "minecraft:bookshelf"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "chefe",
+     "titulo": "Mate o Rei Decadente (nível 10)",
+     "texto": "Encha Fortificação antes de entrar e use Postura Desafiadora quando ele vier para cima. Leve leite para tirar murchidão. A luta será longa, mas você quase não corre perigo.",
+     "itens": [
+      "soulsweapons:lord_soul_red",
+      "soulsweapons:withered_demon_heart",
+      "soulsweapons:boss_compass"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "bosses_of_mass_destruction:ancient_anima",
+       "soulsweapons:withered_demon_heart",
+       "soulsweapons:lord_soul_red"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "escudo_diamante",
+     "titulo": "Suba o escudo para diamante",
+     "texto": "6 diamantes e 1 couro. É o melhor uso dos seus primeiros diamantes. Reforje com Pedaço de Calcário buscando armadura e resistência.",
+     "itens": [
+      "paladins:diamond_kite_shield",
+      "tiered:limestone_chunk"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:diamond_kite_shield",
+       "paladins:netherite_kite_shield",
+       "paladins:ruby_kite_shield"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "cruzado",
+     "titulo": "Compre o conjunto do Cruzado",
+     "texto": "16 diamantes no armeiro, liberado pelo primeiro chefe. Muita armadura e um pouco de cura. Segura bem até você conseguir a armadura de Safira.",
+     "itens": [
+      "paladins:crusader_armor_chest",
+      "paladins:crusader_armor_head",
+      "paladins:crusader_armor_legs",
+      "paladins:crusader_armor_feet"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:crusader_armor_chest",
+       "paladins:netherite_crusader_armor_chest",
+       "mythicupgrades:sapphire_chestplate"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "escudo_netherita",
+     "titulo": "Leve o escudo à netherita",
+     "texto": "Modelo, escudo de diamante e 1 barra. Priorize o escudo antes da arma: ele aumenta sua defesa e, com o destino certo, também o seu dano.",
+     "itens": [
+      "paladins:netherite_kite_shield",
+      "minecraft:netherite_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:netherite_kite_shield",
+       "paladins:ruby_kite_shield"
+      ],
+      "qtd": 1
+     }
+    }
+   ]
+  },
+  {
+   "usar": "end"
+  },
+  {
+   "id": "poder",
+   "titulo": "Coberto de safira",
+   "intro": "O conjunto de Safira devolve parte do dano para quem bate em você. A safira está no Nether e o necoium no End.",
+   "passos": [
+    {
+     "id": "destino",
+     "titulo": "Pegue Bênção de S'kellak",
+     "texto": "Por volta do nível 17: +100 de vida e -30% de dano recebido. Depois escolha a habilidade ativa: Armadura de Ossos para aguentar mais ou Martelos Justos para causar dano.",
+     "itens": [
+      "paladins:netherite_kite_shield"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     },
+     "dica": "Com escudo na mão, os martelos giratórios batem mais forte."
+    },
+    {
+     "id": "barra_safira",
+     "titulo": "Faça 4 barras de safira",
+     "texto": "Minere safira no Nether (altura 32) e necoium no End (altura 32), e derreta o necoium. Cada Barra de Safira usa 4 safiras e 4 necoium. Uma barra para cada peça de armadura.",
+     "itens": [
+      "mythicupgrades:sapphire_ingot",
+      "mythicupgrades:sapphire",
+      "mythicupgrades:necoium_ingot"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "mythicupgrades:sapphire_ingot"
+      ],
+      "qtd": 4
+     },
+     "dica": "Não confunda com a safira de joalheria, que é outro item."
+    },
+    {
+     "id": "armadura_safira",
+     "titulo": "Vista a armadura de Safira",
+     "texto": "Faça o modelo com 7 safiras, 1 netherita e o modelo de netherita. Depois, na mesa de ferraria, junte modelo, peça de netherita comum e 1 barra de safira.",
+     "itens": [
+      "mythicupgrades:sapphire_chestplate",
+      "mythicupgrades:sapphire_helmet",
+      "mythicupgrades:sapphire_upgrade_smithing_template"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "mythicupgrades:sapphire_chestplate"
+      ],
+      "qtd": 1
+     },
+     "dica": "Comece pelo peitoral, a peça que mais protege."
+    },
+    {
+     "id": "excalibur",
+     "titulo": "Faça a Excalibur",
+     "texto": "3 fragmentos de eco, 1 Pedra da Lua, 2 ouros e 1 Alma do Senhor. Os fragmentos estão nas cidades antigas, no fundo do mundo. Ande agachado lá embaixo para não acordar o Warden.",
+     "itens": [
+      "soulsweapons:excalibur",
+      "minecraft:echo_shard",
+      "soulsweapons:moonstone",
+      "soulsweapons:lord_soul_red"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "soulsweapons:excalibur"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "escudo_rubi",
+     "titulo": "Faça o Escudo Ogival de rubi",
+     "texto": "Rubi do Nether, modelo e escudo de netherita. Guarde este escudo com carinho: ele é a base de Vaazkar, o artefato do tanque.",
+     "itens": [
+      "paladins:ruby_kite_shield",
+      "betternether:nether_ruby"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "paladins:ruby_kite_shield"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "joias",
+     "titulo": "Ache as joias do Juggernaut",
+     "texto": "Aliança do Juggernaut e Amuleto do Sentinela saem dos baús das cidades do End. A primeira joia já conclui o passo; o ideal são dois anéis e o colar.",
+     "itens": [
+      "jewelry:unique_tank_ring",
+      "jewelry:unique_tank_necklace"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "jewelry:unique_tank_ring",
+       "jewelry:unique_tank_necklace"
+      ],
+      "qtd": 1
+     },
+     "dica": "Traga galena para reforjar o escudo até Mítico."
+    }
+   ]
+  },
+  {
+   "usar": "chefes"
+  },
+  {
+   "id": "final",
+   "titulo": "A muralha de fogo",
+   "intro": "Vaazkar é um escudo que queima todos à sua volta com base na sua vida máxima. Quanto mais tanque você é, mais dano causa.",
+   "passos": [
+    {
+     "id": "gloria",
+     "titulo": "Consiga a Essência da Glória",
+     "texto": "Chame o Ícone Caído com a Essência do Crepúsculo no Altar da Lua. Ele aplica fraqueza: levante o escudo e espere passar. A missão entrega a essência.",
+     "itens": [
+      "prominent:glory_essence",
+      "soulsweapons:essence_of_eventide"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:glory_essence"
+      ],
+      "qtd": 1
+     },
+     "dica": "Ou compre de Alm por 2 estrelas do Nether e 8 tábuas rúnicas."
+    },
+    {
+     "id": "vaazkar",
+     "titulo": "Forje Vaazkar",
+     "texto": "Núcleo Fundido, Escudo Ogival de rubi e Essência da Glória. Ganha +50 de vida. Depois de 3 segundos com o escudo erguido, um anel de fogo acende ao seu redor.",
+     "itens": [
+      "prominent:vaazkar",
+      "prominent:molten_core",
+      "paladins:ruby_kite_shield",
+      "prominent:glory_essence"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "prominent:vaazkar"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "chamas",
+     "titulo": "Escolha o tipo de chama",
+     "texto": "Na árvore do artefato só cabe uma versão. Chamas Instantâneas acende em meio segundo e provoca inimigos: melhor para jogar só. Chamas Protetoras cura todo o grupo.",
+     "itens": [
+      "prominent:infused_molten_remnant",
+      "prominent:molten_remnant"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    },
+    {
+     "id": "mao_direita",
+     "titulo": "Escolha a arma da outra mão",
+     "texto": "Excalibur é a opção simples. Se quiser mais dano de fogo, um Falchion Flamejante aumenta as chamas do escudo. Reforje até Mítico.",
+     "itens": [
+      "soulsweapons:excalibur",
+      "spellbladenext:flaming_falchion"
+     ],
+     "concluir": {
+      "tipo": "item",
+      "qualquer": [
+       "soulsweapons:excalibur",
+       "spellbladenext:flaming_falchion",
+       "simplyswords:ribboncleaver"
+      ],
+      "qtd": 1
+     }
+    },
+    {
+     "id": "rotacao",
+     "titulo": "Segure a linha de frente",
+     "texto": "Fortificação, depois Postura Desafiadora com Inexorável para acumular cargas sem limite. Erga Vaazkar no meio do grupo e jogue o Escudo Estilhaçado quando as chamas apagarem.",
+     "itens": [
+      "spellbladenext:defiance_spell_book",
+      "prominent:vaazkar"
+     ],
+     "concluir": {
+      "tipo": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "usar": "fim_de_jogo"
+  }
+ ],
+ "armas": [
+  {
+   "fase": "Primeira hora",
+   "itens": [
+    {
+     "item": "paladins:iron_kite_shield",
+     "como": "6 ferros e 1 couro."
+    },
+    {
+     "item": "paladins:iron_mace",
+     "como": "Dano 7. 2 ferros e 1 graveto. Ferreiro de Vaaz: 1 ouro."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "paladins:diamond_kite_shield",
+     "como": "6 diamantes e 1 couro."
+    },
+    {
+     "item": "paladins:diamond_mace",
+     "como": "Dano 8,3. Ferreiro de Vaaz após o 1º chefe: 1 diamante e 4 ouros."
+    }
+   ]
+  },
+  {
+   "fase": "Nether",
+   "itens": [
+    {
+     "item": "paladins:netherite_kite_shield",
+     "como": "Modelo + escudo de diamante + netherita."
+    },
+    {
+     "item": "paladins:netherite_mace",
+     "como": "Dano 9,6. Ferreiro após o dragão: 1 netherita e 3 diamantes. Ou diamante + netherita na mesa de ferraria."
+    }
+   ]
+  },
+  {
+   "fase": "Depois do dragão",
+   "itens": [
+    {
+     "item": "paladins:ruby_kite_shield",
+     "como": "Base do artefato. Modelo de netherita + versão de netherita + Rubi do Nether na mesa de ferraria."
+    },
+    {
+     "item": "soulsweapons:excalibur",
+     "como": "3 fragmentos de eco, 1 pedra da lua, 2 ouros e 1 Alma do Senhor."
+    },
+    {
+     "item": "simplyswords:ribboncleaver",
+     "como": "Mestre das runas após o dragão: 8 tábuas e 2 estrelas do Nether. Ou Remanescente Contido em lã vermelha."
+    }
+   ]
+  },
+  {
+   "fase": "Artefato",
+   "itens": [
+    {
+     "item": "prominent:vaazkar",
+     "como": "Núcleo Fundido + Escudo Ogival de Rubi + Essência da Glória."
+    },
+    {
+     "item": "prominent:fyralath",
+     "como": "Alternativa de fogo: Núcleo + 2 Gumes Fundidos."
+    },
+    {
+     "item": "prominent:azhar",
+     "como": "Alternativa que rouba vida: Núcleo + Soulrender + Essência Demoníaca."
+    }
+   ]
+  }
+ ],
+ "armaduras": [
+  {
+   "fase": "Início",
+   "itens": [
+    {
+     "item": "paladins:paladin_armor_chest",
+     "como": "Armeiro de Vaaz: conjunto por 16 ouros. "
+    }
+   ]
+  },
+  {
+   "fase": "Depois do primeiro chefe",
+   "itens": [
+    {
+     "item": "paladins:crusader_armor_chest",
+     "como": "Armeiro após o 1º chefe: conjunto por 16 diamantes. "
+    }
+   ]
+  },
+  {
+   "fase": "End",
+   "itens": [
+    {
+     "item": "mythicupgrades:sapphire_chestplate",
+     "como": "Modelo de safira + peça de netherita comum + barra de safira."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Great Juggernaut's",
+   "itens": [
+    {
+     "item": "mythicupgrades:sapphire_helmet",
+     "como": "Forja: peça de Safira, Núcleo Metálico, citrino, placa de Aeternio e netherita dourada."
+    }
+   ]
+  },
+  {
+   "fase": "Primordial: Forge Guard's (fogo)",
+   "itens": [
+    {
+     "item": "spellbladenext:runeblazing_chest",
+     "como": "Forja: peça de Chama Rúnica, placas flamejantes, alma vermelha, Núcleo Brasa e netherita dourada."
+    }
+   ]
+  }
+ ],
+ "magias": [
+  {
+   "nome": "Postura Desafiadora",
+   "item": "spellbladenext:defiance_spell_book",
+   "texto": "Passiva: apanhar gera cargas que curam conforme sua vida máxima. A primeira a aprender."
+  },
+  {
+   "nome": "Fortificação",
+   "item": "spellbladenext:defiance_spell_book",
+   "texto": "Acumula armadura, até 10 cargas. Encha antes de cada luta."
+  },
+  {
+   "nome": "Escudo Estilhaçado",
+   "item": "spellbladenext:defiance_spell_book",
+   "texto": "Joga um escudo que ricocheteia. Dano pela sua armadura. Gasta a Fortificação."
+  },
+  {
+   "nome": "Inexorável",
+   "item": "spellbladenext:defiance_spell_book",
+   "texto": "Tira o limite de cargas da Postura. Guarde para o momento mais perigoso do chefe."
+  },
+  {
+   "nome": "Choque Sagrado",
+   "item": "paladins:priest_spell_book",
+   "texto": "Cura do Livro Sagrado. Serve só até você fazer o Juramento de Desafio."
+  }
+ ],
+ "talentos": [
+  {
+   "titulo": "Caminho do Protetor",
+   "texto": "Primeiro ponto. Vida e cura própria."
+  },
+  {
+   "titulo": "Dano Físico",
+   "texto": "Ponte até o destino. Quatro nós."
+  },
+  {
+   "titulo": "Bênção de S'kellak",
+   "texto": "Destino: +100 de vida e -30% de dano recebido. Perto do nível 17."
+  },
+  {
+   "titulo": "Armadura de Ossos",
+   "texto": "Habilidade ativa de defesa. Pegue se você é o tanque do grupo."
+  },
+  {
+   "titulo": "Vida Máxima",
+   "texto": "Todos os nós de vida. Aumentam sua cura e o fogo de Vaazkar."
+  },
+  {
+   "titulo": "Eficiência da Armadura",
+   "texto": "Compensa a perda de armadura do destino, 8% por nó."
+  }
+ ],
+ "fontes": [
+  "game-mechanics/classes/tank.md",
+  "player-builds/builds/build-forge-guard-bastion-of-the-molten-city.md",
+  "game-mechanics/primordial-armor/primordial-juggernaut.md",
+  "game-mechanics/primordial-armor/primordial-forge-guard.md",
+  "game-mechanics/artifacts/vaazkar.md",
+  "game-mechanics/artifacts/fyralath.md",
+  "exploration/kingdom-of-vaaz/traders.md",
+  "receitas.tsv"
+ ]
+}

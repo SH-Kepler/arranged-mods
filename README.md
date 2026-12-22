@@ -30,6 +30,8 @@ Mudanças nossas dentro de um modpack (tradução, guia...) ficam em `data/<id>/
 uma por arquivo. Cada uma vira um pacote de recursos próprio (`resourcepacks/Arranged-...`), sem mexer
 nos arquivos do pack. Para desligar, `"ativo": false`; mudou o conteúdo, aumente `"versao"`. Rode o
 `gen_catalog.py` e publique: aparece **Atualizar** para todo mundo. Detalhes no `LEIA-ME.md` da pasta.
+Um ajuste sem `"pacote"` é um mod nosso (hoje só o guia do Prominence, tecla L): o zip dele leva `mods/arranged-*.jar`.
+O código e o conteúdo do guia ficam em [mod-guia/](mod-guia/LEIA-ME.md).
 
 ## Nova versão do programa
 
