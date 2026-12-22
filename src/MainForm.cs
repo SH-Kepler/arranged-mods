@@ -48,7 +48,7 @@ namespace ArrangedMods
             var title = new Label { Text = "Arranged Mods", Font = fTitle, ForeColor = Color.White, AutoSize = true, Location = new Point(S(16), S(6)) };
             var sub = new Label { Text = "Os modpacks do grupo, sempre iguais para todo mundo.", ForeColor = Color.FromArgb(176, 190, 197), AutoSize = true, Location = new Point(S(18), S(38)) };
             lUpdate = new Label { ForeColor = Color.FromArgb(255, 213, 79), Font = fBold, AutoSize = true, Cursor = Cursors.Hand, Visible = false };
-            lUpdate.Click += (s, e) => OpenSite();
+            lUpdate.Click += (s, e) => UpdateApp();
             top.Controls.AddRange(new Control[] { title, sub, lUpdate });
 
             lv = new ListView { View = View.Details, FullRowSelect = true, MultiSelect = false, HideSelection = false, HeaderStyle = ColumnHeaderStyle.Nonclickable };
@@ -159,6 +159,35 @@ namespace ArrangedMods
             if (string.IsNullOrEmpty(url) || !url.StartsWith("https://")) url = "https://sh-kepler.github.io/arranged-mods/";
             Process.Start(url);
         }
+        // instalado: baixa, troca e reabre sozinho. Sem instalar: manda para o site
+        void UpdateApp()
+        {
+            if (busy || loading) return;
+            if (!Setup.CanUpdate(catalog)) { OpenSite(); return; }
+            busy = true;
+            lUpdate.Text = "Atualizando o programa...";
+            DoLayoutTop();
+            ShowSelected();
+            Log("Baixando a versão nova do programa...");
+            var t = new Thread(() =>
+            {
+                Exception err = null;
+                try { Setup.Update(catalog, null); } catch (Exception ex) { err = ex; }
+                UI(() =>
+                {
+                    busy = false;
+                    if (err == null)
+                    {
+                        try { Setup.Start(Setup.RestartArg); Close(); return; } catch (Exception ex) { err = ex; }
+                    }
+                    ShowAppUpdate("Não deu para atualizar: clique aqui para tentar de novo");
+                    ShowSelected();
+                    Log("Não deu para atualizar o programa: " + err.Message);
+                });
+            });
+            t.IsBackground = true;
+            t.Start();
+        }
         void ShowAppUpdate(string text)
         {
             lUpdate.Text = text;
@@ -184,12 +213,12 @@ namespace ArrangedMods
                     loading = false;
                     catalog = c;
                     if (warn != null) Log(warn);
-                    if (mustUpdate) ShowAppUpdate("Atualize o programa: clique aqui para baixar a versão nova");
+                    if (mustUpdate) ShowAppUpdate("Atualize o programa: clique aqui");
                     else
                     {
                         Version latest;
                         if (Version.TryParse(Json.Str(Json.ObjAt(catalog, "app"), "version") ?? "", out latest) && latest > new Version(Core.AppVersion))
-                            ShowAppUpdate("Nova versão " + latest + " do programa: clique aqui para baixar");
+                            ShowAppUpdate("Nova versão " + latest + " do programa: clique aqui para atualizar");
                     }
                     Fill();
                     if (warn != null) lStatus.Text = warn;

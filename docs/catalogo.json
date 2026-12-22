@@ -1,8 +1,10 @@
 {
  "format": 2,
  "app": {
-  "version": "1.0.5",
-  "download": "https://sh-kepler.github.io/arranged-mods/"
+  "version": "1.0.6",
+  "download": "https://sh-kepler.github.io/arranged-mods/",
+  "exe": "https://github.com/SH-Kepler/arranged-mods/releases/download/v1.0.6/ArrangedMods.exe",
+  "sha512": "5523643c85fb833a8ecfb82458afbe33432c88443d56e3a123263bd62846a07678a58ee05e605c3492b33c32450d57850ae15f64c196ce2b157c4be343d70774"
  },
  "packs": [
   {

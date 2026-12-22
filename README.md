@@ -35,7 +35,11 @@ nos arquivos do pack. Para desligar, `"ativo": false`; mudou o conteúdo, aument
 
 1. Mude `AppVersion` em `src/Core.cs` e `APP_VERSION` em `tools/gen_catalog.py`.
 2. Compile: `powershell -ExecutionPolicy Bypass -File tools\build.ps1` (usa o compilador que já vem no Windows).
-3. Crie um release no GitHub com `dist\ArrangedMods.exe` e publique o novo `catalogo.json`.
+3. Só depois de compilar, rode o `gen_catalog.py` (ele guarda o sha512 do `.exe`).
+4. Crie o release `v<versão>` no GitHub com esse mesmo `dist\ArrangedMods.exe` e publique o novo `catalogo.json`.
+
+O `.exe` é instalador e programa ao mesmo tempo (`src/Setup.cs`): fora de `%LOCALAPPDATA%\Programs\Arranged Mods`
+ele se instala; dentro, é o programa, e se atualiza sozinho pelo aviso de versão nova.
 
 ## Teste sem mexer no jogo de verdade
 

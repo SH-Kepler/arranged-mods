@@ -52,7 +52,7 @@
   <h1>Arranged Mods</h1>
   <p>Instala e troca os modpacks do grupo no TLauncher com um clique. Todo mundo com a mesma versão, tudo funcionando junto.</p>
   <a class="btn" id="dl" href="https://github.com/SH-Kepler/arranged-mods/releases/latest/download/ArrangedMods.exe">Baixar Arranged Mods</a>
-  <div class="small" id="ver">Para Windows 10 e 11 · não precisa instalar</div>
+  <div class="small" id="ver">Para Windows 10 e 11</div>
 </header>
 
 <main>
@@ -62,7 +62,8 @@
       <li><b>Instale o TLauncher</b> pelo site oficial <a href="https://tlauncher.org" rel="noopener">tlauncher.org</a>.
         Na instalação, <b>desmarque</b> as opções de instalar outros programas junto.</li>
       <li><b>Abra o TLauncher</b> uma vez, escolha seu nome de jogador e feche.</li>
-      <li><b>Baixe o Arranged Mods</b> no botão lá em cima e dê dois cliques nele.</li>
+      <li><b>Baixe o Arranged Mods</b> no botão lá em cima, dê dois cliques no arquivo e clique em <b>Instalar</b>. Ele cria o ícone na área de trabalho e no menu Iniciar:
+        daí em diante é só abrir por ali, e o arquivo baixado pode ser apagado.</li>
       <li>Escolha o modpack e clique em <b>Instalar</b>. Se faltar a versão do Minecraft que ele usa, o programa já deixa tudo pronto no TLauncher
         e explica o que fazer: abrir o TLauncher, clicar em <b>Entrar</b>, esperar o menu e fechar. Depois é só clicar em <b>Instalar</b> de novo.</li>
       <li>Clique em <b>Jogar</b>: o TLauncher abre com tudo pronto. Na primeira vez o jogo demora para abrir, é normal.</li>
@@ -96,6 +97,7 @@
       <li><b>O modpack parou de abrir:</b> feche o TLauncher, abra o Arranged Mods, escolha o modpack e clique em <b>Reparar</b>. Ele confere tudo e baixa só o que falta.</li>
       <li><b>Fechei no meio da instalação:</b> é só abrir de novo, ele continua de onde parou.</li>
       <li><b>Outro erro:</b> tire um print da janela e mande no grupo.</li>
+      <li><b>Quero remover o programa:</b> Configurações do Windows, Aplicativos, Arranged Mods, Desinstalar. Seus modpacks e mundos continuam no computador.</li>
     </ul>
   </section>
 </main>
@@ -108,7 +110,7 @@
 <script>
   // mostra a lista e a versao atuais a partir da mesma lista que o programa usa
   fetch('catalogo.json', { cache: 'no-store' }).then(r => r.json()).then(c => {
-    if (c.app && c.app.version) document.getElementById('ver').textContent = 'Versão ' + c.app.version + ' · Windows 10 e 11 · não precisa instalar';
+    if (c.app && c.app.version) document.getElementById('ver').textContent = 'Versão ' + c.app.version + ' · Windows 10 e 11';
     const box = document.getElementById('packs');
     box.textContent = '';
     for (const p of c.packs || []) {

@@ -6,10 +6,10 @@ dos arquivos ja instalados e conferidos nessa pasta.
 Para soltar uma atualizacao para todo mundo: mude os dados em data/ e aumente
 REVISION (ou APP_VERSION, quando o programa mudar).
 """
-import zipfile, hashlib
+import zipfile
 import hashlib, json, os, sys
 
-APP_VERSION = "1.0.5"
+APP_VERSION = "1.0.6"
 REVISION = 3
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
@@ -44,7 +44,10 @@ for line in open(os.path.join(data, "keys.txt"), encoding="utf-8"):
 
 catalog = {
     "format": 2,
-    "app": {"version": APP_VERSION, "download": SITE},
+    # exe + sha512: o programa instalado se atualiza sozinho (compile ANTES de gerar o catalogo e suba esse mesmo .exe)
+    "app": {"version": APP_VERSION, "download": SITE,
+            "exe": f"https://github.com/SH-Kepler/arranged-mods/releases/download/v{APP_VERSION}/ArrangedMods.exe",
+            "sha512": h(os.path.join(root, "dist", "ArrangedMods.exe"), "sha512")},
     "packs": [
         {
             "id": "cobbleverse",
