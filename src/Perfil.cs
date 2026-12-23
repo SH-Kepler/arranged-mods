@@ -4,6 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Text.RegularExpressions;
 
@@ -16,6 +17,7 @@ namespace ArrangedMods
         public string File { get { return Path.Combine(Perfil.SkinDir, Id + ".png"); } }
     }
 
+    public enum Envio { Nada, Enviada, Ocupado, Falhou }
     public enum Conta { Nenhuma, Livre, Outra }
 
     public static class Perfil
@@ -23,11 +25,23 @@ namespace ArrangedMods
         public const int MaxSkins = 10;
         const string Loader = "Arranged Mods";                       // nome da nossa fonte no mod de skin
         const string LoaderSkin = "ArrangedSkin/{USERNAME}.png";     // relativo a pasta CustomSkinLoader do modpack
+        const string LoaderNet = "Arranged Mods (amigos)";            // skins dos outros, pelo servidor do grupo
         static readonly UTF8Encoding Utf8 = new UTF8Encoding(false);
 
         public static List<Skin> Skins = new List<Skin>();
         public static string ActiveId;       // null = sem skin
         public static string PendingName;    // escolhido aqui, mas ainda nao gravado no TLauncher
+
+        static string sentName, sentSig;     // o que esta no servidor agora
+        static readonly object sync = new object(), saving = new object();
+
+        // endereco do servidor de skins (vem da lista do site; null = ainda nao tem)
+        public static string Server { get; private set; }
+        public static void SetServer(Dictionary<string, object> catalog)
+        {
+            string u = Json.Str(catalog, "skinServer");
+            Server = u != null && (u.StartsWith("https://") || (Paths.Test && u.StartsWith("http://127.0.0.1:"))) ? u.TrimEnd('/') : null;
+        }
 
         public static string SkinDir { get { return Path.Combine(Paths.AppDir, "skins"); } }
         static string FilePath { get { return Path.Combine(Paths.AppDir, "perfil.json"); } }
@@ -37,7 +51,7 @@ namespace ArrangedMods
         // ---------- perfil.json ----------
         public static void Load()
         {
-            Skins = new List<Skin>(); ActiveId = null; PendingName = null;
+            Skins = new List<Skin>(); ActiveId = null; PendingName = null; sentName = sentSig = null;
             Dictionary<string, object> o = null;
             try { if (File.Exists(FilePath)) o = Json.Obj(Json.Parse(File.ReadAllText(FilePath, Encoding.UTF8))); } catch { }
             foreach (var x in Json.ArrAt(o, "skins"))
@@ -60,12 +74,16 @@ namespace ArrangedMods
             if (Skins.Any(s => s.Id == act)) ActiveId = act;
             string pn = Json.Str(o, "pendingName");
             if (ValidName(pn)) PendingName = pn;
+            if (ValidName(Json.Str(o, "sentName"))) { sentName = Json.Str(o, "sentName"); sentSig = Json.Str(o, "sentSig"); }
         }
 
         static void Save()
         {
-            var list = Skins.Select(s => (object)new Dictionary<string, object> { { "id", s.Id }, { "name", s.Name }, { "model", s.Slim ? "slim" : "default" } }).ToArray();
-            WriteSafe(FilePath, Json.Pretty(new Dictionary<string, object> { { "pendingName", PendingName ?? "" }, { "active", ActiveId ?? "" }, { "skins", list } }));
+            lock (saving)
+            {
+                var list = Skins.ToArray().Select(s => (object)new Dictionary<string, object> { { "id", s.Id }, { "name", s.Name }, { "model", s.Slim ? "slim" : "default" } }).ToArray();
+                WriteSafe(FilePath, Json.Pretty(new Dictionary<string, object> { { "pendingName", PendingName ?? "" }, { "active", ActiveId ?? "" }, { "sentName", sentName ?? "" }, { "sentSig", sentSig ?? "" }, { "skins", list } }));
+            }
         }
 
         // grava num arquivo ao lado e so depois troca: se a luz cair no meio, o antigo continua inteiro
@@ -186,6 +204,55 @@ namespace ArrangedMods
         public static void Use(Skin s) { ActiveId = s == null ? null : s.Id; Save(); }
         public static void SetSlim(Skin s, bool slim) { s.Slim = slim; Save(); }
 
+        // ---------- servidor do grupo ----------
+        // senha deste computador: quem usa um nome primeiro fica dono dele no servidor
+        static string Key()
+        {
+            string f = Path.Combine(Paths.AppDir, "chave-skins.txt");
+            try { string k = File.ReadAllText(f).Trim(); if (Regex.IsMatch(k, "^[0-9a-f]{64}$")) return k; } catch (IOException) { }
+            var b = new byte[32];
+            using (var g = RandomNumberGenerator.Create()) g.GetBytes(b);
+            string n = BitConverter.ToString(b).Replace("-", "").ToLowerInvariant();
+            WriteSafe(f, n);
+            return n;
+        }
+
+        // deixa o servidor igual ao que esta aqui. So fala com ele se algo mudou; se falhar, tenta na proxima abertura
+        public static Envio Send()
+        {
+            lock (sync)
+            {
+                if (Server == null) return Envio.Nada;
+                string name = CurrentName;
+                var skin = Active;
+                bool on = skin != null && ValidName(name);
+                try
+                {
+                    byte[] png = null; string sig = null;
+                    if (on)
+                    {
+                        png = SkinArt.Encode(SkinArt.Load(skin.File));
+                        using (var h = SHA256.Create()) sig = Server + "|" + (skin.Slim ? "slim" : "default") + "|" + BitConverter.ToString(h.ComputeHash(png)).Replace("-", "");
+                        if (sentSig == sig && sentName == name) return Envio.Enviada;
+                    }
+                    // trocou de nome ou tirou a skin: solta o nome antigo
+                    if (sentName != null && (!on || !string.Equals(sentName, name, StringComparison.OrdinalIgnoreCase)))
+                    {
+                        int d = Net.Send("DELETE", Server + "/v1/skin/" + sentName, Key(), null);
+                        if (d != 200 && d != 403) return Envio.Falhou;
+                        sentName = sentSig = null; Save();
+                    }
+                    if (!on) return Envio.Nada;
+                    int c = Net.Send("PUT", Server + "/v1/skin/" + name + "?model=" + (skin.Slim ? "slim" : "default"), Key(), png);
+                    if (c == 403) return Envio.Ocupado;
+                    if (c != 200) return Envio.Falhou;
+                    sentName = name; sentSig = sig; Save();
+                    return Envio.Enviada;
+                }
+                catch { return Envio.Falhou; }
+            }
+        }
+
         // poe a skin em uso em todos os modpacks que tem o mod de skin. Devolve em quantos entrou.
         public static int Apply(IEnumerable<PackInfo> packs)
         {
@@ -219,7 +286,8 @@ namespace ArrangedMods
             string text = File.ReadAllText(cfg, Encoding.UTF8);
             var root = Json.Obj(Json.Parse(text));
             if (root == null) return on;
-            var list = Json.ArrAt(root, "loadlist").Where(x => Json.Str(Json.Obj(x), "name") != Loader).ToList();
+            var list = Json.ArrAt(root, "loadlist").Where(x => Json.Str(Json.Obj(x), "name") != Loader && Json.Str(Json.Obj(x), "name") != LoaderNet).ToList();
+            if (Server != null) list.Insert(0, new Dictionary<string, object> { { "name", LoaderNet }, { "type", "CustomSkinAPI" }, { "root", Server + "/s/" } });
             if (on) list.Insert(0, new Dictionary<string, object> { { "name", Loader }, { "type", "Legacy" }, { "checkPNG", false }, { "skin", LoaderSkin }, { "model", skin.Slim ? "slim" : "default" } });
             root["loadlist"] = list.ToArray();
             string now = Json.Pretty(root);

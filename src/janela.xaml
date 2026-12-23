@@ -109,6 +109,7 @@
               <Grid><Rectangle x:Name="dropLine" Stroke="#5B6B80" StrokeThickness="2" StrokeDashArray="5 4" RadiusX="8" RadiusY="8"/>
                 <StackPanel Margin="16,22" HorizontalAlignment="Center"><TextBlock Style="{StaticResource Icone}" FontSize="24" Text="&#xE898;" HorizontalAlignment="Center" Foreground="#7FD69A"/><TextBlock Text="Arraste o arquivo da skin para cá" FontSize="15" FontWeight="SemiBold" HorizontalAlignment="Center" Margin="0,8,0,2"/><TextBlock Text="ou clique para escolher (arquivo .png)" Style="{StaticResource Suave}" HorizontalAlignment="Center"/></StackPanel></Grid>
             </Button>
+            <TextBlock x:Name="lSent" Style="{StaticResource Suave}" Margin="0,12,0,0" Visibility="Collapsed"/>
             <WrapPanel Margin="0,12,0,0"><Button x:Name="bSite" Margin="0,0,10,0"><StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Icone}" FontSize="14" Text="&#xE774;"/><TextBlock Text="Procurar skins na internet" Margin="10,0,0,0"/></StackPanel></Button></WrapPanel>
           </StackPanel>
         </Grid>

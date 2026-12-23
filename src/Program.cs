@@ -99,6 +99,7 @@ namespace ArrangedMods
             string warn; bool mustUpdate;
             Perfil.Load();
             var catalog = Core.LoadCatalog(out warn, out mustUpdate);
+            Perfil.SetServer(catalog);
             if (warn != null) Console.WriteLine("AVISO: " + warn);
             if (mustUpdate) Console.WriteLine("AVISO: programa precisa ser atualizado");
             foreach (var c in cmds.Split(';'))
@@ -128,6 +129,7 @@ namespace ArrangedMods
                         case "rename": { var p = find(a[1]); Core.SavePersonal(p, a[2], p.Version, packs); Console.WriteLine("renomeado " + a[1] + " -> " + a[2]); break; }
                         case "nome": Console.WriteLine(Perfil.SetName(a[1]) ? "nome no TLauncher" : "nome pendente"); break;
                         case "skin": { var k = Perfil.Add(a[1]); Console.WriteLine("skin " + k.Name + (k.Slim ? " (fino)" : " (largo)") + " em " + Perfil.Apply(packs) + " modpacks"); break; }
+                        case "enviar": Console.WriteLine("envio: " + Perfil.Send()); break;
                         case "usar": Perfil.Use(a[1] == "" ? null : Perfil.Skins[int.Parse(a[1])]); Console.WriteLine("aplicada em " + Perfil.Apply(packs)); break;
                         case "tela": Shot(a); break;
                         case "props": Console.WriteLine("gamedir={0} | versao={1}", TLauncherProps.Get("minecraft.gamedir"), TLauncherProps.Get("login.version.game")); break;

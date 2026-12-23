@@ -208,7 +208,7 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.1.0";
+        public const string AppVersion = "1.2.0";
         public const int CatalogFormat = 2;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";
@@ -1179,6 +1179,27 @@ namespace ArrangedMods
         {
             using (var resp = Req(url, timeout).GetResponse())
             using (var r = new StreamReader(resp.GetResponseStream(), Encoding.UTF8)) return r.ReadToEnd();
+        }
+
+        // envia para o servidor de skins; devolve o codigo da resposta (200 = ok). Sem internet: WebException
+        public static int Send(string method, string url, string key, byte[] body)
+        {
+            var r = Req(url, 12000);
+            r.Method = method;
+            r.AllowAutoRedirect = false;
+            r.Headers["X-Chave"] = key;
+            if (body != null)
+            {
+                r.ContentType = "image/png"; r.ContentLength = body.Length;
+                using (var s = r.GetRequestStream()) s.Write(body, 0, body.Length);
+            }
+            try { using (var resp = (HttpWebResponse)r.GetResponse()) return (int)resp.StatusCode; }
+            catch (WebException e)
+            {
+                var resp = e.Response as HttpWebResponse;
+                if (resp == null) throw;
+                using (resp) return (int)resp.StatusCode;
+            }
         }
 
         public static string Hash(string path, string algo)

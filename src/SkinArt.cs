@@ -79,6 +79,14 @@ namespace ArrangedMods
             return r;
         }
 
+        // png limpo de 64x64: so os pontos, sem dados escondidos do arquivo original
+        public static byte[] Encode(uint[] p)
+        {
+            var e = new PngBitmapEncoder();
+            e.Frames.Add(BitmapFrame.Create(Make(p, N, N)));
+            using (var ms = new MemoryStream()) { e.Save(ms); return ms.ToArray(); }
+        }
+
         static BitmapSource Make(uint[] d, int w, int h)
         {
             var b = BitmapSource.Create(w, h, 96, 96, PixelFormats.Bgra32, null, d, w * 4);

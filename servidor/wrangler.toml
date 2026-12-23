@@ -1,0 +1,11 @@
+# publicar: npx wrangler deploy (dentro desta pasta)
+name = "arranged-skins"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "arranged-skins"
+database_id = "202b6219-530b-4e38-8190-53b52c576e6d"

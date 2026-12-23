@@ -33,7 +33,7 @@ namespace ArrangedMods
         bool busy, loading, mustUpdate, playing;
 
         readonly Button nJogar, nPerso, nTL, chip, bUpdate, bMain, bMore, bReload, bName, bAdd, bSite, bLog;
-        readonly TextBlock lUpdate, chipName, chipSkin, hName, hTag, hDesc, hStatus, hVer, iMain, tMain, lName, lCount, lEmpty, lStatus, viewHint;
+        readonly TextBlock lUpdate, chipName, chipSkin, hName, hTag, hDesc, hStatus, hVer, iMain, tMain, lName, lCount, lEmpty, lStatus, viewHint, lSent;
         readonly TextBox tName, log;
         readonly Image chipFace;
         readonly Border hero, viewDrag;
@@ -58,7 +58,7 @@ namespace ArrangedMods
             bMain = Get<Button>("bMain"); bMore = Get<Button>("bMore"); bReload = Get<Button>("bReload"); bName = Get<Button>("bName"); bAdd = Get<Button>("bAdd"); bSite = Get<Button>("bSite"); bLog = Get<Button>("bLog");
             lUpdate = Get<TextBlock>("lUpdate"); chipName = Get<TextBlock>("chipName"); chipSkin = Get<TextBlock>("chipSkin"); hName = Get<TextBlock>("hName"); hTag = Get<TextBlock>("hTag"); hDesc = Get<TextBlock>("hDesc");
             hStatus = Get<TextBlock>("hStatus"); hVer = Get<TextBlock>("hVer"); iMain = Get<TextBlock>("iMain"); tMain = Get<TextBlock>("tMain"); lName = Get<TextBlock>("lName"); lCount = Get<TextBlock>("lCount");
-            lEmpty = Get<TextBlock>("lEmpty"); lStatus = Get<TextBlock>("lStatus"); viewHint = Get<TextBlock>("viewHint");
+            lEmpty = Get<TextBlock>("lEmpty"); lStatus = Get<TextBlock>("lStatus"); viewHint = Get<TextBlock>("viewHint"); lSent = Get<TextBlock>("lSent");
             tName = Get<TextBox>("tName"); log = Get<TextBox>("log"); chipFace = Get<Image>("chipFace"); hero = Get<Border>("hero"); viewDrag = Get<Border>("viewDrag");
             cards = Get<UniformGrid>("cards"); skins = Get<WrapPanel>("skins"); pJogar = Get<ScrollViewer>("pJogar"); pPerso = Get<ScrollViewer>("pPerso");
             bar = Get<ProgressBar>("bar"); view = Get<Viewport3D>("view"); dropLine = Get<Rectangle>("dropLine");
@@ -223,6 +223,7 @@ namespace ArrangedMods
             {
                 try { c = Core.LoadCatalog(out warn, out must); } catch (Exception ex) { warn = ex.Message; }
                 list = Core.GetPacks(c);
+                Perfil.SetServer(c);
                 try { Perfil.FlushName(); } catch { }
                 Perfil.Apply(list);
             }, err =>
@@ -238,6 +239,7 @@ namespace ArrangedMods
                 ShowProfile();
                 Fill(false);
                 if (warn != null) lStatus.Text = warn;
+                SendSkin();
             });
         }
 
@@ -579,6 +581,27 @@ namespace ArrangedMods
             if (s == null) lStatus.Text = "Você está sem skin.";
             else if (Perfil.CurrentName == null) lStatus.Text = "Skin guardada. Falta escolher seu nome para ela aparecer no jogo.";
             else lStatus.Text = n == 0 ? "Skin guardada. Ela entra sozinha quando você instalar um modpack." : "Skin \"" + s.Name + "\" pronta em " + n + (n == 1 ? " modpack." : " modpacks.") + " Se o jogo estiver aberto, abra de novo para ver.";
+            SendSkin();
+        }
+
+        // manda a skin para os amigos verem, sem travar a janela
+        Envio sent = Envio.Nada; int sendId;
+        void SendSkin()
+        {
+            int id = ++sendId; var r = Envio.Nada;
+            Background(() => r = Perfil.Send(), err =>
+            {
+                if (id != sendId) return;
+                sent = r; ShowSent();
+            });
+        }
+        void ShowSent()
+        {
+            lSent.Visibility = Perfil.Server == null || Perfil.Active == null || Perfil.CurrentName == null || sent == Envio.Nada ? Visibility.Collapsed : Visibility.Visible;
+            lSent.Foreground = sent == Envio.Enviada ? Good : Warn;
+            lSent.Text = sent == Envio.Enviada ? "Seus amigos já podem ver esta skin."
+                : sent == Envio.Ocupado ? "Outra pessoa do grupo já usa o nome " + Perfil.CurrentName + ". Só você vê a sua skin até escolher outro nome."
+                : "Não consegui enviar a skin para os amigos agora. O programa tenta de novo quando você abrir ele.";
         }
 
         void PickSkin()
@@ -607,6 +630,7 @@ namespace ArrangedMods
                 Perfil.Apply(packs);
                 Keyboard.ClearFocus();
                 ShowProfile();
+                SendSkin();
                 lStatus.Text = Perfil.PendingName == null ? "Pronto! Seu nome agora é " + n + "." : "Nome guardado.";
             }
             catch (Exception ex) { Fail(ex); }

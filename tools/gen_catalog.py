@@ -9,7 +9,7 @@ REVISION (ou APP_VERSION, quando o programa mudar).
 import zipfile
 import hashlib, json, os, sys
 
-APP_VERSION = "1.1.0"
+APP_VERSION = "1.2.0"
 REVISION = 3
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
@@ -44,6 +44,8 @@ for line in open(os.path.join(data, "keys.txt"), encoding="utf-8"):
 
 catalog = {
     "format": 2,
+    # servidor das skins do grupo (pasta servidor/)
+    "skinServer": "https://arranged-skins.arranged-mods.workers.dev",
     # exe + sha512: o programa instalado se atualiza sozinho (compile ANTES de gerar o catalogo e suba esse mesmo .exe)
     "app": {"version": APP_VERSION, "download": SITE,
             "exe": f"https://github.com/SH-Kepler/arranged-mods/releases/download/v{APP_VERSION}/ArrangedMods.exe",

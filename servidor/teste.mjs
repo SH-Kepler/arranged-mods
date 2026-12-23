@@ -1,0 +1,28 @@
+// node teste.mjs
+import assert from "node:assert/strict"; import zlib from "node:zlib"; import worker from "./worker.js"; import { banco } from "./local.mjs";
+const env = { DB: banco() }, A = "a".repeat(64), B = "b".repeat(64);
+const crc = b => { const x = Buffer.alloc(4); x.writeUInt32BE(zlib.crc32(b)); return x; };
+const ch = (t, d) => { const n = Buffer.alloc(4); n.writeUInt32BE(d.length); const c = Buffer.concat([Buffer.from(t), d]); return Buffer.concat([n, c, crc(c)]); };
+const png = (w, h, cor) => { const i = Buffer.alloc(13); i.writeUInt32BE(w); i.writeUInt32BE(h, 4); i.set([8, 6], 8); return Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), ch("IHDR", i), ch("IDAT", zlib.deflateSync(Buffer.alloc((w * 4 + 1) * h, cor))), ch("IEND", Buffer.alloc(0))]); };
+const f = (method, p, { k, body, ip = "9.9.9.9" } = {}) => worker.fetch(new Request("https://x" + p, { method, body, headers: { ...(k ? { "x-chave": k } : {}), "cf-connecting-ip": ip } }), env);
+const st = async (...a) => (await f(...a)).status;
+const s1 = png(64, 64, 1), s2 = png(64, 64, 2);
+assert.equal(await st("GET", "/s/Joao.json"), 404);
+assert.equal(await st("PUT", "/v1/skin/Joao?model=slim", { body: s1 }), 401);
+assert.equal(await st("PUT", "/v1/skin/Joao?model=slim", { k: A, body: s1 }), 200);
+const pj = await (await f("GET", "/s/joao.json")).json(); assert.equal(pj.username, "Joao");
+const im = await f("GET", "/s/textures/" + pj.skins.slim); assert.deepEqual(Buffer.from(await im.arrayBuffer()), s1); assert.equal(im.headers.get("content-type"), "image/png");
+assert.equal(await st("PUT", "/v1/skin/JOAO?model=default", { k: B, body: s2 }), 403);
+assert.equal(await st("DELETE", "/v1/skin/Joao", { k: B }), 403);
+assert.equal(await st("PUT", "/v1/skin/Joao?model=default", { k: A, body: s2 }), 200);
+assert.ok((await (await f("GET", "/s/Joao.json")).json()).skins.default);
+for (const b of [png(32, 32, 1), Buffer.from("<html>"), Buffer.alloc(40000)]) assert.ok([400, 413].includes(await st("PUT", "/v1/skin/Joao?model=slim", { k: A, body: b })));
+assert.equal(await st("PUT", "/v1/skin/a%20b?model=slim", { k: A, body: s1 }), 400);
+assert.equal(await st("PUT", "/v1/skin/Joao?model=x", { k: A, body: s1 }), 400);
+assert.equal(await st("DELETE", "/v1/skin/Joao", { k: A }), 200);
+assert.equal(await st("GET", "/s/Joao.json"), 404);
+assert.equal(await st("PUT", "/v1/skin/Joao?model=slim", { k: B, body: s1 }), 200);
+const dois = await Promise.all([st("PUT", "/v1/skin/Corrida?model=slim", { k: A, body: s1, ip: "2" }), st("PUT", "/v1/skin/Corrida?model=slim", { k: B, body: s2, ip: "3" })]); assert.deepEqual(dois.sort(), [200, 403]);
+let ult; for (let i = 0; i < 17; i++) ult = await st("PUT", "/v1/skin/Nome" + i + "?model=slim", { k: A, body: s1, ip: "5" }); assert.equal(ult, 429);
+assert.equal(await st("PUT", "/v1/skin/Nome1?model=slim", { k: A, body: s2, ip: "5" }), 200);
+console.log("servidor: tudo certo");
