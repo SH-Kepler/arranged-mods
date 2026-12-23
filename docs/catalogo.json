@@ -2,10 +2,10 @@
  "format": 2,
  "skinServer": "https://arranged-skins.arranged-mods.workers.dev",
  "app": {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "download": "https://sh-kepler.github.io/arranged-mods/",
-  "exe": "https://github.com/SH-Kepler/arranged-mods/releases/download/v1.2.0/ArrangedMods.exe",
-  "sha512": "fdd1ce8c6129c6baeeaaafb7a118bf836e7958946af69e87fb138b91e29f3720857e80d7f3f83ded5552f2def2182cfc7cd17e363c7548af8b27024570918f7a"
+  "exe": "https://github.com/SH-Kepler/arranged-mods/releases/download/v1.2.1/ArrangedMods.exe",
+  "sha512": "0dab543b555374ba561fa8ab073338f122b3594b6a3f951c5d00025cc428fb5da8b6641fe986f732a27af3224e60ba69089eab69f0b375ba4c0e6fcee267f05f"
  },
  "packs": [
   {

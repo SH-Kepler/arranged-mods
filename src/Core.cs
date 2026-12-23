@@ -208,7 +208,7 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.2.0";
+        public const string AppVersion = "1.2.1";
         public const int CatalogFormat = 2;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";

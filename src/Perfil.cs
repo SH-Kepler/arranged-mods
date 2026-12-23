@@ -218,6 +218,7 @@ namespace ArrangedMods
         }
 
         // deixa o servidor igual ao que esta aqui. So fala com ele se algo mudou; se falhar, tenta na proxima abertura
+        public static string SendError;     // motivo da ultima falha (vai para "Ver detalhes")
         public static Envio Send()
         {
             lock (sync)
@@ -239,17 +240,17 @@ namespace ArrangedMods
                     if (sentName != null && (!on || !string.Equals(sentName, name, StringComparison.OrdinalIgnoreCase)))
                     {
                         int d = Net.Send("DELETE", Server + "/v1/skin/" + sentName, Key(), null);
-                        if (d != 200 && d != 403) return Envio.Falhou;
+                        if (d != 200 && d != 403) { SendError = "o servidor respondeu " + d; return Envio.Falhou; }
                         sentName = sentSig = null; Save();
                     }
                     if (!on) return Envio.Nada;
                     int c = Net.Send("PUT", Server + "/v1/skin/" + name + "?model=" + (skin.Slim ? "slim" : "default"), Key(), png);
                     if (c == 403) return Envio.Ocupado;
-                    if (c != 200) return Envio.Falhou;
+                    if (c != 200) { SendError = "o servidor respondeu " + c; return Envio.Falhou; }
                     sentName = name; sentSig = sig; Save();
                     return Envio.Enviada;
                 }
-                catch { return Envio.Falhou; }
+                catch (Exception ex) { SendError = ex.Message; return Envio.Falhou; }
             }
         }
 

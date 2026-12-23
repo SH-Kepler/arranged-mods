@@ -586,13 +586,21 @@ namespace ArrangedMods
 
         // manda a skin para os amigos verem, sem travar a janela
         Envio sent = Envio.Nada; int sendId;
-        void SendSkin()
+        void SendSkin() { SendSkin(0); }
+        static readonly int[] RetryAfter = { 5, 20, 60, 180 };   // segundos: soluco de internet se resolve sem a pessoa fazer nada
+        void SendSkin(int attempt)
         {
             int id = ++sendId; var r = Envio.Nada;
             Background(() => r = Perfil.Send(), err =>
             {
                 if (id != sendId) return;
                 sent = r; ShowSent();
+                if (r != Envio.Falhou) return;
+                log.AppendText(DateTime.Now.ToString("HH:mm:ss") + "  A skin não foi enviada: " + Perfil.SendError + Environment.NewLine);
+                if (attempt >= RetryAfter.Length) return;
+                var t = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(RetryAfter[attempt]) };
+                t.Tick += (s, e) => { t.Stop(); if (id == sendId) SendSkin(attempt + 1); };
+                t.Start();
             });
         }
         void ShowSent()
@@ -601,7 +609,7 @@ namespace ArrangedMods
             lSent.Foreground = sent == Envio.Enviada ? Good : Warn;
             lSent.Text = sent == Envio.Enviada ? "Seus amigos já podem ver esta skin."
                 : sent == Envio.Ocupado ? "Outra pessoa do grupo já usa o nome " + Perfil.CurrentName + ". Só você vê a sua skin até escolher outro nome."
-                : "Não consegui enviar a skin para os amigos agora. O programa tenta de novo quando você abrir ele.";
+                : "Não consegui enviar a skin para os amigos agora. O programa vai tentar de novo sozinho.";
         }
 
         void PickSkin()
