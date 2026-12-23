@@ -9,7 +9,7 @@ REVISION (ou APP_VERSION, quando o programa mudar).
 import zipfile
 import hashlib, json, os, sys
 
-APP_VERSION = "1.0.8"
+APP_VERSION = "1.1.0"
 REVISION = 3
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 

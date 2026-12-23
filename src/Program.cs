@@ -1,6 +1,6 @@
 // Arranged Mods - ponto de entrada
 // Modo teste sem janela: AM_ROOT=<pasta que faz papel de %APPDATA%>  AM_CATALOG=<arquivo ou link>
-//   AM_CMD="list;install|cobbleverse;switch|<nome>;new|<nome>|<versao>;rename|<nome>|<novo>;props"
+//   AM_CMD="list;install|cobbleverse;switch|<nome>;new|<nome>|<versao>;rename|<nome>|<novo>;props;nome|<nome>;skin|<arquivo>;usar|<numero>;tela|<pagina>|<png>"
 using System;
 using System.Linq;
 using System.Threading;
@@ -50,7 +50,7 @@ namespace ArrangedMods
                     Application.Run(setup);
                     if (!setup.RunHere) return 0;
                 }
-                Application.Run(new MainForm());
+                OpenMain(null);
                 GC.KeepAlive(mutex);
             }
             return 0;
@@ -58,6 +58,32 @@ namespace ArrangedMods
 
         // o Windows guarda a versao com 3 ou 4 numeros; iguala para comparar
         static Version Pad(Version v) { return new Version(v.Major, v.Minor, Math.Max(v.Build, 0), Math.Max(v.Revision, 0)); }
+
+        static void OpenMain(Action<MainUI> ready)
+        {
+            var app = new System.Windows.Application();
+            app.DispatcherUnhandledException += (s, e) =>
+            {
+                e.Handled = true;
+                MessageBox.Show("Erro inesperado: " + e.Exception.Message, "Arranged Mods", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            };
+            var ui = new MainUI();
+            if (ready != null) ready(ui);
+            app.Run(ui.W);
+        }
+
+        // so para teste: "tela|jogar ou personagem|arquivo.png|largura|altura"
+        static void Shot(string[] a)
+        {
+            OpenMain(ui =>
+            {
+                if (a.Length > 4) { ui.W.Width = int.Parse(a[3]); ui.W.Height = int.Parse(a[4]); }
+                ui.ShowPage(a[1] == "personagem");
+                var t = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(3) };
+                t.Tick += (s, e) => { t.Stop(); ui.Shot(a[2]); ui.W.Close(); };
+                t.Start();
+            });
+        }
 
         static int AskUninstall()
         {
@@ -71,6 +97,7 @@ namespace ArrangedMods
         {
             int rc = 0;
             string warn; bool mustUpdate;
+            Perfil.Load();
             var catalog = Core.LoadCatalog(out warn, out mustUpdate);
             if (warn != null) Console.WriteLine("AVISO: " + warn);
             if (mustUpdate) Console.WriteLine("AVISO: programa precisa ser atualizado");
@@ -99,6 +126,10 @@ namespace ArrangedMods
                         case "switch": Core.Switch(find(a[1])); Console.WriteLine("trocado para " + a[1]); break;
                         case "new": Core.NewPersonalPack(a[1], a.Length > 2 ? a[2] : "", packs); Console.WriteLine("criado " + a[1]); break;
                         case "rename": { var p = find(a[1]); Core.SavePersonal(p, a[2], p.Version, packs); Console.WriteLine("renomeado " + a[1] + " -> " + a[2]); break; }
+                        case "nome": Console.WriteLine(Perfil.SetName(a[1]) ? "nome no TLauncher" : "nome pendente"); break;
+                        case "skin": { var k = Perfil.Add(a[1]); Console.WriteLine("skin " + k.Name + (k.Slim ? " (fino)" : " (largo)") + " em " + Perfil.Apply(packs) + " modpacks"); break; }
+                        case "usar": Perfil.Use(a[1] == "" ? null : Perfil.Skins[int.Parse(a[1])]); Console.WriteLine("aplicada em " + Perfil.Apply(packs)); break;
+                        case "tela": Shot(a); break;
                         case "props": Console.WriteLine("gamedir={0} | versao={1}", TLauncherProps.Get("minecraft.gamedir"), TLauncherProps.Get("login.version.game")); break;
                     }
                 }

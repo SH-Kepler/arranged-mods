@@ -208,7 +208,7 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.0.8";
+        public const string AppVersion = "1.1.0";
         public const int CatalogFormat = 2;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";
@@ -420,11 +420,11 @@ namespace ArrangedMods
             catch { }
             return false;
         }
+        // modo teste: a pasta de teste nao e usada pelo TLauncher de verdade
+        public static bool Busy() { return !(Paths.Test && Environment.GetEnvironmentVariable("AM_CMD") != null) && GameOpen(); }
         static void RequireClosed()
         {
-            // modo teste: a pasta de teste nao e usada pelo TLauncher de verdade
-            if (Paths.Test && Environment.GetEnvironmentVariable("AM_CMD") != null) return;
-            if (GameOpen()) throw new UserMessageException("O TLauncher ou o Minecraft está aberto. Feche os dois (inclusive o ícone perto do relógio) e tente de novo.");
+            if (Busy()) throw new UserMessageException("O TLauncher ou o Minecraft está aberto. Feche os dois (inclusive o ícone perto do relógio) e tente de novo.");
         }
 
         // ---------- modpacks pessoais / troca ----------
@@ -554,8 +554,10 @@ namespace ArrangedMods
             try
             {
                 string mods = Path.Combine(dir, "mods");
-                if (!Directory.Exists(mods) || GameOpen()) return;
-                foreach (var f in Directory.GetFiles(mods, "tl_skin_cape*.jar"))
+                if (!Directory.Exists(mods)) return;
+                var bad = Directory.GetFiles(mods, "tl_skin_cape*.jar");
+                if (bad.Length == 0 || GameOpen()) return;
+                foreach (var f in bad)
                     MoveTo(f, Path.Combine(dir, "mods-removidos"));
             }
             catch { }

@@ -182,10 +182,11 @@ namespace ArrangedMods
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
-            BackColor = Color.White;
+            BackColor = Color.FromArgb(23, 28, 36);
+            ForeColor = Color.FromArgb(238, 242, 247);
             try { Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); } catch { }
 
-            var top = new Panel { Dock = DockStyle.Top, Height = S(64), BackColor = Color.FromArgb(38, 50, 56) };
+            var top = new Panel { Dock = DockStyle.Top, Height = S(64), BackColor = Color.FromArgb(15, 19, 25) };
             top.Controls.Add(new Label { Text = "Arranged Mods " + Core.AppVersion, Font = new Font("Segoe UI Semibold", 15f), ForeColor = Color.White, AutoSize = true, Location = new Point(S(16), S(16)) });
             var text = new Label { Bounds = new Rectangle(S(20), S(80), S(460), S(150)) };
             text.Text = (old != null
@@ -193,10 +194,10 @@ namespace ArrangedMods
                 : "O programa vai ser instalado no seu computador. Depois é só abrir pelo ícone, sem precisar mais deste arquivo.")
                 + "\n\nPasta: " + Setup.Dir;
             var desk = new CheckBox { Text = "Criar atalho na área de trabalho", Checked = old == null, Bounds = new Rectangle(S(22), S(236), S(400), S(28)) };
-            var ok = new Button { Text = old != null ? "Atualizar" : "Instalar", FlatStyle = FlatStyle.Flat, BackColor = Color.FromArgb(46, 125, 50), ForeColor = Color.White, Font = new Font("Segoe UI", 11f, FontStyle.Bold), Bounds = new Rectangle(S(300), S(282), S(180), S(42)) };
+            var ok = new Button { Text = old != null ? "Atualizar" : "Instalar", FlatStyle = FlatStyle.Flat, BackColor = Color.FromArgb(44, 138, 75), ForeColor = Color.White, Font = new Font("Segoe UI", 11f, FontStyle.Bold), Bounds = new Rectangle(S(300), S(282), S(180), S(42)) };
             ok.FlatAppearance.BorderSize = 0;
             var cancel = new Button { Text = "Cancelar", FlatStyle = FlatStyle.Flat, Bounds = new Rectangle(S(180), S(282), S(110), S(42)), DialogResult = DialogResult.Cancel };
-            cancel.FlatAppearance.BorderColor = Color.FromArgb(200, 200, 200);
+            cancel.FlatAppearance.BorderColor = Color.FromArgb(70, 84, 103);
             Controls.AddRange(new Control[] { top, text, desk, ok, cancel });
             AcceptButton = ok; CancelButton = cancel;
             ActiveControl = ok;
