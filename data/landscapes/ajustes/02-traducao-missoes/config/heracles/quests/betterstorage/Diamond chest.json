@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Gold chest"
+ ],
+ "tasks": {
+  "diamond chest": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "reinfchest:diamond_chest"
+  }
+ },
+ "rewards": {
+  "netherite_scrap": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "108 espaços"
+  },
+  "description": [
+   "Um /e/Baú de Diamante/e/ do /6/Reinforced Chests/6/ guarda /e/108 espaços/e/."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -100,
+     20
+    ]
+   }
+  },
+  "icon": {
+   "item": "reinfchest:diamond_chest",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Baú de Diamante"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

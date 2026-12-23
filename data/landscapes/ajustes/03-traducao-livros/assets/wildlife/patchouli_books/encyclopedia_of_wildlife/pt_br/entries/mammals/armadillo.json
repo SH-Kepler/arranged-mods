@@ -1,0 +1,21 @@
+{
+ "name": "Tatu",
+ "icon": "wildlife:textures/gui/entries/armadillo.png",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Seu nome em inglês significa \"pequenos encouraçados\": o tatu tem uma carapaça coriácea e garras longas e afiadas para cavar. Tem pernas curtas, mas consegue andar bem rápido. $(br2)Quando ameaçadas por um predador, as espécies do gênero Tolypeutes costumam se enrolar em uma bola. $(br2)São escavadores incansáveis."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/armadillo.png"
+   ],
+   "title": "Tatu",
+   "text": "$(br)Um tatu.",
+   "border": true
+  }
+ ]
+}

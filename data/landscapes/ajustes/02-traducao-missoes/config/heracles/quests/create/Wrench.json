@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Cogwheel"
+ ],
+ "tasks": {
+  "wrench": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:wrench"
+  }
+ },
+ "rewards": {
+  "shaft": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:shaft",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O melhor amigo do engenheiro"
+  },
+  "description": [
+   "Clique com o botão direito usando a /e/Chave Inglesa/e/ para girar um bloco. /e/Agachar + botão direito/e/ recolhe o bloco na hora.",
+   "",
+   "É o jeito mais rápido de consertar e rearranjar suas engenhocas."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -160,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:wrench",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Chave Inglesa"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

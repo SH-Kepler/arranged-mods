@@ -1,0 +1,73 @@
+{
+ "dependencies": [
+  "Stock Ticker"
+ ],
+ "tasks": {
+  "cloth": {
+   "type": "heracles:item",
+   "item": "create:white_table_cloth",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "icon": {
+    "item": {
+     "id": "create:white_table_cloth",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 300,
+   "type": "heracles:xp"
+  },
+  "emerald": {
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Aberto para negócios"
+  },
+  "description": [
+   "As /e/Toalhas de Mesa/e/ vêm em muitas cores e materiais. Coloque itens sobre elas como vitrine, ou use-as para montar uma /e/loja/e/ ligada a um Estoquista.",
+   "",
+   "Os clientes olham a mesa, pegam uma lista de compras e pagam no balcão, e o estoquista entrega o pedido.",
+   "",
+   "Fabrique uma toalha de mesa e depois clique na marca de seleção."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     160,
+     200
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:white_table_cloth",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Toalhas de Mesa e Lojas"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

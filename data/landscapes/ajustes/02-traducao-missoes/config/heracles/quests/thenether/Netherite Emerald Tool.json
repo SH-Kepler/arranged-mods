@@ -1,0 +1,106 @@
+{
+ "dependencies": [
+  "Netherite Emerald Template",
+  "Netherite Gold Tool"
+ ],
+ "tasks": {
+  "pick": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_emerald_pickaxe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_emerald_pickaxe",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_emerald_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "advancednetherite:netherite_emerald_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Aprimore uma picareta para completar"
+  },
+  "description": [
+   "Aprimore uma picareta do nível anterior numa Mesa de Ferraria. Todas as ferramentas de Netherita-Esmeralda funcionam do mesmo jeito.",
+   "",
+   "/6/Drops extras/6/",
+   "• Picareta: 40% de chance de uma esmeralda extra no minério de esmeralda",
+   "• Espada: 30% de chance de uma pérola do ender dos Endermen",
+   "",
+   "/6/Atributos/6//7/ (em comparação com a Netherita comum)/7/",
+   "• Durabilidade: /e/2651/e/ contra 2031",
+   "• Velocidade de mineração: /e/29/e/ contra 9",
+   "• Encantabilidade: /e/20 contra 15/e/",
+   "• Dano de ataque: Espada 10, Machado 12, Picareta 7, Pá 7, Enxada 1",
+   "• Velocidade de ataque: Espada 1.6, Picareta 1.2, Machado 1, Pá 1, Enxada 4"
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     80,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "advancednetherite:netherite_emerald_pickaxe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ferramentas de Netherita-Esmeralda"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "connector": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "toms_storage:ts.inventory_connector"
+  }
+ },
+ "rewards": {
+  "brass_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:brass_ingot",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O coração da rede"
+  },
+  "description": [
+   "O /e/Conector de Inventário/e/ do /6/Tom's Simple Storage/6/ liga todos os baús, barris e gaveteiros encostados nele (ou unidos por cabos) em uma única rede.",
+   "",
+   "Comece por aqui e depois adicione um terminal para ver tudo de uma vez."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     60,
+     -140
+    ]
+   }
+  },
+  "icon": {
+   "item": "toms_storage:ts.inventory_connector",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Conector de Inventário"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

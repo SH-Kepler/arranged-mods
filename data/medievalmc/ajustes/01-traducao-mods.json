@@ -1,0 +1,11 @@
+{
+ "id": "traducao-mods",
+ "nome": "Tradução PT-BR (mods)",
+ "descricao": "Coloca o jogo em português do Brasil (só na primeira vez; depois dá para trocar no jogo) e traduz os mods que não tinham português: classes, magias, origens, Aether, Bumblezone, Eternal Starlight, pesca, metais, bruxaria, avisos e nomes das teclas. Telas de configuração ficaram de fora.",
+ "ativo": true,
+ "versao": 1,
+ "pacote": "Arranged-Traducao-Mods",
+ "packFormat": 34,
+ "idioma": "pt_br",
+ "pasta": "01-traducao-mods"
+}

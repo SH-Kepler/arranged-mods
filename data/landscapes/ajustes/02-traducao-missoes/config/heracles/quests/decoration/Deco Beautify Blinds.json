@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "Deco Beautify"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "beautify:cherry_blinds",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "white_wool": {
+   "item": {
+    "id": "minecraft:white_wool",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Janelas e portas secretas"
+  },
+  "description": [
+   "As /e/persianas/e/ decoram suas janelas e também podem funcionar como entradas escondidas.",
+   "",
+   "/7/Fabrique Persianas de Cerejeira para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -59,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "beautify:cherry_blinds",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Persianas"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

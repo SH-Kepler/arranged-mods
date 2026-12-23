@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Enter the Nether"
+ ],
+ "tasks": {
+  "Enter a bastion": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "structures": "minecraft:bastion_remnant",
+   "type": "heracles:structure"
+  }
+ },
+ "rewards": {
+  "gold_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:gold_block",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Fortificações dos Piglins"
+  },
+  "description": [
+   "Encontre um /e/Bastião em Ruínas/e/, uma enorme fortaleza de pedra-negra cheia de Piglins e ouro.",
+   "",
+   "/c/Os Piglins atacam se você abrir os baús deles ou minerar ouro,/c/ mesmo usando armadura de ouro.",
+   "",
+   "Os baús do bastião são a principal fonte do molde de ferraria de /e/Aprimoramento de Netherita/e/."
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     -80,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:polished_blackstone",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Encontre um Bastião"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

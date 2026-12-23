@@ -1,0 +1,71 @@
+{
+ "dependencies": [
+  "Packager"
+ ],
+ "tasks": {
+  "postbox": {
+   "type": "heracles:item",
+   "item": "create:white_postbox",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "icon": {
+    "item": {
+     "id": "create:white_postbox",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 300,
+   "type": "heracles:xp"
+  },
+  "railway_casing": {
+   "item": {
+    "id": "create:railway_casing",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Correio de trem"
+  },
+  "description": [
+   "Coloque uma /e/Caixa de Correio/e/ (de qualquer cor) ao lado de uma Estação de Trem. Os trens que param ali pegam e entregam caixas, então sua logística alcança outras bases.",
+   "",
+   "Fabrique uma caixa de correio e depois clique na marca de seleção."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     120,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:white_postbox",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Caixa de Correio"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

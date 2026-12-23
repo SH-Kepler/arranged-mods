@@ -1,0 +1,21 @@
+{
+ "name": "Bolacha-da-praia",
+ "icon": "wildlife:sanddollar",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As bolachas-da-praia são ouriços-do-mar achatados que se enterram na areia. São cobertas por uma pele de espinhos finos, que permitem andar pelo fundo do mar, onde comem algas.$(br2)As larvas conseguem se clonar, dividindo-se ao meio."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/sanddollar.png"
+   ],
+   "title": "Bolacha-da-praia",
+   "text": "$(br)Uma bolacha-da-praia.",
+   "border": true
+  }
+ ]
+}

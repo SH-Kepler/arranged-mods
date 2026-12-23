@@ -1,0 +1,66 @@
+{
+ "dependencies": [
+  "Deco Adorn"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "adorn:stone_brick_chimney",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "torch": {
+   "item": {
+    "id": "minecraft:torch",
+    "count": 32
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Toques finais"
+  },
+  "description": [
+   "/e/Tochas de pedra/e/ são luzes mais fortes e resistentes que as tochas de madeira.",
+   "",
+   "O Adorn também adiciona /e/cercas de estacas e de arame/e/ e /e/chaminés/e/ que soltam fumaça.",
+   "",
+   "/7/Fabrique uma Chaminé de Tijolos de Pedra para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     20,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "adorn:stone_brick_chimney",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Luzes, Cercas e Chaminés"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

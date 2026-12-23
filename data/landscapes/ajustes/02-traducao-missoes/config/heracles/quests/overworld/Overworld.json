@@ -1,0 +1,85 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "overworld": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "biomes": "#minecraft:is_overworld",
+   "type": "heracles:biome"
+  }
+ },
+ "rewards": {
+  "bread": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:bread",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 25,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Onde toda jornada começa"
+  },
+  "description": [
+   "Boas-vindas ao capítulo /6/Superfície/6/!",
+   "",
+   "Estas missões levam você desde socar a primeira árvore até ficar diante do Portal do End. Siga as setas da esquerda para a direita: madeira, pedra, ferro e diamante, depois o Nether e além.",
+   "",
+   "/7/Dica: esta missão se completa assim que você estiver em qualquer bioma da Superfície./7/"
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     -320,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:grass_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+  "title": {
+   "text": "Superfície"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

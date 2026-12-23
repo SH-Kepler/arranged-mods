@@ -1,0 +1,104 @@
+{
+ "dependencies": [
+  "CEI Grindstone Drain"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create_enchantment_industry:blaze_enchanter",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "book": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:book",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "lapis_lazuli": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:lapis_lazuli",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Uma mesa de encantamentos inteligente"
+  },
+  "description": [
+   "O /e/Encantador Blaze/e/ coloca um blaze para trabalhar como uma /e/mesa de encantamentos inteligente/e/. Alimente-o com experiência líquida e ele encanta itens para você.",
+   "",
+   "No /e/Modo de Encantamento por Modelo/e/, você coloca um item no espaço de modelo, e o encantador copia os encantamentos dele para os itens que você fornecer.",
+   "",
+   "/7/Dica: segure W sobre qualquer item do Create para abrir a cena de Ponderar dele./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     260,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_enchantment_industry:blaze_enchanter",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Encantador Blaze"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

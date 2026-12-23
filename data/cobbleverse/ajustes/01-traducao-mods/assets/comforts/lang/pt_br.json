@@ -1,0 +1,13 @@
+{
+ "comforts.skipping_day": "Dormindo durante este dia",
+ "item.comforts.hammock.placement.tooltip": "Requer %s para colocar.",
+ "item.comforts.rope_and_nail.placement.tooltip": "Usado para colocar redes de dormir.",
+ "block.comforts.no_sleep": "Isto é decorativo, você não pode dormir aqui",
+ "block.comforts.hammock.no_sleep.2": "Você só pode dormir durante o dia, à noite ou durante tempestades",
+ "block.comforts.hammock.no_rope": "Você precisa pendurar a rede em um par de corda e prego",
+ "block.comforts.hammock.no_space": "Não há espaço suficiente para a rede",
+ "block.comforts.hammock.missing_rope": "Também deve haver uma corda e um prego na outra ponta para pendurar a rede",
+ "comforts.networking.failed": "Falha de rede do Comforts: %s",
+ "item.comforts.sleeping_bag.auto_use.tooltip.0": "Tenta dormir automaticamente.",
+ "item.comforts.sleeping_bag.auto_use.tooltip.1": "Para colocar, use agachado."
+}

@@ -1,0 +1,52 @@
+{
+ "name": "Projetos e Construções",
+ "icon": "create:crafting_blueprint",
+ "category": "patchouli:basics",
+ "pages": [
+  {
+   "type": "text",
+   "title": "Sobre Estes Projetos",
+   "text": "$(br)Estas são páginas copiadas dos cadernos de rascunho de T.M. Gearsprocket: diagramas simples de pequenas máquinas, com explicações aconchegantes. Não estão em escala. Não seguem norma nenhuma. Mas giram direitinho."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "homestead:textures/farm_diagram.png"
+   ],
+   "title": "Diagrama de Fazenda",
+   "text": "Uma fazenda giratória simples usando colheitadeiras e um rolamento mecânico."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "homestead:textures/millstone_diagram.png"
+   ],
+   "title": "Moedor Vertical",
+   "text": "Uma roda d'água que move um moedor na vertical. Ótimo para moer trigo, sementes ou blocos de osso. Coloque uma calha ou funil embaixo para recolher a farinha."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "homestead:textures/press_diagram.png"
+   ],
+   "title": "Montagem Básica de Prensa",
+   "text": "Solte lingotes no depósito. Alimente a prensa por trás ou por cima. Achate-os em chapas. Muito satisfatório. Não fique embaixo da prensa."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "homestead:textures/power_diagram.png"
+   ],
+   "title": "Exemplo de Transmissão",
+   "text": "Usando engrenagens e uma caixa de transmissão para levar a rotação em duas direções. Útil quando você precisa de uma máquina girando para um lado e outra para o outro."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "homestead:textures/chute_diagram.png"
+   ],
+   "title": "Cadeia de Calha e Funil",
+   "text": "Solte itens automaticamente para baixo por uma calha até um caixote, baú ou barril. Bom para separar ou fazer quedas cronometradas."
+  }
+ ]
+}

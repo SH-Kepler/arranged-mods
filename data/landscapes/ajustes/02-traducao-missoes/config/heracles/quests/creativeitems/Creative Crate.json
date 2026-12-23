@@ -1,0 +1,98 @@
+{
+ "dependencies": [
+  "Creative Generator"
+ ],
+ "tasks": {
+  "crate": {
+   "type": "heracles:item",
+   "item": "create:creative_crate",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create:creative_crate",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "creative_fluid_tank": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:creative_fluid_tank",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 4000,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Itens infinitos"
+  },
+  "description": [
+   "Coloque um item no espaço de filtro da /e/Caixa Criativa/e/ e ela solta esse item para sempre. Tudo que for inserido nela é apagado, então ela também serve de lixeira.",
+   "",
+   "/6/Receita do Fabricador Mecânico/6/ /7/(grade 7x7)/7/",
+   "- 28 Sopros do Dragão",
+   "- 4 Caixas de Shulker de Netherita",
+   "- 4 Baús de Netherita",
+   "- 4 Barris de Netherita",
+   "- 4 Estrelas do Nether",
+   "- 2 Bolos de Blaze Criativos",
+   "- 1 Tanque de Fluidos Criativo",
+   "- 1 Motor Criativo",
+   "- 1 Gerador Criativo",
+   "",
+   "A recompensa te dá um Tanque de Fluidos Criativo."
+  ],
+  "groups": {
+   "Itens Criativos": {
+    "position": [
+     40,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:creative_crate",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Caixa Criativa"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

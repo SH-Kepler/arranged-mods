@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Items"
+ ],
+ "tasks": {
+  "car": {
+   "type": "heracles:item",
+   "item": "deeperdarker:warden_carapace",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "deeperdarker:warden_carapace",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "warden_carapace": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "deeperdarker:warden_carapace",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Placas de armadura do Defensor"
+  },
+  "description": [
+   "A /e/Carapaça do Defensor/e/ é solta pelo Defensor. Você vai precisar de muitas."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -80,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:warden_carapace",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Carapaça do Defensor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

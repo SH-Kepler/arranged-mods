@@ -1,0 +1,9 @@
+{
+ "itemGroup.sophisticatedstorageinmotion": "Sophisticated Storage In Motion",
+ "item.sophisticatedstorageinmotion.storage_minecart": "Carrinho %s",
+ "item.sophisticatedstorageinmotion.storage_boat": "Barco %s com %s",
+ "item.sophisticatedstorageinmotion.storage_raft": "Jangada %s com %s",
+ "entity.sophisticatedstorageinmotion.storage_minecart": "Carrinho %s",
+ "entity.sophisticatedstorageinmotion.storage_boat": "Barco %s com %s",
+ "entity.sophisticatedstorageinmotion.storage_raft": "Jangada %s com %s"
+}

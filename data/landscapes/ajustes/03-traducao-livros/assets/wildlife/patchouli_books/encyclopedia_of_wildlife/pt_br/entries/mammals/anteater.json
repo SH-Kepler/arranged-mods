@@ -1,0 +1,21 @@
+{
+ "name": "Tamanduá",
+ "icon": "wildlife:textures/gui/entries/anteater.png",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Conhecido por comer formigas e cupins, o tamanduá tem um focinho alongado com uma língua fina que se estende para além do comprimento da cabeça. $(br2)Enxerga mal, mas tem um olfato excelente, e a maioria das espécies depende dele para procurar comida, se alimentar e se defender."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/anteater.png"
+   ],
+   "title": "Tamanduá",
+   "text": "$(br)Um tamanduá.",
+   "border": true
+  }
+ ]
+}

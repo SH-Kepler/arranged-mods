@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "NA Solar Heating"
+ ],
+ "tasks": {
+  "heat_pump": {
+   "type": "heracles:item",
+   "item": "create_new_age:heat_pump",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 300,
+   "type": "heracles:xp"
+  },
+  "copper_ingot": {
+   "item": {
+    "id": "minecraft:copper_ingot",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Mova o calor"
+  },
+  "description": [
+   "O calor passa pelos /e/Tubos de Calor/e/, que dividem o calor com os tubos ao lado.",
+   "",
+   "Uma /e/Bomba de Calor/e/ move o calor da face da frente para a de trás, então você pode empurrar o calor em uma direção.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:heat_pump",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Tubos e Bombas de Calor"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

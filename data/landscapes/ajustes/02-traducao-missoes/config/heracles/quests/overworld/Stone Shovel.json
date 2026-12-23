@@ -1,0 +1,94 @@
+{
+ "dependencies": [
+  "Mine stone"
+ ],
+ "tasks": {
+  "shovel": {
+   "type": "heracles:item",
+   "item": "minecraft:stone_shovel",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "MANUAL",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:stone_shovel",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "bread": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:bread",
+    "count": 6
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Cave mais rápido"
+  },
+  "description": [
+   "Uma /e/Pá de Pedra/e/ para mover terra, areia e cascalho depressa."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     -80,
+     60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:stone_shovel",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Pá de Pedra"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

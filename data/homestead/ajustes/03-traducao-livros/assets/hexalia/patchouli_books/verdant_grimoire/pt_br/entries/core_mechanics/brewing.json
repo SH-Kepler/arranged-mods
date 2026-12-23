@@ -1,0 +1,93 @@
+{
+ "name": "Preparo de Bebidas",
+ "icon": "hexalia:small_cauldron",
+ "category": "hexalia:core_mechanics",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Caldeirão Pequeno",
+   "text": "O Caldeirão Pequeno serve para preparar misturas mágicas combinando água, ingredientes e calor. Com preparo cuidadoso e no tempo certo, ele produz várias misturas úteis."
+  },
+  {
+   "type": "text",
+   "title": "Como Preparar",
+   "anchor": "process",
+   "text": "Encha o caldeirão com água usando um recipiente adequado, acenda o caldeirão e adicione os ingredientes da receita um de cada vez. Use uma $(l:hexalia:content/tools#ladle)Concha$(/l) na mão principal para mexer e começar a cozinhar."
+  },
+  {
+   "type": "text",
+   "title": "Sobre o Cozimento",
+   "anchor": "cooking",
+   "text": "Mantenha o caldeirão aceso enquanto cozinha. Quando a mistura estiver pronta, use uma Garrafa Rústica para tirar cada porção. A mão vazia retira ingredientes soltos antes do preparo começar."
+  },
+  {
+   "type": "text",
+   "title": "Mistura Estragada",
+   "anchor": "spoiled",
+   "text": "Combinações erradas resultam em uma mistura estragada. Essa substância instável emite energia corrompida e pode ferir quem estiver perto até ser purificada ou removida."
+  },
+  {
+   "type": "text",
+   "title": "Cozimento Excessivo",
+   "anchor": "overcooking",
+   "text": "Deixar uma bebida pronta sem atenção piora a qualidade e reduz o rendimento. Acertar o tempo garante os melhores resultados."
+  },
+  {
+   "type": "text",
+   "title": "Concha de Cozinha",
+   "anchor": "ladle",
+   "text": "A Concha só mexe um caldeirão preparado: ele precisa ter água, estar aquecido e conter pelo menos um ingrediente. Sem isso, as misturas não se combinam nem avançam."
+  },
+  {
+   "type": "text",
+   "title": "Sobre o Preparo",
+   "text": "O preparo de bebidas recompensa atenção e experimentação. Combinações diferentes dão resultados diferentes, e o sucesso depende do preparo e do tempo."
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:brew_of_arachnid_grace_from_small_cauldron",
+   "layout": "small_cauldron"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:brew_of_bloodlust_from_small_cauldron",
+   "layout": "small_cauldron"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:brew_of_daybloom_from_small_cauldron",
+   "layout": "small_cauldron"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:brew_of_gravebloom_from_small_cauldron",
+   "layout": "small_cauldron"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:brew_of_hollow_silence_from_small_cauldron",
+   "layout": "small_cauldron"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:brew_of_homestead_from_small_cauldron",
+   "layout": "small_cauldron"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:brew_of_siphon_from_small_cauldron",
+   "layout": "small_cauldron"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:brew_of_slimewalker_from_small_cauldron",
+   "layout": "small_cauldron"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:brew_of_spikeskin_from_small_cauldron",
+   "layout": "small_cauldron"
+  }
+ ]
+}

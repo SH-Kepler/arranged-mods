@@ -1,0 +1,21 @@
+{
+ "name": "Tico-tico-d'olho-vermelho",
+ "icon": "wildlife:towhee",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma espécie grande e vistosa de pardal que faz ninho em áreas de arbustos, seja baixo nos galhos ou no chão sob a folhagem."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/towhee.png"
+   ],
+   "title": "Tico-tico-d'olho-vermelho",
+   "text": "$(br)Um tico-tico-d'olho-vermelho.",
+   "border": true
+  }
+ ]
+}

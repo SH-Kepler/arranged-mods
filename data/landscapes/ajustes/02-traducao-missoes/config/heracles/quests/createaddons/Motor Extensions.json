@@ -1,0 +1,101 @@
+{
+ "dependencies": [
+  "Motors"
+ ],
+ "tasks": {
+  "basic": {
+   "type": "heracles:item",
+   "item": "create_new_age:basic_motor_extension",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:basic_motor_extension",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "strong": {
+   "type": "heracles:item",
+   "item": "create_new_age:advanced_motor_extension",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:advanced_motor_extension",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "advanced_motor_extension": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create_new_age:advanced_motor_extension",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 600,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Ainda mais capacidade de estresse"
+  },
+  "description": [
+   "As /e/Extensões de Motor/e/ aumentam a capacidade de estresse de um motor:",
+   "• /e/Básica/e/: 2x estresse, +64.000 de armazenamento",
+   "• /e/Avançada/e/: 8x estresse, +256.000 de armazenamento"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -140,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:basic_motor_extension",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Extensões de Motor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

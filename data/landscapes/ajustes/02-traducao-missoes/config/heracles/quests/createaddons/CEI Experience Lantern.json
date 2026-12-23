@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "CEI Liquid Experience"
+ ],
+ "tasks": {
+  "experience_lantern": {
+   "type": "heracles:item",
+   "item": "create_enchantment_industry:experience_lantern",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "experience_bottle": {
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Coleta a experiência próxima"
+  },
+  "description": [
+   "A /e/Lanterna de Experiência/e/ absorve os orbes de experiência ao redor e os armazena como experiência líquida.",
+   "",
+   "Ela também funciona em /e/engenhocas em movimento/e/, então você pode montá-la em uma máquina de moer mobs.",
+   "",
+   "Fabrique uma para concluir esta missão."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     180,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_enchantment_industry:experience_lantern",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Lanterna de Experiência"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Biomes"
+ ],
+ "tasks": {
+  "echoing forest": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "biomes": "deeperdarker:echoing_forest",
+   "type": "heracles:biome"
+  }
+ },
+ "rewards": {
+  "experience_bottle": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Um refúgio roxo e mais calmo"
+  },
+  "description": [
+   "A /e/Floresta Ecoante/e/ tem camadas de sculk, pedra-sculk e terra de eco, e é cheia de /e/Árvores de Eco/e/ de folhas roxas e brilho-de-sculk.",
+   "",
+   "Só /e/Estilhaçados/e/ aparecem aqui, então é um bom descanso do resto do Otherside."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -40,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:echo_soil",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Floresta Ecoante"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

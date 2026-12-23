@@ -1,0 +1,61 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 50,
+   "type": "heracles:xp"
+  },
+  "oak_planks": {
+   "item": {
+    "id": "minecraft:oak_planks",
+    "count": 32
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Móveis para sua casa"
+  },
+  "description": [
+   "O /6/Adorn/6/ adiciona /e/móveis/e/ em todos os tipos de madeira e pedra: cadeiras, sofás, mesas, gaveteiros, cozinhas e mais.",
+   "",
+   "A maioria das peças é interativa. Você pode sentar em cadeiras, cochilar em sofás e guardar itens em gaveteiros.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -140,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "adorn:trading_station",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Adorn"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

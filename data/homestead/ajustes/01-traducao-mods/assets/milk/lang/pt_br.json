@@ -1,0 +1,9 @@
+{
+ "block.milk.milk_cauldron": "Caldeirão de Leite",
+ "item.milk.milk_bottle": "Poção de Leite",
+ "item.milk.splash_milk_bottle": "Poção de Leite Arremessável",
+ "item.milk.lingering_milk_bottle": "Poção de Leite Persistente",
+ "block.milk.milk_fluid_block": "Leite",
+ "fluid.milk.still_milk": "Leite",
+ "fluid.milk.flowing_milk": "Leite"
+}

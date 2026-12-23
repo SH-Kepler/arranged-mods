@@ -1,0 +1,21 @@
+{
+ "name": "Hamster",
+ "icon": "wildlife:hamster",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um roedor solitário e rechonchudo que come sementes, frutas, vegetação e, de vez em quando, insetos que cavam. $(br2)Usa as bochechas para levar comida até a toca. $(br2)Os hamsters são ótimos escavadores e constroem tocas com várias entradas, câmaras de ninho, estoques de comida e espaços para outras atividades."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/hamster.png"
+   ],
+   "title": "Hamster",
+   "text": "$(br)Um hamster.",
+   "border": true
+  }
+ ]
+}

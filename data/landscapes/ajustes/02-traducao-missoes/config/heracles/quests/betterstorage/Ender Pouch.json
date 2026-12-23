@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Vanilla Ender Chest"
+ ],
+ "tasks": {
+  "ender pouch": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "enderchests:ender_pouch"
+  }
+ },
+ "rewards": {
+  "ender_eye": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:ender_eye",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O baú de ender comum para viagem"
+  },
+  "description": [
+   "A /e/Bolsa do Ender/e/ abre o inventário do seu baú de ender comum de qualquer lugar.",
+   "",
+   "Ela também é um ingrediente para fabricar Sacolas do Ender e Baús de Ender."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     100,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": "enderchests:ender_pouch",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Bolsa do Ender"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

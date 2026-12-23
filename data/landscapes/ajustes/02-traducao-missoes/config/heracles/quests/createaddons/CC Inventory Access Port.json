@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "Create Connected"
+ ],
+ "tasks": {
+  "inventory_access_port": {
+   "type": "heracles:item",
+   "item": "create_connected:inventory_access_port",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "brass_ingot": {
+   "item": {
+    "id": "create:brass_ingot",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Mais faces para conectar"
+  },
+  "description": [
+   "Prenda uma /e/Porta de Acesso ao Inventário/e/ a qualquer inventário para dar mais superfície de conexão a funis, calhas e tubos.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     280
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:inventory_access_port",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Porta de Acesso ao Inventário"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

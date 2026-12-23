@@ -1,0 +1,163 @@
+{
+ "dependencies": [
+  "Netherite Gold Tool",
+  "Netherite Iron Armor"
+ ],
+ "tasks": {
+  "h": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_gold_helmet",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_gold_helmet",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  },
+  "b": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_gold_boots",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_gold_boots",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  },
+  "c": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_gold_chestplate",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_gold_chestplate",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  },
+  "l": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_gold_leggings",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_gold_leggings",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_gold_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "advancednetherite:netherite_gold_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 600,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "As quatro peças"
+  },
+  "description": [
+   "Aprimore um conjunto completo de armadura para /e/Netherita-Ouro/e/.",
+   "",
+   "/6/Bônus de conjunto/6/",
+   "• Piglins ficam passivos com você",
+   "",
+   "/6/Atributos/6//7/ (em comparação com a Netherita comum)/7/",
+   "• Resistência: /e/3.5/e/ contra 3",
+   "• Encantabilidade: /e/25 contra 15/e/",
+   "• Durabilidade / armadura: Capacete 451/4, Peitoral 656/9, Calças 615/7, Botas 533/4"
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     120,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "advancednetherite:netherite_gold_helmet",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Armadura de Netherita-Ouro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

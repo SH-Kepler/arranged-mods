@@ -1,0 +1,5 @@
+{
+ "disconnect.balm.mod_missing_on_server": "O servidor não tem %s instalado. Remova o mod do seu jogo ou instale-o também no servidor.",
+ "disconnect.balm.mod_missing_on_client": "Você não tem %s instalado. Instale %s versão %s para jogar neste servidor.",
+ "disconnect.balm.mod_version_mismatch": "Versão incompatível de %s. O servidor espera a versão %s, mas você tem a %s instalada. Instale a versão correta."
+}

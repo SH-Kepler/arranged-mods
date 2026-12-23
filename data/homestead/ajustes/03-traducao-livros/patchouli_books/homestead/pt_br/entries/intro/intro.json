@@ -1,0 +1,32 @@
+{
+ "name": "O Despertar da Automação",
+ "icon": "create:mechanical_bearing",
+ "category": "patchouli:basics",
+ "pages": [
+  {
+   "type": "text",
+   "title": "Boas-vindas, Inventor",
+   "text": "Então... você construiu sua primeira fazenda automática, é? Provou o poder do movimento.Viu suas plantações se colherem sozinhas. E agora quer mais. Ótimo."
+  },
+  {
+   "type": "text",
+   "title": "Os Ossos de uma Máquina",
+   "text": "$(br)Toda engenhoca começa com duas coisas... $(#f00)$(l)Energia $() e $(#f00)$(l)Propósito. $()Automação é um ciclo: $(#b182e5)$(l)Energia,  $(#e5e582)Movimento,  $(#e58282)Ação,  $(#82d7e5)Resultados."
+  },
+  {
+   "type": "text",
+   "title": "Dicas de Fazenda",
+   "text": "$(li)Use $(#FFAA00)$(l)Funis de Latão $()para filtrar o que sai.$(li)Empilhe $(#7BC35C)$(l)Rolamentos   $()para montar grandes fazendas.$(li)Use $(#AAAAAA)$(l)Implantadores   $()para replantar sementes e automatizar tudo."
+  },
+  {
+   "type": "text",
+   "title": "O Que Tentar Depois",
+   "text": "$(br)Experimente $(#c6c6c6)$(l)Batedeiras Mecânicas,  $(#ff9c00)Fabricadores,   $()e a $(#ed83ff)$(l)Montagem Sequenciada   $()para automações mais complexas. Sim... um dia... até $(#83b1ff)$(l)Trens."
+  },
+  {
+   "type": "text",
+   "title": "Palavras Finais",
+   "text": "$(br)Suas máquinas vão ficar mais complexas. Suas engrenagens vão girar mais rápido. Mas não esqueça sua primeira colheita. Que seus eixos nunca quebrem e suas esteiras sigam rodando. $(l)- 2013 T.M. Gearsprocket"
+  }
+ ]
+}

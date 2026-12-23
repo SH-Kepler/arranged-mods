@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Create New Age"
+ ],
+ "tasks": {
+  "basic_solar_heating_plate": {
+   "type": "heracles:item",
+   "item": "create_new_age:basic_solar_heating_plate",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "glass": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:glass",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Calor de graça vindo do sol"
+  },
+  "description": [
+   "As placas de aquecimento solar produzem /e/calor/e/, não eletricidade, durante o dia, quando têm visão do céu:",
+   "• /e/Placa Solar Básica/e/: 20 de calor/s",
+   "• /e/Placa Solar Avançada/e/: 60 de calor/s",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -260,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:basic_solar_heating_plate",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Placas de Aquecimento Solar"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

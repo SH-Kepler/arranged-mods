@@ -1,0 +1,69 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "Check": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Um Nether mais quente"
+  },
+  "description": [
+   "O /6/Incendium/6/ reformula o Nether com novos biomas, estruturas e chefões.",
+   "",
+   "A maior luta dele é o /c/Inferno Flutuante/c/, um blaze gigante invocado em um altar nas /e/Dunas Infernais/e/.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Chefões": {
+    "position": [
+     20,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:nether_star",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/hearts.png",
+  "title": {
+   "text": "Incendium"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

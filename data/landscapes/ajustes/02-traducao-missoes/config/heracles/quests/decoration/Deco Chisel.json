@@ -1,0 +1,61 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 50,
+   "type": "heracles:xp"
+  },
+  "iron_ingot": {
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "O melhor amigo de quem constrói"
+  },
+  "description": [
+   "O /6/Rechiseled/6/ permite esculpir blocos em /e/dezenas de variantes decorativas/e/ com uma simples ferramenta de mão.",
+   "",
+   "Muitas das variantes têm /e/texturas conectadas/e/, perfeitas para paredes, pisos e pilares.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -140,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:infested_stone_bricks",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Rechiseled"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

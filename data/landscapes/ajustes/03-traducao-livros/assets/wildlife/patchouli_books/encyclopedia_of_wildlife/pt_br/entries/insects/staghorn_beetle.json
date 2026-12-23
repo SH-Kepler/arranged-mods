@@ -1,0 +1,21 @@
+{
+ "name": "Vaca-loura",
+ "icon": "wildlife:staghorn_beetle",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um inseto terrestre com mandíbulas grandes e marcantes.$(br2)Normalmente não é agressiva com humanos e às vezes é criada como animal de estimação."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/staghorn_beetle.png"
+   ],
+   "title": "Vaca-loura",
+   "text": "$(br)Uma vaca-loura.",
+   "border": true
+  }
+ ]
+}

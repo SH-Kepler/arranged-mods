@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Create Foundry"
+ ],
+ "tasks": {
+  "ancient debris": {
+   "type": "heracles:item",
+   "item": "createfoundry:molten_ancient_debris_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "ancient_debris": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:ancient_debris",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mistura superaquecida"
+  },
+  "description": [
+   "Misture /e/detritos ancestrais/e/ com superaquecimento para obter um balde de /e/Detritos Ancestrais Derretidos/e/.",
+   "",
+   "Ele pode voltar a ser um bloco de detritos ancestrais, ou virar netherita quando misturado com ouro."
+  ],
+  "groups": {
+   "Create Foundry": {
+    "position": [
+     40,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createfoundry:molten_ancient_debris_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Detritos Ancestrais Derretidos"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

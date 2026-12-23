@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "Deco Beautify"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "beautify:lamp_candelabra",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "glowstone_dust": {
+   "item": {
+    "id": "minecraft:glowstone_dust",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Ilumine tudo"
+  },
+  "description": [
+   "Ilumine suas construções com /e/lanternas de bambu/e/, /e/candelabros e lustres/e/, /e/potes de essência brilhante/e/ e /e/lâmpadas/e/.",
+   "",
+   "/7/Fabrique um Candelabro para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     60,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "beautify:lamp_candelabra",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Luminárias e Lanternas"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

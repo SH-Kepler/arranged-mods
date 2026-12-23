@@ -1,0 +1,37 @@
+{
+ "name": "Sacos Arremessáveis",
+ "icon": "hexalia:purifying_sac",
+ "category": "hexalia:content",
+ "sortnum": 6,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Sacos Arremessáveis",
+   "text": "Os sacos arremessáveis liberam a mistura no impacto, aplicando efeitos em inimigos, aliados ou no ambiente."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:purifying_sac",
+   "title": "Saco Purificador",
+   "text": "Remove efeitos negativos das criaturas atingidas, útil para recuperação e suporte."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:foul_sac",
+   "title": "Saco Fétido",
+   "text": "Libera uma mistura nociva que envenena e desacelera os alvos enquanto causa dano."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:frost_sac",
+   "title": "Saco de Gelo",
+   "text": "Enfraquece e imobiliza os alvos atingidos pelo impacto."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:searing_sac",
+   "title": "Saco Escaldante",
+   "text": "Aplica queimadura e sangramento em área, ótima para investidas agressivas."
+  }
+ ]
+}

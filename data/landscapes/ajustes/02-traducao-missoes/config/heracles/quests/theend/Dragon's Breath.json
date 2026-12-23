@@ -1,0 +1,102 @@
+{
+ "dependencies": [
+  "Enter the End"
+ ],
+ "tasks": {
+  "dragons breath": {
+   "type": "heracles:item",
+   "item": "minecraft:dragon_breath",
+   "amount": 9,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:dragon_breath",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "dragon_breath": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:dragon_breath",
+    "count": 9
+   },
+   "type": "heracles:item"
+  },
+  "glass_bottle": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:glass_bottle",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Fogo de dragão engarrafado"
+  },
+  "description": [
+   "Use /e/Frascos de Vidro/e/ vazios na nuvem roxa deixada pelo sopro do dragão.",
+   "",
+   "Você vai precisar de /c/muito/c/: a maioria dos itens Criativos usa de 12 a 28 frascos cada. Comece a juntar cedo."
+  ],
+  "groups": {
+   "O End": {
+    "position": [
+     0,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:dragon_breath",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Sopro do Dragão"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

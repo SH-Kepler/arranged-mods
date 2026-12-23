@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "Create Connected"
+ ],
+ "tasks": {
+  "control_chip": {
+   "type": "heracles:item",
+   "item": "create_connected:control_chip",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "electron_tube": {
+   "item": {
+    "id": "create:electron_tube",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Lógica programável"
+  },
+  "description": [
+   "O /e/Circuito de Controle/e/ é um ingrediente do Gerador de Pulsos Sequenciais.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -300,
+     240
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:control_chip",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Circuito de Controle"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Vanilla Ender Chest"
+ ],
+ "tasks": {
+  "ender bucket": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "endertanks:ender_bucket"
+  }
+ },
+ "rewards": {
+  "ender_eye": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:ender_eye",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Acesso remoto a fluidos"
+  },
+  "description": [
+   "Agache e clique com o botão direito em um Tanque de Ender com um /e/Balde do Ender/e/ para vinculá-los. Depois, coloque ou colete fluidos à distância."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     100,
+     60
+    ]
+   }
+  },
+  "icon": {
+   "item": "endertanks:ender_bucket",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Balde do Ender"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

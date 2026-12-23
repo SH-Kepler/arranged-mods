@@ -1,0 +1,12 @@
+{
+ "item.utility_belt.utility_belt": "Cinto de Utilidades",
+ "item.utility_belt.pouch": "Bolsa de Cinto",
+ "container.utility_belt.utility_belt": "Cinto de Utilidades",
+ "key.category.utility_belt.utility_belt": "Cinto de Utilidades",
+ "key.utility_belt.swap_toggle": "Mudar para o Cinto (alternar)",
+ "key.utility_belt.swap_hold": "Mudar para o Cinto (segurar)",
+ "key.utility_belt.open_screen": "Abrir tela do Cinto de Utilidades",
+ "text.utility_belt.tooltip.size": "Tamanho: %d",
+ "advancements.utility_belt.utility_belt.title": "Cinto de Utilidades",
+ "advancements.utility_belt.utility_belt.description": "Fabrique um cinto de utilidades para guardar suas armas e ferramentas."
+}

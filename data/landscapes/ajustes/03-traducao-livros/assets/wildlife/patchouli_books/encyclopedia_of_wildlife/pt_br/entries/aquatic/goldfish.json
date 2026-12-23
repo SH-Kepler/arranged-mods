@@ -1,0 +1,21 @@
+{
+ "name": "Peixe-dourado",
+ "icon": "wildlife:raw_goldfish",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um pequeno membro da família das carpas, muito criado em aquários. Pode ficar bem grande se tiver espaço suficiente.$(br2)O peixe-dourado precisa de muito oxigênio e de um bom volume de água bem filtrada para viver bem. Por isso, não deve ser mantido em potes pequenos."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/goldfish.png"
+   ],
+   "title": "Peixe-dourado",
+   "text": "$(br)Um peixe-dourado.",
+   "border": true
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "dependencies": [
+  "Moon"
+ ],
+ "tasks": {
+  "Village": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "structures": "ad_astra:lunarian_village",
+   "type": "heracles:structure"
+  }
+ },
+ "rewards": {
+  "emerald": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:emerald",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 600,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Negocie com os moradores"
+  },
+  "description": [
+   "Encontre uma /e/Vila Lunariana/e/. Os Lunarians trocam itens especiais do Ad Astra por esmeraldas."
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     -80,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:iron_sliding_door",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Vila Lunariana"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

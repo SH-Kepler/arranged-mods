@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Invetory Cable"
+ ],
+ "tasks": {
+  "framed cable": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "toms_storage:ts.inventory_cable_framed"
+  }
+ },
+ "rewards": {
+  "brass_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:brass_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Cabeamento escondido"
+  },
+  "description": [
+   "Um /e/Cabo Emoldurado/e/ funciona como um cabo normal, mas parece um bloco sólido, então é fácil escondê-lo em paredes e pisos."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     140,
+     -180
+    ]
+   }
+  },
+  "icon": {
+   "item": "toms_storage:ts.inventory_cable_framed",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Cabo Emoldurado"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

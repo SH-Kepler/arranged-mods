@@ -1,10 +1,10 @@
 {
  "format": 2,
  "app": {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "download": "https://sh-kepler.github.io/arranged-mods/",
-  "exe": "https://github.com/SH-Kepler/arranged-mods/releases/download/v1.0.7/ArrangedMods.exe",
-  "sha512": "fb8cc07647461c1d16fb93e582c4b6127db439a73f93391ba477d0a16c78aa700af03c05f9c9cc05f4b2967a63dcb58bd77801467296c4ade84384e844ee2d62"
+  "exe": "https://github.com/SH-Kepler/arranged-mods/releases/download/v1.0.8/ArrangedMods.exe",
+  "sha512": "c95dd9f0d1b01e19b47097f322d0a61b3efea43fd7d39c7f0b7508f11e2a7026688cb9e019a7d7ee8ab41c26d43f418656e999d82dcbd2ef85c1a8b55a8556aa"
  },
  "packs": [
   {
@@ -223,7 +223,23 @@
       "sha1": "ff9e65cffca4a67f31523e1807fe0855940fcbfa"
      }
     ]
-   }
+   },
+   "ajustes": [
+    {
+     "id": "traducao-mods",
+     "nome": "Tradução PT-BR (mods)",
+     "descricao": "Coloca o jogo em português do Brasil (só na primeira vez; depois dá para trocar no jogo) e traduz o que o Cobbleverse ainda tinha em inglês: as falas de todos os treinadores e líderes, comidas, itens, blocos, avisos e nomes das teclas. O Cobblemon em si já vinha traduzido. Telas de configuração ficaram de fora.",
+     "ativo": true,
+     "versao": 1,
+     "pacote": "Arranged-Traducao-Mods",
+     "packFormat": 34,
+     "idioma": "pt_br",
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/cobbleverse-traducao-mods.zip",
+      "sha512": "32cbd6b15b9b36cd3ba01504e458861c2a28f6c2e8bd8f77482a24bfa27e7d68afd423ce8325b41cfff2ce109a703bebb2dcc795a2b5559830bde80e6ab5459a"
+     }
+    }
+   ]
   },
   {
    "id": "homestead",
@@ -338,7 +354,51 @@
       "sha1": "ff9e65cffca4a67f31523e1807fe0855940fcbfa"
      }
     ]
-   }
+   },
+   "ajustes": [
+    {
+     "id": "traducao-mods",
+     "nome": "Tradução PT-BR (mods)",
+     "descricao": "Coloca o jogo em português do Brasil (só na primeira vez; depois dá para trocar no jogo) e traduz os mods que não tinham português: móveis, comidas, bebidas, cavalos, ferramentas, blocos, avisos e nomes das teclas. Telas de configuração ficaram de fora.",
+     "ativo": true,
+     "versao": 1,
+     "pacote": "Arranged-Traducao-Mods",
+     "idioma": "pt_br",
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/homestead-traducao-mods.zip",
+      "sha512": "b83635dd5c435baf59e3f7a48ce8cf2f921281d375a70d1ad4accae395a37ac5ee1c421532861c48456b3a6e709bce7d5f518c64123ff473ff65e1a595c10177"
+     }
+    },
+    {
+     "id": "traducao-missoes",
+     "nome": "Tradução PT-BR (missões)",
+     "descricao": "Livro de missões do Homestead (FTB Quests) inteiro em português.",
+     "ativo": true,
+     "versao": 1,
+     "pacote": "Arranged-Traducao-Missoes",
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/homestead-traducao-missoes.zip",
+      "sha512": "68796e19b87e809aabdc08952360a4c23dab932df0949e37b76440d9bcff9e068dcc5577af68a6590dae98795b25dd59f239b927d8385d34ee84e24b669af67f"
+     }
+    },
+    {
+     "id": "traducao-livros",
+     "nome": "Tradução PT-BR (livros-guia)",
+     "descricao": "Livros de dentro do jogo em português: boas-vindas, engenharia e diário do Homestead, grimório do Hexalia e guia do Squish.",
+     "ativo": true,
+     "versao": 1,
+     "pacote": "Arranged-Traducao-Livros",
+     "limpar": [
+      "patchouli_books/homestead/pt_br",
+      "patchouli_books/roots_take_hold/pt_br",
+      "patchouli_books/welcome/pt_br"
+     ],
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/homestead-traducao-livros.zip",
+      "sha512": "a6c4928860ad26b9bd9ac904e98e4026aef77f6f95ba8fd025031d876ecf72845c0ec8d8c0eb4bc66a6f118e7f1448361423bcd9f114f2e179962deabb246eae"
+     }
+    }
+   ]
   },
   {
    "id": "landscapes",
@@ -433,7 +493,49 @@
       "sha1": "7c7f9831e9f27b303d5d08decb5f4258a9f03296"
      }
     ]
-   }
+   },
+   "ajustes": [
+    {
+     "id": "traducao-mods",
+     "nome": "Tradução PT-BR (mods)",
+     "descricao": "Coloca o jogo em português do Brasil (só na primeira vez; depois dá para trocar no jogo) e traduz os mods que não tinham português: Create e complementos, móveis, animais, peixes, blocos decorativos, avisos e nomes das teclas. Telas de configuração ficaram de fora.",
+     "ativo": true,
+     "versao": 1,
+     "pacote": "Arranged-Traducao-Mods",
+     "idioma": "pt_br",
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/landscapes-traducao-mods.zip",
+      "sha512": "2f4d90a5b6f2dd4c1c7696fcd69450555a000d8fb6b8843dd76cba1567185dc643186570d2f783482ababd229fca3c646abfafab787a146472c4f4bd13079bc2"
+     }
+    },
+    {
+     "id": "traducao-missoes",
+     "nome": "Tradução PT-BR (missões)",
+     "descricao": "As 544 missões do Landscapes (Heracles) em português, com os nomes dos capítulos.",
+     "ativo": true,
+     "versao": 1,
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/landscapes-traducao-missoes.zip",
+      "sha512": "fb6688dbbeca82e6606b2c7882cb4b5c8cbe6bd005190a4d7827948121b6d535b99dee9c6d77e69cbd2c082066fa0da6049ffcf290c22c5422f4359dfc281e44"
+     }
+    },
+    {
+     "id": "traducao-livros",
+     "nome": "Tradução PT-BR (livros-guia)",
+     "descricao": "Livros de dentro do jogo em português: enciclopédia de animais, Ad Astra, Better End, aeronaves e armazenamento.",
+     "ativo": true,
+     "versao": 1,
+     "pacote": "Arranged-Traducao-Livros",
+     "limpar": [
+      "patchouli_books/immersive_aircraft/pt_br",
+      "patchouli_books/toms_simple_storage/pt_br"
+     ],
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/landscapes-traducao-livros.zip",
+      "sha512": "74a17d934a33d6c1125e27b26cdf470afeac0806c55d0d540c6028f51d84ed384e7f15a629419b9eeaa007490bdba8a3ac1f4bdd1a2afaf150b39b35aaf91168"
+     }
+    }
+   ]
   },
   {
    "id": "medievalmc",
@@ -682,7 +784,37 @@
       "sha1": "ff9e65cffca4a67f31523e1807fe0855940fcbfa"
      }
     ]
-   }
+   },
+   "ajustes": [
+    {
+     "id": "traducao-mods",
+     "nome": "Tradução PT-BR (mods)",
+     "descricao": "Coloca o jogo em português do Brasil (só na primeira vez; depois dá para trocar no jogo) e traduz os mods que não tinham português: classes, magias, origens, Aether, Bumblezone, Eternal Starlight, pesca, metais, bruxaria, avisos e nomes das teclas. Telas de configuração ficaram de fora.",
+     "ativo": true,
+     "versao": 1,
+     "pacote": "Arranged-Traducao-Mods",
+     "packFormat": 34,
+     "idioma": "pt_br",
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/medievalmc-traducao-mods.zip",
+      "sha512": "c0eb5c67fdf00c6294882aadc1b4aeef0cefe7e4fd92ea969a664fdc9c5aba15c8e1aed6fef97a12b176d5d95e91118b0b58be41bcae593c20f53db4b3843cb2"
+     }
+    },
+    {
+     "id": "traducao-missoes",
+     "nome": "Tradução PT-BR (missões)",
+     "descricao": "O livro de missões do Medieval MC em português.",
+     "ativo": true,
+     "versao": 1,
+     "limpar": [
+      "config/ftbquests/quests/lang/pt_br.snbt"
+     ],
+     "zip": {
+      "url": "https://sh-kepler.github.io/arranged-mods/ajustes/medievalmc-traducao-missoes.zip",
+      "sha512": "ba494dc49be2e4e8c345309484ae33329c17b5ff9a9c31b66c4ce3cab4ff0c6b3475f881de5f519bc25e4441c66d89b666e72d73168cdbce7afcdecfdd894140"
+     }
+    }
+   ]
   },
   {
    "id": "prominence",
@@ -831,11 +963,11 @@
      "nome": "Tradução PT-BR (todo o resto dos mods)",
      "descricao": "Tradução do restante dos mods (24.603 frases, com a árvore de talentos): blocos decorativos (Chipped, Stoneworks), trens (Steam Rails), mapas (Xaero), proteção de terreno, máquinas (Create, Tech Reborn, Modern Industrialization), Botania, estruturas, interface das missões etc. Ficaram de fora só as telas de configuração e o editor de menus (FancyMenu). Nomes de blocos repetitivos foram montados com regras e podem soar literais em alguns casos.",
      "ativo": true,
-     "versao": 2,
+     "versao": 3,
      "pacote": "Arranged-Traducao-Geral",
      "zip": {
       "url": "https://sh-kepler.github.io/arranged-mods/ajustes/prominence-traducao-geral.zip",
-      "sha512": "b848dbff31182fb79f010cb6f206f8d489a1b8896b7fcb7ed342bea34ef4435d2444c63987a928856e3c2d47c0728caedf4addf4a4d080712a7f0faea168d0ae"
+      "sha512": "844896c0b6f90f1bb1ed2f302d56ff6132b397c1371846f70ac7a5d9fb5f937aa2de1ac0f3a2116806fe2a8e09f68a6020553f56b298e1173ed67114b0d38957"
      }
     },
     {

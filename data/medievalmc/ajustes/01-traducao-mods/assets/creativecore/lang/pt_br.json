@@ -1,0 +1,14 @@
+{
+ "gui.close": "Fechar",
+ "gui.perm.open": "Abrir Permissões",
+ "gui.perm.add": "Adicionar Grupo",
+ "gui.content": "Conteúdo",
+ "gui.ingredient.latest": "Ingredientes recentes:",
+ "minecraft.blocks": "Blocos",
+ "minecraft.blocks.counting": "%s Bloco(s)",
+ "facing.east": "Leste",
+ "facing.west": "Oeste",
+ "facing.down": "Baixo",
+ "facing.south": "Sul",
+ "facing.north": "Norte"
+}

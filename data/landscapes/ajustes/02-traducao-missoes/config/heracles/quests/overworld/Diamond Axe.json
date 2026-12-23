@@ -1,0 +1,94 @@
+{
+ "dependencies": [
+  "Mine diamonds"
+ ],
+ "tasks": {
+  "axe": {
+   "type": "heracles:item",
+   "item": "minecraft:diamond_axe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:diamond_axe",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "diamond": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Bate forte"
+  },
+  "description": [
+   "Um /e/Machado de Diamante/e/ corta rápido e é uma das armas que batem mais forte."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     80,
+     20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:diamond_axe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Machado de Diamante"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "veinminer.shape.normal": "Normal",
+ "veinminer.shape.flat": "Plana",
+ "veinminer.disabled.title": "Veinminer Desativado",
+ "veinminer.disabled.subtitle": "Este servidor não tem o Veinminer instalado ou não permite o complemento de cliente",
+ "veinminer.notavailable.title": "Veinminer Indisponível",
+ "veinminer.notavailable.subtitle": "Instale o mod base Veinminer para usar no modo um jogador! https://modrinth.com/mod/veinminer",
+ "key.category.veinminer_client.keybinds": "Veinminer",
+ "key.veinminer_client.hold": "Minerar Veio (Segurar)",
+ "key.veinminer_client.toggle": "Minerar Veio (Alternar)",
+ "key.veinminer_client.config": "Abrir Configurações do Cliente",
+ "veinminer.hint.menu": "%s §7» Abrir menu de padrões",
+ "veinminer.hint.pattern": "Rolagem §7» Mudar padrão",
+ "veinminer.hint.depth": "Shift + Rolagem §7» Mudar profundidade",
+ "veinminer.filter.warning.one": "1 filtro de padrão contém blocos não permitidos neste servidor.",
+ "veinminer.filter.warning.many": "%s filtros de padrão contêm blocos não permitidos neste servidor.",
+ "veinminer.filter.inspect": "Aperte %s para inspecionar.",
+ "veinminer.filter.inspect_menu": "Abra o menu de padrões para inspecionar.",
+ "veinminer.shape.tunnel_1x1": "Túnel 1x1",
+ "veinminer.shape.tunnel_2x2": "Túnel 2x2",
+ "veinminer.shape.tunnel_3x3": "Túnel 3x3"
+}

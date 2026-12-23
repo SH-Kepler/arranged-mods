@@ -1,0 +1,119 @@
+{
+ "dependencies": [
+  "Create New Age"
+ ],
+ "tasks": {
+  "brush": {
+   "type": "heracles:item",
+   "item": "create_new_age:carbon_brushes",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:carbon_brushes",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "coil": {
+   "type": "heracles:item",
+   "item": "create_new_age:generator_coil",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:generator_coil",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "mag": {
+   "type": "heracles:item",
+   "item": "create_new_age:magnetite_block",
+   "amount": 24,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:magnetite_block",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "magnetite_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create_new_age:magnetite_block",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Ímãs geram energia"
+  },
+  "description": [
+   "Cerque uma /e/Bobina do Gerador/e/ com /e/blocos de ímã com 2 blocos de espessura/e/ e faça-a girar. Cada bobina usa 24 SU.",
+   "",
+   "Colete a eletricidade com /e/Escovas de Carbono/e/.",
+   "",
+   "Junte uma bobina, escovas de carbono e 24 blocos de magnetita.",
+   "",
+   "/7/Dica: a magnetita é gerada naturalmente pelo mundo./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -260,
+     -200
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:generator_coil",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Bobina do Gerador"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

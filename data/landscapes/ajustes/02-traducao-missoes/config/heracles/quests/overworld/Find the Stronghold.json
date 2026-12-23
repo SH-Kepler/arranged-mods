@@ -1,0 +1,62 @@
+{
+ "dependencies": [
+  "Enter an Ancient City"
+ ],
+ "tasks": {
+  "stronghold": {
+   "structures": "#betterstrongholds:better_strongholds",
+   "type": "heracles:structure"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 400,
+   "type": "heracles:xp"
+  },
+  "arrow": {
+   "item": {
+    "id": "minecraft:arrow",
+    "count": 64
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Lar do Portal do End"
+  },
+  "description": [
+   "Procure uma /e/Fortaleza/e/. O Portal do End está escondido bem no fundo de uma.",
+   "",
+   "As Fortalezas deste pack são maiores e mais perigosas que no jogo original. Leve comida, armadura e muitas tochas."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     280,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:ender_eye",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Encontre a Fortaleza"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

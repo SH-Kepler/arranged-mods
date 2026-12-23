@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Copper casing#"
+ ],
+ "tasks": {
+  "tank": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:fluid_tank"
+  }
+ },
+ "rewards": {
+  "fluid_tank": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:fluid_tank",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Guarde fluidos em grande quantidade"
+  },
+  "description": [
+   "Os /e/Tanques de Fluidos/e/ se juntam em um tanque grande quando colocados lado a lado. Um tanque pode ter até /e/3x3 de largura/e/ e muitos blocos de altura.",
+   "",
+   "Os tanques também são a base do Motor a Vapor."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -80,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:fluid_tank",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Tanque de Fluidos"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

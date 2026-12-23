@@ -1,0 +1,71 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "c": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Os três grandes"
+  },
+  "description": [
+   "Os três grandes chefões do Minecraft deixam cair materiais de que você precisa para os /6/Itens Criativos/6/ do fim de jogo do pacote.",
+   "",
+   "• /c/Dragão Ender/c/: sopro de dragão e cabeças de dragão",
+   "• /c/Wither/c/: estrelas do Nether",
+   "• /c/Defensor/c/: carapaça do defensor e o Coração das Profundezas",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Chefões": {
+    "position": [
+     -100,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:oak_sapling",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/hearts.png",
+  "title": {
+   "text": "Chefões Originais"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

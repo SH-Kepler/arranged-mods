@@ -1,0 +1,18 @@
+{
+ "block.medieval_buildings.iron_ender_chest": "Baú do Ender de Ferro",
+ "block.medieval_buildings.copper_ender_chest": "Baú do Ender de Cobre",
+ "block.medieval_buildings.gold_ender_chest": "Baú do Ender de Ouro",
+ "block.medieval_buildings.lapis_ender_chest": "Baú do Ender de Lápis-Lazúli",
+ "block.medieval_buildings.redstone_ender_chest": "Baú do Ender de Redstone",
+ "block.medieval_buildings.diamond_ender_chest": "Baú do Ender de Diamante",
+ "block.medieval_buildings.emerald_ender_chest": "Baú do Ender de Esmeralda",
+ "block.medieval_buildings.netherite_ender_chest": "Baú do Ender de Netherita",
+ "container.enderchest.iron": "  Baú do Ender de Ferro",
+ "container.enderchest.copper": "  Baú do Ender de Cobre",
+ "container.enderchest.gold": "  Baú do Ender de Ouro",
+ "container.enderchest.lapis": "  Baú do Ender de Lápis-Lazúli",
+ "container.enderchest.redstone": "  Baú do Ender de Redstone",
+ "container.enderchest.diamond": "  Baú do Ender de Diamante",
+ "container.enderchest.emerald": "  Baú do Ender de Esmeralda",
+ "container.enderchest.netherite": "  Baú do Ender de Netherita"
+}

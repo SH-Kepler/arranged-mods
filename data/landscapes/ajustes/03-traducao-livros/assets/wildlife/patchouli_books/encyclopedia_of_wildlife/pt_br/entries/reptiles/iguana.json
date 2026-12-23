@@ -1,0 +1,21 @@
+{
+ "name": "Iguana",
+ "icon": "wildlife:textures/gui/entries/iguana.png",
+ "category": "wildlife:reptiles",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um lagarto herbívoro nativo de áreas tropicais que se alimenta apenas de vegetação e folhagem.$(br2)Tem a visão aguçada e enxerga formas, sombras, cores e movimento a longas distâncias. Essa acuidade permite se orientar em florestas fechadas e encontrar comida."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/iguana.png"
+   ],
+   "title": "Iguana",
+   "text": "$(br)Uma iguana.",
+   "border": true
+  }
+ ]
+}

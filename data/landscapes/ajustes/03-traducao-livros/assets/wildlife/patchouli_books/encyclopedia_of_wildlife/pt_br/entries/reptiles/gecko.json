@@ -1,0 +1,21 @@
+{
+ "name": "Lagartixa",
+ "icon": "wildlife:gecko",
+ "category": "wildlife:reptiles",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Lagartos pequenos, na maioria carnívoros, encontrados em climas quentes no mundo todo. $(br2)Como não conseguem piscar, lambem as próprias córneas para tirar a poeira e mantê-las limpas e úmidas. $(br2)Têm uma excelente visão noturna."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/gecko.png"
+   ],
+   "title": "Lagartixa",
+   "text": "$(br)Uma lagartixa.",
+   "border": true
+  }
+ ]
+}

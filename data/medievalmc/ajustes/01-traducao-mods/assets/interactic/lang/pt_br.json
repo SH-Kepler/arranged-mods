@@ -1,0 +1,10 @@
+{
+ "item.interactic.item_filter": "Filtro de Item",
+ "death.attack.thrown_item": "%1$s foi surrado por %2$s usando %3$s",
+ "death.attack.thrown_item.sword": "%1$s foi executado por %2$s usando %3$s",
+ "death.attack.thrown_item.axe": "%1$s sentiu na pele um truque de mira de %2$s usando %3$s",
+ "death.attack.thrown_item.shovel": "%1$s levou uma pazada de %2$s usando %3$s",
+ "death.attack.thrown_item.pickaxe": "%1$s foi perfurado por %2$s usando %3$s",
+ "death.attack.thrown_item.hoe": "%1$s foi ceifado por %2$s usando %3$s",
+ "key.interactic.pickup_item": "[Interactic] Pegar Item"
+}

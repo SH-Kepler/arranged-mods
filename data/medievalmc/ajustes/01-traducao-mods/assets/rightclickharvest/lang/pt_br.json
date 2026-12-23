@@ -1,0 +1,4 @@
+{
+ "text.rightclickharvest.use_a_hoe_warning": "O RightClickHarvest está configurado para exigir uma enxada na mão para colher. Faça isso ou defina %s como %s na configuração para desativar essa exigência. Esta mensagem só aparece uma vez.",
+ "text.rightclickharvest.install_on_server_warning": "O RightClickHarvest não está instalado no servidor. Para funcionar, o mod precisa estar instalado no servidor e, opcionalmente, no cliente. Defina %s como %s na configuração para desativar esta mensagem."
+}

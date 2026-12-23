@@ -1,0 +1,96 @@
+{
+ "dependencies": [
+  "Creative Fluid Tank"
+ ],
+ "tasks": {
+  "motor": {
+   "type": "heracles:item",
+   "item": "create:creative_motor",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create:creative_motor",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "creative_fluid_tank": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:creative_fluid_tank",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 3000,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Rotação infinita"
+  },
+  "description": [
+   "O /e/Motor Criativo/e/ fornece /e/16384 x RPM/e/ de estresse a tudo que estiver conectado a ele. Mude a velocidade no painel de valores dele.",
+   "",
+   "/6/Receita do Fabricador Mecânico/6/ /7/(grade 6x5)/7/",
+   "- 12 Sopros do Dragão",
+   "- 4 Estrelas do Nether",
+   "- 4 Motores Elétricos (Crafts & Additions)",
+   "- 4 Motores Reforçados (New Age)",
+   "- 2 Blocos de Netherita-Diamante",
+   "- 2 Corações das Profundezas",
+   "- 2 Tanques de Fluidos Criativos",
+   "",
+   "A recompensa te devolve um Tanque de Fluidos Criativo."
+  ],
+  "groups": {
+   "Itens Criativos": {
+    "position": [
+     -40,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:creative_motor",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Motor Criativo"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

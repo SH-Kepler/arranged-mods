@@ -1,0 +1,106 @@
+{
+ "dependencies": [
+  "Dragon's Breath"
+ ],
+ "tasks": {
+  "Dragon head": {
+   "type": "heracles:item",
+   "item": "minecraft:dragon_head",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:dragon_head",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "dragons breath": {
+   "type": "heracles:item",
+   "item": "genesis:liquid_dragons_breath_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "genesis:liquid_dragons_breath_bucket",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "wither_skeleton_skull": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 800,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Um troféu raro"
+  },
+  "description": [
+   "Consiga uma /e/Cabeça de Dragão/e/ e um balde de /e/Sopro do Dragão Líquido/e/.",
+   "",
+   "Há três maneiras de conseguir uma cabeça de dragão:",
+   "- Derrote o Dragão Ender",
+   "- Ache uma na proa de um Navio do End",
+   "- Fabrique uma com Sopro do Dragão Líquido e um Crânio de Esqueleto Wither",
+   "",
+   "Cabeças de dragão são necessárias para o /6/Bolo de Blaze Criativo/6/."
+  ],
+  "groups": {
+   "O End": {
+    "position": [
+     40,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:dragon_head",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Cabeça de Dragão"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

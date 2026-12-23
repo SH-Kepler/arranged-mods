@@ -1,0 +1,79 @@
+{
+ "name": "Auras do Incensário",
+ "icon": "hexalia:censer",
+ "category": "hexalia:core_mechanics",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Auras do Incensário",
+   "text": "O Incensário une as virtudes de duas $(l:hexalia:resources/herbs)Ervas$(/l) em uma aura. Coloque uma erva por vez em um Incensário apagado e depois acenda um par válido com um acendedor. As duas ervas são consumidas quando a aura começa."
+  },
+  {
+   "type": "text",
+   "title": "Cuidando da Fumaça",
+   "anchor": "use",
+   "text": "O Incensário queima por um tempo e espalha o efeito pela área ao redor. Antes de acender, retire a última erva com a mão vazia. Apague um Incensário aceso com uma pá."
+  },
+  {
+   "type": "text",
+   "title": "Guardião das Marés",
+   "anchor": "tidewarden",
+   "text": "$(l:hexalia:resources/herbs#siren_kelp)Alga Sereia$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Flor Espiritual$(/l)$(br2)Cria uma aura protetora que concede Resistência e Queda Lenta."
+  },
+  {
+   "type": "text",
+   "title": "Véu dos Mortos-Vivos",
+   "anchor": "undead_veil",
+   "text": "$(l:hexalia:resources/herbs#ghost_fern)Samambaia Fantasma$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Flor Espiritual$(/l)$(br2)Acalma os mortos-vivos dentro da área."
+  },
+  {
+   "type": "text",
+   "title": "Encanto Espectral",
+   "anchor": "ethereal_grazing",
+   "text": "$(l:hexalia:resources/herbs#ghost_fern)Samambaia Fantasma$(/l) + $(l:hexalia:resources/herbs#siren_kelp)Alga Sereia$(/l)$(br2)Incentiva animais próximos da mesma espécie a procriar."
+  },
+  {
+   "type": "text",
+   "title": "Descanso do Minerador",
+   "anchor": "miners_respite",
+   "text": "$(l:hexalia:resources/herbs#dreamshroom)Cogumelo dos Sonhos$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Flor Espiritual$(/l)$(br2)Concede Visão Noturna e Pressa II, e pode restaurar bigornas danificadas."
+  },
+  {
+   "type": "text",
+   "title": "Memória das Marés",
+   "anchor": "tides_memory",
+   "text": "$(l:hexalia:resources/herbs#dreamshroom)Cogumelo dos Sonhos$(/l) + $(l:hexalia:resources/herbs#siren_kelp)Alga Sereia$(/l)$(br2)Libera saque aquático em grandes corpos d'água e pode invocar um Guardião."
+  },
+  {
+   "type": "text",
+   "title": "Deriva Fantasma",
+   "anchor": "phantom_drift",
+   "text": "$(l:hexalia:resources/herbs#dreamshroom)Cogumelo dos Sonhos$(/l) + $(l:hexalia:resources/herbs#ghost_fern)Samambaia Fantasma$(/l)$(br2)Move itens próximos para recipientes adequados por perto."
+  },
+  {
+   "type": "text",
+   "title": "Florada Pestilenta",
+   "anchor": "blighted_bloom",
+   "text": "$(l:hexalia:resources/herbs#witchweed)Erva-de-Bruxa$(/l) + $(l:hexalia:resources/herbs#dreamshroom)Cogumelo dos Sonhos$(/l)$(br2)Espalha micélio, faz cogumelos crescerem e pode transformar vacas em coguvacas."
+  },
+  {
+   "type": "text",
+   "title": "Puxão da Maré",
+   "anchor": "tidal_pull",
+   "text": "$(l:hexalia:resources/herbs#witchweed)Erva-de-Bruxa$(/l) + $(l:hexalia:resources/herbs#siren_kelp)Alga Sereia$(/l)$(br2)Puxa criaturas e itens próximos até o Incensário, com mais força perto do centro, mesmo a curta distância."
+  },
+  {
+   "type": "text",
+   "title": "Calma Definhante",
+   "anchor": "withering_calm",
+   "text": "$(l:hexalia:resources/herbs#witchweed)Erva-de-Bruxa$(/l) + $(l:hexalia:resources/herbs#ghost_fern)Samambaia Fantasma$(/l)$(br2)Aplica Decomposição II e acalma as criaturas afetadas que não são mortas-vivas."
+  },
+  {
+   "type": "text",
+   "title": "Aura Oca",
+   "anchor": "hollow_aura",
+   "text": "$(l:hexalia:resources/herbs#witchweed)Erva-de-Bruxa$(/l) + $(l:hexalia:resources/herbs#spirit_bloom)Flor Espiritual$(/l)$(br2)Remove efeitos benéficos e neutros dentro do alcance, mas deixa os nocivos."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "item.lavender.dynamic_book": "Livro",
+ "text.lavender.structure_component.hide_hint": "❌ Shift+clique para ocultar",
+ "text.lavender.structure_component.place_hint": "⚓ Shift+clique para posicionar",
+ "text.lavender.structure_component.layer_tooltip": "Camada: %d",
+ "text.lavender.structure_component.all_layers_tooltip": "Todas as camadas",
+ "text.lavender.entry.multiple_unread": "Entradas não lidas",
+ "text.lavender.entry.unread": "Entrada não lida",
+ "text.lavender.categories": "Categorias",
+ "text.lavender.index": "Índice",
+ "text.lavender.index_category": "Todas as Entradas",
+ "text.lavender.index_category.title": "Entradas",
+ "text.lavender.book.reload": "Recarregar",
+ "text.lavender.book.bookmark.add": "Adicionar Marcador"
+}

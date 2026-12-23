@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Create Foundry"
+ ],
+ "tasks": {
+  "Copper": {
+   "type": "heracles:item",
+   "item": "createfoundry:molten_copper_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "copper_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:copper_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mistura superaquecida"
+  },
+  "description": [
+   "Misture /e/minério de cobre ou cobre bruto/e/ com superaquecimento para obter um balde de /e/Cobre Derretido/e/.",
+   "",
+   "Ele pode voltar a ser um bloco de cobre mais uma barra de cobre."
+  ],
+  "groups": {
+   "Create Foundry": {
+    "position": [
+     40,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createfoundry:molten_copper_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Cobre Derretido"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

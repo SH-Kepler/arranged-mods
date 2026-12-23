@@ -1,0 +1,91 @@
+{
+ "dependencies": [
+  "Craft a crafting table"
+ ],
+ "tasks": {
+  "Craft an axe": {
+   "type": "heracles:item",
+   "item": "minecraft:wooden_axe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "MANUAL",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "oak_sapling": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:oak_sapling",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 25,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Corte mais rápido"
+  },
+  "description": [
+   "Um /e/Machado/e/ corta madeira muito mais rápido que as mãos. Depois você também pode usá-lo para descascar troncos."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     -160,
+     20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:wooden_axe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Machado de Madeira"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

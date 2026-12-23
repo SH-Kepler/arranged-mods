@@ -1,0 +1,10 @@
+{
+ "mavapi.mod.minecraft": "Minecraft",
+ "mavapi.variant.minecraft.gold": "Ouro",
+ "mavapi.variant.minecraft.cyan": "Ciano",
+ "mavapi.variant.minecraft.blue": "Azul",
+ "mavapi.bucket.translation.baby": "Filhote",
+ "mavapi.variant.minecraft.lucy": "Lucy",
+ "mavapi.variant.minecraft.wild": "Selvagem",
+ "mavapi.bucket.translation.adult": "Adulto"
+}

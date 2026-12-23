@@ -1,0 +1,86 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "End": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "from": "minecraft:overworld",
+   "to": "minecraft:the_end",
+   "title": "",
+   "type": "heracles:changed_dimension"
+  }
+ },
+ "rewards": {
+  "golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Boas-vindas ao capítulo do End"
+  },
+  "description": [
+   "Boas-vindas ao /6/Fim/6/!",
+   "",
+   "O Dragão Ender guarda a ilha central. Depois de derrotado, os Portais do End levam às ilhas externas, onde Cidades do End, Shulkers e Élitras esperam por você.",
+   "",
+   "Veja /6/Chefões/6/ para a luta contra o dragão; e /6/Ad Astra/6/ é liberado depois desta missão."
+  ],
+  "groups": {
+   "O End": {
+    "position": [
+     -40,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:end_portal_frame",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Entre no End"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

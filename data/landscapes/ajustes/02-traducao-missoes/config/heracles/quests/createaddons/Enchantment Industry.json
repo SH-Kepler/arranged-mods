@@ -1,0 +1,86 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "experience_nugget": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:experience_nugget",
+    "count": 9
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Experiência industrializada"
+  },
+  "description": [
+   "O /6/Create: Enchantment Industry/6/ transforma a experiência em um fluido que você pode canalizar, armazenar e pôr para trabalhar.",
+   "",
+   "Com ele você pode automatizar encantamentos, combinação e conserto de equipamentos, cópia de livros e até levar encantamentos além do nível máximo normal.",
+   "",
+   "/7/Dica: a versão 2.x substituiu o antigo Desencantador, o Guia de Encantamento e a Hiperexperiência. Se você se lembra deles, agora as coisas funcionam de outro jeito!/7/",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     100,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_enchantment_industry:blaze_enchanter",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Create: Enchantment Industry"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

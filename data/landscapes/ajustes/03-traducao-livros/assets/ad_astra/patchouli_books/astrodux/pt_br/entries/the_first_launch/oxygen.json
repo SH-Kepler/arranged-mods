@@ -1,0 +1,34 @@
+{
+ "name": "Oxigênio",
+ "icon": "ad_astra:oxygen_loader",
+ "sortnum": 5,
+ "category": "ad_astra:the_first_launch",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Neste ponto você já pode lançar seu foguete; porém, provavelmente vai morrer muito rápido, pois não há oxigênio na Lua. Para sobreviver na Lua, você precisará de uma roupa espacial oxigenada e de um bom suprimento de oxigênio."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "ad_astra:space_helmet",
+   "recipe2": "ad_astra:space_suit"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "ad_astra:space_pants",
+   "recipe2": "ad_astra:space_boots"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Oxigênio",
+   "item": "ad_astra:oxygen_bucket",
+   "text": "Para obter oxigênio, ele deve ser extraído da água. Para isso é necessário um carregador de oxigênio. Fabrique um, coloque água no tanque da esquerda e veja-a se converter em oxigênio. Você deve repetir esse processo muitas vezes até ter oxigênio suficiente."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Carregador de Oxigênio",
+   "recipe": "ad_astra:oxygen_loader",
+   "text": "O oxigênio pode então ser extraído coletando-o em um balde, em uma roupa espacial ou em um tanque de gás. Depois de ter oxigênio suficiente, você está a poucos instantes de lançar seu primeiro foguete!"
+  }
+ ]
+}

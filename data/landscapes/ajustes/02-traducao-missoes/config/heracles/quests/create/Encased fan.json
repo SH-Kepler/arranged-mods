@@ -1,0 +1,80 @@
+{
+ "dependencies": [
+  "Andesite Casing"
+ ],
+ "tasks": {
+  "fan": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:encased_fan"
+  }
+ },
+ "rewards": {
+  "andesite_casing": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:andesite_casing",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Processamento em massa"
+  },
+  "description": [
+   "Um /e/Ventilador Revestido/e/ sopra ou puxa o ar (dependendo da rotação) e processa itens na corrente de ar.",
+   "",
+   "Coloque isto na frente do ventilador:",
+   "• /c/Lava/c/ para /c/fundir/c/",
+   "• /3/Água/3/ para /3/lavar/3/",
+   "• /b/Fogo das almas/b/ para /b/assombrar/b/",
+   "• /6/Fogo ou uma fogueira/6/ para /6/defumar/6/ (cozinhar comida)"
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -200,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:encased_fan",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ventilador Revestido"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

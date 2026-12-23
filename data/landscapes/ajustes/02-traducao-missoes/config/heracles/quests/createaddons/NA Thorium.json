@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "NA Heat Transport"
+ ],
+ "tasks": {
+  "thorium": {
+   "type": "heracles:item",
+   "item": "create_new_age:thorium",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "iron_ingot": {
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 400,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Matéria-prima nuclear"
+  },
+  "description": [
+   "Minere /e/Minério de Tório/e/ para obter /e/Tório/e/, a matéria-prima do combustível nuclear.",
+   "",
+   "/c/Alguns itens de tório são radioativos./c/ Não os carregue por mais tempo do que o necessário.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:thorium",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Tório"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

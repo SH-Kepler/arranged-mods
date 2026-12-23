@@ -1,0 +1,21 @@
+{
+ "name": "Camaleão",
+ "icon": "wildlife:chameleon",
+ "category": "wildlife:reptiles",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um lagarto marcante e muito especializado, adaptado para escalar e caçar com a visão. $(br2)Os olhos se movem de forma independente, mas se coordenam para seguir a presa, dando visão estereoscópica. $(br2)Consegue mudar de cor, o que ajuda na camuflagem, serve como sinal social ou regula a temperatura do corpo."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/chameleon.png"
+   ],
+   "title": "Camaleão",
+   "text": "$(br)Um camaleão.",
+   "border": true
+  }
+ ]
+}

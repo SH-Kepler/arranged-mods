@@ -1,0 +1,47 @@
+{
+ "name": "Blocos Funcionais",
+ "icon": "hexalia:dreamcatcher",
+ "category": "hexalia:content",
+ "sortnum": 9,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Blocos Funcionais",
+   "text": "Estes blocos têm utilidades e interagem diretamente com os sistemas de Hexalia, da proteção ao armazenamento e ao cultivo."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:dreamcatcher",
+   "title": "Apanhador de Sonhos",
+   "anchor": "dreamcatcher",
+   "text": "Um bloco defensivo que protege contra phantoms. Abastecido com um Nó de Fogo, ele se ativa à noite, enfraquecendo e queimando os phantoms próximos."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:shelf",
+   "title": "Prateleira",
+   "anchor": "shelf",
+   "text": "Um bloco de armazenamento feito para bebidas e poções, que permite organizar várias garrafas."
+  },
+  {
+   "type": "text",
+   "title": "Solo Infundido",
+   "anchor": "infused_soil",
+   "text": "A Terra e a Terra Arada Infundidas aceleram o crescimento das plantas e simplificam o cultivo. Elas permitem plantar ervas e dispensam água ou cuidados constantes."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:herb_jar",
+   "title": "Pote de Ervas",
+   "anchor": "herb_jar",
+   "text": "Guarda até oito ingredientes válidos de um mesmo tipo. Clique com o botão direito com um item igual para colocá-lo; use a mão vazia para tirar um. Quebre normalmente para levar o conteúdo junto, ou agache ao quebrar para soltar o pote e os ingredientes separados."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:nesting_block",
+   "title": "Bloco de Ninho",
+   "anchor": "nesting_block",
+   "text": "Um bloco usado na criação de Mariposas de Seda. Ele atrai a postura de ovos e guarda os bichos-da-seda nascidos para você pegar depois."
+  }
+ ]
+}

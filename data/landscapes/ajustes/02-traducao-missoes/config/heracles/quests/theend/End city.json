@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Enter the End"
+ ],
+ "tasks": {
+  "End city": {
+   "structures": "#minecraft:end_city",
+   "type": "heracles:structure"
+  }
+ },
+ "rewards": {
+  "ender_pearl": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:ender_pearl",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Torres no vazio"
+  },
+  "description": [
+   "Encontre uma /e/Cidade do End/e/ nas ilhas externas e entre nela.",
+   "",
+   "/c/Os Shulkers atiram projéteis teleguiados que fazem você flutuar./c/ Lute perto do chão ou leve blocos para pousar."
+  ],
+  "groups": {
+   "O End": {
+    "position": [
+     0,
+     20
+    ]
+   }
+  },
+  "icon": {
+   "item": "minecraft:purpur_block",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Cidade do End"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

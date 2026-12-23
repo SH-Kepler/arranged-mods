@@ -47,5 +47,7 @@
  "tooltip.ad_astra.fluid_per_tick": "%s 🪣/t",
  "tooltip.ad_astra.gravity_amount": "%.1f/%.1f m/s²",
  "tooltip.ad_astra.progress": "%s / %s",
- "tooltip.ad_astra.requirement": "%s/%s %s"
+ "tooltip.ad_astra.requirement": "%s/%s %s",
+ "key.ad_astra.open_radio": "Abrir rádio",
+ "key.ad_astra.toggle_suit_flight": "Ligar/Desligar Voo do Traje"
 }

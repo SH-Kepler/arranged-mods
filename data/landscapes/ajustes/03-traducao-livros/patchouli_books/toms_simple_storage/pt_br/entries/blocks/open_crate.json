@@ -1,0 +1,12 @@
+{
+ "name": "Caixote Aberto",
+ "icon": "toms_storage:ts.open_crate",
+ "category": "patchouli:blocks",
+ "pages": [
+  "The open crate converts the blocks in front of it into an inventory. Beware it creates item entities.",
+  {
+   "type": "patchouli:crafting",
+   "recipe": "toms_storage:open_crate"
+  }
+ ]
+}

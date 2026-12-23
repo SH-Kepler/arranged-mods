@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Drawer upgrade 3"
+ ],
+ "tasks": {
+  "Level 4 upgrade": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "extended_drawers:t4_upgrade"
+  }
+ },
+ "rewards": {
+  "shulker_box": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:shulker_box",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mais itens por gaveteiro"
+  },
+  "description": [
+   "A /e/quarta e última/e/ melhoria de armazenamento. Clique com o botão direito em um gaveteiro com ela para aumentar a capacidade.",
+   "",
+   "/7/Dica: a Melhoria Criativa de Gaveteiro é o fim deste caminho, no capítulo Itens Criativos./7/"
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -20,
+     -140
+    ]
+   }
+  },
+  "icon": {
+   "item": "extended_drawers:t4_upgrade",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Melhoria de Armazenamento 4"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Create Connected"
+ ],
+ "tasks": {
+  "music_disc_elevator": {
+   "type": "heracles:item",
+   "item": "create_connected:music_disc_elevator",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "jukebox": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:jukebox",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Para viagens longas"
+  },
+  "description": [
+   "O Create Connected adiciona dois /e/discos com música de elevador/e/. Toque-os em um toca-discos sobre uma engenhoca para a experiência completa."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -260,
+     520
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:music_disc_elevator",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Música de Elevador"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

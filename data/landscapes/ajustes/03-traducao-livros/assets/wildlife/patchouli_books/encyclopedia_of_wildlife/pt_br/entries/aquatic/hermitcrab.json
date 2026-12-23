@@ -1,0 +1,21 @@
+{
+ "name": "Caranguejo-eremita",
+ "icon": "wildlife:hermitcrab",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um pequeno caranguejo que protege o abdômen mole com uma concha vazia que encontra.$(br2)Conforme cresce, o caranguejo-eremita precisa de conchas maiores.$(br2)Já foram vistos formando \"filas de troca\" para trocar de concha."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/hermitcrab.png"
+   ],
+   "title": "Caranguejo-eremita",
+   "text": "$(br)Um caranguejo-eremita.",
+   "border": true
+  }
+ ]
+}

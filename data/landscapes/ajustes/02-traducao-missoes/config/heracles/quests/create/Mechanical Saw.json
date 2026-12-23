@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Mechanical Bearing"
+ ],
+ "tasks": {
+  "saw": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:mechanical_saw"
+  }
+ },
+ "rewards": {
+  "oak_log": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:oak_log",
+    "count": 32
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Madeira!"
+  },
+  "description": [
+   "Uma /e/Serra Mecânica/e/ derruba uma árvore inteira cortando um único tronco.",
+   "",
+   "Virada para cima, ela processa itens de madeira que passam sobre ela. Garanta que ela gire no mesmo sentido em que os itens se movem."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -200,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:mechanical_saw",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Serra Mecânica"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

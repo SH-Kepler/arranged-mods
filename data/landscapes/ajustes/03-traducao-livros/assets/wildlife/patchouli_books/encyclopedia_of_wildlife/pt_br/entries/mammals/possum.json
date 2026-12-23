@@ -1,0 +1,21 @@
+{
+ "name": "Gambá",
+ "icon": "wildlife:textures/gui/entries/possum.png",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Pequenos marsupiais semiarborícolas de cauda preênsil. $(br2)Os gambás geralmente são solitários e nômades, ficando em uma área enquanto houver comida e água fáceis. $(br2)Ocupam temporariamente tocas abandonadas, mas não se esforçam muito para construir as próprias. $(br2)São conhecidos por se fingirem de mortos quando ameaçados."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/possum.png"
+   ],
+   "title": "Gambá",
+   "text": "$(br)Um gambá.",
+   "border": true
+  }
+ ]
+}

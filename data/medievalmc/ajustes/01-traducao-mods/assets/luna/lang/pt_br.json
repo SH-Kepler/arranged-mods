@@ -1,0 +1,8 @@
+{
+ "text.luna.domainAssigned": "O mundo está sendo compartilhado em: [%s]",
+ "text.luna.closeServer": "Compartilhamento do mundo encerrado!",
+ "text.luna.serverAlreadyClosed": "O mundo não está hospedado publicamente",
+ "text.luna.clickToStop": "Clique aqui para parar o compartilhamento do mundo",
+ "text.luna.clickToStop.hover": "Isso só encerra o compartilhamento público do mundo. A LAN continuará ativa.",
+ "text.luna.error": "Ocorreu um erro no Luna"
+}

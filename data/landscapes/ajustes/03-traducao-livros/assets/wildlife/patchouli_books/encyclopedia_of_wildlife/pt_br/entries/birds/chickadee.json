@@ -1,0 +1,21 @@
+{
+ "name": "Chapim-de-cabeça-preta",
+ "icon": "wildlife:chickadee",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma pequena ave canora não migratória que vive em florestas decíduas e mistas. $(br2)As vocalizações dessas aves são muito complexas."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/chickadee.png"
+   ],
+   "title": "Chapim-de-cabeça-preta",
+   "text": "$(br)Um chapim-de-cabeça-preta.",
+   "border": true
+  }
+ ]
+}

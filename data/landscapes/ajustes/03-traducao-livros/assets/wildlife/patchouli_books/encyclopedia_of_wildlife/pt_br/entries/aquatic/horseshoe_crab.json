@@ -1,0 +1,21 @@
+{
+ "name": "Caranguejo-ferradura",
+ "icon": "wildlife:textures/gui/entries/horseshoe_crab.png",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Apesar do nome, os caranguejos-ferradura não são caranguejos de verdade. São quelicerados, mais aparentados com aracnídeos como aranhas e escorpiões.$(br2)Seu sangue usa hemocianina para transportar oxigênio, e o cobre presente nela faz o sangue parecer azul."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/horseshoe_crab.png"
+   ],
+   "title": "Caranguejo-ferradura",
+   "text": "$(br)Um caranguejo-ferradura.",
+   "border": true
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "lootbeams.vanilla_rarity.common": "Comum",
+ "lootbeams.vanilla_rarity.uncommon": "Incomum",
+ "lootbeams.vanilla_rarity.rare": "Raro",
+ "lootbeams.vanilla_rarity.epic": "Épico",
+ "lootbeams.mod_rarity.non_soul": "Sem Alma",
+ "lootbeams.lightconfig.lighteffectfilter.whitelist_by_tag.desc": "o formato é o mesmo dos datapacks, comece com \"#\"."
+}

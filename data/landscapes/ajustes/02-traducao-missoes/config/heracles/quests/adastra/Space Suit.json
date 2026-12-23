@@ -1,0 +1,156 @@
+{
+ "dependencies": [
+  "Tier 1 Rocket"
+ ],
+ "tasks": {
+  "Space": {
+   "type": "heracles:item",
+   "item": "ad_astra:space_helmet",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "ad_astra:space_helmet",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  },
+  "space s": {
+   "type": "heracles:item",
+   "item": "ad_astra:space_pants",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "ad_astra:space_pants",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  },
+  "space su": {
+   "type": "heracles:item",
+   "item": "ad_astra:space_boots",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "ad_astra:space_boots",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  },
+  "space": {
+   "type": "heracles:item",
+   "item": "ad_astra:space_suit",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "ad_astra:space_suit",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "oxygen_can": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "ad_astra_giselle_addon:oxygen_can",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Respire no espaço"
+  },
+  "description": [
+   "Não dá para sobreviver no espaço sem um /e/Traje Espacial/e/.",
+   "",
+   "/c/Encha-o de oxigênio/c/ em um /e/Carregador de Oxigênio/e/ antes de sair da Superfície."
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     -120,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:space_helmet",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Traje Espacial"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

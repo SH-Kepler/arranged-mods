@@ -1,0 +1,120 @@
+{
+ "dependencies": [
+  "Vanilla Bosses"
+ ],
+ "tasks": {
+  "Kill Warden": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "entity": {
+    "type": "minecraft:warden"
+   },
+   "amount": 1,
+   "title": "",
+   "type": "heracles:kill_entity"
+  }
+ },
+ "rewards": {
+  "warden_carapace": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "deeperdarker:warden_carapace",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "echo_shard": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:echo_shard",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "enchanted_golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:enchanted_golden_apple",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 1500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Tema o escuro"
+  },
+  "description": [
+   "O /c/Defensor/c/ é cego, mas rastreia você pelo som e pelo cheiro, e bate mais forte do que quase qualquer outra coisa.",
+   "",
+   "Leve sua melhor armadura e um arco, e não pare de se mover. O estrondo sônico dele atravessa escudos e armaduras.",
+   "",
+   "Os Defensores deixam cair o /e/Coração das Profundezas/e/, que abre o caminho para /6/Deeper and Darker/6/."
+  ],
+  "groups": {
+   "Chefões": {
+    "position": [
+     -60,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:warden_carapace",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Derrote o Defensor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

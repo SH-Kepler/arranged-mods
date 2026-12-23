@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Water wheel"
+ ],
+ "tasks": {
+  "large water": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:large_water_wheel"
+  }
+ },
+ "rewards": {
+  "large_water_wheel": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:large_water_wheel",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mais lenta, porém mais forte"
+  },
+  "description": [
+   "A /e/Roda d'Água Grande/e/ gira mais devagar, mas fornece /e/muito mais capacidade de estresse/e/ que a roda comum.",
+   "",
+   "Como a roda pequena, ela produz a mesma quantidade não importa quantos lados estejam cobertos, e clicar nela com o botão direito segurando tábuas muda o visual."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -80,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:large_water_wheel",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Roda d'Água Grande"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

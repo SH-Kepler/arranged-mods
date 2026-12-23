@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Chain Conveyor"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create:package_frogport",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "cardboard": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:cardboard",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Uma rã que pega cartas"
+  },
+  "description": [
+   "Prenda uma /e/Rã-Porto Transportadora/e/ a um transportador de corrente. Ela envia para a corrente as caixas do próprio inventário e pega as caixas endereçadas a ela.",
+   "",
+   "Dê a ela o mesmo endereço usado como destino na sua empacotadora."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     200,
+     160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:package_frogport",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Rã-Porto Transportadora"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

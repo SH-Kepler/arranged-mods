@@ -1,0 +1,91 @@
+{
+ "dependencies": [
+  "Ancient temple"
+ ],
+ "tasks": {
+  "transmitter": {
+   "type": "heracles:item",
+   "item": "deeperdarker:sculk_transmitter",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "deeperdarker:sculk_transmitter",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "ender_pearl": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:ender_pearl",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Abra blocos à distância"
+  },
+  "description": [
+   "O /e/Transmissor de Sculk/e/ se liga a um bloco para você abri-lo remotamente.",
+   "",
+   "• /e/Agachar + usar/e/ em um bloco para ligá-lo",
+   "• /e/Usar/e/ para abrir o bloco ligado de qualquer lugar",
+   "• /e/Agachar + usar/e/ no ar para desligar",
+   "",
+   "Funciona com baús, barris, caixas de shulker, fornalhas, bancadas de trabalho, bigornas, mesas de encantamentos, suportes de poções, sinalizadores e a maioria dos outros blocos com menu."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     0,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:sculk_transmitter",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Transmissor de Sculk"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

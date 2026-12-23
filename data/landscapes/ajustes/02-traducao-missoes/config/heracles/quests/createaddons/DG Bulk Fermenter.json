@@ -1,0 +1,61 @@
+{
+ "dependencies": [
+  "Fuel Sources"
+ ],
+ "tasks": {
+  "read": {
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "ethanol_bucket": {
+   "item": {
+    "id": "createdieselgenerators:ethanol_bucket",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 300,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Fermentação em grande escala"
+  },
+  "description": [
+   "O /e/Fermentador a Granel/e/ é um multibloco que fermenta em grande quantidade. Ele precisa de apenas uma fonte de calor e guarda até 1.000mb por tanque de cada tipo de fluido.",
+   "",
+   "/7/Fabrique-o e depois clique na marca de seleção./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     140,
+     -360
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createdieselgenerators:basin_lid",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Fermentador a Granel"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

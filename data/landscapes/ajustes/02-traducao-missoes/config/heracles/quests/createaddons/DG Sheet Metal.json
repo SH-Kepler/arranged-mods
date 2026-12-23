@@ -1,0 +1,84 @@
+{
+ "dependencies": [
+  "Diesal Generators"
+ ],
+ "tasks": {
+  "read": {
+   "type": "heracles:check",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "iron_sheet": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:iron_sheet",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Decoração industrial"
+  },
+  "description": [
+   "/e/Painéis de Chapa Metálica/e/ e /e/Vigas de Andesito/e/ dão às suas fábricas um visual industrial de verdade.",
+   "",
+   "/7/Fabrique-o e depois clique na marca de seleção./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     220,
+     -240
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:iron_sheet",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Chapa Metálica e Vigas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

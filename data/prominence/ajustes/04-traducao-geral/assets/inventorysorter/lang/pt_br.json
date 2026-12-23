@@ -23,5 +23,17 @@
  "key.inventorysorter.sorttype.name": "Nome",
  "key.inventorysorter.toast.error": "Erro no Download",
  "key.inventorysorter.toast.error2": "Veja os registros para mais informações",
- "key.inventorysorter.toast.pass": "Baixado com Sucesso"
+ "key.inventorysorter.toast.pass": "Baixado com Sucesso",
+ "key.inventorysorter.config.category.activation": "Ativação",
+ "key.inventorysorter.config.category.blacklist": "Lista de Bloqueio",
+ "key.inventorysorter.config.doubleclick": "Clicar duas vezes no espaço organiza o inventário",
+ "key.inventorysorter.config.sortmousehighlighted": "Organizar o inventário sob o mouse",
+ "key.inventorysorter.config.showdebug": "Mostrar texto de depuração",
+ "key.inventorysorter.config.debugtooltip": "A dica ao passar o mouse no botão de organizar \nmostra como bloquear aquele inventário",
+ "key.inventorysorter.config.blacklistURL": "URL da lista de bloqueio externa",
+ "key.inventorysorter.config.downloadListButton": "Baixar Lista",
+ "key.inventorysorter.config.hidesort": "Esconder os dois botões de organizar",
+ "key.inventorysorter.config.nosort": "Só organizar o inventário do jogador",
+ "key.inventorysorter.config.hidetooltip": "Nem o inventário aberto nem o seu \npoderão ser organizados quando este inventário estiver aberto",
+ "key.inventorysorter.config.nosorttooltip": "O botão de organizar do inventário aberto não aparece, \nsó o do jogador, quando este inventário estiver aberto"
 }

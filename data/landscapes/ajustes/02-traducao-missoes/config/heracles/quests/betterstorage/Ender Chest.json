@@ -1,0 +1,78 @@
+{
+ "dependencies": [
+  "Ender Bag"
+ ],
+ "tasks": {
+  "ender chest": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "enderchests:ender_chest"
+  }
+ },
+ "rewards": {
+  "ender_eye": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:ender_eye",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Armazenamento ligado entre dimensões"
+  },
+  "description": [
+   "Estes /e/Baús de Ender/e/ compartilham o conteúdo com todos os outros baús da mesma cor e rede.",
+   "• Tinja as faixas para mudar a cor. Cada combinação de cores é uma rede própria.",
+   "• /e/Diamante/e/: torna a rede privada. /e/Esmeralda/e/: torna a rede da equipe.",
+   "• Aplique melhorias agachando e clicando com o botão direito.",
+   "• /e/Pérola de ender/e/ +3 espaços, /e/Olho de ender/e/ +9 espaços, até 27 no total."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     180,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": "enderchests:ender_chest",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Baú de Ender Dimensional"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

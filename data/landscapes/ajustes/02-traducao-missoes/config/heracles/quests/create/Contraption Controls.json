@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Elevator Pulley"
+ ],
+ "tasks": {
+  "contrap control": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:contraption_controls"
+  }
+ },
+ "rewards": {
+  "andesite_alloy": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:andesite_alloy",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Escolha o andar"
+  },
+  "description": [
+   "Os /e/Controles de Engenhoca/e/ são o painel do elevador. Olhe para eles e role a rodinha do mouse para escolher um andar."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     80,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:contraption_controls",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Controle de Engenhoca"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

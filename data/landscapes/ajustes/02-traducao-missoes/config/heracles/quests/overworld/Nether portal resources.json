@@ -1,0 +1,103 @@
+{
+ "dependencies": [
+  "Craft a diamond pickaxe"
+ ],
+ "tasks": {
+  "f & s": {
+   "type": "heracles:item",
+   "item": "minecraft:flint_and_steel",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  },
+  "oby": {
+   "type": "heracles:item",
+   "item": "minecraft:obsidian",
+   "amount": 10,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "gold_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 6
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Obsidiana e fogo"
+  },
+  "description": [
+   "Junte /e/10 Obsidianas/e/ e fabrique um /e/Isqueiro/e/.",
+   "",
+   "Construa uma moldura de obsidiana 4x5 (os cantos são opcionais) e acenda por dentro para abrir um portal para o Nether.",
+   "",
+   "/7/Dica: use pelo menos uma peça de armadura de ouro no Nether para os Piglins deixarem você em paz./7/"
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     120,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:obsidian",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Construa um Portal"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

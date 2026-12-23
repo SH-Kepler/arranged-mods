@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Drawer upgrade frame"
+ ],
+ "tasks": {
+  "Level 1 upgrade": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "extended_drawers:t1_upgrade"
+  }
+ },
+ "rewards": {
+  "barrel": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:barrel",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "upgrade_frame": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "extended_drawers:upgrade_frame",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mais itens por gaveteiro"
+  },
+  "description": [
+   "A /e/primeira/e/ melhoria de armazenamento. Clique com o botão direito em um gaveteiro com ela para aumentar a capacidade."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -140,
+     -140
+    ]
+   }
+  },
+  "icon": {
+   "item": "extended_drawers:t1_upgrade",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Melhoria de Armazenamento 1"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

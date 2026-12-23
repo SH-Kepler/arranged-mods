@@ -1,0 +1,33 @@
+{
+ "name": "Melhorias de Gaveteiro",
+ "icon": "extended_drawers:t2_upgrade",
+ "category": "extended_drawers:modifiers",
+ "pages": [
+  "@item@Upgrades@! are applied using different upgrade items. They increase the capacity of a $(l:drawers)drawer@! slot. @p@To install one, simply click on a slot with the @item@upgrade@! in hand while sneaking. @p@They are most useful when storing lots of items.",
+  {
+   "type": "patchouli:crafting",
+   "recipe": "extended_drawers:upgrade_frame",
+   "text": "A $(item)Moldura de Melhoria/$ é o item base de todas as melhorias. Ela não faz nada sozinha."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "extended_drawers:t1_upgrade",
+   "text": "A $(item)Melhoria de Gaveteiro I/$ é o primeiro nível da melhoria. Ela dobra a capacidade do gaveteiro."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "extended_drawers:t2_upgrade",
+   "text": "A $(item)Melhoria de Gaveteiro II/$ é o segundo nível da melhoria. Ela multiplica a capacidade do gaveteiro por 4."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "extended_drawers:t3_upgrade",
+   "text": "A $(item)Melhoria de Gaveteiro III/$ é o terceiro nível da melhoria. Ela multiplica a capacidade do gaveteiro por 8."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "extended_drawers:t4_upgrade",
+   "text": "A $(item)Melhoria de Gaveteiro IV/$ é o quarto nível da melhoria. Ela multiplica a capacidade do gaveteiro por 16."
+  }
+ ]
+}

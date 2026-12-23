@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "CEI Mechanical Grindstone"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create_enchantment_industry:grindstone_drain",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "fluid_pipe": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:fluid_pipe",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Pegue a experiência"
+  },
+  "description": [
+   "Coloque uma /e/Drenagem de Mó/e/ com a sua Mó Mecânica para coletar a experiência que ela produz como um líquido que pode ser canalizado."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     220,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_enchantment_industry:grindstone_drain",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Drenagem de Mó"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

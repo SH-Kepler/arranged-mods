@@ -1,0 +1,108 @@
+{
+ "dependencies": [
+  "Craft a crafting table"
+ ],
+ "tasks": {
+  "Craft a hoe": {
+   "type": "heracles:item",
+   "item": "minecraft:wooden_hoe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "MANUAL",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "wheat_seeds": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:wheat_seeds",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "bone_meal": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:bone_meal",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 25,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Comece uma fazenda"
+  },
+  "description": [
+   "Use uma /e/Enxada/e/ na terra ou grama para arar o solo e depois plante sementes perto da água.",
+   "",
+   "Um suprimento constante de comida facilita muito tudo o que vem depois."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     -160,
+     100
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:wooden_hoe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Enxada de Madeira"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Stock Ticker"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create:redstone_requester",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "electron_tube": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:electron_tube",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Pedidos por sinal"
+  },
+  "description": [
+   "Monte um pedido em um /e/Solicitador de Redstone/e/. Toda vez que receber um sinal de redstone, ele envia esse pedido.",
+   "",
+   "É perfeito para reabastecer máquinas ou fornalhas automaticamente."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     80,
+     200
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:redstone_requester",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Solicitador de Redstone"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

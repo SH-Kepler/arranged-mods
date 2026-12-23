@@ -11,5 +11,6 @@
  "itemGroup.archon.archon": "Archon",
  "spell.archon.ender": "Ender",
  "summon.archon.deathstrider": "Deathstrider",
- "text.archon.obj": "%s"
+ "text.archon.obj": "%s",
+ "key.archon.infernal_coat": "Implodir Manto Infernal"
 }

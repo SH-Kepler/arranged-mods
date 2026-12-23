@@ -1,0 +1,68 @@
+{
+ "name": "Ervas",
+ "icon": "hexalia:spirit_bloom",
+ "category": "hexalia:resources",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Ervas",
+   "text": "Ervas são plantas mágicas usadas em Hexalia em rituais, bebidas, infusões e outras práticas místicas. Algumas são refinadas em pós ou pastas, e outras têm valor na forma natural."
+  },
+  {
+   "type": "text",
+   "title": "Como Obter Ervas",
+   "anchor": "obtaining",
+   "text": "As ervas não costumam crescer naturalmente. Em vez disso, são obtidas usando $(l:hexalia:core_mechanics/mutation)Mutavis$(/l) em certos blocos comuns do mundo, fazendo surgir a flora escondida."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:spirit_bloom",
+   "title": "Flor Espiritual",
+   "anchor": "spirit_bloom",
+   "text": "Achada em brotações nascidas do pântano, a Flor Espiritual pode ser refinada em Pó Espiritual. É muito usada em bebidas e no Incensário."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:dreamshroom",
+   "title": "Cogumelo dos Sonhos",
+   "anchor": "dreamshroom",
+   "text": "Uma erva fúngica rara, ligada à visão e ao movimento alterados. Pode ser refinada em Pasta dos Sonhos e é usada em efeitos de velocidade, visão e sonhos."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:ghost_fern",
+   "title": "Samambaia Fantasma",
+   "anchor": "ghost_fern",
+   "text": "A Samambaia Fantasma rende Pó Fantasma, um material associado a propriedades espectrais, calmantes e etéreas."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:siren_kelp",
+   "title": "Alga Sereia",
+   "anchor": "siren_kelp",
+   "text": "Uma erva aquática refinada em Pasta de Sereia. Seus usos costumam envolver água, bênçãos aquáticas e proteção contra chamas."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:witchweed",
+   "title": "Erva-de-Bruxa",
+   "anchor": "witchweed",
+   "text": "Uma erva natural usada direto como ingrediente de fabricação. Apesar de simples, aparece em muitas receitas básicas de Hexalia."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:lotus_blossom",
+   "title": "Flor de Lótus",
+   "anchor": "lotus_blossom",
+   "text": "Uma flor rara usada direto em fabricação e outros trabalhos mágicos. Seu valor está na pureza, não no refino."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:celestial_bloom",
+   "title": "Flor Celestial",
+   "anchor": "celestial_bloom",
+   "text": "Flores Celestiais se abrem à noite e se fecham de dia. As Frescas brilham mais que as Murchas. Um $(l:hexalia:core_mechanics/celestial_infusion)Ritual Celestial$(/l) bem-sucedido desgasta um estágio de cada flor usada: de Fresca para Murcha, e de Murcha para Arbusto Morto."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Príncipe",
+ "icon": "wildlife:flycatcher",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Também conhecido como papa-moscas-escarlate, o príncipe prefere áreas um tanto abertas e é encontrado em árvores ou arbustos de savanas, cerrados, áreas agrícolas, matas ciliares e desertos (mas geralmente perto da água)."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/flycatcher.png"
+   ],
+   "title": "Príncipe",
+   "text": "$(br)Um príncipe.",
+   "border": true
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Shaft"
+ ],
+ "tasks": {
+  "belt": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:belt_connector"
+  }
+ },
+ "rewards": {
+  "belt_connector": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:belt_connector",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mova itens em grande quantidade"
+  },
+  "description": [
+   "Use um /e/Conector de Esteira/e/ em dois eixos para ligá-los com uma esteira.",
+   "",
+   "As esteiras carregam itens, entidades e rotação. Elas podem subir ou descer em 45 graus, e partículas de arco-íris mostram onde uma esteira pode ser colocada."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -160,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:belt_connector",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Esteira Mecânica"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

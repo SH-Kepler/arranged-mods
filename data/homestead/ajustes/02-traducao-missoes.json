@@ -1,0 +1,9 @@
+{
+ "id": "traducao-missoes",
+ "nome": "Tradução PT-BR (missões)",
+ "descricao": "Livro de missões do Homestead (FTB Quests) inteiro em português.",
+ "ativo": true,
+ "versao": 1,
+ "pacote": "Arranged-Traducao-Missoes",
+ "pasta": "02-traducao-missoes"
+}

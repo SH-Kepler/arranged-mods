@@ -1,0 +1,21 @@
+{
+ "name": "Borboleta-monarca",
+ "icon": "wildlife:monarch_butterfly",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma borboleta que se alimenta de asclépias e um polinizador icônico.$(br2)Famosa pela migração instintiva anual para o sul, essa espécie viaja milhares de quilômetros no outono, com o retorno para o norte feito ao longo de várias gerações.$(br2)Como as lagartas comem asclépias, as monarcas são tóxicas e têm um gosto horrível."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/monarch_butterfly.png"
+   ],
+   "title": "Borboleta-monarca",
+   "text": "$(br)Uma borboleta-monarca.",
+   "border": true
+  }
+ ]
+}

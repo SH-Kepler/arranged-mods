@@ -1,0 +1,6 @@
+{
+ "resourcePack.continuity.default.name": "Texturas Conectadas Padrão",
+ "resourcePack.continuity.default.description": "Vidro, arenito, estantes",
+ "resourcePack.continuity.glass_pane_culling_fix.name": "Correção de Faces dos Painéis de Vidro",
+ "resourcePack.continuity.glass_pane_culling_fix.description": "Remove as faces entre painéis de vidro"
+}

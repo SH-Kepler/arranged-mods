@@ -1,0 +1,9 @@
+{
+ "fusion.resource_packs.requires_newer_version": "(Feito para uma versão mais nova do Fusion)",
+ "fusion.resource_packs.warning_screen.title": "Aviso de versão do Fusion",
+ "fusion.resource_packs.warning_screen.message": "Este pacote de recursos foi feito para uma versão mais nova do Fusion e pode não funcionar direito com a versão instalada.",
+ "fusion.resource_packs.warning_screen.confirmation": "Deseja ativar o pacote de recursos mesmo assim?",
+ "fusion.resource_packs.warning_screen.current_version": "Versão instalada:",
+ "fusion.resource_packs.warning_screen.required_version": "Versão necessária:",
+ "fusion.resource_packs.warning_screen.confirm": "Sim"
+}

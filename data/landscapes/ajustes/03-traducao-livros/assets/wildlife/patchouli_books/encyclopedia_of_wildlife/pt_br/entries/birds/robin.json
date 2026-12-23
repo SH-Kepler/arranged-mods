@@ -1,0 +1,21 @@
+{
+ "name": "Pisco",
+ "icon": "wildlife:robin",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Conhecido como \"o amigo do jardineiro\", o pisco é um pequeno passarinho insetívoro, comum em campos e áreas arborizadas. $(br2)É uma ave que tem pouco medo de gente e já foi vista se aproximando de animais selvagens grandes que reviram o chão, atrás de qualquer comida que apareça."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/robin.png"
+   ],
+   "title": "Pisco",
+   "text": "$(br)Um pisco.",
+   "border": true
+  }
+ ]
+}

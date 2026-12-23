@@ -1,0 +1,12 @@
+{
+ "name": "Proxy de Inventário",
+ "icon": "toms_storage:ts.inventory_proxy",
+ "category": "patchouli:blocks",
+ "pages": [
+  "The inventory proxy extends the face of the block its pointing at, it can also be painted. Use a diamond on a side to enable filtering mode, place an inventory on the face, and fill the slots with the filtered items, empty slots allow everything. Additionally it requires a create item and an $(l:patchouli:blocks/inventory_connector)inventory connector/$ in its recipe.",
+  {
+   "type": "patchouli:crafting",
+   "recipe": "toms_storage:inventory_proxy"
+  }
+ ]
+}

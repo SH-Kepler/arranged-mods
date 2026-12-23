@@ -1,0 +1,98 @@
+{
+ "dependencies": [
+  "Creative Crate"
+ ],
+ "tasks": {
+  "worldshaper": {
+   "type": "heracles:item",
+   "item": "create:handheld_worldshaper",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create:handheld_worldshaper",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "creative_crate": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:creative_crate",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 5000,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Remodele o mundo"
+  },
+  "description": [
+   "O /e/Terraformador Criativo/e/ coloca, mescla e anexa blocos em cubos, cilindros e esferas de até 32x32x32.",
+   "",
+   "Clique com o botão esquerdo em um bloco para selecioná-lo, com o direito para colocar, e com Shift + botão direito para mudar as configurações.",
+   "",
+   "/6/Receita do Fabricador Mecânico/6/ /7/(grade 9x6)/7/",
+   "- 21 Sopros do Dragão",
+   "- 3 Estrelas do Nether",
+   "- 2 Bolos de Blaze Criativos",
+   "- 1 Pá de Netherita-Diamante",
+   "- 1 Pá do Defensor",
+   "- 1 Gerador Criativo",
+   "- 1 Caixa Criativa",
+   "",
+   "A recompensa te devolve a Caixa Criativa."
+  ],
+  "groups": {
+   "Itens Criativos": {
+    "position": [
+     80,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:handheld_worldshaper",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Terraformador Criativo"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

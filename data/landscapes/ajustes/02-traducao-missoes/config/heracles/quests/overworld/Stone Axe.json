@@ -1,0 +1,94 @@
+{
+ "dependencies": [
+  "Mine stone"
+ ],
+ "tasks": {
+  "axe": {
+   "type": "heracles:item",
+   "item": "minecraft:stone_axe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "MANUAL",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:stone_axe",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "oak_log": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:oak_log",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Junte madeira mais rápido"
+  },
+  "description": [
+   "O /e/Machado de Pedra/e/ corta mais rápido e ainda serve como uma boa arma."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     -80,
+     20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:stone_axe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Machado de Pedra"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

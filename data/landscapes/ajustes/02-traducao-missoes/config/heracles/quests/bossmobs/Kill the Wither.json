@@ -1,0 +1,90 @@
+{
+ "dependencies": [
+  "Vanilla Bosses"
+ ],
+ "tasks": {
+  "Kill Wither": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "entity": {
+    "type": "minecraft:wither"
+   },
+   "amount": 1,
+   "title": "",
+   "type": "heracles:kill_entity"
+  }
+ },
+ "rewards": {
+  "nether_star": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:nether_star",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 1500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Três cabeças, uma estrela"
+  },
+  "description": [
+   "Invoque /c/o Wither/c/ com 4 areias das almas em formato de T e 3 crânios de esqueleto Wither em cima.",
+   "",
+   "Ele explode ao surgir, destrói blocos e aplica Decomposição. Lute com ele em um lugar que você não se importe de destruir, como bem fundo no subsolo ou no Nether.",
+   "",
+   "Ele deixa cair uma /e/Estrela do Nether/e/, e a recompensa dá mais uma. O fim de jogo precisa de muitas."
+  ],
+  "groups": {
+   "Chefões": {
+    "position": [
+     -60,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Derrote o Wither"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

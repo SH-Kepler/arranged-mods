@@ -1,0 +1,99 @@
+{
+ "dependencies": [
+  "Create Crafts & Additions"
+ ],
+ "tasks": {
+  "seed oil": {
+   "type": "heracles:item",
+   "item": "createaddition:seed_oil_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  },
+  "biomass": {
+   "type": "heracles:item",
+   "item": "createaddition:biomass",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "biomass": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "createaddition:biomass",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Combustível verde"
+  },
+  "description": [
+   "Compacte sementes em uma bacia para fazer /e/Óleo de Semente/e/ e depois misture o óleo com plantas para fazer /e/Biomassa/e/."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -260,
+     -280
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createaddition:biomass",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Biomassa"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

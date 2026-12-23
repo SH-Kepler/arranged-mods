@@ -1,0 +1,71 @@
+{
+ "dependencies": [
+  "Sculk Centipede"
+ ],
+ "tasks": {
+  "scattered": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "entity": {
+    "type": "deeperdarker:shattered"
+   },
+   "amount": 1,
+   "title": "",
+   "type": "heracles:kill_entity"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Cace no Otherside"
+  },
+  "description": [
+   "Derrote um /e/Estilhaçado/e/. Eles soltam /e/Ossos de Sculk/e/."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -80,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:shattered_spawn_egg",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Derrote um Estilhaçado"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

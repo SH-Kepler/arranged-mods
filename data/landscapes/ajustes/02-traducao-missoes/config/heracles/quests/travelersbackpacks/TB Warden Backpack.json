@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "TB Collection"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:warden",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 1200,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "echo_shard": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:echo_shard",
+    "count": 4
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mochila de monstro"
+  },
+  "description": [
+   "A /e/Mochila de Defensor/e/ faz parte da coleção de monstros.",
+   "",
+   "/6/Habilidade: /6/+4 de vida máxima e aplica Lentidão II nos inimigos que você acerta."
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     280,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:warden",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Mochila de Defensor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

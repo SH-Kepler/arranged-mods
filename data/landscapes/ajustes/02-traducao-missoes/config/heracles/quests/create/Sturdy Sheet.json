@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Powdered Obsidian"
+ ],
+ "tasks": {
+  "sturdy sheet": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:sturdy_sheet"
+  }
+ },
+ "rewards": {
+  "sturdy_sheet": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:sturdy_sheet",
+    "count": 9
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Blindagem de nível ferroviário"
+  },
+  "description": [
+   "Despeje /e/lava/e/ com a bica sobre pó de obsidiana e depois prense para fazer uma /e/Chapa Resistente/e/.",
+   "",
+   "Chapas resistentes são necessárias para o Revestimento de Trem e outras peças pesadas."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     160,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:sturdy_sheet",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Chapa Resistente"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

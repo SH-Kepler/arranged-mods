@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Travel's Backpacks"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:blank_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "blank_upgrade": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "travelersbackpack:blank_upgrade",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Deixe sua mochila mais esperta"
+  },
+  "description": [
+   "Traveler's Backpacks têm /6/melhorias de funções/6/ nos espaços de melhoria.",
+   "",
+   "A maioria das melhorias é feita a partir de uma /e/Melhoria em Branco/e/. Muitas delas têm /e/filtros/e/ que você pode definir na aba delas.",
+   "",
+   "/7/Dica: você pode definir teclas para ligar e desligar os 4 primeiros espaços de melhoria sem abrir a mochila./7/"
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     -400,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:blank_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Melhorias de Mochila"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

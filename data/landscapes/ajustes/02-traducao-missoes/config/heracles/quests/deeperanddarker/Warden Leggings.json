@@ -1,0 +1,100 @@
+{
+ "dependencies": [
+  "Warden Chestplate"
+ ],
+ "tasks": {
+  "legg": {
+   "type": "heracles:item",
+   "item": "deeperdarker:warden_leggings",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "deeperdarker:warden_leggings",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:netherite_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 600,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Netherita + molde + fragmento de eco reforçado"
+  },
+  "description": [
+   "Melhore a versão de netherita do mesmo jeito.",
+   "",
+   "/6/Atributos/6/",
+   "- Armadura +7",
+   "- Resistência +4",
+   "- Resistência à repulsão +10%",
+   "- Velocidade +50%"
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     80,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:warden_leggings",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Calças do Defensor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

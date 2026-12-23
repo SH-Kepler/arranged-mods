@@ -1,0 +1,21 @@
+{
+ "name": "Peixe-pescador",
+ "icon": "wildlife:raw_anglerfish",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um peixe ósseo que usa uma nadadeira dorsal luminescente para atrair presas menores.$(br2)A glândula de luz do peixe, chamada de esca, abriga bactérias simbióticas que produzem luz.$(br2)Em algumas espécies, essas bactérias não conseguem produzir luz sem o peixe-pescador hospedeiro."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/anglerfish.png"
+   ],
+   "title": "Peixe-pescador",
+   "text": "$(br)Um peixe-pescador.",
+   "border": true
+  }
+ ]
+}

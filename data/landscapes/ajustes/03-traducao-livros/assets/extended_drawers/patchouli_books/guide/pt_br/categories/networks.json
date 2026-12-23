@@ -1,0 +1,6 @@
+{
+ "name": "Redes de Gaveteiros",
+ "description": "Esta seção explica como as redes de gaveteiros funcionam e como montar uma. $(br2)Ela também traz dicas de como integrar sua rede com outros mods.",
+ "icon": "extended_drawers:access_point",
+ "sortnum": 1
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Corrupião",
+ "icon": "wildlife:oriole",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma espécie migratória, muitas vezes encontrada no alto de grandes árvores decíduas e frondosas."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/oriole.png"
+   ],
+   "title": "Corrupião",
+   "text": "$(br)Um corrupião.",
+   "border": true
+  }
+ ]
+}

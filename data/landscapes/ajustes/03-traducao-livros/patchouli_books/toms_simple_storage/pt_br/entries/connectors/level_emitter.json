@@ -1,0 +1,12 @@
+{
+ "name": "Emissor de Nível",
+ "icon": "toms_storage:ts.level_emitter",
+ "category": "patchouli:connectors",
+ "pages": [
+  "The level emitter emits a redstone signal based on inventory system contents. Addtionally it requires a $(l:patchouli:cables/inventory_cable)inventory cable/$ in its recipe.",
+  {
+   "type": "patchouli:crafting",
+   "recipe": "toms_storage:level_emitter"
+  }
+ ]
+}

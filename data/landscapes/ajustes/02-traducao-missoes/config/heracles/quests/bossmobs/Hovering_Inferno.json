@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Infernal_Altar"
+ ],
+ "tasks": {
+  "fallen to ashes": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "supplementaries:ash",
+     "count": 1
+    },
+    "type": "heracles:item"
+   },
+   "advancements": [
+    "incendium:infernal_dunes/inferno/kill"
+   ],
+   "type": "heracles:advancement"
+  }
+ },
+ "rewards": {
+  "nether_star": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:nether_star",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 2000,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O chefão de fogo do Incendium"
+  },
+  "description": [
+   "Use uma Estrela do Nether no Altar Infernal e derrote o /c/Inferno Flutuante/c/.",
+   "",
+   "Poções de Resistência ao Fogo e ataques fortes à distância ajudam muito. Boa sorte!",
+   "",
+   "A recompensa devolve a Estrela do Nether que você usou para invocá-lo."
+  ],
+  "groups": {
+   "Chefões": {
+    "position": [
+     100,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:blaze_spawn_egg",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Derrote o Inferno Flutuante"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

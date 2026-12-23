@@ -1,0 +1,7 @@
+{
+ "libjf-config-network-v0.modmenu.unavailable.title": "Indisponível",
+ "libjf-config-network-v0.modmenu.denied.description": "Você não tem permissão para editar configs neste servidor",
+ "libjf-config-network-v0.modmenu.unavailable.description": "O servidor libjf-config-network-v0 está indisponível",
+ "libjf-config-network-v0.modmenu.denied.title": "Permissão negada",
+ "overview.jfconfig.title": "Visão Geral dos Mods do Servidor"
+}

@@ -1,0 +1,5 @@
+{
+ "selectWorld.gameMode.hardcore": "§cHardcore§r",
+ "selectWorld.gameMode.mediumcore": "§eMediumcore§r",
+ "selectWorld.gameMode.mediumcore.info": "Modo de sobrevivência em que a vida máxima diminui a cada vida perdida."
+}

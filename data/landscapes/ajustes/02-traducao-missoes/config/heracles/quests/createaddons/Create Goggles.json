@@ -1,0 +1,72 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "goggles": {
+   "type": "heracles:item",
+   "item": "create:goggles",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Óculos que não ocupam o espaço do capacete"
+  },
+  "description": [
+   "O addon /6/Create Goggles/6/ combina os óculos e as mochilas-tanque do Create com a armadura vanilla.",
+   "",
+   "Agora você pode usar netherita completa e ainda ver as informações dos óculos ou usar sua mochila-tanque.",
+   "",
+   "Pegue um par de /e/Óculos de Engenheiro/e/ para começar."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     100,
+     240
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:goggles",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Create Goggles"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

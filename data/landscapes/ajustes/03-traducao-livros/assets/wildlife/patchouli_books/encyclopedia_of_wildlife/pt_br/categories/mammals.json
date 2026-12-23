@@ -1,0 +1,6 @@
+{
+ "name": "Mamíferos",
+ "description": "Os mamíferos se adaptam a uma grande variedade de ambientes e fazem seus lares em quase todo tipo de bioma. $(br2)Mamíferos pequenos podem ser pegos clicando neles com o botão direito e a mão vazia.",
+ "icon": "wildlife:textures/gui/entries/monkey2.png",
+ "sortnum": 1
+}

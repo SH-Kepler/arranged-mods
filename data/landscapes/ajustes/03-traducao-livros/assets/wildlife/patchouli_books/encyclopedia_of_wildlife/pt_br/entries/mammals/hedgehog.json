@@ -1,0 +1,21 @@
+{
+ "name": "Ouriço",
+ "icon": "wildlife:hedgehog",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um pequeno mamífero cheio de espinhos, o ouriço consegue se enrolar em uma bola para se defender. $(br2)É onívoro: come insetos, caracóis, sapos e rãs, cobras, ovos de aves, carniça, cogumelos, raízes de capim, frutinhas, melões e melancias.$(br2)Os ouriços têm certa imunidade natural contra alguns tipos de veneno de cobra."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/hedgehog.png"
+   ],
+   "title": "Ouriço",
+   "text": "$(br)Um ouriço.",
+   "border": true
+  }
+ ]
+}

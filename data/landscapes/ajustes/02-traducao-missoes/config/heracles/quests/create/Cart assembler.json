@@ -1,0 +1,91 @@
+{
+ "dependencies": [
+  "Andesite Alloy"
+ ],
+ "tasks": {
+  "cart": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:cart_assembler"
+  }
+ },
+ "rewards": {
+  "rail": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:rail",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "minecart": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:minecart",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Engenhocas nos trilhos"
+  },
+  "description": [
+   "O /e/Montador de Carrinho de Mina/e/ prende estruturas a carrinhos de mina para que se movam pelos trilhos.",
+   "",
+   "Ele também consegue mover blocos normalmente imóveis, como ametista germinante. Mover geradores precisa ser ativado na configuração do Create."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -280,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:cart_assembler",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Montador de Carrinho de Mina"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

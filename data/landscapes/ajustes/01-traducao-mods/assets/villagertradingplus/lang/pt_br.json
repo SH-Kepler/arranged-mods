@@ -1,0 +1,4 @@
+{
+ "_comment_short_labels": "Usado quando a coluna de controles ou o painel do catálogo é estreito demais para os rótulos completos (escalas de GUI pequenas).",
+ "condition.villagertradingplus.villager_type": "Tipo de aldeão: %s"
+}

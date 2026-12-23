@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Shattered"
+ ],
+ "tasks": {
+  "bone": {
+   "type": "heracles:item",
+   "item": "deeperdarker:sculk_bone",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "deeperdarker:sculk_bone",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "sculk_bone": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "deeperdarker:sculk_bone",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Dos Estilhaçados"
+  },
+  "description": [
+   "Os /e/Ossos de Sculk/e/ são soltos pelos Estilhaçados."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -40,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:sculk_bone",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Osso de Sculk"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

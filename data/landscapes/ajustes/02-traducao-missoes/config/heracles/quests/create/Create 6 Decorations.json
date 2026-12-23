@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "High Logistics"
+ ],
+ "tasks": {
+  "Create Decoration": {
+   "type": "heracles:item",
+   "item": "create:industrial_iron_window",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "icon": {
+    "item": {
+     "id": "create:industrial_iron_window",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "glass": {
+   "item": {
+    "id": "minecraft:glass",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Blocos de construção novinhos"
+  },
+  "description": [
+   "O Create 6.0 também adicionou novos blocos de construção:",
+   "• /e/Janelas de Cerejeira e de Bambu/e/",
+   "• /e/Janelas de Ferro Industrial/e/",
+   "• Blocos e janelas de /e/Ferro Desgastado/e/",
+   "",
+   "Fabrique qualquer um deles e depois clique na marca de seleção."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     40,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:industrial_iron_window_pane",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Novas Janelas e Ferro Desgastado"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Camarão",
+ "icon": "wildlife:raw_shrimp",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Crustáceos decápodes que nadam remando com os pequenos apêndices sob o abdômen.$(br2)Por serem abundantes e espalhados pelo mundo, os camarões são uma importante fonte de alimento para animais maiores em muitos ecossistemas marinhos."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/shrimp.png"
+   ],
+   "title": "Camarão",
+   "text": "$(br)Um camarão.",
+   "border": true
+  }
+ ]
+}

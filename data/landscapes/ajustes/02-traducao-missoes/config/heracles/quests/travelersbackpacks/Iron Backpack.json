@@ -1,0 +1,102 @@
+{
+ "dependencies": [
+  "Travel's Backpacks"
+ ],
+ "tasks": {
+  "upgrade": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:iron_tier_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "travelersbackpack:iron_tier_upgrade",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "blank_upgrade": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "travelersbackpack:blank_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "leather": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:leather",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Armazenamento 9x4"
+  },
+  "description": [
+   "O nível /e/Ferro/e/ tem /e/armazenamento 9x4/e/ e tanques de fluido com /e/3 baldes/e/ cada.",
+   "",
+   "Aplique numa Mesa de Ferraria com sua mochila e um pedaço de couro."
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     -360,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:iron_tier_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Aprimoramento de Mochila de Ferro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

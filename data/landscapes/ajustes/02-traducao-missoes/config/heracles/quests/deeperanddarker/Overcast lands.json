@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Biomes"
+ ],
+ "tasks": {
+  "overcast": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "biomes": "deeperdarker:overcast_columns",
+   "type": "heracles:biome"
+  }
+ },
+ "rewards": {
+  "experience_bottle": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Pilares de âmbar"
+  },
+  "description": [
+   "As /e/Colunas Resinadas/e/ são cheias de pilares de âmbar, cada um contendo /e/Âmbar Cristalizado/e/, exclusivo do bioma.",
+   "",
+   "Há gêiseres espalhados pelo terreno de ardósia resinada e sculk sombrio."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -40,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:gloomy_sculk",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Colunas Resinadas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

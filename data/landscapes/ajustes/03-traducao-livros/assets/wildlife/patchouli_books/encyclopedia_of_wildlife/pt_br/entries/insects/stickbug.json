@@ -1,0 +1,21 @@
+{
+ "name": "Bicho-pau",
+ "icon": "wildlife:stickbug",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Os bichos-pau são insetos herbívoros, com muitas espécies que vivem discretamente nas copas das árvores dos trópicos e subtrópicos.$(br2)Costumam imitar a vegetação balançando ao vento, indo para frente e para trás.$(br2)Os adultos têm um sistema visual impressionante, com excelente visão noturna, o que combina com seus hábitos noturnos."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/stickbug.png"
+   ],
+   "title": "Bicho-pau",
+   "text": "$(br)Um bicho-pau.",
+   "border": true
+  }
+ ]
+}

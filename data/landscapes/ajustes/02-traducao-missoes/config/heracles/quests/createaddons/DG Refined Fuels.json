@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "DG Distillation Tower"
+ ],
+ "tasks": {
+  "diesel_bucket": {
+   "type": "heracles:item",
+   "item": "createdieselgenerators:diesel_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 400,
+   "type": "heracles:xp"
+  },
+  "biodiesel_bucket": {
+   "item": {
+    "id": "createdieselgenerators:biodiesel_bucket",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Os melhores combustíveis"
+  },
+  "description": [
+   "/e/Diesel/e/ e /e/gasolina/e/ são os combustíveis de motor mais fortes do mod. Cada combustível tem sua própria potência, velocidade e taxa de queima.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     220,
+     -320
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createdieselgenerators:diesel_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Diesel e Gasolina"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

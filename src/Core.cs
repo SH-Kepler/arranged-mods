@@ -208,7 +208,7 @@ namespace ArrangedMods
 
     public static class Core
     {
-        public const string AppVersion = "1.0.7";
+        public const string AppVersion = "1.0.8";
         public const int CatalogFormat = 2;
         public const string DefaultCatalog = "https://sh-kepler.github.io/arranged-mods/catalogo.json";
         public const string UA = "ArrangedMods/" + AppVersion + " (+https://sh-kepler.github.io/arranged-mods/)";
@@ -978,6 +978,16 @@ namespace ArrangedMods
                 bool on = on0 is bool && (bool)on0;
                 string pasta = Json.Str(a, "pacote");
                 if (pasta != null && (!SafeName(pasta) || !pasta.StartsWith("Arranged-"))) pasta = null;
+                // traducoes que ficam fora do pacote (missoes do FTB Quests, livros do modpack): apaga antes, para
+                // nao sobrar nada quando o ajuste e desligado (so arquivos/pastas pt_br)
+                foreach (var lo in Json.ArrAt(a, "limpar"))
+                {
+                    string rel = lo as string;
+                    if (rel == null || !SafeRel(rel) || !Regex.IsMatch(rel, @"^(config/ftbquests/quests/lang/pt_br\.snbt|patchouli_books/[A-Za-z0-9_\-]+/pt_br)$")) continue;
+                    string alvo = Combine(dir, rel);
+                    if (File.Exists(alvo)) { ClearAttr(alvo); File.Delete(alvo); }
+                    else if (Directory.Exists(alvo)) Directory.Delete(alvo, true);
+                }
                 // ajuste que e um mod (ex.: o guia): so um .zip com mods/arranged-*.jar, sem pacote de recursos
                 if (Json.Str(a, "pacote") == null && on && Json.ObjAt(a, "zip") != null)
                 {
@@ -1045,6 +1055,8 @@ namespace ArrangedMods
                     if (pd != null && en.FullName.StartsWith("pacote/") && SafeRel(en.FullName.Substring(7))) dest = Combine(pd, en.FullName.Substring(7));
                     else if (en.FullName.StartsWith("config/") && SafeRel(en.FullName)) dest = Combine(dir, en.FullName);
                     else if (Regex.IsMatch(en.FullName, @"^mods/arranged-[a-z0-9\-]+\.jar$")) dest = Combine(dir, en.FullName);
+                    // livros que o proprio modpack traz (Patchouli): so a capa e as paginas em portugues
+                    else if (Regex.IsMatch(en.FullName, @"^patchouli_books/[A-Za-z0-9_\-]+/(book\.json|pt_br/.+\.json)$") && SafeRel(en.FullName)) dest = Combine(dir, en.FullName);
                     if (dest == null) continue;
                     Directory.CreateDirectory(Path.GetDirectoryName(dest));
                     ClearAttr(dest);

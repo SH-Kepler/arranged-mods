@@ -1,0 +1,105 @@
+{
+ "dependencies": [
+  "Smithing upgrade"
+ ],
+ "tasks": {
+  "netherite tool": {
+   "type": "heracles:item",
+   "item": "minecraft:netherite_pickaxe",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_upgrade_smithing_template": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:netherite_upgrade_smithing_template",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "netherite_scrap": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 350,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Aprimore seu equipamento de diamante"
+  },
+  "description": [
+   "Aprimore uma ferramenta de diamante numa /e/Mesa de Ferraria/e/ usando o molde e uma barra de netherita. Seus encantamentos são mantidos.",
+   "",
+   "Aprimore uma /e/picareta/e/ para completar esta missão. A mesma receita vale para todas as ferramentas."
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     80,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:netherite_pickaxe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ferramentas de Netherita"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

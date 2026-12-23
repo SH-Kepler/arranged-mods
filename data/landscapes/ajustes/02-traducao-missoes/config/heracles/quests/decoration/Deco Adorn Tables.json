@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "Deco Adorn"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "adorn:oak_shelf",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "oak_log": {
+   "item": {
+    "id": "minecraft:oak_log",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Mobilie o cômodo"
+  },
+  "description": [
+   "As /e/mesas/e/ se conectam entre si, os /e/gaveteiros/e/ são pequenos móveis de armazenamento, e as /e/prateleiras/e/ exibem seus itens.",
+   "",
+   "/7/Fabrique uma Prateleira de Carvalho para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -60,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "adorn:oak_shelf",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Mesas, Gaveteiros e Prateleiras"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

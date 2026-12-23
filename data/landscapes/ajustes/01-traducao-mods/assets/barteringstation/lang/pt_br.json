@@ -1,0 +1,5 @@
+{
+ "block.barteringstation.bartering_station": "Estação de Escambo",
+ "container.barteringstation.bartering_station": "Estação de Escambo",
+ "gui.barteringstation.bartering_station.piglins": "%s piglin(s) encontrado(s) por perto para escambo"
+}

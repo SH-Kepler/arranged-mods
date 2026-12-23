@@ -1,0 +1,8 @@
+{
+ "text.polymer.server": "Servidor",
+ "itemGroup.polymer.server_items": "Itens do servidor",
+ "text.polymer.server_items": "Item do servidor",
+ "text.polymer.resource_pack.name": "Recursos do Polymer",
+ "text.polymer.resource_pack.description": "Pacote de recursos opcional para mods baseados em polymer.",
+ "text.polymer.resource_pack.description.required": "Pacote de recursos para mods baseados em polymer."
+}

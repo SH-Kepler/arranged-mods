@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Venus"
+ ],
+ "tasks": {
+  "calorite": {
+   "type": "heracles:item",
+   "item": "ad_astra:calorite_ingot",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "ad_astra:calorite_ingot",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "venus_calorite_ore": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "ad_astra:venus_calorite_ore",
+    "count": 6
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 1200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O metal final"
+  },
+  "description": [
+   "Minere /e/Calorite/e/ em Vênus. Ele é usado no Traje a Jato e no Foguete de Nível 4."
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     200,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:calorite_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Calorite"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

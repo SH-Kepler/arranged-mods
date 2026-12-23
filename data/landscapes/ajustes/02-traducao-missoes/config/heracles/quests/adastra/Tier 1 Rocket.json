@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Ad Astra"
+ ],
+ "tasks": {
+  "tier 1": {
+   "type": "heracles:item",
+   "item": "ad_astra:tier_1_rocket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "ad_astra:tier_1_rocket",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "fuel_bucket": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "ad_astra:fuel_bucket",
+    "count": 3
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 600,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Destino: a Lua"
+  },
+  "description": [
+   "Construa um /e/Foguete de Nível 1/e/ na Bancada da NASA. Ele chega até a /6/Lua/6/.",
+   "",
+   "Encha-o de combustível antes de decolar. A recompensa dá um pouco para começar."
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     -120,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:tier_1_rocket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Foguete de Nível 1"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

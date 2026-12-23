@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Storage Terminal"
+ ],
+ "tasks": {
+  "Crafting terminal": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "toms_storage:ts.crafting_terminal"
+  }
+ },
+ "rewards": {
+  "precision_mechanism": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:precision_mechanism",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Fabrique direto do estoque"
+  },
+  "description": [
+   "Um terminal de armazenamento com uma /e/grade de fabricação/e/ embutida. Ele puxa os ingredientes direto da rede, e a transferência pelo visualizador de receitas também funciona."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     140,
+     -140
+    ]
+   }
+  },
+  "icon": {
+   "item": "toms_storage:ts.crafting_terminal",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Terminal de Fabricação"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

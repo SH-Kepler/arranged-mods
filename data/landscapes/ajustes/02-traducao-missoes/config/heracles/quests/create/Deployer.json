@@ -1,0 +1,91 @@
+{
+ "dependencies": [
+  "Polished Rose Quartz"
+ ],
+ "tasks": {
+  "deployer": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:deployer"
+  }
+ },
+ "rewards": {
+  "brass_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:brass_ingot",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "electron_tube": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:electron_tube",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Uma mão robótica"
+  },
+  "description": [
+   "O /e/Implantador/e/ usa o item que está segurando, como um jogador clicando com o botão direito.",
+   "",
+   "Ele é a chave da montagem sequencial, as receitas de várias etapas por trás de Mecanismos de Precisão, trilhos e mais."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     40,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:deployer",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Implantador"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "dependencies": [
+  "Create Connected"
+ ],
+ "tasks": {
+  "inverted_clutch": {
+   "type": "heracles:item",
+   "item": "create_connected:inverted_clutch",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "redstone": {
+   "item": {
+    "id": "minecraft:redstone",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Lógica de redstone ao contrário"
+  },
+  "description": [
+   "• /e/Embreagem Invertida/e/: desconectada por padrão, conecta quando energizada",
+   "• /e/Câmbio Invertido/e/: inverte a rotação por padrão, passa direto quando energizado",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -60,
+     160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:inverted_clutch",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Embreagem e Câmbio Invertidos"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

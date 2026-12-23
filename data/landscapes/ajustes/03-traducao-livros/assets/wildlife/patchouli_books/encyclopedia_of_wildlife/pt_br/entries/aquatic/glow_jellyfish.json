@@ -1,0 +1,21 @@
+{
+ "name": "Água-viva Brilhante",
+ "icon": "wildlife:textures/gui/entries/glow_jellyfish.png",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma água-viva que contém proteínas fluorescentes, responsáveis pela bioluminescência.$(br2)A maioria das águas-vivas luminescentes vive no oceano profundo, onde se alimenta de plâncton, crustáceos e peixes pequenos.$(br2)Estima-se que cerca de 50% das águas-vivas sejam bioluminescentes."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/glow_jellyfish.png"
+   ],
+   "title": "Água-viva Brilhante",
+   "text": "$(br)Uma água-viva luminosa.",
+   "border": true
+  }
+ ]
+}

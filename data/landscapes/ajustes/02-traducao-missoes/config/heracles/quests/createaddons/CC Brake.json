@@ -1,0 +1,71 @@
+{
+ "dependencies": [
+  "Create Connected"
+ ],
+ "tasks": {
+  "brake": {
+   "type": "heracles:item",
+   "item": "create_connected:brake",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "icon": {
+    "item": {
+     "id": "create_connected:brake",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "redstone": {
+   "item": {
+    "id": "minecraft:redstone",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Pare tudo"
+  },
+  "description": [
+   "Quando energizado, o /e/Freio/e/ cria uma carga de estresse enorme que /c/sobrecarrega e para/c/ a rede.",
+   "",
+   "/7/Fabrique-o e depois clique na marca de seleção./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -140,
+     200
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:brake",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Freio"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

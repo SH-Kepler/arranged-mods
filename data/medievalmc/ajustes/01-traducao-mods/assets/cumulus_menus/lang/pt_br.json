@@ -1,0 +1,17 @@
+{
+ "cumulus_menus.configuration.Menu.button": "Opções",
+ "cumulus_menus.configuration.section.cumulus.menus.client.toml": "Configurações do Cliente",
+ "cumulus_menus.menu_title.minecraft": "Minecraft",
+ "cumulus_menus.configuration.Menu": "Menu",
+ "cumulus_menus.configuration.Menu.tooltip": "Opções de configuração do menu",
+ "cumulus_menus.configuration.section.cumulus.menus.client.toml.title": "Configuração do Cliente do Cumulus",
+ "cumulus_menus.configuration.title": "Configuração do Cumulus",
+ "cumulus_menus.world_preview.toast.description": "Aguarde antes de alternar a prévia do mundo",
+ "cumulus_menus.world_preview.toast.title": "O servidor ainda está salvando",
+ "gui.cumulus_menus.button.menu_launch": "Menu Inicial",
+ "gui.cumulus_menus.button.menu_list": "Lista de Menus",
+ "gui.cumulus_menus.menu.load": "Carregamento Rápido",
+ "gui.cumulus_menus.menu.preview": "Alternar Mundo",
+ "gui.cumulus_menus.title.menu_selection": "Escolha um Menu Principal",
+ "pack.cumulus_menus.mod.description": "Recursos do Cumulus"
+}

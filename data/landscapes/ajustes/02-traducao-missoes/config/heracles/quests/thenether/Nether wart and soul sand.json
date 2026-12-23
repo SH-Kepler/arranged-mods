@@ -1,0 +1,118 @@
+{
+ "dependencies": [
+  "Find a nether fortress"
+ ],
+ "tasks": {
+  "soul sand": {
+   "type": "heracles:item",
+   "item": "minecraft:soul_sand",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  },
+  "Nether wart and Soul Sand": {
+   "type": "heracles:item",
+   "item": "minecraft:nether_wart",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "blaze_rod": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:blaze_rod",
+    "count": 3
+   },
+   "type": "heracles:item"
+  },
+  "glass_bottle": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:glass_bottle",
+    "count": 6
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "A base de toda poção"
+  },
+  "description": [
+   "Colete /e/Fungo do Nether/e/ (encontrado nas escadarias das fortalezas) e /e/Areia das Almas/e/.",
+   "",
+   "O fungo do Nether só cresce em areia das almas. Plante uma pequena fazenda e você terá o ingrediente base de quase toda poção.",
+   "",
+   "As varas de blaze abaixo vão iniciar seu Suporte de Poções."
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     -40,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:nether_wart",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Fungo do Nether e Areia das Almas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

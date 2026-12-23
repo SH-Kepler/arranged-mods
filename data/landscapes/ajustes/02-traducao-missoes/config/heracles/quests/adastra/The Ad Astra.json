@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Enter the End"
+ ],
+ "tasks": {
+  "steel": {
+   "type": "heracles:item",
+   "item": "ad_astra:steel_ingot",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "ad_astra:steel_ingot",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "steel_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "ad_astra:steel_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Rumo às estrelas!"
+  },
+  "description": [
+   "Boas-vindas ao /6/Ad Astra/6/, um mod todo sobre viagens espaciais. Construa foguetes para visitar a Lua, os planetas e além.",
+   "",
+   "Tudo começa com /e/Aço/e/. Neste pacote, você o faz /c/misturando com superaquecimento/c/ ferro e thallasium em uma batedeira."
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     -280,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:earth_globe",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ad Astra"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "enchantment.enchantedshulkers.siphon": "Sifão",
+ "enchantment.enchantedshulkers.refill": "Reabastecer",
+ "enchantment.enchantedshulkers.vacuum": "Vácuo",
+ "enchantment.enchantedshulkers.void": "Vazio",
+ "enchantedshulkers.ui.big_augment_sgui.minimize": "Minimizar",
+ "enchantment.enchantedshulkers.siphon.desc": "Itens coletados vão para o armazenamento se ele já tiver um item parecido.",
+ "enchantment.enchantedshulkers.refill.desc": "Repõe o item da mão a partir do inventário dele após o uso.",
+ "enchantment.enchantedshulkers.vacuum.desc": "Itens coletados vão para o armazenamento se couberem em algum lugar.",
+ "enchantment.enchantedshulkers.void.desc": "Itens coletados que coincidirem são apagados.",
+ "enchantment.enchantedshulkers.augment": "Expansão",
+ "enchantment.enchantedshulkers.augment.desc": "Aumenta o tamanho dos recipientes.",
+ "enchantedshulkers.ui.big_augment_sgui.scroll_up_one": "Subir uma linha",
+ "enchantedshulkers.ui.big_augment_sgui.scroll_up_two": "Subir duas linhas",
+ "enchantedshulkers.ui.big_augment_sgui.scroll_up_three": "Subir três linhas",
+ "enchantedshulkers.ui.big_augment_sgui.scroll_to_top": "Ir para o topo",
+ "enchantedshulkers.ui.big_augment_sgui.scroll_down_one": "Descer uma linha",
+ "enchantedshulkers.ui.big_augment_sgui.scroll_down_two": "Descer duas linhas",
+ "enchantedshulkers.ui.big_augment_sgui.scroll_down_three": "Descer três linhas",
+ "enchantedshulkers.ui.big_augment_sgui.scroll_to_bottom": "Ir para o fim",
+ "enchantedshulkers.ui.big_augment_sgui.maximize": "Maximizar",
+ "enchantedshulkers.ui.big_augment_sgui.maximize.desc": "Não é possível interagir com os itens quando maximizado"
+}

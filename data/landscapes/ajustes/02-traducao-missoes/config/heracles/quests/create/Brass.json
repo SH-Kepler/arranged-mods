@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Blaze Burner"
+ ],
+ "tasks": {
+  "brass": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:brass_ingot"
+  }
+ },
+ "rewards": {
+  "brass_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:brass_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "A Era do Latão"
+  },
+  "description": [
+   "Misture /e/cobre e zinco/e/ em uma Batedeira aquecida para fazer /e/Latão/e/.",
+   "",
+   "O latão libera a segunda fase do Create: logística mais inteligente, peças de precisão e automação."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -40,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:brass_ingot",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Latão"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

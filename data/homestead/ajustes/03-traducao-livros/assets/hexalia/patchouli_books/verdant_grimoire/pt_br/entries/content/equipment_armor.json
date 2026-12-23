@@ -1,0 +1,141 @@
+{
+ "name": "Armaduras e Vestimentas",
+ "icon": "hexalia:ghostveil",
+ "category": "hexalia:content",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Armaduras e Vestimentas",
+   "text": "As armaduras de Hexalia oferecem vantagens situacionais em vez de força bruta, melhorando a mobilidade, a resistência e a interação com o mundo."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:ghostveil",
+   "title": "Véu Fantasma",
+   "text": "Um peitoral espectral que faz as criaturas notarem você com menos facilidade, ótimo para furtividade e fuga."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:bogshade_boots",
+   "title": "Botas Sombra-do-Brejo",
+   "text": "As Botas Sombra-do-Brejo facilitam a travessia de pântanos: melhoram o movimento na água e na lama e ajudam você a subir ou pular em água rasa."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:earplugs",
+   "title": "Protetores de Ouvido",
+   "text": "Protegem quem usa dos gritos nocivos das Mandrágoras, sendo essenciais para uma colheita segura."
+  },
+  {
+   "type": "text",
+   "title": "Talismãs e Amuletos",
+   "anchor": "accessories",
+   "text": "Estas pequenas relíquias concedem seu dom enquanto usadas. O formato delas sugere onde ficam, mas não é preciso nenhum conhecimento especial para prendê-las."
+  },
+  {
+   "type": "spotlight",
+   "item": [
+    {
+     "item": "hexalia:seafoam_talisman"
+    },
+    {
+     "item": "hexalia:moonward_ring"
+    }
+   ],
+   "title": "Espuma do Mar e Guarda-Lua",
+   "text": "O Talismã de Espuma do Mar restaura o fôlego debaixo d'água aos poucos. O Anel Guarda-Lua remove continuamente Cegueira e Escuridão."
+  },
+  {
+   "type": "spotlight",
+   "item": [
+    {
+     "item": "hexalia:witchheart_cluster"
+    },
+    {
+     "item": "hexalia:wyrd_feather"
+    }
+   ],
+   "title": "Coração e Pena",
+   "text": "O Cacho Coração-de-Bruxa concede dois corações extras. A Pena do Destino dá uma pequena chance de sair ileso de um golpe corpo a corpo ou de um projétil."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:green_omen",
+   "title": "Presságio Verde",
+   "text": "Quando você colhe uma plantação madura, o Presságio Verde às vezes dobra tudo o que ela teria soltado."
+  },
+  {
+   "type": "spotlight",
+   "item": [
+    {
+     "item": "hexalia:silkweave_hood"
+    },
+    {
+     "item": "hexalia:silkweave_mantle"
+    },
+    {
+     "item": "hexalia:silkweave_bindings"
+    },
+    {
+     "item": "hexalia:silkweave_footwraps"
+    }
+   ],
+   "title": "Conjunto de Trama de Seda",
+   "anchor": "silkweave",
+   "text": "Um conjunto leve com proteção moderada e mais resistência a dano mágico a cada peça. Usar o conjunto completo dá um bônus adicional."
+  },
+  {
+   "type": "spotlight",
+   "item": [
+    {
+     "item": "hexalia:moonweave_hood"
+    },
+    {
+     "item": "hexalia:moonweave_mantle"
+    },
+    {
+     "item": "hexalia:moonweave_bindings"
+    },
+    {
+     "item": "hexalia:moonweave_footwraps"
+    }
+   ],
+   "title": "Conjunto de Trama Lunar",
+   "anchor": "moonweave",
+   "text": "Um conjunto refinado com forte proteção contra dano mágico. Usar o conjunto completo aumenta a duração das bebidas."
+  },
+  {
+   "type": "text",
+   "title": "Conjunto de Flores",
+   "anchor": "bloomwrap",
+   "text": "Um conjunto ligado à natureza em que cada peça dá um efeito único, premiando o uso flexível em vez de depender só do bônus de conjunto completo."
+  },
+  {
+   "type": "spotlight",
+   "item": [
+    {
+     "item": "hexalia:bloomwrap_hat"
+    },
+    {
+     "item": "hexalia:bloomwrap_robes"
+    }
+   ],
+   "title": "Peças Superiores",
+   "text": "O Chapéu reduz a repulsão e dá resistência a atordoamentos, e as Vestes refletem parte do dano recebido de volta aos atacantes."
+  },
+  {
+   "type": "spotlight",
+   "item": [
+    {
+     "item": "hexalia:bloomwrap_leggings"
+    },
+    {
+     "item": "hexalia:bloomwrap_boots"
+    }
+   ],
+   "title": "Peças Inferiores",
+   "text": "As Calças dão regeneração perto de flores, e as Botas aumentam a velocidade de movimento sobre folhas."
+  }
+ ]
+}

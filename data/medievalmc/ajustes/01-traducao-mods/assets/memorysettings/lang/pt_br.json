@@ -1,0 +1,10 @@
+{
+ "warning.32bit": "Você está usando Java de 32 bits em um sistema de 64 bits. Instale o Java de 64 bits.",
+ "button.howto": "Abrir guia",
+ "button.stopremind": "Parar de mostrar",
+ "warning.toomuch": "Há mais memória alocada (%s mb) do que o recomendado para este pacote; o máximo é: %s mb.A quantidade recomendada para o seu sistema é: %s mb.\n",
+ "warning.toolow": "Há menos memória alocada (%s mb) do que o recomendado para este pacote; o mínimo é: %s mb. A quantidade recomendada para o seu sistema é:  %s mb.\n",
+ "warning.overrecommended": "Há mais memória alocada (%s mb) do que o recomendado para o seu sistema; o recomendado é: %s mb.\n",
+ "warning.underrecommended": "Há menos memória alocada (%s mb) do que o recomendado para o seu sistema; o recomendado é: %s mb.\n",
+ "warning.recommendedbelowmin": "O %s recomendado para o seu sistema é menor que o mínimo exigido de %s mb para este pacote. Você pode ter problemas como travamentos frequentes.\n"
+}

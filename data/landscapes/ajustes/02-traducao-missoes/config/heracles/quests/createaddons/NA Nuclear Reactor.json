@@ -1,0 +1,77 @@
+{
+ "dependencies": [
+  "NA Nuclear Fuel"
+ ],
+ "tasks": {
+  "reactor_casing": {
+   "type": "heracles:item",
+   "item": "create_new_age:reactor_casing",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "totem_of_undying": {
+   "item": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 1500,
+   "type": "heracles:xp"
+  },
+  "reactor_casing": {
+   "item": {
+    "id": "create_new_age:reactor_casing",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Calor imenso"
+  },
+  "description": [
+   "Construa um reator:",
+   "• As /e/Barras do Reator/e/ queimam combustível e produzem calor e radiação",
+   "• Os /e/Receptores de Combustível/e/ alimentam as barras",
+   "• O /e/Revestimento do Reator/e/ e o /e/Vidro do Reator/e/ bloqueiam a radiação",
+   "• As /e/Saídas de Calor/e/ levam o calor para os seus tubos",
+   "",
+   "/c/Não deixe superaquecer./c/ Um colapso deixa para trás /c/Cório/c/, que é extremamente difícil de limpar.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -140,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:reactor_rod",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Reator Nuclear"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

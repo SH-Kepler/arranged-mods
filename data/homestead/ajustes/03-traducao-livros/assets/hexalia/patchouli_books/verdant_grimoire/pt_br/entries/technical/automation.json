@@ -1,0 +1,36 @@
+{
+ "name": "Automação",
+ "icon": "minecraft:hopper",
+ "category": "hexalia:technical",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Automação",
+   "text": "Muitos sistemas de Hexalia podem ser automatizados com redstone e transporte de itens, permitindo montagens eficientes e escaláveis."
+  },
+  {
+   "type": "text",
+   "title": "Plantas Encantadas",
+   "anchor": "plants",
+   "text": "Plantas Encantadas podem ser ativadas com um Foco de Feitiço através de um Ejetor. Algumas também podem ser alimentadas automaticamente com itens.$(br2)$(li)A Astrylis aceita Cristais Celestiais$(li)A Lourdes aceita Flores de Lótus"
+  },
+  {
+   "type": "text",
+   "title": "Automação de Inventário",
+   "anchor": "inventory",
+   "text": "Todos os blocos com inventário permitem inserir e retirar itens, integrando-se a funis e outros sistemas de transporte.$(br2)$(li)Caldeirão Pequeno$(li)Incensário$(li)Braseiro Ritualístico$(li)Mesa Ritualística$(li)Bloco de Ninho$(li)Prateleira$(li)Pilão"
+  },
+  {
+   "type": "text",
+   "title": "Redstone",
+   "anchor": "redstone",
+   "text": "O Pilão pode ser acionado por redstone, permitindo automatizar o processamento."
+  },
+  {
+   "type": "text",
+   "title": "Sobre a Montagem",
+   "text": "A automação em Hexalia combina movimentação de itens, ativação e processamento. Com a montagem certa, muitos sistemas funcionam sem interação direta."
+  }
+ ]
+}

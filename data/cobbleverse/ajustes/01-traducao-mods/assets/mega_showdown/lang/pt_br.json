@@ -1,0 +1,16 @@
+{
+ "item.mega_showdown.absolite_z": "Absolita Z",
+ "item.mega_showdown.garchompite_z": "Garchompita Z",
+ "item.mega_showdown.lucarionite_z": "Lucarionita Z",
+ "tooltip.mega_showdown.diantha_mega_charm.tooltip": "§7Contém uma Pedra Chave que permite aos Pokémon segurando uma Mega Pedra",
+ "tooltip.mega_showdown.zinnia_mega_anklet.tooltip": "§7Contém uma Pedra Chave que permite aos Pokémon segurando uma Mega Pedra",
+ "mega_showdown.ui.crown": "Coroa",
+ "mega_showdown.ui.primal": "Primal",
+ "tooltip.mega_showdown.absolite_z.tooltip": "§7Permite que Absol megaevolua para Mega Absol Z",
+ "tooltip.mega_showdown.garchompite_z.tooltip": "§7Permite que Garchomp megaevolua para Mega Garchomp Z",
+ "tooltip.mega_showdown.lucarionite_z.tooltip": "§7Permite que Lucario megaevolua para Mega Lucario Z",
+ "item.mega_showdown.diantha_mega_charm": "Megaberloque de Diantha",
+ "item.mega_showdown.zinnia_mega_anklet": "Megatornozeleira de Zinna",
+ "cobblemon.ability.auraguard": "Guarda de Aura",
+ "cobblemon.ability.auraguard.desc": "Reduz pela metade o dano que o Pokémon recebe de golpes de contato."
+}

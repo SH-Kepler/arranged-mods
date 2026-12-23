@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Create Foundry"
+ ],
+ "tasks": {
+  "carbon": {
+   "type": "heracles:item",
+   "item": "createfoundry:molten_carbon_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "coal_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:coal_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mistura superaquecida"
+  },
+  "description": [
+   "Misture /e/minério de carvão/e/ com superaquecimento para obter um balde de /e/Carbono Derretido/e/.",
+   "",
+   "Ele pode voltar a ser um bloco de carvão mais um carvão. Prensá-lo superaquecido produz Diamante Derretido."
+  ],
+  "groups": {
+   "Create Foundry": {
+    "position": [
+     -40,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createfoundry:molten_carbon_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Carbono Derretido"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

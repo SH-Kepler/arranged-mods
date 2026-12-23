@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "Create Connected"
+ ],
+ "tasks": {
+  "brass_gearbox": {
+   "type": "heracles:item",
+   "item": "create_connected:brass_gearbox",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "brass_ingot": {
+   "item": {
+    "id": "create:brass_ingot",
+    "count": 4
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Escolha a direção de cada lado"
+  },
+  "description": [
+   "Cada um dos quatro lados de uma /e/Caixa de Transmissão de Latão/e/ tem seu próprio sentido de rotação configurável.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -140,
+     160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:brass_gearbox",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Caixa de Transmissão de Latão"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 50,
+   "type": "heracles:xp"
+  },
+  "zinc_ingot": {
+   "item": {
+    "id": "create:zinc_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Imitadores para todos os formatos"
+  },
+  "description": [
+   "O /6/Copycats+/6/ adiciona dezenas de novos formatos /e/imitadores/e/ para o Create. Aplique qualquer bloco em um imitador e ele assume a aparência daquele bloco.",
+   "",
+   "Os imitadores conectam suas texturas entre si sempre que as faces combinam.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -140,
+     160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "copycats:copycat_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Create: Copycats+"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

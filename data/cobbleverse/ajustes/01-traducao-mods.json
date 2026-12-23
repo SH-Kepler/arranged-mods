@@ -1,0 +1,11 @@
+{
+ "id": "traducao-mods",
+ "nome": "Tradução PT-BR (mods)",
+ "descricao": "Coloca o jogo em português do Brasil (só na primeira vez; depois dá para trocar no jogo) e traduz o que o Cobbleverse ainda tinha em inglês: as falas de todos os treinadores e líderes, comidas, itens, blocos, avisos e nomes das teclas. O Cobblemon em si já vinha traduzido. Telas de configuração ficaram de fora.",
+ "ativo": true,
+ "versao": 1,
+ "pacote": "Arranged-Traducao-Mods",
+ "packFormat": 34,
+ "idioma": "pt_br",
+ "pasta": "01-traducao-mods"
+}

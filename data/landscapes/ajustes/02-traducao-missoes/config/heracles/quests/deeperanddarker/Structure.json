@@ -1,0 +1,69 @@
+{
+ "dependencies": [
+  "Enter the Otherside"
+ ],
+ "tasks": {
+  "c": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Ruínas no escuro"
+  },
+  "description": [
+   "O Otherside tem uma estrutura, o /e/Templo Antigo/e/. A missão à direita trata dele.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -80,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:echo_planks",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Estruturas do Otherside"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

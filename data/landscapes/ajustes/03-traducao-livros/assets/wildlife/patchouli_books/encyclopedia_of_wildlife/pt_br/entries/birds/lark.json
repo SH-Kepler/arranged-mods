@@ -1,0 +1,21 @@
+{
+ "name": "Escrevedeira-das-cotovias",
+ "icon": "wildlife:lark",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um pardal migratório de porte médio, comum em campos. $(br2)Procura comida principalmente no chão, comendo sobretudo insetos no verão e sementes no inverno."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/lark.png"
+   ],
+   "title": "Escrevedeira-das-cotovias",
+   "text": "$(br)Um escrevedeira-das-cotovias.",
+   "border": true
+  }
+ ]
+}

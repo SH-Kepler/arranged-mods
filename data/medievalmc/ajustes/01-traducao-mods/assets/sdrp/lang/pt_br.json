@@ -1,0 +1,22 @@
+{
+ "sdrp.logo": "Logo do Pacote",
+ "sdrp.mainmenu": "Menu Principal",
+ "sdrp.overworld.in": "No Overworld",
+ "sdrp.overworld": "Overworld",
+ "sdrp.the_nether.in": "No Nether",
+ "sdrp.the_nether": "Nether",
+ "sdrp.the_end.in": "No End",
+ "sdrp.the_end": "O End",
+ "sdrp.compact_world.in": "No Mundo Compacto",
+ "sdrp.compact_world": "Mundo Compacto",
+ "sdrp.dungeon.in": "No Mundo de Masmorras",
+ "sdrp.dungeon": "Mundo de Masmorras",
+ "sdrp.spatial_storage.in": "No Armazenamento Espacial",
+ "sdrp.spatial_storage": "Armazenamento Espacial",
+ "sdrp.otherside.in": "No Otherside",
+ "sdrp.otherside": "Otherside",
+ "sdrp.paradise_lost.in": "Em Paradise Lost",
+ "sdrp.paradise_lost": "Paradise Lost",
+ "sdrp.mining": "Dimensão de Mineração",
+ "sdrp.mining.in": "Na dimensão de Mineração"
+}

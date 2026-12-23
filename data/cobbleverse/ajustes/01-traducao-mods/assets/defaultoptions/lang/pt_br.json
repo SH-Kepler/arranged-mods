@@ -1,0 +1,6 @@
+{
+ "defaultoptions.configuration.defaultDifficulty.tooltip": "A dificuldade padrão selecionada em mundos novos.",
+ "defaultoptions.configuration.lockDifficulty.tooltip": "Ative para travar a dificuldade dos mundos novos no padrão definido. Jogadores não conseguem destravar sem ferramentas externas! Provavelmente é má ideia. Não recomendo. Por que estou adicionando esta opção?",
+ "defaultoptions.configuration.defaultResourcePacks": "Pacotes de Recursos Padrão",
+ "defaultoptions.configuration.defaultResourcePacks.tooltip": "IDs dos pacotes de recursos ativados por padrão na primeira execução."
+}

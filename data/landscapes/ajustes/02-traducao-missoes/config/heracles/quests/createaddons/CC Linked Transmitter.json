@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "Create Connected"
+ ],
+ "tasks": {
+  "linked_transmitter": {
+   "type": "heracles:item",
+   "item": "create_connected:linked_transmitter",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "redstone_link": {
+   "item": {
+    "id": "create:redstone_link",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Botões e alavancas sem fio"
+  },
+  "description": [
+   "Uma Conexão de Redstone compacta que se prende a /e/botões, alavancas e alavancas conectadas/e/ para enviar redstone sem fio sem ocupar um bloco extra.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     240
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:linked_transmitter",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Transmissor de Conexão"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

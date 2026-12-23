@@ -1,0 +1,15 @@
+{
+ "name": "Raízes que se Firmam",
+ "landing_text": "O velho diário de alguém. Capa empenada, terra socada na lombada.$(br)Fala principalmente da primeira semana por aqui e do que é preciso para ficar.*",
+ "version": 1,
+ "creative_tab": "minecraft:tools_and_utilities",
+ "book_texture": "patchouli:textures/gui/book_brown.png",
+ "show_progress": false,
+ "subtitle": "Primeiras Reflexões de um Colono",
+ "use_blocky_font": true,
+ "i18n": false,
+ "model": "patchouli:book_brown",
+ "pamphlet": true,
+ "default_category": "roots_take_hold:journey",
+ "use_resource_pack": true
+}

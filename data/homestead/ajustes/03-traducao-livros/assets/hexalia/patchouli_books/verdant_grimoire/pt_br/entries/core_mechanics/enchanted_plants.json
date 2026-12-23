@@ -1,0 +1,67 @@
+{
+ "name": "Plantas Encantadas",
+ "icon": "hexalia:morphora",
+ "category": "hexalia:core_mechanics",
+ "sortnum": 6,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Plantas Encantadas",
+   "text": "Cada Planta Encantada tem uma habilidade própria que influencia o mundo ao redor. Os efeitos vão de transformação e crescimento a proteção e manipulação."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:morphora",
+   "title": "Morphora",
+   "anchor": "morphora",
+   "text": "Ativada com $(l:hexalia:core_mechanics/mutation)Mutavis$(/l), a Morphora espalha mutação pelos blocos próximos, permitindo várias transformações de uma vez."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:grimshade",
+   "title": "Grimshade",
+   "anchor": "grimshade",
+   "text": "Ativada com um Foco de Feitiço, a Grimshade transforma Esqueletos em Esqueletos Wither e converte crânios próximos em versões wither. Ela também emite uma aura que causa Decomposição e Fraqueza nas criaturas próximas que não são jogadores."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:nautilite",
+   "title": "Nautilite",
+   "anchor": "nautilite",
+   "text": "Ative a Nautilite com um Foco de Feitiço para receber Poder do Condutor e se livrar da Fadiga. O despertar também fere Guardiões e Afogados próximos, e a Fadiga fica afastada enquanto a bênção durar."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:windsong",
+   "title": "Windsong",
+   "anchor": "windsong",
+   "text": "Ativada com um Foco de Feitiço, a Windsong cria uma barreira que bloqueia projéteis em sua área de influência."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:astrylis",
+   "title": "Astrylis",
+   "anchor": "astrylis",
+   "text": "Ativada com um Cristal Celestial, a Astrylis acelera plantações e mudas próximas, agindo como uma fonte contínua de crescimento natural."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:lourdes",
+   "title": "Lourdes",
+   "anchor": "lourdes",
+   "text": "Quando alimentada com uma $(l:hexalia:resources/herbs#lotus_blossom)Flor de Lótus$(/l), a Lourdes libera uma aura restauradora que concede Regeneração e remove efeitos negativos. A influência é mais forte em animais."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:aegiflora",
+   "title": "Aegiflora",
+   "anchor": "aegiflora",
+   "text": "A Aegiflora impede explosões de creepers em sua área. Depois de ativar o efeito, ela murcha e vira um arbusto morto."
+  },
+  {
+   "type": "text",
+   "title": "Sobre o Domínio",
+   "text": "Cada planta serve a um propósito diferente, desde moldar o terreno até proteger a vida. Entender os efeitos delas dá um controle poderoso do ambiente quando usado com intenção."
+  }
+ ]
+}

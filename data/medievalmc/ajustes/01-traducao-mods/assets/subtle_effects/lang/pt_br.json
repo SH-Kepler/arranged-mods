@@ -1,0 +1,14 @@
+{
+ "subtitles.subtle_effects.entity.villager.snore": "Aldeão ronca",
+ "subtitles.subtle_effects.entity.player.snore": "Jogador ronca",
+ "subtitles.subtle_effects.entity.player.stomach_growl": "Estômago ronca",
+ "subtitles.subtle_effects.entity.player.heartbeat": "Coração batendo",
+ "subtitles.subtle_effects.entity.egg.break": "Ovo se espatifa",
+ "subtitles.subtle_effects.block.campfire.sizzle": "Fogueira chia",
+ "subtitles.subtle_effects.block.water.drip": "Água pinga",
+ "subtitles.subtle_effects.block.lava.drip": "Lava pinga",
+ "subtitles.subtle_effects.block.water.drip_into_fluid": "Água pinga em um fluido",
+ "subtitles.subtle_effects.block.lava.drip_into_fluid": "Lava pinga em um fluido",
+ "resourcePack.subtle_effects.biome_water_color_particles.name": "Partículas na Cor da Água do Bioma",
+ "resourcePack.subtle_effects.biome_water_color_particles.description": "As partículas de água combinam com a cor da água do bioma"
+}

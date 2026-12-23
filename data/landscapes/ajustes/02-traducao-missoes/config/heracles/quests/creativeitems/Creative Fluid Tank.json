@@ -1,0 +1,96 @@
+{
+ "dependencies": [
+  "Creative Blaze Cake"
+ ],
+ "tasks": {
+  "creative tank": {
+   "type": "heracles:item",
+   "item": "create:creative_fluid_tank",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "creative_blaze_cake": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:creative_blaze_cake",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 2500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Fluidos infinitos"
+  },
+  "description": [
+   "Clique no /e/Tanque de Fluidos Criativo/e/ com qualquer recipiente de fluido (água, lava, leite, mel, poções ou fluidos de mods) para definir o fluido.",
+   "",
+   "Bombeie dele e ele nunca seca.",
+   "",
+   "/6/Receita do Fabricador Mecânico/6/ /7/(grade 5x5)/7/",
+   "- 16 Sopros do Dragão",
+   "- 4 Tanques do Ender",
+   "- 3 Bolos de Blaze Criativos",
+   "- 1 Roldana de Mangueira",
+   "- 1 Coração das Profundezas",
+   "",
+   "A recompensa te devolve um Bolo de Blaze Criativo."
+  ],
+  "groups": {
+   "Itens Criativos": {
+    "position": [
+     -80,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:creative_fluid_tank",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Tanque de Fluidos Criativo"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

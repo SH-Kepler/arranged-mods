@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "Create Goggles"
+ ],
+ "tasks": {
+  "diamond_backtank": {
+   "type": "heracles:item",
+   "item": "creategoggles:diamond_backtank",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "diamond": {
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Peitoral + mochila-tanque"
+  },
+  "description": [
+   "Uma /e/Mochila-tanque de Diamante/e/ te dá a proteção de um peitoral de diamante e armazena ar para mergulho e ferramentas pneumáticas.",
+   "",
+   "Fabrique uma para concluir esta missão."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     140,
+     280
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "creategoggles:diamond_backtank",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Mochila-tanque de Diamante"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

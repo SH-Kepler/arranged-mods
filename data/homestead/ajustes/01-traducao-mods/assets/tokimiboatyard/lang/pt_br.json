@@ -1,0 +1,10 @@
+{
+ "entity.tokimiboatyard.upgraded_boat.copper": "Barco com Baú de Cobre",
+ "entity.tokimiboatyard.upgraded_boat.iron": "Barco com Baú de Ferro",
+ "entity.tokimiboatyard.upgraded_boat.gold": "Barco com Baú de Ouro",
+ "entity.tokimiboatyard.upgraded_boat.emerald": "Barco com Baú de Esmeralda",
+ "entity.tokimiboatyard.upgraded_boat.diamond": "Barco com Baú de Diamante",
+ "entity.tokimiboatyard.upgraded_boat.netherite": "Barco com Baú de Netherita",
+ "entity.tokimiboatyard.upgraded_boat": "Barco com Baú Aprimorado",
+ "itemGroup.tokimiboatyard": "Tokimi's Boatyard"
+}

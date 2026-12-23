@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "CEI Blaze Enchanter"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create_enchantment_industry:super_experience_block",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "enchanted_golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:enchanted_golden_apple",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 800,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Além dos limites normais"
+  },
+  "description": [
+   "O /e/Superencantamento/e/ leva os encantamentos /c/além do nível máximo normal/c/.",
+   "",
+   "Ele funciona com /e/Super Experiência/e/, a forma mais concentrada de experiência. Faça um /e/Bloco de Super Experiência/e/ para concluir esta missão.",
+   "",
+   "/7/Dica: o quanto você pode passar do limite é definido na configuração do servidor./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     300,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_enchantment_industry:super_experience_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Superencantamento"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

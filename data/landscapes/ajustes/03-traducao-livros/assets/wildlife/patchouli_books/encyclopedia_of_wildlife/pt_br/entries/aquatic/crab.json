@@ -1,0 +1,21 @@
+{
+ "name": "Caranguejo",
+ "icon": "wildlife:crab",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um caranguejo grande e semiterrestre que vive no litoral e pode cavar tocas para se abrigar do sol. $(br2)É um necrófago generalista, que se alimenta de carniça e restos."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/crab.png"
+   ],
+   "title": "Caranguejo",
+   "text": "$(br)Um caranguejo.",
+   "border": true
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "TB Collection"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:quartz",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "quartz": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:quartz",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mochila de material"
+  },
+  "description": [
+   "A /e/Mochila do Viajante de Quartzo/e/ faz parte da coleção de materiais.",
+   "",
+   "/6/Habilidade: /6/Concede Celeridade I."
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     240,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:quartz",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Mochila do Viajante de Quartzo"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

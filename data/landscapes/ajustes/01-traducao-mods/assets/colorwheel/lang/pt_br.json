@@ -1,0 +1,12 @@
+{
+ "colorwheel.fallback_mode": "modo de contingência",
+ "colorwheel.fallback_mode.enable": "Ativar modo de contingência",
+ "colorwheel.alert.ask_disable": "Desativar este alerta",
+ "colorwheel.alert.incompatible_pack": "O pacote de shader %1$s não é compatível",
+ "colorwheel.alert.incompatible_pack.patch_available": "Em vez disso, você deve selecionar %1$s no menu de Pacotes de Shaders",
+ "colorwheel.alert.incompatible_pack.ask_fallback_mode": "Você pode pedir suporte ao Colorwheel ao desenvolvedor do pacote de shader. Também pode ativar o %1$s para suporte totalmente automático. HAVERÁ problemas gráficos e NÃO SERÁ oferecido suporte extenso.",
+ "colorwheel.alert.incompatible_pack.disable": "Desativar alerta de pacote de shader incompatível",
+ "colorwheel.alert.broken_pack": "O pacote de shaders atual contém shaders quebrados, espere problemas gráficos",
+ "colorwheel.alert.broken_pack.disable": "Desativar alerta de pacote de shader quebrado",
+ "colorwheel.click_here": "clique aqui"
+}

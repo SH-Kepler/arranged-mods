@@ -1,0 +1,66 @@
+{
+ "name": "Ritual Celestial",
+ "icon": "hexalia:ritual_table",
+ "category": "hexalia:core_mechanics",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Ritual Celestial",
+   "text": "O Ritual Celestial usa a $(l:hexalia:core_mechanics/natures_ritual#structure)montagem comum da Mesa Ritualística$(/l), mas tira energia de Flores Celestiais próximas em vez de plantações. Ele começa à noite."
+  },
+  {
+   "type": "text",
+   "title": "Requisitos",
+   "anchor": "requirements",
+   "text": "Mantenha o número de $(l:hexalia:resources/herbs#celestial_bloom)Flores Celestiais$(/l) vivas pedido pela receita perto da Mesa, na mesma altura. Flores Frescas e Murchas fornecem energia; as páginas de receita mostram quantas são necessárias."
+  },
+  {
+   "type": "text",
+   "title": "Processo",
+   "anchor": "process",
+   "text": "À noite, use um Foco de Feitiço na Mesa preparada. As oferendas escolhidas e o sal delas são gastos na etapa de oferenda; os Braseiros participantes ficam. Se você cancelar depois, as oferendas não voltam."
+  },
+  {
+   "type": "text",
+   "title": "Transformação",
+   "anchor": "results",
+   "text": "Se der certo, o catalisador vira o resultado e cada Flor usada perde um estágio: a Fresca vira Murcha, e a Murcha vira um Arbusto Morto. Cancelar antes do sucesso não desgasta as Flores."
+  },
+  {
+   "type": "text",
+   "title": "Ao Usar",
+   "text": "Cada receita mostra quantas Flores precisa. As Bagas-do-Vento e os Cristais Celestiais começam este caminho; os aprimoramentos de Trama Lunar usam o mesmo ritual, com requisitos próprios."
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:celestial_crystal_from_celestial_infusion",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:galeberries_from_celestial_infusion",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:moonweave_bindings_from_celestial_infusion",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:moonweave_footwraps_from_celestial_infusion",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:moonweave_hood_from_celestial_infusion",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:moonweave_mantle_from_celestial_infusion",
+   "layout": "ritual_table"
+  }
+ ]
+}

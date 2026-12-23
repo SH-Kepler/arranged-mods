@@ -1,0 +1,10 @@
+{
+ "preset.tectonic.title": "Predefinições",
+ "preset.tectonic.default": "Padrão",
+ "preset.tectonic.large_biomes": "Biomas Grandes",
+ "preset.tectonic.deserted": "Desértico",
+ "pack_name.tectonic.tectonic/overlay.mod": "Dados do Tectonic que dependem de mods",
+ "pack_name.tectonic.tectonic/overlay.terratonic": "Dados de compatibilidade Terralith-Tectonic",
+ "pack_name.tectonic.tectonic/overlay.increased_height": "Limite de construção Tectonic 640",
+ "pack_name.tectonic.tectonic/overlay.increased_height_terratonic": "Limite de construção Tectonic 640"
+}

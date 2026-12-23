@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Copper shulker"
+ ],
+ "tasks": {
+  "iron shulker": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "#reinfshulker:iron_shulker_boxes"
+  }
+ },
+ "rewards": {
+  "gold_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "53 espaços"
+  },
+  "description": [
+   "Uma /e/Caixa de Shulker de Ferro/e/ do /6/Reinforced Shulker Boxes/6/ guarda /e/53 espaços/e/.",
+   "",
+   "Como uma caixa de shulker comum, ela mantém o conteúdo quando é quebrada."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -180,
+     100
+    ]
+   }
+  },
+  "icon": {
+   "item": "reinfshulker:iron_shulker_box",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Caixa de Shulker de Ferro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

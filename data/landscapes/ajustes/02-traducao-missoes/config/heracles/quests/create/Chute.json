@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Mechanical Press"
+ ],
+ "tasks": {
+  "chute": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:chute"
+  }
+ },
+ "rewards": {
+  "iron_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Transporte vertical de itens"
+  },
+  "description": [
+   "As /e/Calhas/e/ movem itens direto para baixo, como um funil e um ejetor combinados. Empilhe quantas quiser.",
+   "",
+   "Com um Ventilador Revestido soprando para cima através delas, elas também levam itens para cima."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -120,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:chute",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Calha"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

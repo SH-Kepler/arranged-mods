@@ -1,0 +1,104 @@
+{
+ "dependencies": [
+  "Netherite Ingot"
+ ],
+ "tasks": {
+  "netherite upgrade": {
+   "type": "heracles:item",
+   "item": "minecraft:netherite_upgrade_smithing_template",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "diamond": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 7
+   },
+   "type": "heracles:item"
+  },
+  "netherrack": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:netherrack",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Um molde de ferraria"
+  },
+  "description": [
+   "Encontre um /e/Molde de Ferraria de Aprimoramento de Netherita/e/ num baú de bastião.",
+   "",
+   "Os moldes são gastos a cada aprimoramento, então faça cópias: /e/1 molde + 7 diamantes + 1 netherrack/e/ rendem dois.",
+   "",
+   "A recompensa dá os materiais para uma cópia."
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     40,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:netherite_upgrade_smithing_template",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Aprimoramento de Netherita"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

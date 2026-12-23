@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Connector"
+ ],
+ "tasks": {
+  "redstone relay": {
+   "type": "heracles:item",
+   "item": "createaddition:redstone_relay",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "electron_tube": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:electron_tube",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Um interruptor de energia"
+  },
+  "description": [
+   "O /e/Relé de Redstone/e/ usa um sinal de redstone para ligar e desligar o fluxo de energia."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -180,
+     -360
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createaddition:redstone_relay",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Relé de Redstone"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

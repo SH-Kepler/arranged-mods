@@ -1,0 +1,88 @@
+{
+ "dependencies": [
+  "Molten Copper",
+  "Molten Zinc"
+ ],
+ "tasks": {
+  "Molten Brass": {
+   "type": "heracles:item",
+   "item": "createfoundry:molten_brass_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "brass_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:brass_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Liga líquida"
+  },
+  "description": [
+   "Misture /e/latão/e/, ou /e/Cobre Derretido com Zinco Derretido/e/, com superaquecimento para obter /e/Latão Derretido/e/.",
+   "",
+   "Ele pode voltar a ser um bloco de latão mais uma barra de latão."
+  ],
+  "groups": {
+   "Create Foundry": {
+    "position": [
+     80,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createfoundry:molten_brass_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Latão Derretido"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

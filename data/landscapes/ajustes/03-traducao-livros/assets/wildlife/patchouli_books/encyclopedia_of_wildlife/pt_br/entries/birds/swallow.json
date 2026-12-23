@@ -1,0 +1,21 @@
+{
+ "name": "Andorinha",
+ "icon": "wildlife:swallow",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma ave de campo aberto que vive em estreito convívio com os humanos. $(br2)Constrói um ninho em forma de tigela com bolinhas de barro, em celeiros ou estruturas parecidas, e come insetos capturados em pleno voo."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/swallow.png"
+   ],
+   "title": "Andorinha",
+   "text": "$(br)Uma andorinha.",
+   "border": true
+  }
+ ]
+}

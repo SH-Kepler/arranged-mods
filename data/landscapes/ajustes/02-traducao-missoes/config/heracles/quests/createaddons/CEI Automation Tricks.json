@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "CEI Liquid Experience"
+ ],
+ "tasks": {
+  "read": {
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "experience_nugget": {
+   "item": {
+    "id": "create:experience_nugget",
+    "count": 27
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Pequenos ajustes, grandes fazendas"
+  },
+  "description": [
+   "O Enchantment Industry também muda algumas máquinas do Create:",
+   "• Abates feitos por um /e/Implantador/e/ ou uma /e/Roda Moedora/e/ soltam pepitas de experiência",
+   "• Um Implantador segurando uma espada com /e/Alcance/e/ ganha o bônus de varredura",
+   "• Itens com /e/Remendo/e/ podem ser consertados em uma esteira despejando experiência líquida neles",
+   "",
+   "Clique na marca de confirmação depois de ler isto."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     140,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:deployer",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Truques de Automação de Experiência"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Borboleta Morfo-azul",
+ "icon": "wildlife:morpho_butterfly",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "A morfo-azul é uma borboleta neotropical que vive no sub-bosque das florestas.$(br2)Tem um voo lento e desajeitado e se alimenta de frutos caídos no chão.$(br2)Para se proteger da chuva, pode se abrigar em espaços pequenos e fechados."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/morpho_butterfly.png"
+   ],
+   "title": "Borboleta Morfo-azul",
+   "text": "$(br)Uma borboleta morfo-azul.",
+   "border": true
+  }
+ ]
+}

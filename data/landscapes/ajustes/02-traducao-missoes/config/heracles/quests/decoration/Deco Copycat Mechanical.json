@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "Deco Copycats"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "copycats:copycat_cogwheel",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "cogwheel": {
+   "item": {
+    "id": "create:cogwheel",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Cinética disfarçada"
+  },
+  "description": [
+   "/e/Tubos de fluidos/e/, /e/eixos/e/ e /e/engrenagens/e/ imitadores escondem o maquinário do Create dentro das suas construções.",
+   "",
+   "/7/Fabrique um Imitador de Engrenagem para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     60,
+     160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "copycats:copycat_cogwheel",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Maquinário Imitador"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

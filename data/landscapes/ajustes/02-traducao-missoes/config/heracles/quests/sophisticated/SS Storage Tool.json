@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "SS Storage Link"
+ ],
+ "tasks": {
+  "storage_tool": {
+   "type": "heracles:item",
+   "item": "sophisticatedstorage:storage_tool",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "iron_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Vincule, trave e inspecione"
+  },
+  "description": [
+   "A /e/Ferramenta de armazenamento/e/ vincula Conectores de armazenamento, /e/trava/e/ o armazenamento para canos e funis só inserirem itens iguais e alterna o que aparece nos blocos (travas, contagens, níveis de enchimento, graus, módulos).",
+   "",
+   "Agache e role o mouse para trocar de modo."
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     200,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedstorage:storage_tool",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ferramenta de armazenamento"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Azulão",
+ "icon": "wildlife:bluebird",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma ave pequena, robusta e sociável, que costuma viver em campo aberto, perto de árvores com pouca vegetação por baixo. $(br2)Às vezes forma grandes bandos, mas tende a ser territorial nos meses de inverno. "
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/bluebird.png"
+   ],
+   "title": "Azulão",
+   "text": "$(br)Um azulão.",
+   "border": true
+  }
+ ]
+}

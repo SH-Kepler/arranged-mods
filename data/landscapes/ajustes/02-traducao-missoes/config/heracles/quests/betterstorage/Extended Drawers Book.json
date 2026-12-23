@@ -1,0 +1,78 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "Extended Drawers": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "#extended_drawers:drawers"
+  }
+ },
+ "rewards": {
+  "single_drawer": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "extended_drawers:single_drawer",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Armazenamento em massa, um item por espaço"
+  },
+  "description": [
+   "Os /6/Extended Drawers/6/ guardam quantidades enormes de poucos tipos de item em um único bloco.",
+   "",
+   "• /e/Gaveteiro 1x1/e/: um tipo de item, o maior armazenamento",
+   "• /e/Gaveteiro 2x1/e/: dois tipos de item, com o espaço dividido entre eles",
+   "• /e/Gaveteiro 2x2/e/: quatro tipos de item, cada um com menos espaço",
+   "",
+   "Fabrique qualquer gaveteiro para começar."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -220,
+     -140
+    ]
+   }
+  },
+  "icon": {
+   "item": "extended_drawers:single_drawer",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Extended Drawers"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

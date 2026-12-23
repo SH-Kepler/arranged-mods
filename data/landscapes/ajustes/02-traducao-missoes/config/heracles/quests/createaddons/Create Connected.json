@@ -1,0 +1,86 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "cogwheel": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:cogwheel",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Os blocos que você queria que o Create tivesse"
+  },
+  "description": [
+   "O /6/Create Connected/6/ adiciona blocos de qualidade de vida que você vai desejar que sempre tivessem existido no Create: novas caixas de transmissão e embreagens, ferramentas de estresse, armazenamento, imitadores e /e/catalisadores de ventilador/e/.",
+   "",
+   "Com o /6/Create: Dragons Plus/6/ instalado, você também ganha catalisadores para /e/congelar, lixar, finalizar e tingir/e/ em massa.",
+   "",
+   "Cada linha abaixo é um tema, e você pode fazê-las em qualquer ordem.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -300,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:crank_wheel",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Create Connected"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

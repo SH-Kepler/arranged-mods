@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "DG Oil Scanner"
+ ],
+ "tasks": {
+  "lighter": {
+   "type": "heracles:item",
+   "item": "createdieselgenerators:lighter",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 250,
+   "type": "heracles:xp"
+  },
+  "biodiesel_bucket": {
+   "item": {
+    "id": "createdieselgenerators:biodiesel_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Calor movido a combustível"
+  },
+  "description": [
+   "Os /e/Queimadores/e/ queimam combustível líquido para fornecer calor, por exemplo, embaixo de caldeiras.",
+   "",
+   "Eles emitem um sinal de comparador e, quando recebem redstone, queimam o combustível rapidamente para descartá-lo.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     100,
+     -280
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createdieselgenerators:lighter",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Queimadores"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

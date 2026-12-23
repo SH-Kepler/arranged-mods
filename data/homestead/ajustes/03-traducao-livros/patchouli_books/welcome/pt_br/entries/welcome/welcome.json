@@ -1,0 +1,40 @@
+{
+ "name": "Boas-vindas ao Homestead",
+ "icon": "cozystudioscore:golden_leaf",
+ "category": "patchouli:welcome",
+ "pages": [
+  {
+   "type": "text",
+   "title": "Feito com Carinho",
+   "text": "$(br)Homestead é um modpack montado à mão por Tokimi e pela CozyStudios Team. Levou mais de 6 meses, centenas de horas e xícaras de café até demais."
+  },
+  {
+   "type": "text",
+   "title": "O Coração do Pacote",
+   "text": "$(br)Homestead é um modpack Vanilla Plus. Ainda tem cara de Minecraft, mas com um monte de biomas, criaturas, blocos e pequenas melhorias de qualidade de vida. Construa, explore, plante, acumule, o que você curtir."
+  },
+  {
+   "type": "text",
+   "title": "Um Guia pela Calmaria",
+   "text": "$(br)O livro de missões é o seu guia principal. Siga em ordem ou pule por aí, você decide. Ele apresenta os mods, aponta o que merece sua atenção e distribui recompensas pelo caminho. Também responde à maioria das dúvidas, então confira lá primeiro!"
+  },
+  {
+   "type": "text",
+   "title": "Não Perca as Dicas",
+   "text": "$(br)Veja o capítulo de Dicas no livro de missões. Ele mostra recursos dos mods que não são óbvios, atalhos de teclado que você provavelmente não conhece e truques que vão poupar seu tempo. Vale a olhada mesmo se você já joga há um tempo."
+  },
+  {
+   "type": "text",
+   "title": "Aproveite a Jornada",
+   "text": "$(br)É isso. Divirta-se, quebre coisas e apareça no Discord se topar com algo estranho ou quiser mostrar uma construção. Estamos felizes por você estar aqui."
+  },
+  {
+   "type": "image",
+   "images": [
+    "homestead:textures/welcome/logo.png"
+   ],
+   "border": true,
+   "text": "$(br)Muito obrigado a Meleon, Army, Lyn, Yuki, Nylon, Alexelle, Gonzo, Cobra, Mama, Bloxcrew, Snowy, Wist, Xod e Navinor pelos testes alfa e beta ♡"
+  }
+ ]
+}

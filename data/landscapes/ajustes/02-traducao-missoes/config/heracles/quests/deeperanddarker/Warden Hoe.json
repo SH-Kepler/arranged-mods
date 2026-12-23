@@ -1,0 +1,99 @@
+{
+ "dependencies": [
+  "Warden Shovel"
+ ],
+ "tasks": {
+  "hoe": {
+   "type": "heracles:item",
+   "item": "deeperdarker:warden_hoe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "deeperdarker:warden_hoe",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "reinforced_echo_shard": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "deeperdarker:reinforced_echo_shard",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Netherita + molde + fragmento de eco reforçado"
+  },
+  "description": [
+   "Melhore a versão de netherita do mesmo jeito.",
+   "",
+   "/6/Atributos/6/",
+   "- Dano 2",
+   "- Velocidade de ataque 4",
+   "- Alcance 3"
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     160,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:warden_hoe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Enxada do Defensor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Besouro-de-junho",
+ "icon": "wildlife:june_beetle",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Os besouros-de-junho fazem parte da família dos escaravelhos.$(br2)Sua dieta natural inclui frutos de cactos e seiva de árvores do deserto.$(br2)São ativos durante o dia e costumam se juntar à sombra das árvores. Preferem áreas mais úmidas."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/june_beetle.png"
+   ],
+   "title": "Besouro-de-junho",
+   "text": "$(br)Um besouro-de-junho.",
+   "border": true
+  }
+ ]
+}

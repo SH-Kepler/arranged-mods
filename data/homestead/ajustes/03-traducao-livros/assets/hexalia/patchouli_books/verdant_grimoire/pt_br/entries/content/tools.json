@@ -1,0 +1,69 @@
+{
+ "name": "Ferramentas",
+ "icon": "hexalia:hex_focus",
+ "category": "hexalia:content",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Ferramentas",
+   "text": "Hexalia traz ferramentas especializadas para rituais, coleta e utilidades. Cada uma tem um propósito próprio, muitas vezes interagindo direto com os sistemas naturais e mágicos do mundo."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:hex_focus",
+   "title": "Foco de Feitiço",
+   "anchor": "hex_focus",
+   "text": "O Foco de Feitiço ativa uma Mesa Ritualística preparada para Rituais da Natureza, Invocação e Rituais Celestiais. Ele também desperta certas plantas encantadas e transforma Ardósia Profunda em Mesa Ritualística."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:athame",
+   "title": "Athame",
+   "anchor": "athame",
+   "text": "O Athame extrai Resina de Árvore, colhe Flores de Lótus e molda tábuas em um $(l:hexalia:blocks/ritual_brazier)Braseiro Ritualístico$(/l) enquanto você está agachado. Derrote uma criatura viva próxima com ele para fornecer a alma que certas $(l:hexalia:core_mechanics/natures_ritual#sacrifice)Invocações$(/l) esperam."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:briar_sickle",
+   "title": "Foice de Sarça",
+   "anchor": "briar_sickle",
+   "text": "Uma ferramenta de colheita feita para limpar vegetação. Ela corta plantas em uma área ampla e, com cuidado, serve para coletar recursos direto dos blocos."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:rootshaper",
+   "title": "Molda-Raízes",
+   "anchor": "rootshaper",
+   "text": "Uma ferramenta mutável que se adapta ao material minerado. Funciona como picareta e pá, e pode ampliar o alcance para atingir uma área maior quando usada com intenção."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:spiritroot_tether",
+   "title": "Laço da Raiz Espiritual",
+   "anchor": "spiritroot_tether",
+   "text": "Clique com o botão direito em uma criatura compatível com o Laço vazio para capturá-la. Clique com o direito em um bloco para soltá-la ali. Agache e clique com o direito em uma Flor Espiritual com o Laço vazio para marcar um ponto de retorno; com uma criatura guardada, agache e clique com o direito em um bloco para enviá-la àquele ponto."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:ladle",
+   "title": "Concha de Cozinha",
+   "anchor": "ladle",
+   "text": "Uma ferramenta simples, mas essencial no $(l:hexalia:core_mechanics/brewing)Preparo de Bebidas$(/l). Ela é necessária para mexer as misturas no Caldeirão Pequeno e começar o cozimento."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:sage_pendant",
+   "title": "Pingente do Sábio",
+   "anchor": "sage_pendant",
+   "text": "Usado ou segurado na mão secundária, o Pingente do Sábio guarda XP bônus igual a 25% do XP que você ganha, até 300 pontos. Agache e clique com o botão direito uma vez para liberar o XP aos poucos; espere um pouco antes de ativar de novo."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:heartseed",
+   "title": "Semente do Coração",
+   "anchor": "heartseed",
+   "text": "Ofereça esta semente rara a um animal domesticável ainda selvagem para ganhar a confiança dele na hora. A semente é consumida quando o vínculo cria raízes."
+  }
+ ]
+}

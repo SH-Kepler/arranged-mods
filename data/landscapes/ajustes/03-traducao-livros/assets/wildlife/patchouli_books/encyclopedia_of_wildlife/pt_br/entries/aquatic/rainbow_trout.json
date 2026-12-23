@@ -1,0 +1,21 @@
+{
+ "name": "Truta-arco-íris",
+ "icon": "wildlife:raw_rainbow_trout",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um membro da família do salmão, nativo de afluentes de água fria, que prefere rios com cascalho e ricos em oxigênio.$(br2)Como o salmão, a truta passa os primeiros anos de vida na água doce, depois se transforma e migra para o mar. Após alguns anos, volta ao rio para desovar; diferente do salmão, porém, não morre depois disso."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/rainbow_trout.png"
+   ],
+   "title": "Truta-arco-íris",
+   "text": "$(br)Uma truta-arco-íris.",
+   "border": true
+  }
+ ]
+}

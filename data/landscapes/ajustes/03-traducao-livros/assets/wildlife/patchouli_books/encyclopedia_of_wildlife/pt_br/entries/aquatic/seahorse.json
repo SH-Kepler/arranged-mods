@@ -1,0 +1,21 @@
+{
+ "name": "Cavalo-marinho",
+ "icon": "wildlife:textures/gui/entries/seahorse.png",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Com um nome que combina com a cabeça e o pescoço característicos, o cavalo-marinho vive escondido entre capins marinhos, recifes de coral e manguezais.$(br2)Nada muito mal e depende de discrição e camuflagem para emboscar pequenas presas. Por isso, costuma ser visto descansando com a cauda preênsil enrolada em algum objeto parado."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/seahorse.png"
+   ],
+   "title": "Cavalo-marinho",
+   "text": "$(br)Um cavalo-marinho.",
+   "border": true
+  }
+ ]
+}

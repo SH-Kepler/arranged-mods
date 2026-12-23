@@ -1,0 +1,21 @@
+{
+ "name": "Macaco",
+ "icon": "wildlife:textures/gui/entries/monkey.png",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Primatas que vivem em árvores nas regiões tropicais. $(br2)Têm caudas preênseis, que usam para se locomover pelas árvores. $(br2)Procuram frutas na copa da floresta."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/monkey.png"
+   ],
+   "title": "Macaco",
+   "text": "$(br)Um macaco.",
+   "border": true
+  }
+ ]
+}

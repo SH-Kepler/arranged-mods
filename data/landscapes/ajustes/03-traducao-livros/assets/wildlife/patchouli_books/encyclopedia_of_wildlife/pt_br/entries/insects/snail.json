@@ -1,0 +1,21 @@
+{
+ "name": "Caracol",
+ "icon": "wildlife:snail",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um gastrópode com concha em espiral. Sua dieta inclui fungos, liquens, folhas verdes, minhocas, centopeias, insetos, carniça e lesmas.$(br2)Alguns tipos de caracol produzem uma secreção que pode ser usada como corante natural. "
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/snail.png"
+   ],
+   "title": "Caracol",
+   "text": "$(br)Um caracol.",
+   "border": true
+  }
+ ]
+}

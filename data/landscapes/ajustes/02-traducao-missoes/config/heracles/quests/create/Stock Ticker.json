@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Stock Link"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create:stock_ticker",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "precision_mechanism": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:precision_mechanism",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Veja e peça tudo"
+  },
+  "description": [
+   "O /e/Telégrafo de Estoque/e/ mostra tudo o que está guardado na rede dele. Peça itens e eles são embalados e enviados para o endereço que você escolher.",
+   "",
+   "/7/Dica: sente uma criatura atrás do telégrafo para torná-la um Estoquista. Aí você pode fazer pedidos falando com ela./7/"
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     120,
+     160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:stock_ticker",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Telégrafo de Estoque"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

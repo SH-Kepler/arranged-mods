@@ -1,0 +1,52 @@
+{
+ "name": "Ídolos",
+ "icon": "hexalia:silk_idol",
+ "category": "hexalia:content",
+ "sortnum": 8,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Ídolos",
+   "text": "Ídolos são artefatos mágicos usados para influenciar o mundo de formas específicas, desde mudar o clima até purificar itens amaldiçoados. Todos são feitos a partir de um Ídolo de Seda e materiais de ervas refinados."
+  },
+  {
+   "type": "text",
+   "title": "Ídolos do Clima",
+   "anchor": "weather",
+   "text": "Os ídolos do clima são ativados segurando o poder deles por um instante, o que permite alterar o céu e a atmosfera ao redor."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:rainfall_idol",
+   "title": "Ídolo da Chuva",
+   "anchor": "rainfall_idol",
+   "text": "Traz chuva ao mundo por um tempo, útil para plantações, ambientação e efeitos que dependem do clima."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:clarity_idol",
+   "title": "Ídolo da Claridade",
+   "anchor": "clarity_idol",
+   "text": "Dissipa chuva e tempestades, devolvendo o céu limpo."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:tempest_idol",
+   "title": "Ídolo da Tempestade",
+   "anchor": "tempest_idol",
+   "text": "Invoca uma tempestade com trovões por um tempo, trazendo um céu mais escuro e instável."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:purity_idol",
+   "title": "Ídolo da Pureza",
+   "anchor": "purity_idol",
+   "text": "Remove maldições de itens encantados quando usado junto deles, purificando males como Ligação e Desaparecimento."
+  },
+  {
+   "type": "text",
+   "title": "Ao Usar",
+   "text": "Os ídolos dão controle direto sobre forças que normalmente são difíceis de influenciar, sendo ferramentas valiosas para utilidade e preparação."
+  }
+ ]
+}

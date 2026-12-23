@@ -1,0 +1,21 @@
+{
+ "name": "Borboleta Rabo-de-andorinha-do-benjoim",
+ "icon": "wildlife:spicebush_butterfly",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "A rabo-de-andorinha-do-benjoim é uma borboleta preta comum.$(br2)Diferente de outras rabo-de-andorinha, ela voa perto do chão em vez de grandes alturas.$(br2)O corpo e as asas escuros ajudam a regular a temperatura e permitem voar e se alimentar em temperaturas mais baixas."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/spicebush_butterfly.png"
+   ],
+   "title": "Borboleta Rabo-de-andorinha-do-benjoim",
+   "text": "$(br)Uma borboleta rabo-de-andorinha-do-benjoim.",
+   "border": true
+  }
+ ]
+}

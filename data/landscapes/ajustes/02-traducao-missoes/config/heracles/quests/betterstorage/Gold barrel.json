@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Iron barrel"
+ ],
+ "tasks": {
+  "gold barrel": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "reinfbarrel:gold_barrel"
+  }
+ },
+ "rewards": {
+  "diamond": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "81 espaços"
+  },
+  "description": [
+   "Um /e/Barril de Ouro/e/ do /6/Reinforced Barrels/6/ guarda /e/81 espaços/e/."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -140,
+     60
+    ]
+   }
+  },
+  "icon": {
+   "item": "reinfbarrel:gold_barrel",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Barril de Ouro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

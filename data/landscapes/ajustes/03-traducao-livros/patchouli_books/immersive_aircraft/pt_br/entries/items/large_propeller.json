@@ -1,0 +1,12 @@
+{
+ "name": "Hélice Grande",
+ "icon": "immersive_aircraft:propeller",
+ "category": "patchouli:items",
+ "pages": [
+  "The large propeller is used in crafting many $(l:aircrafts)aircrafts/$ and requires the create propeller and iron sheets to craft. ",
+  {
+   "type": "patchouli:crafting",
+   "recipe": "genesis:shaped/propeller"
+  }
+ ]
+}

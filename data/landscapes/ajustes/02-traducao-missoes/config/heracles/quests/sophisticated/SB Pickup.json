@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "SB Upgrade Base"
+ ],
+ "tasks": {
+  "pickup_upgrade": {
+   "type": "heracles:item",
+   "item": "sophisticatedbackpacks:pickup_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "hopper": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:hopper",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Módulo de mochila"
+  },
+  "description": [
+   "Coleta direto para a mochila os itens sobre os quais você passa, com filtros opcionais."
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     -280,
+     -100
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedbackpacks:pickup_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Melhoria de Coleta"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

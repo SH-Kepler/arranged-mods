@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "CEI Grindstone Drain"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create_enchantment_industry:blaze_forger",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "anvil": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:anvil",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Uma bigorna inteligente"
+  },
+  "description": [
+   "O /e/Forjador Blaze/e/ coloca um blaze para trabalhar como uma /e/bigorna inteligente/e/. Ele combina encantamentos, conserta equipamentos e aplica livros automaticamente, tudo pago com experiência líquida.",
+   "",
+   "Escolha o modo manualmente para dizer a ele qual serviço fazer."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     260,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_enchantment_industry:blaze_forger",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Forjador Blaze"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

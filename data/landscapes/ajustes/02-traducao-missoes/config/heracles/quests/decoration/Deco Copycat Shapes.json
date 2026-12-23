@@ -1,0 +1,84 @@
+{
+ "dependencies": [
+  "Deco Copycats"
+ ],
+ "tasks": {
+  "read": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "zinc_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:zinc_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Detalhes finos"
+  },
+  "description": [
+   "Lajes, escadas, escadas verticais, vigas, /e/fatias/e/ (ajustáveis em 8 tamanhos), /e/mini-blocos/e/ (8 formam um bloco) e mais, para construções detalhadas.",
+   "",
+   "/7/Fabrique um e depois clique na marca de confirmação./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -100,
+     160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:copycat_step",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Fatias, Mini-blocos e Vigas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

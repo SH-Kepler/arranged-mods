@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Craft an iron pick"
+ ],
+ "tasks": {
+  "diamond": {
+   "type": "heracles:item",
+   "item": "minecraft:diamond",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "diamond": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "A Era do Diamante"
+  },
+  "description": [
+   "Vá bem para o subsolo e procure /e/minério de diamante/e/. Ele é mais comum perto do fundo do mundo.",
+   "",
+   "/7/Dica: leve muitas tochas e nunca cave direto para baixo./7/"
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     40,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Minere Diamantes"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

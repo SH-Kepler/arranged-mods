@@ -1,0 +1,9 @@
+{
+ "name": "Immersive Aircrafts",
+ "landing_text": "Este guia foi feito para explicar em detalhes o mod 'Immersive Aircrafts'. $(br2)/$$(br)/$criado por M0nkeyPr0grammer",
+ "version": "0",
+ "creative_tab": "immersive_aircrafts.main",
+ "show_progress": true,
+ "nameplate_color": "dddddd",
+ "model": "patchouli:book_gray"
+}

@@ -1,0 +1,109 @@
+{
+ "name": "Rituais",
+ "icon": "hexalia:ritual_table",
+ "category": "hexalia:core_mechanics",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Rituais em Comum",
+   "text": "A Mesa Ritualística aceita três trabalhos: $(l:hexalia:core_mechanics/natures_ritual#crops)Rituais da Natureza$(/l), $(l:hexalia:core_mechanics/natures_ritual#sacrifice)Invocação$(/l) e $(l:hexalia:core_mechanics/celestial_infusion)Rituais Celestiais$(/l). Cada um usa um catalisador na Mesa e oferendas em Braseiros Ritualísticos com sal."
+  },
+  {
+   "type": "text",
+   "title": "Terreno Ritual",
+   "anchor": "structure",
+   "text": "Coloque $(l:hexalia:blocks/ritual_brazier)Braseiros Ritualísticos$(/l) na altura da Mesa, a até 8 blocos na horizontal. Não é preciso seguir um padrão. Dê a cada oferenda o próprio Braseiro, inclusive as repetidas; adicione $(l:hexalia:resources/salt)Sal$(/l) ou outro sal compatível a cada Braseiro participante."
+  },
+  {
+   "type": "text",
+   "title": "Preparação",
+   "anchor": "preparation",
+   "text": "Coloque o catalisador da receita na Mesa e as oferendas em Braseiros separados com sal. Use um $(l:hexalia:content/tools#hex_focus)Foco de Feitiço$(/l) na Mesa preparada para começar. Só participam os Braseiros que combinam com a receita."
+  },
+  {
+   "type": "text",
+   "title": "Etapa de Oferenda",
+   "anchor": "activation",
+   "text": "Durante a etapa de oferenda, as oferendas escolhidas e o sal delas são consumidos. Os Braseiros continuam no lugar. Cancelar depois não devolve as oferendas nem o sal gastos."
+  },
+  {
+   "type": "text",
+   "title": "Rituais da Natureza",
+   "anchor": "crops",
+   "text": "Um Ritual da Natureza exige o número de plantações maduras próximas que a receita pede. Mantenha-as maduras até o ritual dar certo; então elas voltam a um estágio inicial de crescimento. O catalisador vira o resultado."
+  },
+  {
+   "type": "text",
+   "title": "Resultados da Natureza",
+   "anchor": "result",
+   "text": "A energia das plantações só é cobrada quando um Ritual da Natureza dá certo. Se o ritual parar depois de pegar as oferendas, elas e o sal continuam gastos, mas as plantações não são reiniciadas."
+  },
+  {
+   "type": "text",
+   "title": "Invocação",
+   "anchor": "sacrifice",
+   "text": "A Invocação usa a mesma Mesa e as mesmas oferendas, mais plantações maduras próximas e uma alma. Depois que as oferendas são tomadas, ela espera você derrotar uma criatura viva próxima com um $(l:hexalia:content/tools#athame)Athame$(/l). As plantações só reiniciam depois que a criatura invocada aparece."
+  },
+  {
+   "type": "text",
+   "title": "Se Não Começar",
+   "text": "Confira o catalisador, as oferendas separadas, o sal compatível e a fonte de energia da receita. A Invocação só pede a alma do Athame depois da etapa de oferenda. Rituais Celestiais exigem que seja noite e Flores Celestiais vivas."
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:air_node_from_ritual_table",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:astrylis_from_ritual_table",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:earth_node_from_ritual_table",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:fire_node_from_ritual_table",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:morphora_from_ritual_table",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:water_node_from_ritual_table",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:heartseed_from_ritual_table",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:cinderhew_from_ritual_table",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:sage_pendant_from_ritual_table",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:summon_silk_moth",
+   "layout": "ritual_table"
+  },
+  {
+   "type": "hexalia:recipe_page",
+   "recipe_id": "hexalia:summon_cacofey",
+   "layout": "ritual_table"
+  }
+ ]
+}

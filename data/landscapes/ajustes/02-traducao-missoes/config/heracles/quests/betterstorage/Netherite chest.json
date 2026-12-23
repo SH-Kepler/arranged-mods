@@ -1,0 +1,59 @@
+{
+ "dependencies": [
+  "Diamond chest"
+ ],
+ "tasks": {
+  "netherit chest": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "reinfchest:netherite_chest"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "144 espaços"
+  },
+  "description": [
+   "Um /e/Baú de Netherita/e/ do /6/Reinforced Chests/6/ guarda /e/144 espaços/e/. /c/À prova de fogo e explosões./c/"
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -60,
+     20
+    ]
+   }
+  },
+  "icon": {
+   "item": "reinfchest:netherite_chest",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Baú de Netherita"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

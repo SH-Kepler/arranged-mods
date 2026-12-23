@@ -1,0 +1,14 @@
+{
+ "horse.tooltip.health": "Vida: %s",
+ "horse.tooltip.jump_height.unit": "%s blocos",
+ "horse.tooltip.max": "Máx.: %s",
+ "horse.tooltip.min": "Mín.: %s",
+ "horse.tooltip.speed": "Velocidade: %s",
+ "item.horseexpert.monocle": "Monóculo",
+ "horse.tooltip.health.unit": "%s corações",
+ "horse.tooltip.jump_height": "Altura do Salto: %s",
+ "horse.tooltip.speed.unit": "%s blocos/segundo",
+ "horse.tooltip.strength": "Armazenamento: %s",
+ "horse.tooltip.strength.unit": "%s espaços",
+ "item.horseexpert.monocle.tooltip": "Use e olhe para uma montaria para ver as estatísticas dela!"
+}

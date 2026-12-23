@@ -1,0 +1,101 @@
+{
+ "dependencies": [
+  "Rolling Mill"
+ ],
+ "tasks": {
+  "copper rod": {
+   "type": "heracles:item",
+   "item": "createaddition:copper_rod",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  },
+  "connector": {
+   "type": "heracles:item",
+   "item": "createaddition:connector",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "copper_spool": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "createaddition:copper_spool",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Ligue sua energia"
+  },
+  "description": [
+   "Os /e/Conectores/e/ ligam máquinas com /e/carretéis de fio/e/ para transportar energia à distância.",
+   "",
+   "Use um carretel em um conector e depois em outro para esticar um fio entre eles."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     -360
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createaddition:connector",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Conectores"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

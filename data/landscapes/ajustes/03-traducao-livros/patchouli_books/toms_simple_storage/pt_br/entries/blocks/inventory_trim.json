@@ -1,0 +1,12 @@
+{
+ "name": "Acabamento de Inventário",
+ "icon": "toms_storage:ts.trim",
+ "category": "patchouli:blocks",
+ "pages": [
+  "The inventory trim connects inventories to the $(l:patchouli:blocks/inventory_connector)inventory connector/$, it can also be painted. Additionally it requires nothing but create items in it recipe.",
+  {
+   "type": "patchouli:crafting",
+   "recipe": "toms_storage:trim"
+  }
+ ]
+}

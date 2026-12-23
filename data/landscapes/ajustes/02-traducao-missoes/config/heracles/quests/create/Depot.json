@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Mechanical Press"
+ ],
+ "tasks": {
+  "depot": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:depot"
+  }
+ },
+ "rewards": {
+  "depot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:depot",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Uma bancada de um bloco"
+  },
+  "description": [
+   "Um /e/Depósito/e/ segura uma pilha de itens para que uma prensa, bica, ventilador ou implantador acima possa trabalhar neles."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -160,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:depot",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Depósito"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

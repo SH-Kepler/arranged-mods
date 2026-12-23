@@ -1,0 +1,14 @@
+{
+ "name": "Boas-vindas ao Homestead",
+ "landing_text": "Boas-vindas ao Homestead. Vá com calma, construa o que quiser e cutuque toda coisa estranha que encontrar. Tem muitas.",
+ "version": 1,
+ "creative_tab": "minecraft:tools_and_utilities",
+ "book_texture": "patchouli:textures/gui/book_green.png",
+ "show_progress": false,
+ "use_blocky_font": true,
+ "i18n": false,
+ "model": "patchouli:book_green",
+ "pamphlet": true,
+ "default_category": "welcome:welcome",
+ "use_resource_pack": true
+}

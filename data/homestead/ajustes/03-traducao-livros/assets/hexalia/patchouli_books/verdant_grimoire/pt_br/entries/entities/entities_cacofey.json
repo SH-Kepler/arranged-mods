@@ -1,0 +1,42 @@
+{
+ "name": "Cacofey",
+ "icon": "hexalia:cacofey_spawn_egg",
+ "category": "hexalia:entities",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Cacofey",
+   "text": "O Cacofey é uma criatura da selva que rouba comida, mas ajuda no cultivo depois de domesticado. Ele também pode ser obtido por $(l:hexalia:core_mechanics/natures_ritual#sacrifice)Invocação$(/l)."
+  },
+  {
+   "type": "text",
+   "title": "Comportamento Selvagem",
+   "anchor": "wild",
+   "text": "Cacofeys selvagens são atraídos por itens comestíveis. Eles se aproximam dos jogadores, roubam comida e fogem depressa antes de comer. Depois de cada tentativa, descansam antes de tentar de novo."
+  },
+  {
+   "type": "text",
+   "title": "Domesticação",
+   "anchor": "taming",
+   "text": "O Cacofey pode ser domesticado com um Biscoito de Baga-do-Vento. Depois disso, o comportamento muda por completo: ele passa de travesso a cooperativo."
+  },
+  {
+   "type": "text",
+   "title": "Ancoragem",
+   "anchor": "anchor",
+   "text": "Use um Foco de Feitiço no seu Cacofey domesticado e depois o mesmo Foco no recipiente desejado. Ele voltará lá para guardar os itens colhidos enquanto estiver no modo de passear."
+  },
+  {
+   "type": "text",
+   "title": "Colheita",
+   "anchor": "harvesting",
+   "text": "No modo de passear, um Cacofey domesticado procura plantações maduras, colhe e volta à âncora para guardar os itens coletados."
+  },
+  {
+   "type": "text",
+   "title": "Modos",
+   "text": "Use a mão vazia no seu Cacofey para alternar entre seguir, ficar e passear. Coloque-o para passear para que ele colha plantações e as guarde na âncora."
+  }
+ ]
+}

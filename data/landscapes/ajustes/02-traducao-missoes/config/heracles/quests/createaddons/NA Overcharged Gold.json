@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Energizers"
+ ],
+ "tasks": {
+  "overcharged_gold": {
+   "type": "heracles:item",
+   "item": "create_new_age:overcharged_gold",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "overcharged_gold": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create_new_age:overcharged_gold",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Material de nível 2"
+  },
+  "description": [
+   "Carregue uma barra de ouro no Energizador Avançado para fazer /e/Ouro Sobrecarregado/e/."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -140,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:overcharged_gold",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ouro Sobrecarregado"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Tier 2 Rocket"
+ ],
+ "tasks": {
+  "mars": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "advancements": [
+    "ad_astra:mars"
+   ],
+   "type": "heracles:advancement"
+  }
+ },
+ "rewards": {
+  "fuel_bucket": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "ad_astra:fuel_bucket",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 900,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O planeta vermelho"
+  },
+  "description": [
+   "Boas-vindas a /6/Marte/6/. É perigoso, mas é a única fonte de /e/Ostrum/e/."
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     40,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:mars_globe",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Marte"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

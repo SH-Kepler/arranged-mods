@@ -1,0 +1,91 @@
+{
+ "dependencies": [
+  "Shaft"
+ ],
+ "tasks": {
+  "wind bearing": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:windmill_bearing"
+  }
+ },
+ "rewards": {
+  "andesite_alloy": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:andesite_alloy",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "white_sail": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:white_sail",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Energia grátis do vento"
+  },
+  "description": [
+   "Coloque um /e/Rolamento de Moinho/e/, depois cole uma armação de blocos na face dele e adicione velas.",
+   "",
+   "Clique com o botão direito no rolamento para ligá-lo. Mais velas produzem mais capacidade de estresse."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -240,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:windmill_bearing",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Rolamento de Moinho"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "dependencies": [
+  "Soul Dust",
+  "Sculk Bone",
+  "Soul Crystal"
+ ],
+ "tasks": {
+  "soul": {
+   "type": "heracles:item",
+   "item": "deeperdarker:soul_elytra",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "deeperdarker:soul_elytra",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "elytra": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:elytra",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 800,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Asas das profundezas"
+  },
+  "description": [
+   "Fabrique os /e/Élitros das Almas/e/ com /e/3 pós das almas, 4 ossos de sculk, 1 cristal das almas e 1 élitro/e/.",
+   "",
+   "A recompensa te devolve o élitro que você usou."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     0,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:soul_elytra",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Élitros das Almas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

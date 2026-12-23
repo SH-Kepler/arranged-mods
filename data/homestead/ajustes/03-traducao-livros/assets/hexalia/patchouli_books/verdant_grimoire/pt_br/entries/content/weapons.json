@@ -1,0 +1,32 @@
+{
+ "name": "Armas",
+ "icon": "hexalia:kelpweave_blade",
+ "category": "hexalia:content",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Armas",
+   "text": "As armas de Hexalia focam em utilidade e efeitos, oferecendo controle do combate em vez de apenas dano bruto."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:kelpweave_blade",
+   "title": "Lâmina de Algas",
+   "text": "Uma arma fluida que desacelera inimigos e permite se mover depressa na água e na chuva, ecoando a força das marés."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:cinderhew",
+   "title": "Talha-Brasa",
+   "anchor": "cinderhew",
+   "text": "Um machado forjado em ritual cujos golpes causam dano de fogo extra e incendeiam o alvo por um instante. Use-o para arremessar o machado; depois de acertar ou cair, ele vira para casa e volta ao seu inventário. Agache ao usá-lo em um tronco para transformar a madeira em carvão vegetal."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:thornbow",
+   "title": "Arco de Espinhos",
+   "text": "Dispara flechas de espinho gastando a própria durabilidade em vez de munição, causando Sangramento nos alvos."
+  }
+ ]
+}

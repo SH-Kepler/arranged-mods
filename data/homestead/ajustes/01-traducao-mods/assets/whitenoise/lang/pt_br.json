@@ -1,0 +1,10 @@
+{
+ "tooltip.whitenoise.shift_literal": "SHIFT",
+ "tooltip.whitenoise.item_tags": "Tags de Item",
+ "tooltip.whitenoise.ctrl": "Segure %s para ver os dados NBT",
+ "tooltip.whitenoise.ctrl_literal": "CTRL",
+ "tooltip.whitenoise.shift": "Segure %s para ver as Tags",
+ "tooltip.whitenoise.block_tags": "Tags de Bloco",
+ "tooltip.whitenoise.durability": "Durabilidade: %s",
+ "tooltip.whitenoise.nbt_length": "Tamanho do NBT: %s"
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Jacaré",
+ "icon": "wildlife:textures/gui/entries/alligator.png",
+ "category": "wildlife:reptiles",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um crocodiliano grande e poderoso que habita água doce e áreas alagadas. Consegue dar arrancadas rápidas apesar do corpo pesado e do metabolismo lento.$(br2)Tem uma das mordidas mais fortes de todos os animais do mundo, chegando a quase 3.000 psi. Apesar disso, os músculos que abrem a mandíbula são bem fracos, e é relativamente fácil mantê-la fechada."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/alligator.png"
+   ],
+   "title": "Jacaré",
+   "text": "Um jacaré.$(br2)$(o)Agradecimento especial a @Witch!$()",
+   "border": true
+  }
+ ]
+}

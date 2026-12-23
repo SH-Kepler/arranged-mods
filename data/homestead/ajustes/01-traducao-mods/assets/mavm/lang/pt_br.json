@@ -1,0 +1,13 @@
+{
+ "mavapi.variant.mavm.green": "Verde",
+ "mavapi.variant.mavm.black": "Preto",
+ "mavapi.variant.mavm.white": "Branco",
+ "mavapi.mod.mavm": "MAVM",
+ "mavapi.variant.mavm.lucia": "Lucia",
+ "mavapi.variant.mavm.wilder": "Selvagem",
+ "mavapi.variant.mavm.golden": "Dourado",
+ "mavapi.variant.mavm.skulk": "Sculk",
+ "mavapi.variant.mavm.red": "Vermelho",
+ "mavapi.variant.mavm.glowxolotl": "Glowxolotl",
+ "mavapi.variant.mavm.cyanide": "Ciano"
+}

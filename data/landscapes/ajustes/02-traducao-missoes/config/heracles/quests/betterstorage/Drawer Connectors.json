@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Drawer Access Point"
+ ],
+ "tasks": {
+  "Drawer connector": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "extended_drawers:connector"
+  }
+ },
+ "rewards": {
+  "connector": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "extended_drawers:connector",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Preencha os vãos"
+  },
+  "description": [
+   "/e/Conectores/e/ ligam a um ponto de acesso os gaveteiros que não estão encostados diretamente. Eles mesmos não guardam nada."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -140,
+     -100
+    ]
+   }
+  },
+  "icon": {
+   "item": "extended_drawers:connector",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Conectores de Gaveteiros"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

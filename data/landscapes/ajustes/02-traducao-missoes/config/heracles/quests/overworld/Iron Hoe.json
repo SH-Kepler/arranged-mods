@@ -1,0 +1,94 @@
+{
+ "dependencies": [
+  "Mine iron"
+ ],
+ "tasks": {
+  "hoe": {
+   "type": "heracles:item",
+   "item": "minecraft:iron_hoe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "MANUAL",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:iron_hoe",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "golden_carrot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:golden_carrot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Comida melhor"
+  },
+  "description": [
+   "Uma /e/Enxada de Ferro/e/ para sua fazenda que está crescendo. Cenouras douradas estão entre as melhores comidas do jogo."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     0,
+     100
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:iron_hoe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Enxada de Ferro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "enchantment.hybrid-aquatic.live_catch.desc": "A vara encantada puxa os próprios peixes em vez de itens.",
+ "enchantment.spawnersplus.soul_stealing.desc": "Criaturas mortas têm chance de soltar a alma correspondente.",
+ "enchantment.clutter.greed.desc": "Criaturas mortas têm chance de soltar moedas de cobre.",
+ "enchantment.clutter.necrosis.desc": "Jogadores, piglins e hoglins mortos têm chance de virar zumbis.",
+ "enchantment.walljump.speedboost.desc": "Aumenta a velocidade de corrida e de nado.",
+ "enchantment.walljump.doublejump.desc": "Permite dar pulo duplo.",
+ "enchantment.walljump.walljump.desc": "Permite pular pelas paredes.",
+ "enchantment.ars_additions.spellweave.desc": "Adiciona um espaço de linha à armadura encantada.",
+ "enchantment.endlessbiomes.shared_pain.desc": "Criaturas mortas com dano excedente passam esse dano aos inimigos ao redor.",
+ "enchantment.toughasnails.thermal_tuning.desc": "Neutraliza os efeitos do clima.",
+ "enchantment.toughasnails.water_cleansing.desc": "Purifica a água coletada.",
+ "enchantment.deep_aether.gloves_reach.desc": "Aumenta o alcance para colocar blocos.",
+ "enchantment.oriacs.flying_protection.desc": "Reduz o dano sofrido ao bater com seu élitro.",
+ "enchantment.mynethersdelight.poaching.desc": "A maioria das criaturas passivas mortas solta itens extras, mas matar certas criaturas terá um efeito negativo.",
+ "enchantment.cthulu_fishing.frozen_catcher_enchantment.desc": "Você tem 5% mais chance de pescar peixes congelados.",
+ "enchantment.cthulu_fishing.crimson_catcher_enchant.desc": "Você tem 5% mais chance de pescar peixes carmesim.",
+ "enchantment.cthulu_fishing.power_of_the_extinct.desc": "Se o alvo atingido estiver em chamas, o fogo é apagado e ele recebe dano mágico no lugar.",
+ "enchantment.umbrellas.billowing.desc": "Dá um impulso para cima quando você está sobre fontes de fumaça, como fogueiras.",
+ "enchantment.umbrellas.gliding.desc": "Desacelera a queda de quem usa; a redução aumenta com o nível.",
+ "fieldguide.name.minecraft.pale_oak_sapling": "Carvalho Pálido"
+}

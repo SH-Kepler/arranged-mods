@@ -1,0 +1,59 @@
+{
+ "dependencies": [
+  "Extended Drawers Book"
+ ],
+ "tasks": {
+  "Drawer lock": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "extended_drawers:lock"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Lembre o que vai onde"
+  },
+  "description": [
+   "Um gaveteiro trancado /e/lembra o item/e/ mesmo quando está vazio, então o item sempre volta para o mesmo gaveteiro."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -180,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": "extended_drawers:lock",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Tranca de Gaveteiro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

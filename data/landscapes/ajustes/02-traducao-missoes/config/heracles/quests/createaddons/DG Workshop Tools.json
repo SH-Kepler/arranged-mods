@@ -1,0 +1,67 @@
+{
+ "dependencies": [
+  "Diesal Generators"
+ ],
+ "tasks": {
+  "read": {
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "iron_ingot": {
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Martelo, alicate, isqueiro, cilindro"
+  },
+  "description": [
+   "• /e/Martelo/e/: para receitas de metalurgia",
+   "• /e/Alicate de Corte/e/: para receitas de fio",
+   "• /e/Isqueiro/e/: acendedor recarregável (vem em várias aparências)",
+   "• /e/Cilindro/e/: armazenamento portátil de fluidos",
+   "",
+   "/7/Fabrique-o e depois clique na marca de seleção./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     100,
+     -240
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:flint_and_steel",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Ferramentas de Oficina"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

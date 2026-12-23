@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Andesite"
+ ],
+ "tasks": {
+  "alloy": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:andesite_alloy"
+  }
+ },
+ "rewards": {
+  "andesite_alloy": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:andesite_alloy",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O material básico de construção do Create"
+  },
+  "description": [
+   "A /e/Liga de Andesito/e/ está em quase todas as primeiras receitas do Create.",
+   "",
+   "Fabrique-a com /e/2 andesitos + 2 pepitas de ferro ou zinco/e/. Quando tiver uma Batedeira, ela faz a liga de forma bem mais barata."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -240,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:andesite_alloy",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Liga de Andesito"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

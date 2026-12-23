@@ -9,7 +9,7 @@ REVISION (ou APP_VERSION, quando o programa mudar).
 import zipfile
 import hashlib, json, os, sys
 
-APP_VERSION = "1.0.7"
+APP_VERSION = "1.0.8"
 REVISION = 3
 SITE = "https://sh-kepler.github.io/arranged-mods/"
 
@@ -80,23 +80,14 @@ catalog = {
     ],
 }
 
-# outros modpacks do grupo: entradas prontas em data/<id>/entry.json
-for d in sorted(os.listdir(os.path.join(root, "data"))):
-    e = os.path.join(root, "data", d, "entry.json")
-    if not os.path.exists(e):
-        continue
-    entry = json.load(open(e, encoding="utf-8"))
-    assert entry["folder"] != "main" and entry["id"] == d, d
-    assert entry["mrpack"]["url"].startswith("https://cdn.modrinth.com/"), d
-    assert all(x["url"].startswith(("https://cdn.modrinth.com/", "https://mediafilez.forgecdn.net/")) and x.get("folder", "mods") in ("mods", "resourcepacks") and len(x["sha512"]) == 128 for x in entry.get("extraMods", [])), d
-    assert entry["loader"]["repo"] == "https://maven.fabricmc.net/", d
+def por_ajustes(entry, d):
     # ajustes do grupo (liga/desliga): data/<id>/ajustes/NN-nome.json, na ordem do nome
     aj = os.path.join(root, "data", d, "ajustes")
     if os.path.isdir(aj):
         entry["ajustes"] = [json.load(open(os.path.join(aj, f), encoding="utf-8")) for f in sorted(os.listdir(aj)) if f.endswith(".json")]
         for a in entry["ajustes"]:
             # "pasta": os arquivos do ajuste ficam em data/<id>/ajustes/<pasta>/ e viram um .zip no site
-            # (docs/ajustes/). config/... vai para a pasta config do jogo, mods/arranged-*.jar para a pasta mods;
+            # (docs/ajustes/). config/... vai para a pasta config do jogo, mods/arranged-*.jar para a pasta mods, patchouli_books/ para os livros do pack;
             # o resto, para o pacote de recursos.
             if a.get("pasta"):
                 base = os.path.join(aj, a.pop("pasta"))
@@ -110,15 +101,29 @@ for d in sorted(os.listdir(os.path.join(root, "data"))):
                         rel = os.path.relpath(full, base).replace(os.sep, "/")
                         data = open(full, "rb").read()
                         if rel.endswith(".json"):
-                            data = json.dumps(json.loads(data.decode("utf-8")), ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode("utf-8")
-                        entries.append((rel if rel.startswith(("config/", "mods/")) else "pacote/" + rel, data))
+                            data = json.dumps(json.loads(data.decode("utf-8")), ensure_ascii=False, separators=(",", ":"), sort_keys=not rel.startswith("config/")).encode("utf-8")
+                        entries.append((rel if rel.startswith(("config/", "mods/", "patchouli_books/")) else "pacote/" + rel, data))
                 with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
                     for name, data in sorted(entries):
                         zi = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0)); zi.compress_type = zipfile.ZIP_DEFLATED
                         z.writestr(zi, data)
                 a["zip"] = {"url": SITE + "ajustes/" + zname, "sha512": hashlib.sha512(open(zpath, "rb").read()).hexdigest()}
             assert a["id"] and isinstance(a["ativo"], bool) and a.get("pacote", "Arranged-").startswith("Arranged-"), (d, a.get("id"))
+
+# outros modpacks do grupo: entradas prontas em data/<id>/entry.json
+for d in sorted(os.listdir(os.path.join(root, "data"))):
+    e = os.path.join(root, "data", d, "entry.json")
+    if not os.path.exists(e):
+        continue
+    entry = json.load(open(e, encoding="utf-8"))
+    assert entry["folder"] != "main" and entry["id"] == d, d
+    assert entry["mrpack"]["url"].startswith("https://cdn.modrinth.com/"), d
+    assert all(x["url"].startswith(("https://cdn.modrinth.com/", "https://mediafilez.forgecdn.net/")) and x.get("folder", "mods") in ("mods", "resourcepacks") and len(x["sha512"]) == 128 for x in entry.get("extraMods", [])), d
+    assert entry["loader"]["repo"] == "https://maven.fabricmc.net/", d
     catalog["packs"].append(entry)
+
+for pk in catalog["packs"]:
+    por_ajustes(pk, pk["id"])
 
 # mods do grupo em TODOS os packs: skin do TLauncher (o TLauncher so mostra skin nas versoes dele)
 SKIN_MOD = {"file": "CustomSkinLoader_Universal-15.1.jar",

@@ -1,0 +1,120 @@
+{
+ "dependencies": [
+  "Introduction"
+ ],
+ "tasks": {
+  "read": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "book": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:writable_book",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "link_book": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:written_book",
+    "count": 1,
+    "nbt": {
+     "title": "Relatar um Problema",
+     "author": "Landscapes Reimagined",
+     "generation": 0,
+     "pages": [
+      "[\"\",{\"text\":\"Landscapes\\nReimagined\\n\\n\",\"bold\":true,\"color\":\"gold\"},{\"text\":\"Issues & Suggestions\\n\\n\",\"bold\":true,\"color\":\"black\"},{\"text\":\"Report bugs and suggest ideas on our GitHub.\\n\\n\",\"color\":\"black\"},{\"text\":\"> Click here <\",\"color\":\"blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://github.com/Landscapes-Reimagined/Issues-and-Suggestions\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"https://github.com/Landscapes-Reimagined/Issues-and-Suggestions\"}},{\"text\":\"\\n\\nhttps://github.com/Landscapes-Reimagined/Issues-and-Suggestions\",\"color\":\"dark_gray\"}]"
+     ]
+    }
+   }
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Ajude a melhorar o pack"
+  },
+  "description": [
+   "/6/Achou um bug? Tem uma ideia?/6/",
+   "",
+   "Acompanhamos relatos de bugs e sugestões no GitHub. Antes de abrir um novo relato, veja se alguém já não falou sobre isso.",
+   "",
+   "/e/Ao relatar um bug, inclua:/e/",
+   "• O que aconteceu e o que você esperava que acontecesse",
+   "• Passos para reproduzir, se você conseguir",
+   "• O relatório de erro ou o latest.log (na pasta logs), se o jogo travou",
+   "",
+   "/e/Relate aqui:/e/",
+   "https://github.com/Landscapes-Reimagined/Issues-and-Suggestions",
+   "",
+   "/a/Resgate as recompensas para ganhar um livro com um link clicável. Abra o livro e clique no link./a/",
+   "/7/O Minecraft vai perguntar se você quer abrir o link ou copiá-lo para a área de transferência./7/",
+   "",
+   "/7/Clique na marca de confirmação para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Principal": {
+    "position": [
+     40,
+     20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:writable_book",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Problemas e Sugestões"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

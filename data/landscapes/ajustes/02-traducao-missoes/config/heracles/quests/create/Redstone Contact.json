@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Elevator Pulley"
+ ],
+ "tasks": {
+  "red c": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:redstone_contact"
+  }
+ },
+ "rewards": {
+  "redstone_contact": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:redstone_contact",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Marque cada andar"
+  },
+  "description": [
+   "Os /e/Contatos de Redstone/e/ marcam onde o elevador para. Um vai na cabine e um em cada andar.",
+   "",
+   "A recompensa dá um reserva."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     80,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:redstone_contact",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Contato de Redstone"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

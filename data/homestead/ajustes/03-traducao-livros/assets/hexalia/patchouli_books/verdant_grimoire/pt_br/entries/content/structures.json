@@ -1,0 +1,33 @@
+{
+ "name": "Estruturas",
+ "icon": "minecraft:map",
+ "category": "hexalia:content",
+ "sortnum": 12,
+ "pages": [
+  {
+   "type": "image",
+   "images": [
+    "hexalia:textures/gui/patchouli/herbalist_hut.png"
+   ],
+   "title": "Cabana do Herbalista",
+   "text": "Uma oficina isolada encontrada nos biomas de $(bold)Pântano$() e $(bold)Mangue$(). Uma fonte inicial de ervas, plantações e materiais de cultivo para aspirantes a bruxa."
+  },
+  {
+   "type": "spotlight",
+   "item": "minecraft:map",
+   "title": "Onde Encontrar",
+   "anchor": "herbalist_hut",
+   "text": "Procure nos Pântanos uma cabana pequena e gasta, meio escondida pela vegetação. O solo infundido ao redor ajuda no crescimento de ervas e plantações."
+  },
+  {
+   "type": "text",
+   "title": "Conteúdo",
+   "text": "A cabana tem uma variedade de flora mágica e recursos iniciais, incluindo ervas e plantações prontas para colher."
+  },
+  {
+   "type": "text",
+   "title": "Sobre Descobertas",
+   "text": "As Cabanas do Herbalista são uma introdução natural aos sistemas de Hexalia, com materiais suficientes para começar a experimentar rituais, bebidas e cultivo."
+  }
+ ]
+}

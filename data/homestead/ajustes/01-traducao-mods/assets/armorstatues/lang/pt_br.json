@@ -1,0 +1,23 @@
+{
+ "armorstatues.screen.vanillaTweaks.lock": "Cadeado",
+ "armorstatues.dataSync.failure": "Não foi possível modificar os dados do suporte de armadura: %s",
+ "armorstatues.dataSync.failure.noArmorStand": "Nenhum Suporte de Armadura Válido",
+ "armorstatues.dataSync.failure.noPermission": "Sem Permissão",
+ "armorstatues.dataSync.failure.notFinished": "A Fila Não Está Vazia",
+ "armorstatues.dataSync.failure.outOfRange": "Fora do Alcance",
+ "armorstatues.dataSync.finished": "Envio dos dados de suporte de armadura na fila concluído",
+ "armorstatues.screen.vanillaTweaks.checkTarget": "Verificar Suporte de Armadura Alvo",
+ "armorstatues.screen.vanillaTweaks.checkTarget.description": "Destaca o suporte de armadura mais próximo, a até três blocos do jogador, que será ajustado. Por causa do funcionamento dos pacotes de dados, não é necessariamente o suporte que abriu este menu.",
+ "armorstatues.screen.vanillaTweaks.lock.description": "Travar um suporte de armadura impede que ele seja alterado por este menu e desativa a interação com os espaços de equipamento.",
+ "armorstatues.screen.vanillaTweaks.swapMainhandAndHead": "Trocar Mão Principal e Capacete",
+ "armorstatues.screen.vanillaTweaks.swapMainhandAndHead.description": "Troca os itens entre os espaços da mão principal e do capacete.",
+ "armorstatues.screen.vanillaTweaks.swapMainhandAndOffhand": "Trocar Mão Principal e Secundária",
+ "armorstatues.screen.vanillaTweaks.swapMainhandAndOffhand.description": "Troca os itens entre os espaços da mão principal e da mão secundária.",
+ "armorstatues.screen.vanillaTweaks.toolRack": "Alinhar Ferramenta como Porta-Ferramentas",
+ "armorstatues.screen.vanillaTweaks.toolRack.description": "Alinha um suporte de armadura com um gancho de armadilha na parede acima dele, para que a ferramenta segurada pareça pendurada. Também trava o suporte e desativa todos os espaços, menos a mão principal.",
+ "armorstatues.screen.vanillaTweaks.triggerSent": "Enviado!",
+ "armorstatues.screen.vanillaTweaks.unlock": "Destravar",
+ "armorstatues.screen.vanillaTweaks.unlock.description": "Destravar um suporte de armadura reverte os ajustes feitos por um travamento anterior.",
+ "puzzlesapi.screen.type.alignments": "Alinhamentos",
+ "puzzlesapi.screen.type.vanillaTweaks": "Vanilla Tweaks"
+}

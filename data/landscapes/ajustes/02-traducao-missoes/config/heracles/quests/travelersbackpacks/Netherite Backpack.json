@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Diamond Backpack"
+ ],
+ "tasks": {
+  "upgrade": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:netherite_tier_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "travelersbackpack:netherite_tier_upgrade",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "leather": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:leather",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Armazenamento 9x7"
+  },
+  "description": [
+   "O nível /e/Netherita/e/ tem /e/armazenamento 9x7/e/ e tanques de fluido com /e/6 baldes/e/ cada.",
+   "",
+   "Aplique numa Mesa de Ferraria com sua mochila e um pedaço de couro."
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     -240,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:netherite_tier_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Aprimoramento de Mochila de Netherita"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

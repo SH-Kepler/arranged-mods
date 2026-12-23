@@ -1,0 +1,92 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "c": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "andesite_alloy": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:andesite_alloy",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Expandindo o Create"
+  },
+  "description": [
+   "Este pack inclui vários /6/addons do Create/6/. Cada bloco deste capítulo trata de um deles, e você pode começar qualquer um quando quiser:",
+   "",
+   "• /e/Crafts & Additions/e/: eletricidade e FE",
+   "• /e/New Age/e/: geradores, energizadores, calor e energia nuclear",
+   "• /e/Create Connected/e/: caixas de transmissão, embreagens, armazenamento, imitadores e catalisadores de ventilador",
+   "• /e/Ore Excavation/e/: veios de minério infinitos",
+   "• /e/Diesel Generators/e/: motores, refino de petróleo e indústria",
+   "• /e/Enchantment Industry/e/: experiência líquida, encantamento automatizado e bigornas",
+   "• /e/Slice & Dice/e/: automação do Farmer's Delight",
+   "• /e/Goggles/e/: capacetes com óculos e mochilas-tanque",
+   "• /e/Power Loader/e/: carregadores de chunks",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -300,
+     -520
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:cogwheel",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+  "title": {
+   "text": "Complementos do Create"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

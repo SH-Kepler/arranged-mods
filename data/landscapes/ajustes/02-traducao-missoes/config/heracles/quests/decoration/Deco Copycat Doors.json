@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "Deco Copycats"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "copycats:copycat_door",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "iron_ingot": {
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Entradas escondidas"
+  },
+  "description": [
+   "/e/Portas/e/ imitadoras (incluindo /e/portas deslizantes e dobráveis/e/ animadas) e /e/alçapões/e/ se disfarçam de qualquer bloco, o que rende entradas secretas perfeitas.",
+   "",
+   "/7/Fabrique um Imitador de Porta para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -20,
+     160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "copycats:copycat_door",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Portas e Alçapões"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

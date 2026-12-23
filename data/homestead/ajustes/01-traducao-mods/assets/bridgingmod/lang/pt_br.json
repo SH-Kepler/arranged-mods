@@ -1,0 +1,10 @@
+{
+ "key.categories.bridgingmod": "Bridging Mod",
+ "key.bridgingmod.toggle_bridging": "Ativar/Desativar Construção de Ponte",
+ "notif.bridgingmod.toggle_bridging": "Construção de Pontes Alternada",
+ "notif.bridgingmod.action.disabled": "DESLIGADO",
+ "enum.bridgingmod.placement_axis.horizontal": "Apenas Horizontal",
+ "enum.bridgingmod.placement_axis.vertical": "Apenas Vertical",
+ "enum.bridgingmod.placement_axis.both": "Qualquer",
+ "enum.bridgingmod.placement_axis.fallback": "Igual ao Normal"
+}

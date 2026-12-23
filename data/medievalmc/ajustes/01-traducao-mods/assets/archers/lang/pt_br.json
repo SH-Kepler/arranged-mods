@@ -1,0 +1,13 @@
+{
+ "item.archers.small_quiver": "Aljava",
+ "effect.archers.hunters_mark_stash": "Tiro Poderoso",
+ "item.archers.medium_quiver": "Aljava de Caça",
+ "item.archers.large_quiver": "Aljava de Batalha",
+ "item.archers.quiver.hint": "Fornece flechas para o arco quando equipada.",
+ "item.archers.aether_spear": "Lança Sagrada",
+ "item.archers.aether_longbow": "Arco de Prata da Acrópole",
+ "item.archers.aether_rapid_crossbow": "Besta Celeste",
+ "item.archers.aether_heavy_crossbow": "Balista Valquíria",
+ "item.archers.archer.spell_scroll": "Pergaminho de Arquearia",
+ "effect.archers.hunters_mark_stash.description": "O próximo disparo aplica a Marca do Caçador"
+}

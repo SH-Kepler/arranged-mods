@@ -1,0 +1,21 @@
+{
+ "name": "Corruíra",
+ "icon": "wildlife:wren",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "A \"rainha das aves\": apesar da aparência pequena e discreta, tem um canto alto e muitas vezes complexo. $(br2)Algumas espécies procuram comida em frestas escuras."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/wren.png"
+   ],
+   "title": "Corruíra",
+   "text": "$(br)Uma corruíra.",
+   "border": true
+  }
+ ]
+}

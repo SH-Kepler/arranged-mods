@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Nether portal resources"
+ ],
+ "tasks": {
+  "Enter the Nether overworld": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "from": "minecraft:overworld",
+   "to": "minecraft:the_nether",
+   "title": "",
+   "type": "heracles:changed_dimension"
+  }
+ },
+ "rewards": {
+  "golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Um mundo de fogo"
+  },
+  "description": [
+   "Atravesse seu portal para o /6/Nether/6/.",
+   "",
+   "Cuidado com os lagos de lava, os Ghasts e os Piglins. O capítulo /6/O Nether/6/ vai guiar você daqui em diante."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     160,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:flint_and_steel",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Entre no Nether"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

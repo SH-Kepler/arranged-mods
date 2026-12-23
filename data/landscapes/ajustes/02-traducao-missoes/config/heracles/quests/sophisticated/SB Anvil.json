@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "SB Upgrade Base"
+ ],
+ "tasks": {
+  "anvil_upgrade": {
+   "type": "heracles:item",
+   "item": "sophisticatedbackpacks:anvil_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "experience_bottle": {
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Conserte em qualquer lugar"
+  },
+  "description": [
+   "Adiciona uma /e/bigorna/e/ portátil para consertar, renomear e combinar encantamentos.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     -40,
+     60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedbackpacks:anvil_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Módulo de bigorna"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

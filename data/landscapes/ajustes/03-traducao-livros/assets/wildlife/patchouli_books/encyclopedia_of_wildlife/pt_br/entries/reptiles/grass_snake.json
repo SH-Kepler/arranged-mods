@@ -1,0 +1,21 @@
+{
+ "name": "Cobra-verde",
+ "icon": "wildlife:grass_snake",
+ "category": "wildlife:reptiles",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma cobra verde-vivo que vive em prados e bosques, muitas vezes perto da água.$(br2)É bastante arborícola e costuma ser vista subindo em plantas baixas.$(br2)Geralmente dócil, essa pequena cobra caça insetos e vários artrópodes terrestres."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/grass_snake.png"
+   ],
+   "title": "Cobra-verde",
+   "text": "$(br)Uma cobra-verde comum.",
+   "border": true
+  }
+ ]
+}

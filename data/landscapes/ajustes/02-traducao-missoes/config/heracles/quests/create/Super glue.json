@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Mechanical Bearing"
+ ],
+ "tasks": {
+  "glue": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:super_glue"
+  }
+ },
+ "rewards": {
+  "slime_ball": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:slime_ball",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mantenha suas engenhocas unidas"
+  },
+  "description": [
+   "A /e/Super Cola/e/ marca quais blocos se movem juntos como uma única engenhoca.",
+   "",
+   "Clique em dois cantos para colar tudo o que estiver entre eles."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -120,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:super_glue",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Super Cola"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

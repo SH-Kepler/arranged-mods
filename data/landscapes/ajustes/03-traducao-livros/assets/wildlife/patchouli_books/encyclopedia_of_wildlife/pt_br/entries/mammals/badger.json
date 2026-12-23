@@ -1,0 +1,21 @@
+{
+ "name": "Texugo",
+ "icon": "wildlife:textures/gui/entries/badger.png",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Os texugos são onívoros de pernas curtas que se abrigam debaixo da terra, em tocas que podem ser bem extensas. $(br2)A espécie prefere áreas como pradarias, com solo arenoso e argiloso onde é fácil cavar."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/badger.png"
+   ],
+   "title": "Texugo",
+   "text": "$(br)Um texugo.",
+   "border": true
+  }
+ ]
+}

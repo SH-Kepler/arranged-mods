@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "Create Connected"
+ ],
+ "tasks": {
+  "parallel_gearbox": {
+   "type": "heracles:item",
+   "item": "create_connected:parallel_gearbox",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "gearbox": {
+   "item": {
+    "id": "create:gearbox",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Todos os lados, mesma direção"
+  },
+  "description": [
+   "Diferente de uma caixa de transmissão comum, todos os lados de uma /e/Caixa de Transmissão Paralela/e/ giram na /e/mesma direção/e/.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:parallel_gearbox",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Caixa de Transmissão Paralela"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

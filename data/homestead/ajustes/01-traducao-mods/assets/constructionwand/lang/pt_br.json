@@ -1,0 +1,14 @@
+{
+ "gui.constructionwand.save": "Salvar Alterações",
+ "gui.constructionwand.discard": "Descartar Alterações",
+ "gui.constructionwand.settings_button": "Config. do mod",
+ "key.category.constructionwand": "Construction Wand",
+ "key.constructionwand.opt_key": "Tecla de opção da varinha",
+ "key.constructionwand.menu_key": "Abrir menu da varinha",
+ "gui.constructionwand.settings": "Configurações de Cliente da Construction Wand",
+ "gui.constructionwand.settings_text": "Não se esqueça de conferir seus atalhos de teclado!",
+ "gui.constructionwand.require_opt_key_actions": "Exigir segurar a tecla opcional para ações da varinha",
+ "gui.constructionwand.require_opt_key_menu": "Exigir segurar a tecla opcional para o menu da varinha",
+ "gui.constructionwand.require_opt_key_menu.tooltip": "O atalho do menu funcionará independentemente desta opção!",
+ "gui.constructionwand.require_opt_key_actions.tooltip": "As ações em questão são a troca rápida de núcleos e a trava de rotação."
+}

@@ -1,0 +1,106 @@
+{
+ "dependencies": [
+  "Netherite Iron Template",
+  "Netherite tool"
+ ],
+ "tasks": {
+  "pick": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_iron_pickaxe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_iron_pickaxe",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_iron_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "advancednetherite:netherite_iron_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Aprimore uma picareta para completar"
+  },
+  "description": [
+   "Aprimore uma picareta do nível anterior numa Mesa de Ferraria. Todas as ferramentas de Netherita-Ferro funcionam do mesmo jeito.",
+   "",
+   "/6/Drops extras/6/",
+   "• Picareta: 20% de chance de 1-2 ferros brutos extras no minério de ferro",
+   "• Espada: 50% de chance de 0-2 membranas de phantom dos Phantoms",
+   "",
+   "/6/Atributos/6//7/ (em comparação com a Netherita comum)/7/",
+   "• Durabilidade: /e/2281/e/ contra 2031",
+   "• Velocidade de mineração: /e/12/e/ contra 9",
+   "• Encantabilidade: /e/igual à Netherita/e/",
+   "• Dano de ataque: Espada 8, Machado 10, Picareta 6, Pá 6.5, Enxada 1",
+   "• Velocidade de ataque: Espada 1.6, Picareta 1.2, Machado 1, Pá 1, Enxada 4"
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     80,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "advancednetherite:netherite_iron_pickaxe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ferramentas de Netherita-Ferro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

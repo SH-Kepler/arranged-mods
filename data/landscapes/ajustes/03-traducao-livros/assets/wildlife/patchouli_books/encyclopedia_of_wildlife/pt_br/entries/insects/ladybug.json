@@ -1,0 +1,21 @@
+{
+ "name": "Joaninha",
+ "icon": "wildlife:ladybug",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Muitas espécies de joaninha caçam insetos que são pragas, por isso são consideradas benéficas.$(br2)Várias culturas acham que joaninhas dão sorte e têm nomes locais que refletem isso.$(br2)Como não são percevejos de verdade, muitos entomologistas preferem chamá-las de besouros-joaninha."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/ladybug.png"
+   ],
+   "title": "Joaninha",
+   "text": "$(br)Uma joaninha.",
+   "border": true
+  }
+ ]
+}

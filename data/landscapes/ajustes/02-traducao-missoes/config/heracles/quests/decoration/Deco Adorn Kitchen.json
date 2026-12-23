@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "Deco Adorn"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "adorn:oak_kitchen_sink",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "bucket": {
+   "item": {
+    "id": "minecraft:bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Balcões, armários e pias"
+  },
+  "description": [
+   "Monte uma cozinha de verdade com /e/balcões/e/, /e/armários/e/ (com armazenamento) e /e/pias/e/, das quais você pode encher um balde.",
+   "",
+   "/7/Fabrique uma Pia de Cozinha de Carvalho para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -20,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "adorn:oak_kitchen_sink",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Cozinha"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

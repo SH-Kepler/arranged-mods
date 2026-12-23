@@ -1,0 +1,21 @@
+{
+ "name": "Libélula",
+ "icon": "wildlife:dragonfly",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um inseto voador ágil. Muitas libélulas têm cores iridescentes ou metálicas brilhantes, produzidas por coloração estrutural, que as destacam durante o voo.$(br2)Cada olho composto de uma libélula adulta tem quase 24.000 omatídeos."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/dragonfly.png"
+   ],
+   "title": "Libélula",
+   "text": "$(br)Uma libélula.",
+   "border": true
+  }
+ ]
+}

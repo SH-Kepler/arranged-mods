@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "CC Empty Fan Catalyst"
+ ],
+ "tasks": {
+  "red_fan_dyeing_catalyst": {
+   "type": "heracles:item",
+   "item": "create_connected:red_fan_dyeing_catalyst",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "white_dye": {
+   "item": {
+    "id": "minecraft:white_dye",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 300,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Dragons Plus: fluidos de tinta"
+  },
+  "description": [
+   "O /6/Create: Dragons Plus/6/ adiciona /e/fluidos de tinta/e/ e o /e/Tingimento em Massa/e/.",
+   "",
+   "Coloque um fluido de tinta em um catalisador de tingimento e seu ventilador vai recolorir itens em massa: lã, vidro, concreto e mais.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -260,
+     480
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:red_fan_dyeing_catalyst",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Tingimento em Massa"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

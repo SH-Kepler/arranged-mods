@@ -1,0 +1,7 @@
+{
+ "emi.effect_location.hidden": "Oculto",
+ "emi.button_visibility.auto": "Automático",
+ "emi.button_visibility.shown": "Visível",
+ "emi.button_visibility.hidden": "Oculto",
+ "emi.dev.synthetic_nag_explanation": "O ID da receita não foi encontrado no gerenciador de receitas, mas não é sintético\n§7%s§r\nSe uma receita não corresponde a uma receita JSON orientada a dados, ela deve usar um ID sintético"
+}

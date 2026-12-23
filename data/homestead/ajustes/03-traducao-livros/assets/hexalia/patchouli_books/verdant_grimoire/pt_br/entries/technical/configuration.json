@@ -1,0 +1,42 @@
+{
+ "name": "Configuração",
+ "icon": "minecraft:redstone",
+ "category": "hexalia:technical",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Configuração",
+   "text": "Hexalia tem opções configuráveis para o equilíbrio do jogo, o comportamento dos blocos, as plantas encantadas e os efeitos visuais."
+  },
+  {
+   "type": "text",
+   "title": "Blocos Funcionais",
+   "anchor": "blocks",
+   "text": "Vários blocos podem ter alcance, duração e comportamento ajustados.$(br2)$(li)Incensário: raio e duração do efeito$(li)Caldeirão Pequeno: tempo de preparo e de cozimento excessivo$(li)Apanhador de Sonhos: raio de detecção e duração da queimadura$(li)Cacho de Ovos: tempo de eclosão"
+  },
+  {
+   "type": "text",
+   "title": "Ferramentas e Efeitos",
+   "anchor": "tools",
+   "text": "O comportamento dos itens e os efeitos de combate podem ser ajustados para o equilíbrio e o estilo de jogo.$(br2)$(li)Mutação: soltar item ou substituir bloco$(li)Mandrágora: raio do grito e duração do atordoamento$(li)Sacos Arremessáveis: duração do efeito$(li)Efeitos de Combate: raio do sifão e dano de sangramento$(li)Cacofey: raio de colheita"
+  },
+  {
+   "type": "text",
+   "title": "Plantas Encantadas",
+   "anchor": "plants",
+   "text": "Todas as plantas encantadas têm duração, raio ou intervalos configuráveis.$(br2)$(li)Nautilite, Windsong, Grimshade: duração e raio$(li)Astrylis: duração e intervalo de crescimento$(li)Morphora: raio de mutação$(li)Lourdes: duração e raio do efeito"
+  },
+  {
+   "type": "text",
+   "title": "Opções do Cliente",
+   "anchor": "client",
+   "text": "Os efeitos visuais podem ser ligados ou desligados separadamente no cliente.$(br2)$(li)Partículas da Samambaia Fantasma$(li)Partículas da Flor Celestial$(li)Partículas do Cogumelo dos Sonhos"
+  },
+  {
+   "type": "text",
+   "title": "Observações",
+   "text": "A maioria das opções vale no lado do servidor. Faça backup do seu mundo antes de grandes mudanças."
+  }
+ ]
+}

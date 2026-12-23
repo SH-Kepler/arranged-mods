@@ -1,0 +1,14 @@
+{
+ "rpo.cobblemonInterface.hudColor.minecraft": "Minecraft",
+ "rpo.cobblemonInterface.hudColor.pokemon": "Pokémon",
+ "rpo.cobblemonInterfaceModded": "Cobblemon Interface Modded",
+ "rpo.cobblemonInterface": "Cobblemon Interface",
+ "rpo.cobblemonInterface.boostClickSound": "Reforçar Som de Clique",
+ "rpo.cobblemonInterface.boostClickSound.tooltip": "Aumenta o volume do som de clique da interface",
+ "rpo.cobblemonInterface.hudColor": "Cor dos Ícones do HUD",
+ "rpo.cobblemonInterface.hudColor.minecraft.tooltip": "Esquema de cores do jogo original",
+ "rpo.cobblemonInterface.hudColor.pokemon.tooltip": "Barra de vida e exp dos Pokémon do Cobblemon",
+ "rpo.cobblemonInterface.hudColor.tooltip": "Qual esquema de cores usar nas barras de Coração, Fome e Experiência",
+ "rpo.cobblemonInterface.panorama": "Panorama",
+ "rpo.cobblemonInterface.panorama.tooltip": "Define se usa um panorama personalizado com tema Cobblemon"
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Pássaro-algodão",
+ "icon": "wildlife:cottonbird",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma ave branca, minúscula e redondinha, encontrada em montanhas e terrenos nevados. $(br2)No inverno, podem formar pequenos bandos e dormir amontoadas para conservar o calor."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/cottonbird.png"
+   ],
+   "title": "Pássaro-algodão",
+   "text": "$(br)Um pássaro-algodão da neve.",
+   "border": true
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+{
+ "block.kyanite_portals.custom_portal": "Portal",
+ "kyanite_portals.discord": "Discord",
+ "kyanite_portals.spectator.cannot_teleport": "Não é possível teleportar. O outro lado ainda não foi gerado."
+}

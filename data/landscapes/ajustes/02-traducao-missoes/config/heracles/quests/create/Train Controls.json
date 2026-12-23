@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Train Casing"
+ ],
+ "tasks": {
+  "train controls": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:controls"
+  }
+ },
+ "rewards": {
+  "red_conductor_cap": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "railways:red_conductor_cap",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O lugar do maquinista"
+  },
+  "description": [
+   "Todo trem precisa de /e/Controles de Trem/e/. Sente-se atrás deles para dirigir manualmente, ou use-os como o posto do condutor."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     240,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:controls",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Controles de Trem"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

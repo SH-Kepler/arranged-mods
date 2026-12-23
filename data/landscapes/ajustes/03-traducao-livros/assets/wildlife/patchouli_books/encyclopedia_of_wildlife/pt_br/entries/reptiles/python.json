@@ -1,0 +1,21 @@
+{
+ "name": "Píton",
+ "icon": "wildlife:python",
+ "category": "wildlife:reptiles",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As pítons estão entre as cobras mais longas e pesadas que existem.$(br2)São excelentes nadadoras e já foram vistas em alto-mar."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/python.png"
+   ],
+   "title": "Píton",
+   "text": "$(br)Uma píton.",
+   "border": true
+  }
+ ]
+}

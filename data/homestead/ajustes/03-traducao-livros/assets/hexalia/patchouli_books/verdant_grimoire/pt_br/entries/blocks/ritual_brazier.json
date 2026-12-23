@@ -1,0 +1,19 @@
+{
+ "name": "Braseiro Ritualístico",
+ "icon": "hexalia:ritual_brazier",
+ "category": "hexalia:core_mechanics",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "hexalia:ritual_brazier",
+   "title": "Braseiro Ritualístico",
+   "text": "Braseiros Ritualísticos guardam as oferendas dos $(l:hexalia:core_mechanics/natures_ritual)Rituais da Natureza e da Invocação$(/l), e dos $(l:hexalia:core_mechanics/celestial_infusion)Rituais Celestiais$(/l). Agache e use um $(l:hexalia:content/tools#athame)Athame$(/l) em tábuas para fazer um."
+  },
+  {
+   "type": "text",
+   "title": "Preparação",
+   "text": "Coloque uma oferenda em cada Braseiro participante, mesmo para ingredientes repetidos, e depois adicione Sal ou outro sal compatível. A oferenda e o sal são consumidos no ritual; o Braseiro não. Veja a $(l:hexalia:core_mechanics/natures_ritual#structure)montagem comum dos rituais$(/l)."
+  }
+ ]
+}

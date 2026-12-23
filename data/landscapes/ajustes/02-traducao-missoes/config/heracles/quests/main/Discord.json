@@ -1,0 +1,118 @@
+{
+ "dependencies": [
+  "Introduction"
+ ],
+ "tasks": {
+  "read": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "cake": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:cake",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "link_book": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:item",
+   "item": {
+    "id": "minecraft:written_book",
+    "count": 1,
+    "nbt": {
+     "title": "Convite do Discord",
+     "author": "Landscapes Reimagined",
+     "generation": 0,
+     "pages": [
+      "[\"\",{\"text\":\"Landscapes\\nReimagined\\n\\n\",\"bold\":true,\"color\":\"gold\"},{\"text\":\"Join our Discord!\\n\\n\",\"bold\":true,\"color\":\"black\"},{\"text\":\"Get help, share your builds and hear about updates first.\\n\\n\",\"color\":\"black\"},{\"text\":\"> Click here <\",\"color\":\"blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/quenZthXgy\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":\"https://discord.gg/quenZthXgy\"}},{\"text\":\"\\n\\nhttps://discord.gg/quenZthXgy\",\"color\":\"dark_gray\"}]"
+     ]
+    }
+   }
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Converse com a comunidade"
+  },
+  "description": [
+   "/6/Entre no Discord do Landscapes Reimagined!/6/",
+   "",
+   "• Peça ajuda quando travar",
+   "• Compartilhe capturas das suas construções e fábricas",
+   "• Saiba das atualizações e dos novos packs primeiro",
+   "• Exiba seu troféu quando terminar o pack",
+   "",
+   "/e/Entre aqui:/e/",
+   "https://discord.gg/quenZthXgy",
+   "",
+   "/a/Resgate as recompensas para ganhar um livro com um link clicável. Abra o livro e clique no link./a/",
+   "/7/O Minecraft vai perguntar se você quer abrir o link ou copiá-lo para a área de transferência./7/",
+   "",
+   "/7/Clique na marca de confirmação para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Principal": {
+    "position": [
+     40,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:bell",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Entre no nosso Discord"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

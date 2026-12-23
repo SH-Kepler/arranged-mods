@@ -1,0 +1,21 @@
+{
+ "name": "Tubarão-martelo",
+ "icon": "wildlife:textures/gui/entries/hammerhead_shark.png",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Conhecidos pela cabeça característica, esses tubarões são encontrados em águas mais quentes ao longo do litoral.$(br2)Acredita-se que o cefalofólio ajude na percepção sensorial, nas manobras e na caça.$(br2)Ao contrário de outros tubarões, alguns tubarões-martelo formam cardumes durante o dia."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/hammerhead_shark.png"
+   ],
+   "title": "Tubarão-martelo",
+   "text": "$(br)Um tubarão-martelo.",
+   "border": true
+  }
+ ]
+}

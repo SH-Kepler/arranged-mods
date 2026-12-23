@@ -1,0 +1,7 @@
+{
+ "block.voidz.item_group": "VoidZ",
+ "block.voidz.void_portal": "Portal do Vazio",
+ "block.voidz.void_stone": "Pedra do Vazio",
+ "block.voidz.infested_void_stone": "Pedra do Vazio Infestada",
+ "death.attack.infested": "%1$s foi absorvido pelo vazio"
+}

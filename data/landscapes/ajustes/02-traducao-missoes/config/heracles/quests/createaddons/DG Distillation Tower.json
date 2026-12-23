@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "DG Pumpjack"
+ ],
+ "tasks": {
+  "distillation_controller": {
+   "type": "heracles:item",
+   "item": "createdieselgenerators:distillation_controller",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "fluid_tank": {
+   "item": {
+    "id": "create:fluid_tank",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 500,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Refine petróleo bruto"
+  },
+  "description": [
+   "Aqueça o petróleo bruto em uma /e/Torre de Destilação/e/ para separá-lo em produtos refinados como /e/diesel/e/ e /e/gasolina/e/.",
+   "",
+   "Desde a versão 1.3.5, uma torre precisa de apenas uma fonte de calor.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     180,
+     -320
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createdieselgenerators:distillation_controller",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Torre de Destilação"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

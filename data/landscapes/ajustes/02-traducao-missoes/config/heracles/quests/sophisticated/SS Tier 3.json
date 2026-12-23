@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "SS Tier 2"
+ ],
+ "tasks": {
+  "gold_to_diamond_tier_upgrade": {
+   "type": "heracles:item",
+   "item": "sophisticatedstorage:gold_to_diamond_tier_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "diamond": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 6
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Aprimore no lugar"
+  },
+  "description": [
+   "Clique com o botão direito com isto num bloco de armazenamento de ouro já colocado para aprimorá-lo para /e/Diamante/e/. O conteúdo continua dentro.",
+   "",
+   "Cada nível adiciona mais espaços e mais espaços de módulo."
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     240,
+     -140
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedstorage:gold_to_diamond_tier_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Atualização de Nível Ouro para Diamante"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

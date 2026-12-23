@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Extended Drawers Book"
+ ],
+ "tasks": {
+  "Upgrade frame": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "extended_drawers:upgrade_frame"
+  }
+ },
+ "rewards": {
+  "chest": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:chest",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "upgrade_frame": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "extended_drawers:upgrade_frame",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "A base de toda melhoria"
+  },
+  "description": [
+   "A /e/Moldura de Melhoria/e/ é o ponto de partida de toda melhoria de armazenamento de gaveteiro."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -180,
+     -140
+    ]
+   }
+  },
+  "icon": {
+   "item": "extended_drawers:upgrade_frame",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Moldura de Melhoria"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

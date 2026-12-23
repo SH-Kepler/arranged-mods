@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Calorite"
+ ],
+ "tasks": {
+  "tier 4": {
+   "type": "heracles:item",
+   "item": "ad_astra:tier_4_rocket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "ad_astra:tier_4_rocket",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "fuel_bucket": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "ad_astra:fuel_bucket",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 1500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Destino: outra estrela"
+  },
+  "description": [
+   "O /e/Foguete de Nível 4/e/ é o último foguete. Ele consegue sair do sistema solar e chegar a /6/Glacio/6/."
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     240,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:tier_4_rocket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Foguete de Nível 4"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

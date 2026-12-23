@@ -1,0 +1,4 @@
+{
+ "moogs_structures.cloth_required.title": "Moog's Structure Lib",
+ "moogs_structures.cloth_required.message": "A tela de configuração do Moog's Structure Lib requer o Cloth Config API. Instale-o para configurar dentro do jogo."
+}

@@ -1,0 +1,104 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "backpack": {
+   "type": "heracles:item",
+   "item": "sophisticatedbackpacks:backpack",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "leather": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:leather",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "string": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:string",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Armazenamento que cresce com você"
+  },
+  "description": [
+   "Boas-vindas ao /6/Sophisticated Backpacks/6/!",
+   "",
+   "As mochilas podem ser /e/aprimoradas por níveis/e/ para ganhar espaço e receber /e/módulos/e/ que coletam itens, fundem, fabricam, alimentam você e muito mais.",
+   "",
+   "Fabrique uma /e/Mochila de Couro/e/ para começar. Use-a nas costas ou coloque no chão.",
+   "",
+   "/7/Dica: defina uma tecla para abrir sua mochila no menu de controles./7/"
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     -280,
+     -180
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedbackpacks:backpack",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Sophisticated Backpacks"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

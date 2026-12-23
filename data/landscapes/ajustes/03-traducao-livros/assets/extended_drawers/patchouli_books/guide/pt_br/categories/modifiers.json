@@ -1,0 +1,5 @@
+{
+ "name": "Modificadores",
+ "description": "Modificadores são itens que podem ser adicionados aos gaveteiros para mudar o comportamento deles. Alguns funcionam como interruptores e podem ser usados em vários gaveteiros, enquanto outros precisam ser instalados direto no espaço.",
+ "icon": "extended_drawers:t2_upgrade"
+}

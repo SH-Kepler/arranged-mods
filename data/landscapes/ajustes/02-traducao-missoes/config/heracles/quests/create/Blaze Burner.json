@@ -1,0 +1,84 @@
+{
+ "dependencies": [
+  "Mixer and Basin"
+ ],
+ "tasks": {
+  "blaze b": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:blaze_burner"
+  },
+  "empt blaze b": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:empty_blaze_burner"
+  }
+ },
+ "rewards": {
+  "empty_blaze_burner": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:empty_blaze_burner",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Calor para suas bacias"
+  },
+  "description": [
+   "Use um /e/Queimador de Blaze Vazio/e/ em um Blaze para capturá-lo e depois coloque-o embaixo de uma bacia.",
+   "",
+   "Dê combustível a ele para /e/aquecer/e/ a batedeira. Dê um /e/Bolo de Blaze/e/ para /c/superaquecê-la/c/.",
+   "",
+   "A recompensa dá um queimador vazio reserva."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -80,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:empty_blaze_burner",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Queimador de Blaze"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

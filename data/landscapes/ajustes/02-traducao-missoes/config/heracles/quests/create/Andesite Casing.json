@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Andesite Alloy"
+ ],
+ "tasks": {
+  "a cas": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:andesite_casing"
+  }
+ },
+ "rewards": {
+  "andesite_casing": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:andesite_casing",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "A estrutura de toda máquina inicial"
+  },
+  "description": [
+   "O /e/Revestimento de Andesito/e/ é usado em quase todas as máquinas iniciais: prensas, batedeiras, ventiladores, brocas e mais.",
+   "",
+   "Use liga de andesito em um /e/tronco descascado/e/ ou madeira descascada para fazê-lo."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -200,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:andesite_casing",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Revestimento de Andesito"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

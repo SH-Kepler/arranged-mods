@@ -1,0 +1,66 @@
+{
+ "dependencies": [
+  "Deco Chisel"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "rechiseled:chisel",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "stone": {
+   "item": {
+    "id": "minecraft:stone",
+    "count": 64
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Esculpa seus blocos"
+  },
+  "description": [
+   "Fabrique um /e/Cinzel/e/ e use-o para abrir a tela de cinzelagem.",
+   "",
+   "Coloque blocos no espaço de entrada, escolha a variante que quiser e pegue quantos precisar.",
+   "",
+   "/7/Fabrique um Cinzel para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -100,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "rechiseled:chisel",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "O Cinzel"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

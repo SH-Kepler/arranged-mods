@@ -1,0 +1,71 @@
+{
+ "name": "Recursos Naturais",
+ "icon": "hexalia:tree_resin",
+ "category": "hexalia:resources",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Nós Elementais",
+   "text": "Os Nós Elementais representam os quatro elementos clássicos — Água, Ar, Fogo e Terra. Eles são criados pelo $(l:hexalia:core_mechanics/natures_ritual)Ritual da Natureza$(/l) e são componentes fundamentais em muitos sistemas de Hexalia."
+  },
+  {
+   "type": "text",
+   "title": "Sobre a Criação",
+   "anchor": "creation",
+   "text": "Cada nó é formado pela transmutação de um Fragmento de Ametista junto a materiais naturais alinhados a um elemento. A combinação define o aspecto elemental resultante."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:water_node",
+   "title": "Nó de Água",
+   "anchor": "water",
+   "text": "Representa fluidez e vida. Nós de Água costumam ser usados em efeitos de restauração, fluxo e influência aquática."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:air_node",
+   "title": "Nó de Ar",
+   "anchor": "air",
+   "text": "Representa movimento e leveza. Nós de Ar são associados a velocidade, movimento e efeitos elevados."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:fire_node",
+   "title": "Nó de Fogo",
+   "anchor": "fire",
+   "text": "Representa calor e transformação. Nós de Fogo são ligados a energia, combustão e reações agressivas."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:earth_node",
+   "title": "Nó de Terra",
+   "anchor": "earth",
+   "text": "Representa estabilidade e crescimento. Nós de Terra são ligados a resiliência, firmeza e força natural."
+  },
+  {
+   "type": "text",
+   "title": "Resina de Árvore",
+   "anchor": "resin",
+   "text": "A Resina de Árvore é uma substância pegajosa colhida de certas árvores com um $(l:hexalia:content/tools#athame)Athame$(/l). A extração descasca o tronco."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:tree_resin",
+   "title": "Usos da Resina",
+   "text": "A resina é usada em bebidas, rituais e fabricação. Muitas vezes age como ligante ou estabilizador em processos mais complexos."
+  },
+  {
+   "type": "text",
+   "title": "Semente Ancestral",
+   "anchor": "ancient_seed",
+   "text": "A Semente Ancestral é uma relíquia rara com energia vital adormecida. Pode ser encontrada em estruturas da selva e tem grande potencial quando usada em rituais."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:ancient_seed",
+   "title": "Potencial",
+   "text": "Pelo $(l:hexalia:core_mechanics/natures_ritual)Ritual da Natureza$(/l), a Semente Ancestral pode ser transformada em resultados poderosos, um achado valioso para quem a descobre."
+  }
+ ]
+}

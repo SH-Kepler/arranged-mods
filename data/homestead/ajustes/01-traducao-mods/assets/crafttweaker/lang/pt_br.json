@@ -1,0 +1,7 @@
+{
+ "crafttweaker.reload.complete": "Recarregamento do CraftTweaker concluído!",
+ "crafttweaker.reload.start": "Iniciando recarregamento do CraftTweaker!",
+ "crafttweaker.script.load.start": "Iniciando o carregamento de scripts do carregador '%s'",
+ "crafttweaker.script.load.end.error": "Ocorreu um erro ao carregar os scripts: verifique o log",
+ "crafttweaker.script.load.end.noerror": "Carregamento concluído sem erros"
+}

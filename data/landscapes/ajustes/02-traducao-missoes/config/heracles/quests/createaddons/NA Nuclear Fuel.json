@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "NA Thorium"
+ ],
+ "tasks": {
+  "nuclear_fuel": {
+   "type": "heracles:item",
+   "item": "create_new_age:nuclear_fuel",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 500,
+   "type": "heracles:xp"
+  },
+  "precision_mechanism": {
+   "item": {
+    "id": "create:precision_mechanism",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Montagem em sequência rumo à energia"
+  },
+  "description": [
+   "Processe tório em /e/Tório Radioativo/e/ e depois use a montagem sequencial para transformá-lo em /e/Combustível Nuclear/e/. O combustível vai nas barras do reator.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -180,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:nuclear_fuel",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Combustível Nuclear"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

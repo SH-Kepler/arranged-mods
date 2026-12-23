@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Moon Base"
+ ],
+ "tasks": {
+  "dungeon": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "structures": "ad_astra:moon_dungeon",
+   "type": "heracles:structure"
+  }
+ },
+ "rewards": {
+  "golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 700,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Perigo e tesouro"
+  },
+  "description": [
+   "Tenha cuidado nas /e/Masmorras da Lua/e/. Os geradores delas criam /c/Lunarians Corrompidos/c/ que atiram gelo em você.",
+   "",
+   "O saque vale o risco."
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     -40,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:vent",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Masmorra da Lua"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

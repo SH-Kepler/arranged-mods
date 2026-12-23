@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Heart of the warden"
+ ],
+ "tasks": {
+  "echo": {
+   "type": "heracles:item",
+   "item": "minecraft:echo_shard",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:echo_shard",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "echo_shard": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:echo_shard",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Fragmentos das profundezas"
+  },
+  "description": [
+   "Os /e/Fragmentos de Eco/e/ são encontrados no saque das Cidades Ancestrais. Eles são necessários para fazer Fragmentos de Eco Reforçados para os equipamentos do defensor."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -120,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:echo_shard",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Fragmentos de Eco"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

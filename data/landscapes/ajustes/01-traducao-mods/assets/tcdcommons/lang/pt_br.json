@@ -1,0 +1,10 @@
+{
+ "tcdcommons.github.sponsors": "GitHub Sponsors",
+ "tcdcommons.github.sponsors.no_sponsors": "Ninguém está patrocinando este projeto no momento.",
+ "tcdcommons.special_thanks": "Agradecimentos especiais",
+ "tcdcommons.featured": "Destaques",
+ "tcdcommons.featured.no_one": "Não há ninguém nesta lista no momento.",
+ "tcdcommons.fetch_fail": "Falha ao obter informações.",
+ "tcdcommons.api.client.gui.panel.tpanelelement.mouse_scroll_tip": "Use a roda do mouse ou clique com o botão esquerdo e arraste para rolar esta seção...",
+ "tcdcommons.key.refresh_current_screen": "Atualizar tela atual"
+}

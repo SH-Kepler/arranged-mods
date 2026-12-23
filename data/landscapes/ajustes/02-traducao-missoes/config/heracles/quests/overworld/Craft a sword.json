@@ -1,0 +1,91 @@
+{
+ "dependencies": [
+  "Craft a crafting table"
+ ],
+ "tasks": {
+  "Craft a sword": {
+   "type": "heracles:item",
+   "item": "minecraft:wooden_sword",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "MANUAL",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "cooked_beef": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:cooked_beef",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 25,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Algo para revidar"
+  },
+  "description": [
+   "As noites são perigosas. Uma /e/Espada de Madeira/e/ não vence muitas lutas, mas é melhor que os punhos."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     -160,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:wooden_sword",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Espada de Madeira"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

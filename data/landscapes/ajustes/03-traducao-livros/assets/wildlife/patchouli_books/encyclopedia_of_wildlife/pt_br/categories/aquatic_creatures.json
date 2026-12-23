@@ -1,0 +1,6 @@
+{
+ "name": "Criaturas Aquáticas",
+ "description": "Estas criaturas vivem dentro ou perto da água. $(br2)Pequenas criaturas aquáticas podem ser pegas clicando nelas com o botão direito e a mão vazia.$(br2)Peixes e outras criaturas aquáticas de porte médio podem ser carregados em baldes.",
+ "icon": "wildlife:hermitcrab",
+ "sortnum": 3
+}

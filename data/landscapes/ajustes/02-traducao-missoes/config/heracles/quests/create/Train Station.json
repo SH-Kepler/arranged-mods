@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Train Casing"
+ ],
+ "tasks": {
+  "Train station": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:track_station"
+  }
+ },
+ "rewards": {
+  "track_station": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:track_station",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Monte seu trem"
+  },
+  "description": [
+   "Coloque uma /e/Estação de Trem/e/ ao lado dos trilhos, construa o trem sobre os trilhos ao lado dela e monte-o na estação.",
+   "",
+   "As estações também permitem dar nome ao trem, o que é útil em redes grandes."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     240,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:track_station",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Estação de Trem"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

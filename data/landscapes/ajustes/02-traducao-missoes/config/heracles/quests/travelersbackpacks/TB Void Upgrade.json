@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "TB Upgrades"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:void_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "obsidian": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:obsidian",
+    "count": 4
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Módulo de mochila"
+  },
+  "description": [
+   "Adiciona um /e/espaço de lixeira/e/ e filtros que /c/apagam/c/ itens correspondentes coletados ou inseridos por funis. Sem filtros, não apaga nada."
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     -280,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:void_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Melhoria de Vazio"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

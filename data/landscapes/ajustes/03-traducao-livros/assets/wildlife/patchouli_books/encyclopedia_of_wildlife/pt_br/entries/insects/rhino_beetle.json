@@ -1,0 +1,21 @@
+{
+ "name": "Besouro-rinoceronte",
+ "icon": "wildlife:rhino_beetle",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Os besouros-rinoceronte estão entre as maiores espécies de besouro. Apesar do tamanho, são totalmente inofensivos para os humanos.$(br2)Os chifres servem para lutar e cavar. O tamanho do chifre é um bom indicador de nutrição e saúde."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/rhino_beetle.png"
+   ],
+   "title": "Besouro-rinoceronte",
+   "text": "$(br)Um besouro-rinoceronte.",
+   "border": true
+  }
+ ]
+}

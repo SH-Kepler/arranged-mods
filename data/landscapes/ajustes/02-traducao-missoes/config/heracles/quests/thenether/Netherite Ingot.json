@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Ancient Debris"
+ ],
+ "tasks": {
+  "netherite ingot": {
+   "type": "heracles:item",
+   "item": "minecraft:netherite_ingot",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_scrap": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O metal mais resistente"
+  },
+  "description": [
+   "Funda detritos ancestrais para obter /e/Fragmento de Netherita/e/ e depois combine /e/4 fragmentos com 4 barras de ouro/e/ para fazer uma /e/Barra de Netherita/e/.",
+   "",
+   "A netherita é o ponto de partida de todos os níveis de Netherita Avançada abaixo."
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     0,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:netherite_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Barra de Netherita"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

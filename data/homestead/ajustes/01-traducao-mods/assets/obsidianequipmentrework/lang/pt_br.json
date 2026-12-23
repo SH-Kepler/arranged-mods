@@ -1,0 +1,21 @@
+{
+ "item.obsidianequipmentrework.obsidian_ingot": "Lingote de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_sword": "Espada de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_pickaxe": "Picareta de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_shovel": "Pá de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_axe": "Machado de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_hoe": "Enxada de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_helmet": "Capacete de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_chestplate": "Peitoral de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_leggings": "Calças de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_boots": "Botas de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_horse_armor": "Armadura de Obsidiana para Cavalo",
+ "item.obsidianequipmentrework.obsidian_spear": "Lança de Obsidiana",
+ "item.obsidianequipmentrework.obsidian_nautilus_armor": "Armadura de Obsidiana para Náutilo",
+ "item.obsidianequipmentrework.obsidian_upgrade_smithing_template": "Aprimoramento de Obsidiana",
+ "upgrade.obsidianequipmentrework.obsidian_upgrade": "Aprimoramento de Obsidiana",
+ "item.obsidianequipmentrework.smithing_template.obsidian_upgrade.applies_to": "Equipamento de Diamante",
+ "item.obsidianequipmentrework.smithing_template.obsidian_upgrade.ingredients": "Lingote de Obsidiana",
+ "item.obsidianequipmentrework.smithing_template.obsidian_upgrade.base_slot_description": "Adicione armadura, arma ou ferramenta de diamante",
+ "item.obsidianequipmentrework.smithing_template.obsidian_upgrade.additions_slot_description": "Adicione um Lingote de Obsidiana"
+}

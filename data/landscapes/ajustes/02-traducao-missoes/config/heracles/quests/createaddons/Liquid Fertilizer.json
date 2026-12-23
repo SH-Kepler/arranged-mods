@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Sprinkler"
+ ],
+ "tasks": {
+  "fertilizer": {
+   "type": "heracles:item",
+   "item": "sliceanddice:fertilizer_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "tree_fertilizer": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:tree_fertilizer",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Farinha de osso na torneira"
+  },
+  "description": [
+   "Misture /e/fertilizante de árvore com água/e/ para fazer /e/Fertilizante Líquido/e/. Borrife-o com um aspersor para ter um efeito de farinha de osso."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     180,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sliceanddice:fertilizer_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Fertilizante Líquido"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

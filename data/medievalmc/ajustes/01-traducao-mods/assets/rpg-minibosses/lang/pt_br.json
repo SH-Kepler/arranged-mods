@@ -1,0 +1,15 @@
+{
+ "entity.rpg-minibosses.juggernaut": "Colosso Abandonado",
+ "entity.rpg-minibosses.mercenary": "Mercenário Abandonado",
+ "entity.rpg-minibosses.trickster": "Ladino Abandonado",
+ "entity.rpg-minibosses.archmage_fire": "Mago de Fogo Abandonado",
+ "item.rpg-minibosses.forsaken_juggernaut_spawn_egg": "Ovo de Spawn de Colosso Abandonado",
+ "item.rpg-minibosses.forsaken_mercenary_spawn_egg": "Ovo de Spawn de Mercenário Abandonado",
+ "item.rpg-minibosses.forsaken_trickster_spawn_egg": "Ovo de Spawn de Ladino Abandonado",
+ "item.rpg-minibosses.forsaken_archmage_fire_spawn_egg": "Ovo de Spawn de Mago de Fogo Abandonado",
+ "text.rpg-minibosses.petrified": "Este aventureiro esquecido há muito tempo parece estar petrificado...",
+ "text.rpg-minibosses.petrified2": "Talvez uma investigação mais profunda faça algo acontecer...",
+ "effect.rpg-minibosses.petrified": "Petrificado",
+ "itemGroup.rpg-minibosses.eggs": "Ovos de Aventureiros Abandonados",
+ "effect.rpg-minibosses.feather": "Pena de Fênix Menor"
+}

@@ -1,0 +1,38 @@
+{
+ "name": "Unguentos",
+ "icon": "hexalia:brambleguard_salve",
+ "category": "hexalia:content",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Unguentos",
+   "text": "Unguentos são consumíveis de uso rápido feitos com o $(l:hexalia:core_mechanics/mortar_and_pestle)Pilão$(/l). Eles têm efeito imediato, ideais para reagir em combate ou em situações de sobrevivência."
+  },
+  {
+   "type": "text",
+   "title": "Ao Usar",
+   "anchor": "use",
+   "text": "Diferente das bebidas, os unguentos agem na hora e duram pouco. São fáceis de preparar e funcionam melhor quando se precisa de uma resposta imediata."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brambleguard_salve",
+   "title": "Unguento Guarda de Espinhos",
+   "anchor": "brambleguard",
+   "text": "Concede Guarda de Espinhos, que aumenta a armadura e dá imunidade a Sangramento."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:menders_salve",
+   "title": "Unguento do Curandeiro",
+   "anchor": "menders",
+   "text": "Aplica Regeneração por pouco tempo, restaurando a vida aos poucos."
+  },
+  {
+   "type": "text",
+   "title": "Sobre o Preparo",
+   "text": "Unguentos são mais rápidos de preparar que misturas complexas, uma opção confiável quando tempo e recursos são curtos."
+  }
+ ]
+}

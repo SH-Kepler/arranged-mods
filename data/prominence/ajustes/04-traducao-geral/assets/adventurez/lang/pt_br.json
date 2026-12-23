@@ -1,5 +1,7 @@
 {
  "entity.adventurez.iguana": "Iguana",
  "entity.adventurez.orc": "Orc",
- "item.adventurez.item_group": "AdventureZ"
+ "item.adventurez.item_group": "AdventureZ",
+ "key.adventurez.dragonflydown": "Dragão Descer",
+ "key.adventurez.dragonfirebreath": "Sopro de Fogo do Dragão"
 }

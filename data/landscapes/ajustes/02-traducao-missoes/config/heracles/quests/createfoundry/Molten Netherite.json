@@ -1,0 +1,88 @@
+{
+ "dependencies": [
+  "Molten Gold",
+  "Molten Ancient Debris"
+ ],
+ "tasks": {
+  "netherite": {
+   "type": "heracles:item",
+   "item": "createfoundry:molten_netherite_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:netherite_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "A chave para a Netherita Avançada"
+  },
+  "description": [
+   "Misture /e/Ouro Derretido com Detritos Ancestrais Derretidos/e/ com superaquecimento para obter /e/Netherita Derretida/e/.",
+   "",
+   "Ela pode voltar a ser um bloco de netherita mais uma barra. Você também vai precisar dela para cada molde de ferraria de /6/Advanced Netherite/6/ no capítulo do Nether."
+  ],
+  "groups": {
+   "Create Foundry": {
+    "position": [
+     80,
+     60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createfoundry:molten_netherite_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Netherita Derretida"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

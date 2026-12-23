@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "SB Copper Backpack"
+ ],
+ "tasks": {
+  "iron_backpack": {
+   "type": "heracles:item",
+   "item": "sophisticatedbackpacks:iron_backpack",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "gold_ingot": {
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "2 espaços de módulo"
+  },
+  "description": [
+   "Aprimore sua mochila com ferro para fazer uma /e/Mochila de ferro/e/. Ela tem mais espaço e /e/2 espaços de módulo/e/.",
+   "",
+   "Aprimorar uma mochila mantém tudo o que está dentro dela."
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     -200,
+     -180
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedbackpacks:iron_backpack",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Mochila de ferro"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

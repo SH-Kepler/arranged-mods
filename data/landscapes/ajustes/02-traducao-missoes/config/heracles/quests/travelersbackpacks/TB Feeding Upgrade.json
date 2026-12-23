@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "TB Upgrades"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:feeding_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "cooked_beef": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:cooked_beef",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Módulo de mochila"
+  },
+  "description": [
+   "Alimenta você com a comida da mochila. Sem filtros, come a partir do topo da mochila e pula comidas com efeitos ruins."
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     -360,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:feeding_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Alimentador"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

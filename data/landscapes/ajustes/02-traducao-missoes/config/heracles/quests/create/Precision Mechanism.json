@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "Deployer"
+ ],
+ "tasks": {
+  "pres m": {
+   "type": "heracles:item",
+   "item": "create:precision_mechanism",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 300,
+   "type": "heracles:xp"
+  },
+  "precision_mechanism": {
+   "item": {
+    "id": "create:precision_mechanism",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Montagem sequencial"
+  },
+  "description": [
+   "Monte um /e/Mecanismo de Precisão/e/ sobre uma /e/chapa de ouro/e/. Aplique com o implantador uma engrenagem, depois uma engrenagem grande, depois uma pepita de ferro, e repita a sequência 5 vezes.",
+   "",
+   "Cada tentativa tem uma /e/chance de falhar/e/, então automatize com um circuito de esteiras."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     80,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:precision_mechanism",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Mecanismo de Precisão"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

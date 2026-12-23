@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Energized Items"
+ ],
+ "tasks": {
+  "basic": {
+   "type": "heracles:item",
+   "item": "create_new_age:basic_motor",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:basic_motor",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "overcharged_iron": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create_new_age:overcharged_iron",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Eletricidade em rotação"
+  },
+  "description": [
+   "O /e/Motor Básico/e/ transforma eletricidade de volta em rotação: /e/512 SU/e/ a até 128 RPM, com 16.000 de energia armazenada."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:basic_motor",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Motor Básico"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

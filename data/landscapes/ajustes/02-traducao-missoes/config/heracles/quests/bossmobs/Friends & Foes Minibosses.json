@@ -1,0 +1,67 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "c": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Novas criaturas, novas lutas"
+  },
+  "description": [
+   "O /6/Friends & Foes/6/ adiciona criaturas de antigas votações de mobs do Minecraft, incluindo o ardente /c/Incêndio/c/.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Chefões": {
+    "position": [
+     20,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "friendsandfoes:buttercup",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/hearts.png",
+  "title": {
+   "text": "Friends & Foes"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

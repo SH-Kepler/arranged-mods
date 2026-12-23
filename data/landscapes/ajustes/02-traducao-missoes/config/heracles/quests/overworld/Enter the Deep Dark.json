@@ -1,0 +1,62 @@
+{
+ "dependencies": [
+  "Enter the nether OW"
+ ],
+ "tasks": {
+  "deep dark": {
+   "biomes": "minecraft:deep_dark",
+   "type": "heracles:biome"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 300,
+   "type": "heracles:xp"
+  },
+  "white_wool": {
+   "item": {
+    "id": "minecraft:white_wool",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Silêncio... muito silêncio"
+  },
+  "description": [
+   "Encontre um bioma de /e/Escuridão Profunda/e/ bem no subsolo, reconhecível pelo chão coberto de sculk.",
+   "",
+   "/c/Os Berradores de Sculk invocam o Warden./c/ Agache-se para não ativar os sensores de sculk."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     200,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:sculk",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Entre na Escuridão Profunda"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

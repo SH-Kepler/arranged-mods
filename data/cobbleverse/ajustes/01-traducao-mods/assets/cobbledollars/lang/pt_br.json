@@ -1,0 +1,12 @@
+{
+ "item.cobbledollars.cobble_merchant_spawn_egg": "Ovo Gerador de Mercador Cobble",
+ "entity.cobbledollars.cobble_merchant": "Mercador Cobble",
+ "entity.minecraft.villager.cobble_merchant": "Mercador Cobble",
+ "gui.cobbledollars.add_offer": "Clique para adicionar %s como oferta",
+ "screen.cobbledollars.shop": "Loja",
+ "screen.cobbledollars.bank": "Banco",
+ "chat.cobbledollars.offline_earnings": "Você ganhou %s enquanto estava offline!",
+ "argument.cobbledollars.big_integer.low": "Parâmetros insuficientes para formatar 'Big Integer não pode ser menor que %s, foi %s'",
+ "argument.cobbledollars.big_integer.big": "Parâmetros insuficientes para formatar 'Big Integer não pode ser maior que %s, foi %s'",
+ "npc.cobbledollars.harmex.name": "Harmex"
+}

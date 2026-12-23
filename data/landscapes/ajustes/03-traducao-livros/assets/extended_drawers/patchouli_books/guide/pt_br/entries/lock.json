@@ -1,0 +1,13 @@
+{
+ "name": "Trancamento",
+ "icon": "extended_drawers:lock",
+ "category": "extended_drawers:modifiers",
+ "pages": [
+  "Locking and unlocking is done using the $(item)Lock/$ item. It makes it impossible to change the type of item the $(l:drawers)drawer@! holds while allowing the count to change. @p@Useful when creating organised sorting systems or when $(l:mod_interoperability)linking to other mods@!.",
+  {
+   "type": "patchouli:crafting",
+   "recipe": "extended_drawers:lock",
+   "text": "As trancas não são consumidas ao usar, então você não precisa fazer uma para cada gaveteiro. Elas também podem ser usadas em pontos de acesso para alternar as trancas da rede inteira."
+  }
+ ]
+}

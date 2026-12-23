@@ -1,0 +1,7 @@
+{
+ "konfig.screen.title.configurations": "Configurações",
+ "konfig.toast.save_failed": "Não foi possível salvar a configuração",
+ "konfig.toast.reset_failed": "Não foi possível redefinir a configuração",
+ "konfig.toast.open_failed": "Não foi possível abrir o link",
+ "konfig.toast.missing_url": "Destino do link ausente"
+}

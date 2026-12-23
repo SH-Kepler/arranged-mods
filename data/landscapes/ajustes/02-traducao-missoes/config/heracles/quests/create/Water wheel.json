@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Large Cogwheel"
+ ],
+ "tasks": {
+  "water w": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:water_wheel"
+  }
+ },
+ "rewards": {
+  "water_wheel": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:water_wheel",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Sua primeira fonte de energia de verdade"
+  },
+  "description": [
+   "Despeje água corrente sobre uma /e/Roda d'Água/e/ para gerar estresse. Ela produz a mesma quantidade, esteja um lado coberto ou vários.",
+   "",
+   "/7/Dica: clique nela com o botão direito segurando quaisquer tábuas para mudar o visual./7/"
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -120,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:water_wheel",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Roda d'Água"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

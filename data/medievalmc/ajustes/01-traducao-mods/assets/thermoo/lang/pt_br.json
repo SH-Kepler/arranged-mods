@@ -1,0 +1,6 @@
+{
+ "attribute.thermoo.generic.min_temperature": "Temperatura Mínima",
+ "attribute.thermoo.generic.max_temperature": "Temperatura Máxima",
+ "attribute.thermoo.generic.frost_resistance": "Resistência ao Gelo",
+ "attribute.thermoo.generic.heat_resistance": "Resistência ao Calor"
+}

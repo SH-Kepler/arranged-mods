@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Biomass"
+ ],
+ "tasks": {
+  "bioethonal": {
+   "type": "heracles:item",
+   "item": "createaddition:bioethanol_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "straw": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "createaddition:straw",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Combustível para blazes"
+  },
+  "description": [
+   "Misture com calor /e/biomassa com farinha de netherrack e açúcar/e/ para fazer /e/Bioetanol/e/.",
+   "",
+   "Dê um /e/Canudo/e/ a um Queimador de Blaze e ele poderá beber combustíveis líquidos como este. O bioetanol também é usado para fazer o óleo do /6/Ad Astra/6/."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     -280
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createaddition:bioethanol_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Bioetanol"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

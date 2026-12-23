@@ -1,0 +1,9 @@
+{
+ "gui.convenientnametags.apply.tooltip": "Aplicar",
+ "gui.convenientnametags.clear.tooltip": "Limpar",
+ "gui.convenientnametags.cancel.tooltip": "Cancelar",
+ "gui.convenientnametags.title": "Renomear Etiqueta",
+ "gui.convenientnametags.experience_required": "Custo para Renomear: %d",
+ "gui.convenientnametags.not_enough_experience": "Experiência Insuficiente",
+ "message.convenientnametags.denylisted": "Você tentou usar um nome não permitido"
+}

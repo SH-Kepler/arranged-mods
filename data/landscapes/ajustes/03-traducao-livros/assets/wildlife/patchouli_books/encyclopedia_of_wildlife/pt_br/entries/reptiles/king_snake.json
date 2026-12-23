@@ -1,0 +1,21 @@
+{
+ "name": "Cobra-real",
+ "icon": "wildlife:king_snake",
+ "category": "wildlife:reptiles",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma cobra comprida que prefere áreas abertas, principalmente campos, mas também se dá bem em desertos e pântanos.$(br2)As cobras-reais são imunes a muitos tipos de veneno e caçam outras cobras com frequência."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/king_snake.png"
+   ],
+   "title": "Cobra-real",
+   "text": "$(br)Uma cobra-real.",
+   "border": true
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Incendium"
+ ],
+ "tasks": {
+  "dunes": {
+   "type": "heracles:biome",
+   "biomes": "incendium:infernal_dunes",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "totem_of_undying": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Encontre o altar de invocação"
+  },
+  "description": [
+   "Encontre o bioma /e/Dunas Infernais/e/ no Nether. O /e/Altar Infernal/e/ que invoca o Inferno Flutuante está escondido aqui.",
+   "",
+   "Para invocar o chefão, use uma /e/Estrela do Nether/e/ no altar."
+  ],
+  "groups": {
+   "Chefões": {
+    "position": [
+     60,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:lectern",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "As Dunas Infernais"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

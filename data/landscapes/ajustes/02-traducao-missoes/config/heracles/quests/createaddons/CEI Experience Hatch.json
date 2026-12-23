@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "CEI Liquid Experience"
+ ],
+ "tasks": {
+  "experience_hatch": {
+   "type": "heracles:item",
+   "item": "create_enchantment_industry:experience_hatch",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "fluid_tank": {
+   "item": {
+    "id": "create:fluid_tank",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Deposite e retire seu próprio XP"
+  },
+  "description": [
+   "A /e/Escotilha de Experiência/e/ se conecta a um tanque de fluidos para você /e/despejar sua própria experiência/e/, ou pegá-la de volta, diretamente.",
+   "",
+   "É um banco de experiência prático e um jeito rápido de encher seu primeiro tanque.",
+   "",
+   "Fabrique uma para concluir esta missão."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     180,
+     -119
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_enchantment_industry:experience_hatch",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Escotilha de Experiência"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

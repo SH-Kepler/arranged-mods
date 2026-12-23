@@ -1,0 +1,83 @@
+{
+ "dependencies": [
+  "Mecury"
+ ],
+ "tasks": {
+  "temple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "structures": "ad_astra:mars_temple",
+   "type": "heracles:structure"
+  }
+ },
+ "rewards": {
+  "experience_bottle": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 900,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Ruínas antigas"
+  },
+  "description": [
+   "Encontre um /e/Templo de Marte/e/. O saque é ótimo, então não deixe de /e/olhar para cima/e/!"
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     40,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:mars_sand",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Templo de Marte"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

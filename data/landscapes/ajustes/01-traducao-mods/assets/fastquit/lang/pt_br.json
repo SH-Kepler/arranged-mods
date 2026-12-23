@@ -1,0 +1,8 @@
+{
+ "fastquit.toast.title": "FastQuit concluído!",
+ "fastquit.toast.description": "Terminou de salvar \"%s\"",
+ "fastquit.toast.deleted": "\"%s\" foi apagado",
+ "fastquit.screen.waiting": "Esperando \"%s\" terminar de salvar...",
+ "fastquit.modmenu.summaryTranslation.fastquit": "Volte à Tela de Título enquanto o mundo ainda está salvando!",
+ "fastquit.modmenu.descriptionTranslation.fastquit": "Este mod permite voltar à Tela de Título antes, enquanto seu mundo ainda está sendo salvo em segundo plano."
+}

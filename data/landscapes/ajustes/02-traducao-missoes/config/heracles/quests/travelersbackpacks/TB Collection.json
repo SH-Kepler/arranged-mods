@@ -1,0 +1,88 @@
+{
+ "dependencies": [
+  "Travel's Backpacks"
+ ],
+ "tasks": {
+  "read": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "leather": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:leather",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Tem que fazer todas!"
+  },
+  "description": [
+   "O Traveler's Backpack tem /6/dezenas de mochilas temáticas/6/. Muitas delas dão /e/habilidades especiais/e/ enquanto você as usa.",
+   "",
+   "Cada fileira à direita é um tema. Procure qualquer mochila no visualizador de receitas para ver como é feita.",
+   "",
+   "/7/Dica: as habilidades podem ser ligadas e desligadas de dentro da mochila./7/",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     -120,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:standard",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Coleção de Mochilas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "dependencies": [
+  "Diesal Generators"
+ ],
+ "tasks": {
+  "basin_lid": {
+   "type": "heracles:item",
+   "item": "createdieselgenerators:basin_lid",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  },
+  "ethanol_bucket": {
+   "type": "heracles:item",
+   "item": "createdieselgenerators:ethanol_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "biodiesel_bucket": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "createdieselgenerators:biodiesel_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O que os motores queimam"
+  },
+  "description": [
+   "Os motores funcionam com combustíveis líquidos. Os mais fáceis no começo são /e/óleo vegetal/e/, /e/etanol/e/ e /e/biodiesel/e/.",
+   "",
+   "Coloque uma /e/Tampa de Bacia/e/ em uma bacia para /e/fermentar/e/ ingredientes até virarem etanol.",
+   "",
+   "Junte uma tampa de bacia e um balde de etanol."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     140,
+     -400
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createdieselgenerators:basin_lid",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Combustíveis e Fermentação em Bacia"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

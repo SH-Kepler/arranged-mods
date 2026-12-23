@@ -1,0 +1,102 @@
+{
+ "dependencies": [
+  "Cardboard"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create:packager",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "cardboard": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:cardboard",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "brass_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:brass_ingot",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Embale itens em caixas"
+  },
+  "description": [
+   "Coloque uma /e/Empacotadora/e/ encostada em um inventário. Ela retira itens e os embala em /e/caixas de papelão/e/, ou desembala de volta no inventário as caixas que recebe.",
+   "",
+   "As caixas levam um /e/endereço/e/, e é assim que a rede sabe para onde mandá-las."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     160,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:packager",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Empacotadora"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

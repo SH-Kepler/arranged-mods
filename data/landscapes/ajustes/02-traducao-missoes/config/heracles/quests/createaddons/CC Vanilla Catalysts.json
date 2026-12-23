@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "CC Empty Fan Catalyst"
+ ],
+ "tasks": {
+  "fan_blasting_catalyst": {
+   "type": "heracles:item",
+   "item": "create_connected:fan_blasting_catalyst",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 250,
+   "type": "heracles:xp"
+  },
+  "lava_bucket": {
+   "item": {
+    "id": "minecraft:lava_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Os processamentos do Create, contidos"
+  },
+  "description": [
+   "Preencha o catalisador vazio para fazer catalisadores de cada tipo de processamento do Create:",
+   "• /c/Fundição/c/ (lava)",
+   "• /6/Defumação/6/ (fogo)",
+   "• /3/Lavagem/3/ (água)",
+   "• /b/Assombração/b/ (fogo das almas)",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -260,
+     320
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:fan_blasting_catalyst",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Fundição, Defumação, Lavagem e Assombração"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

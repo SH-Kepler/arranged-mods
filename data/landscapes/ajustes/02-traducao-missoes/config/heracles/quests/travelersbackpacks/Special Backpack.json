@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "TB Collection"
+ ],
+ "tasks": {
+  "backpack": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:wither",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "travelersbackpack:wither",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "wither_skeleton_skull": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mochilas com habilidades"
+  },
+  "description": [
+   "Algumas Mochilas do Viajante dão habilidades especiais. A /e/Mochila do Viajante de Wither/e/ deixa você imune ao efeito Wither.",
+   "",
+   "Pesquise \"travelersbackpack\" no visualizador de receitas para ver todas."
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     240,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:wither",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Mochila do Viajante de Wither"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

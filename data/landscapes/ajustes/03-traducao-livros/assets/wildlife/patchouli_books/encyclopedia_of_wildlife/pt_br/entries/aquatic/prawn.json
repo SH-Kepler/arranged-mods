@@ -1,0 +1,21 @@
+{
+ "name": "Pitu",
+ "icon": "wildlife:raw_prawn",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um camarão grande de água doce, nativo de córregos, rios e riachos.$(br2)Os pitus são anfídromos: precisam viver em água salgada quando larvas e se mudam para a água doce quando adultos.$(br2)Para isso, as larvas se deixam levar pela corrente até chegar a uma água com salinidade suficiente."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/prawn.png"
+   ],
+   "title": "Pitu",
+   "text": "$(br)Um pitu.",
+   "border": true
+  }
+ ]
+}

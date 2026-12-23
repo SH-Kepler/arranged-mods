@@ -1,0 +1,8 @@
+{
+ "category.fabricskyboxes": "FabricSkyBoxes",
+ "key.fabricskyboxes.toggle": "Ativar/Desativar FabricSkyBoxes",
+ "fabricskyboxes.message.enabled": "FabricSkyBoxes ativado!",
+ "fabricskyboxes.message.disabled": "FabricSkyBoxes desativado!",
+ "key.fabricskyboxes.toggle.debug_hud": "Mostrar/Ocultar HUD de Depuração",
+ "key.fabricskyboxes.toggle.debug_screen": "Mostrar/Ocultar Tela de Depuração"
+}

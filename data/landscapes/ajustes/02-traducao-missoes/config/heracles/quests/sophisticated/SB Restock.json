@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "SB Upgrade Base"
+ ],
+ "tasks": {
+  "restock_upgrade": {
+   "type": "heracles:item",
+   "item": "sophisticatedbackpacks:restock_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "chest": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:chest",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Módulo de mochila"
+  },
+  "description": [
+   "/e/Agache e clique com o botão direito/e/ em um recipiente para puxar os itens filtrados dele para a mochila."
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     -160,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedbackpacks:restock_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Módulo de reposição"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

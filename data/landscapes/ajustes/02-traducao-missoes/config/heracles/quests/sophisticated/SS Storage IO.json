@@ -1,0 +1,75 @@
+{
+ "dependencies": [
+  "SS Storage Link"
+ ],
+ "tasks": {
+  "storage_io": {
+   "type": "heracles:item",
+   "item": "sophisticatedstorage:storage_io",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "hopper": {
+   "item": {
+    "id": "minecraft:hopper",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 250,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Pontos de acesso para automação"
+  },
+  "description": [
+   "Conecte a automação à sua rede:",
+   "• /e/Entrada de Armazenamento/e/: só inserir",
+   "• /e/Saída de Armazenamento/e/: só retirar",
+   "• /e/Entrada/Saída de Armazenamento/e/: os dois",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     159,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedstorage:storage_io",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Entrada e Saída de Armazenamento"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "name": "Raízes que se Firmam",
+ "icon": "minecraft:flower_pot",
+ "category": "patchouli:journey",
+ "pages": [
+  {
+   "type": "text",
+   "title": "Primeiro Dia Aqui",
+   "text": "Cheguei há pouco a esta floresta e não consigo parar de admirar esta paisagem linda. A única coisa que ouço é o som do vento e das árvores estalando. Isso me faz sentir solidão. Espero encontrar outra pessoa em breve."
+  },
+  {
+   "type": "image",
+   "images": [
+    "homestead:textures/roots/of_soil_and_sky.png"
+   ],
+   "border": true
+  },
+  {
+   "type": "text",
+   "title": "O Primeiro Teto",
+   "text": "$(br)Não vou durar muito mais sem abrigo. Fiz uma barraca simples com algumas tábuas, terra batida no chão e uma fogueira no meio. Nada chique, mas vai servir."
+  },
+  {
+   "type": "image",
+   "images": [
+    "homestead:textures/roots/the_shape_of_shelter.png"
+   ],
+   "border": true
+  },
+  {
+   "type": "text",
+   "title": "O Que as Folhas Fazem",
+   "text": "$(br)Quem observa bem consegue ler as árvores com facilidade. As folhas mudam de cor com as estações. Ficaram de um dourado lindo por uma semana no outono. Estou tentando anotar e estudar esse comportamento."
+  },
+  {
+   "type": "image",
+   "images": [
+    "homestead:textures/roots/the_language_of_leaves.png"
+   ],
+   "border": true
+  },
+  {
+   "type": "text",
+   "title": "A Pedra Entalhada",
+   "text": "$(br)Encontrei uma pedra estranha voltando para casa. Tem uns glifos gravados nela. Depois achei mais duas, todas entre as raízes das árvores. Alguém esteve aqui antes... Espero que nada de ruim aconteça."
+  },
+  {
+   "type": "image",
+   "images": [
+    "homestead:textures/roots/underfoot_unseen.png"
+   ],
+   "border": true
+  },
+  {
+   "type": "text",
+   "title": "Mãos Roxas",
+   "text": "$(br)Me sinto um druida, vivendo assim. Minhas roupas e mãos estão roxas de tanto comer bagas. Catando maçãs nas árvores e cogumelos nos troncos caídos."
+  },
+  {
+   "type": "image",
+   "images": [
+    "homestead:textures/roots/harvests_small_and_sweet.png"
+   ],
+   "border": true
+  },
+  {
+   "type": "text",
+   "title": "Mãos Doloridas",
+   "text": "$(br)Ando criando uma rotina. Acordo, corto lenha, me aventuro nas minas, colho comida, durmo. Minhas mãos estão doloridas e machucadas, mas durmo melhor do que nunca. Isso me impede de pensar demais."
+  },
+  {
+   "type": "image",
+   "images": [
+    "homestead:textures/roots/hands_in_harmony.png"
+   ],
+   "border": true
+  },
+  {
+   "type": "text",
+   "title": "O Escuro",
+   "text": "$(br)No começo eu morria de medo da noite. Sempre bloqueava a porta e dormia segurando uma espada. Agora me acostumei. Ficar na escuridão total, só com o som da natureza, é calmante."
+  },
+  {
+   "type": "image",
+   "images": [
+    "homestead:textures/roots/nights_that_hold_you.png"
+   ],
+   "border": true
+  },
+  {
+   "type": "text",
+   "title": "Ainda Cavando",
+   "text": "$(br)Não consigo tirar essas pedras entalhadas estranhas da cabeça. É como se estivessem enraizadas na minha mente, esperando para serem descobertas e decifradas por mim, como se me chamassem. Não sei o que está acontecendo aqui, mas é muito profundo. Se você está lendo isto, não há volta. Você também criou raízes aqui."
+  },
+  {
+   "type": "image",
+   "images": [
+    "homestead:textures/roots/pages_yet_to_grow.png"
+   ],
+   "border": true
+  }
+ ]
+}

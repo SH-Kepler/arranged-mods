@@ -1,0 +1,14 @@
+{
+ "packAction.copyId.description": "Segure %s para copiar",
+ "packAction.copyId.success": "Copiado!",
+ "packAction.copyId.title": "Copiar ID do Pacote",
+ "packAction.reloadSettings.description": "Segure %s para recarregar",
+ "packAction.reloadSettings.success": "Recarregado!",
+ "packAction.reloadSettings.title": "Recarregar Configurações",
+ "packAction.toggleDebug.description": "Segure %s para alternar",
+ "packAction.toggleDebug.success": "Alternado!",
+ "packAction.toggleDebug.title": "Alternar IDs dos Pacotes",
+ "packAction.restoreDefaults.description": "Segure %s para restaurar",
+ "packAction.restoreDefaults.success": "Restaurado!",
+ "packAction.restoreDefaults.title": "Restaurar Pacotes Padrão"
+}

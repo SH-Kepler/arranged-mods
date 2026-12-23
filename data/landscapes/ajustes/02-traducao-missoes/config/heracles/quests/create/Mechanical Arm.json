@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Brass Casing"
+ ],
+ "tasks": {
+  "mech arm": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:mechanical_arm"
+  }
+ },
+ "rewards": {
+  "brass_casing": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:brass_casing",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Pegar e colocar"
+  },
+  "description": [
+   "O /e/Braço Mecânico/e/ move itens entre entradas e saídas dentro do alcance, como depósitos, esteiras, funis e inventários.",
+   "",
+   "Clique com o botão direito nos alvos com o braço na mão antes de colocá-lo."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     40,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:mechanical_arm",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Braço Mecânico"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

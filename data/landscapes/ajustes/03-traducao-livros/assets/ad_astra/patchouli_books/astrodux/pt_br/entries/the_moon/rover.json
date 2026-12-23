@@ -1,0 +1,29 @@
+{
+ "name": "Rover",
+ "icon": "ad_astra:tier_1_rover",
+ "sortnum": 5,
+ "category": "ad_astra:the_moon",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "title": "Rover",
+   "item": "ad_astra:tier_1_rover",
+   "text": "O rover é um veículo terrestre capaz de andar no terreno acidentado de luas e planetas. Ele é excepcionalmente rápido, tem um inventário para 16 itens e dois assentos para vários passageiros. Você também pode atropelar mobs e causar um bom dano. Para usá-lo, abasteça o rover com combustível (shift + clique e coloque baldes de combustível no slot de entrada da esquerda)."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "ad_astra:tier_1_rover",
+   "scale": 0.36
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Receita do Rover",
+   "recipe": "ad_astra:tier_1_rover"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Rádio",
+   "text": "O rover tem um rádio embutido que toca estações de rádio reais transmitidas pela internet. Use-o interagindo com o rádio no rover ou pressionando ($(k:ad_astra.open_radio)). Se vários jogadores estiverem no rover, todos ouvirão o mesmo rádio."
+  }
+ ]
+}

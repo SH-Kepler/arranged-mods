@@ -1,0 +1,9 @@
+{
+ "name": "Toms Simple Storage",
+ "landing_text": "Este guia foi feito para explicar em detalhes o mod 'Tom's Simple Storage'. $(br2)/$$(br)/$criado por M0nkeyPr0grammer",
+ "version": "0",
+ "creative_tab": "toms_simple_storage.main",
+ "show_progress": true,
+ "nameplate_color": "dddddd",
+ "model": "patchouli:book_purple"
+}

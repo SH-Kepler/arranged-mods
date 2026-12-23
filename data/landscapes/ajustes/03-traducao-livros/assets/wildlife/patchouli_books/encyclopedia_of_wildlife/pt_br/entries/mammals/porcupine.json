@@ -1,0 +1,21 @@
+{
+ "name": "Porco-espinho",
+ "icon": "wildlife:textures/gui/entries/porcupine.png",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Grandes roedores com uma pelagem de espinhos afiados, que os protegem dos predadores.$(br2)Ao nascer, o filhote tem espinhos macios, que endurecem em poucos dias e viram os espinhos afiados dos adultos. $(br2)O porco-espinho detém o recorde de roedor que vive mais tempo."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/porcupine.png"
+   ],
+   "title": "Porco-espinho",
+   "text": "$(br)Um porco-espinho.",
+   "border": true
+  }
+ ]
+}

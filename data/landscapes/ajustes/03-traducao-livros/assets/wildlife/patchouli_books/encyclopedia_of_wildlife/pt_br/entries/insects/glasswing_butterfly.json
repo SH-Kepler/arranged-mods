@@ -1,0 +1,21 @@
+{
+ "name": "Borboleta-asas-de-vidro",
+ "icon": "wildlife:glasswing_butterfly",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma borboleta ninfalídea, conhecida como borboleta-asas-de-vidro por causa das asas transparentes, que permitem se camuflar sem precisar de muita cor.$(br2)Apesar de as asas parecerem delicadas, ela consegue carregar até 40 vezes o próprio peso."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/glasswing_butterfly.png"
+   ],
+   "title": "Borboleta-asas-de-vidro",
+   "text": "$(br)Uma borboleta-asas-de-vidro.",
+   "border": true
+  }
+ ]
+}

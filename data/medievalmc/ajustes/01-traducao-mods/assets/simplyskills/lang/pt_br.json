@@ -1,0 +1,11 @@
+{
+ "text.skills.spell_frost_damage_additive+1%.title": "§a+3% §f[+] §7Dano Mágico de Gelo e Água",
+ "text.skills.spell_frost_damage_additive+0.8%.title": "§a+0.8%§f [+] §7Dano Mágico de Gelo e Água",
+ "text.skills.spell_frost_damage_multi+1%.title": "§a+5% §f[+] §7Dano Mágico de Gelo e Água",
+ "text.skills.spell_lightning_damage_additive+1%.title": "§a+3%§f [+] §7Dano Mágico de Raio e Ar",
+ "text.skills.spell_lightning_damage_additive+0.8%.title": "§a+0.8%§f [+] §7Dano Mágico de Raio e Ar",
+ "text.skills.spell_lightning_damage_multi+1%.title": "§a+5% §f[+] §7Dano Mágico de Raio e Ar",
+ "text.skills.spell_fire_damage_additive+1%.title": "§a+3%§f [+] §7Dano Mágico de Fogo e Terra",
+ "text.skills.spell_fire_damage_multi+1%.title": "§a+5%§f [+] §7Dano Mágico de Fogo e Terra",
+ "text.skills.spell_fire_damage_additive+0.8%.title": "§a+0.8%§f [+] §7Dano Mágico de Fogo e Terra"
+}

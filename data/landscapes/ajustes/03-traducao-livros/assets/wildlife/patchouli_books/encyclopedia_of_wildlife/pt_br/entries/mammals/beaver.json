@@ -1,0 +1,21 @@
+{
+ "name": "Castor",
+ "icon": "wildlife:textures/gui/entries/beaver.png",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Grandes roedores semiaquáticos encontrados em vários habitats de água doce, como rios, riachos, lagos e lagoas. $(br2)Têm crânios enormes, adaptados para aguentar a força dos poderosos músculos de mastigação. $(br2)Seus quatro dentes incisivos em forma de cinzel crescem sem parar."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/beaver.png"
+   ],
+   "title": "Castor",
+   "text": "$(br)Um castor.",
+   "border": true
+  }
+ ]
+}

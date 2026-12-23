@@ -1,0 +1,18 @@
+{
+ "power.thermoo-patches.extra_frost_resistance.name": "Escudo de Gelo",
+ "power.thermoo-patches.cold_immune.name": "Imunidade ao Congelamento",
+ "power.thermoo-patches.cold_immune.description": "Você é imune a temperaturas frias.",
+ "power.thermoo-patches.cold_vulnerability.name": "Criofobia",
+ "power.thermoo-patches.cold_vulnerability.description": "Você congela muito mais rápido que os humanos.",
+ "power.thermoo-patches.extra_frost_resistance.description": "Você é mais resistente a temperaturas frias.",
+ "power.thermoo-patches.extra_heat_resistance.name": "Escudo Térmico",
+ "power.thermoo-patches.extra_heat_resistance.description": "Você é mais resistente a temperaturas altas.",
+ "power.thermoo-patches.heat_immune.name": "Imunidade ao Calor",
+ "power.thermoo-patches.heat_immune.description": "Você é imune a temperaturas quentes.",
+ "power.thermoo-patches.heat_vulnerability.name": "Termofobia",
+ "power.thermoo-patches.heat_vulnerability.description": "Você esquenta muito mais rápido que os humanos.",
+ "power.thermoo-patches.ignores_cold_effects.name": "Nascido do Gelo",
+ "power.thermoo-patches.ignores_cold_effects.description": "O frio não tem efeitos negativos em você.",
+ "power.thermoo-patches.ignores_heat_effects.name": "Nascido do Fogo",
+ "power.thermoo-patches.ignores_heat_effects.description": "O calor não tem efeitos negativos em você."
+}

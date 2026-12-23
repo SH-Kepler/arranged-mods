@@ -1,0 +1,75 @@
+{
+ "dependencies": [
+  "Create Goggles"
+ ],
+ "tasks": {
+  "goggle_diamond_helmet": {
+   "type": "heracles:item",
+   "item": "creategoggles:goggle_diamond_helmet",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "diamond": {
+   "item": {
+    "id": "minecraft:diamond",
+    "count": 3
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Capacete + óculos"
+  },
+  "description": [
+   "Um /e/Capacete com Óculos/e/ te dá a proteção de um capacete e as informações dos óculos ao mesmo tempo.",
+   "",
+   "Fabrique uma para concluir esta missão."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     140,
+     240
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "creategoggles:goggle_diamond_helmet",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Capacete com Óculos"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

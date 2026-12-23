@@ -1,0 +1,103 @@
+{
+ "dependencies": [
+  "Vanilla Bosses"
+ ],
+ "tasks": {
+  "Kill Ender Dragon": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "entity": {
+    "type": "minecraft:ender_dragon"
+   },
+   "amount": 1,
+   "title": "",
+   "type": "heracles:kill_entity"
+  }
+ },
+ "rewards": {
+  "dragon_breath": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:dragon_breath",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "end_crystal": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:end_crystal",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 1500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Liberte o End"
+  },
+  "description": [
+   "Destrua primeiro os /e/Cristais do End/e/ no topo dos pilares de obsidiana, pois eles curam o dragão. Depois, derrube-o.",
+   "",
+   "Você pode trazer o dragão de volta colocando /e/4 Cristais do End/e/ no portal de saída, um de cada lado. É um bom jeito de farmar sopro de dragão e cabeças, e a recompensa dá um conjunto completo de cristais."
+  ],
+  "groups": {
+   "Chefões": {
+    "position": [
+     -60,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:dragon_egg",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Mate o Dragão Ender"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "gui.xaero_sprint": "Corrida Melhorada",
+ "gui.xaero_quick_eat": "Comer Rápido",
+ "gui.xaero_item_tooltip": "Dica de Item",
+ "gui.xaero_entity_tooltip_settings": "Configurações da Dica de Item",
+ "gui.xaero_item_tooltip_min_lines": "Linhas Mínimas",
+ "gui.xaero_item_tooltip_time": "Exibir Por",
+ "gui.xaero_potion_effects_blink": "Piscar Quando Acabar",
+ "gui.xaero_armour_main_hand": "Item da Mão Principal",
+ "gui.xaero_armour_off_hand": "Item da Mão Secundária",
+ "gui.xaero_no_durability": "Nenhum",
+ "gui.xaero_held_centered_position": "Itens na Mão Quando Centralizado",
+ "gui.xaero_held_centered_position_screen_edges": "Bordas",
+ "gui.xaero_held_centered_position_hotbar": "Barra de Atalhos",
+ "gui.xaero_better_pvp_server_profiles": "Configurações de Servidor do Better PVP"
+}

@@ -1,0 +1,95 @@
+{
+ "dependencies": [
+  "Mechanical Crafter"
+ ],
+ "tasks": {
+  "crush": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:crushing_wheel"
+  }
+ },
+ "rewards": {
+  "crushed_raw_iron": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:crushed_raw_iron",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "crushed_raw_zinc": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:crushed_raw_zinc",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Duplicação de minério e muito mais"
+  },
+  "description": [
+   "Duas /e/Rodas Moedoras/e/ girando uma contra a outra trituram os itens jogados entre elas. O minério triturado, ao ser fundido, rende barras extras.",
+   "",
+   "As pedras decorativas do Create também podem ser trituradas para dar minério:",
+   "• /c/Carmesita/c/: 40% ferro triturado + pepita",
+   "• /b/Azurina/b/: 30% zinco triturado + pepita",
+   "• /a/Verdenita/a/: 80% cobre triturado + pepita",
+   "• /e/Ocresita/e/: 20% ouro triturado + pepita"
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     80,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:crushing_wheel",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Rodas Moedoras"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

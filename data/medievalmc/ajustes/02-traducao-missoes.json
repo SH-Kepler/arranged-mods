@@ -1,0 +1,11 @@
+{
+ "id": "traducao-missoes",
+ "nome": "Tradução PT-BR (missões)",
+ "descricao": "O livro de missões do Medieval MC em português.",
+ "ativo": true,
+ "versao": 1,
+ "limpar": [
+  "config/ftbquests/quests/lang/pt_br.snbt"
+ ],
+ "pasta": "02-traducao-missoes"
+}

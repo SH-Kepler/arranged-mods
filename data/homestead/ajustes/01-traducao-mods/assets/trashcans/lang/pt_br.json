@@ -1,0 +1,19 @@
+{
+ "trashcans.block.item_trash_can": "Lixeira de Itens",
+ "trashcans.block.energy_trash_can": "Lixeira de Energia",
+ "trashcans.block.ultimate_trash_can": "Lixeira Final",
+ "trashcans.block.liquid_trash_can": "Lixeira de Fluidos",
+ "trashcans.item_trash_can.info": "Pode anular itens e tem um filtro para até 9 itens",
+ "trashcans.liquid_trash_can.info": "Pode anular líquidos e gases e tem um filtro para até 9 fluidos",
+ "trashcans.energy_trash_can.info": "Pode anular energia e também limitar a taxa de transferência",
+ "trashcans.ultimate_trash_can.info": "Pode anular itens, fluidos e energia",
+ "trashcans.advancement.trash_can.title": "Não se esqueça de reciclar",
+ "trashcans.advancement.trash_can.description": "Fabrique uma lixeira",
+ "trashcans.advancement.ultimate_trash_can.title": "A Lixeira Suprema",
+ "trashcans.advancement.ultimate_trash_can.description": "Fabrique uma lixeira suprema",
+ "trashcans.gui.energy_trash_can.limit.change1": "SHIFT %s",
+ "trashcans.gui.energy_trash_can.limit.change2": "CTRL %s",
+ "trashcans.gui.energy_trash_can.limit.change3": "CTRL e SHIFT %s",
+ "trashcans.gui.arrow.left": "Diminuir limite de energia",
+ "trashcans.gui.arrow.right": "Aumentar limite de energia"
+}

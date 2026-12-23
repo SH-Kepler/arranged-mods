@@ -1,0 +1,71 @@
+{
+ "dependencies": [
+  "Create Connected"
+ ],
+ "tasks": {
+  "chute": {
+   "type": "heracles:item",
+   "item": "create_connected:brass_chute",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "icon": {
+    "item": {
+     "id": "create_connected:brass_chute",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "brass_ingot": {
+   "item": {
+    "id": "create:brass_ingot",
+    "count": 4
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Entre a calha e a calha inteligente"
+  },
+  "description": [
+   "A /e/Calha de Latão/e/ fica entre a calha comum e a calha inteligente: ela move itens na /e/diagonal/e/ e extrai 64 de uma vez.",
+   "",
+   "/7/Fabrique-o e depois clique na marca de seleção./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -140,
+     280
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_connected:brass_chute",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Calha de Latão"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "dependencies": [
+  "Netherite Diamond Template",
+  "Netherite Emerald Tool"
+ ],
+ "tasks": {
+  "pick": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_diamond_pickaxe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_diamond_pickaxe",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_diamond_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "advancednetherite:netherite_diamond_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 600,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Aprimore uma picareta para completar"
+  },
+  "description": [
+   "Aprimore uma picareta do nível anterior numa Mesa de Ferraria. Todas as ferramentas de Netherita-Diamante funcionam do mesmo jeito.",
+   "",
+   "/6/Drops extras/6/",
+   "• Picareta: 25% de chance de um diamante extra no minério de diamante",
+   "• Espada: tem todos os drops extras dos níveis anteriores",
+   "",
+   "/6/Atributos/6//7/ (em comparação com a Netherita comum)/7/",
+   "• Durabilidade: /e/3092/e/ contra 2031",
+   "• Velocidade de mineração: /e/39/e/ contra 9",
+   "• Encantabilidade: /e/15 (igual à Netherita)/e/",
+   "• Dano de ataque: Espada 11, Machado 13, Picareta 7, Pá 7, Enxada 1",
+   "• Velocidade de ataque: Espada 1.6, Picareta 1.2, Machado 1, Pá 1, Enxada 4"
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     80,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "advancednetherite:netherite_diamond_pickaxe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ferramentas de Netherita-Diamante"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

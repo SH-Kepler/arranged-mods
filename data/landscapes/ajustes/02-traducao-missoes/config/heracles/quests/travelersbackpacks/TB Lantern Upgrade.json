@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "TB Upgrades"
+ ],
+ "tasks": {
+  "lantern_upgrade": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:lantern_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "torch": {
+   "item": {
+    "id": "minecraft:torch",
+    "count": 32
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Módulo de mochila"
+  },
+  "description": [
+   "Ilumina a área ao seu redor enquanto você anda.",
+   "",
+   "/c/Precisa do mod LambDynamicLights./c/ Sem ele, o módulo não faz nada. A descrição mostra se a iluminação dinâmica está ativa.",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     -320,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:lantern_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Aprimoramento de Lanterna"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

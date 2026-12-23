@@ -1,0 +1,21 @@
+{
+ "name": "Arraia-manta",
+ "icon": "wildlife:textures/gui/entries/mantaray.png",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Arraias grandes e tranquilas que viajam por águas tropicais e subtropicais filtrando zooplâncton para se alimentar.$(br2)Entre todos os peixes, têm o maior cérebro e também a maior proporção entre cérebro e corpo.$(br2)Como todas as arraias, a manta dá à luz filhotes já formados."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/mantaray.png"
+   ],
+   "title": "Arraia-manta",
+   "text": "$(br)Uma arraia-manta.",
+   "border": true
+  }
+ ]
+}

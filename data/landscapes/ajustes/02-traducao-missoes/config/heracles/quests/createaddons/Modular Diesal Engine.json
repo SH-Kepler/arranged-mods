@@ -1,0 +1,71 @@
+{
+ "dependencies": [
+  "Diesal Engine"
+ ],
+ "tasks": {
+  "modular engine": {
+   "type": "heracles:item",
+   "item": "createdieselgenerators:large_diesel_engine",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "icon": {
+    "item": {
+     "id": "createdieselgenerators:large_diesel_engine",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 300,
+   "type": "heracles:xp"
+  },
+  "large_diesel_engine": {
+   "item": {
+    "id": "createdieselgenerators:large_diesel_engine",
+    "count": 1
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Ligue um no outro"
+  },
+  "description": [
+   "Os /e/Motores a Diesel Modulares/e/ se ligam em fila e compartilham um único suprimento de combustível.",
+   "",
+   "Eles também podem receber turbocompressores."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     220,
+     -400
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createdieselgenerators:large_diesel_engine",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Motor a Diesel Modular"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Pulp"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create:cardboard",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "cardboard": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:cardboard",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O material das embalagens"
+  },
+  "description": [
+   "Prense polpa para fazer /e/Papelão/e/. Toda caixa, empacotadora e rã-porto precisa dele.",
+   "",
+   "O papelão também pode substituir o /e/couro/e/ em algumas receitas. Confira no visualizador de receitas."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     160,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:cardboard",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Papelão"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

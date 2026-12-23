@@ -1,0 +1,116 @@
+{
+ "dependencies": [
+  "Basic Motor"
+ ],
+ "tasks": {
+  "reinforced": {
+   "type": "heracles:item",
+   "item": "create_new_age:reinforced_motor",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:reinforced_motor",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "strong": {
+   "type": "heracles:item",
+   "item": "create_new_age:advanced_motor",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:advanced_motor",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "overcharged_gold": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create_new_age:overcharged_gold",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "overcharged_diamond": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create_new_age:overcharged_diamond",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Motores maiores"
+  },
+  "description": [
+   "Dois níveis superiores de motor:",
+   "• /e/Motor Avançado/e/: 2.048 SU, 256 RPM, 64.000 de armazenamento",
+   "• /e/Motor Reforçado/e/: 8.192 SU, 256 RPM, 128.000 de armazenamento"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -180,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:advanced_motor",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Motores Avançado e Reforçado"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

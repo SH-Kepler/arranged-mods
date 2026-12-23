@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Copper casing#"
+ ],
+ "tasks": {
+  "spout": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:spout"
+  }
+ },
+ "rewards": {
+  "copper_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:copper_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Encha itens com fluido"
+  },
+  "description": [
+   "Uma /e/Bica/e/ despeja fluido no item abaixo dela em um depósito ou esteira. Use-a para encher garrafas e baldes, e em receitas como o Bolo de Blaze."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -80,
+     -200
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:spout",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Bica"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

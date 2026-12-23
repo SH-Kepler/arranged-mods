@@ -1,0 +1,78 @@
+{
+ "dependencies": [
+  "Chute"
+ ],
+ "tasks": {
+  "port s i": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:portable_storage_interface"
+  }
+ },
+ "rewards": {
+  "portable_storage_interface": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:portable_storage_interface",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Descarregue engenhocas em movimento"
+  },
+  "description": [
+   "A /e/Interface de Armazenamento Portátil/e/ funciona em pares: uma na engenhoca e outra no chão, de frente uma para a outra com 1 bloco de distância.",
+   "",
+   "Quando elas se alinham, os itens passam entre o armazenamento da engenhoca e o lado fixo.",
+   "",
+   "A recompensa dá a segunda do par."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -120,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:portable_storage_interface",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Interface de Armazenamento Portátil"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

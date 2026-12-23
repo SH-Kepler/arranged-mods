@@ -1,0 +1,11 @@
+{
+ "itemGroup.cobblemonbattlepositions": "Posições de Batalha",
+ "block.cobblemonbattlepositions.trainer_pokemon_position": "Posição do Pokémon do Treinador",
+ "block.cobblemonbattlepositions.player_pokemon_position": "Posição do Pokémon do Jogador",
+ "block.cobblemonbattlepositions.trainer_stand_position": "Posição do Treinador",
+ "block.cobblemonbattlepositions.player_stand_position": "Posição do Jogador",
+ "tooltip.cobblemonbattlepositions.trainer_pokemon_position": "§7Onde o Pokémon do treinador aparece durante a batalha",
+ "tooltip.cobblemonbattlepositions.player_pokemon_position": "§7Onde o Pokémon do jogador aparece durante a batalha",
+ "tooltip.cobblemonbattlepositions.trainer_stand_position": "§7Para onde o treinador é teleportado durante a batalha (opcional)",
+ "tooltip.cobblemonbattlepositions.player_stand_position": "§7Para onde o jogador é teleportado durante a batalha (opcional)"
+}

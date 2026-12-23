@@ -1,0 +1,101 @@
+{
+ "name": "Boas-vindas ao Squish!",
+ "icon": "squish:squish_candy",
+ "category": "squish:getting_started",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "O Squish traz um jeito novo e açucarado de fazer seus pets e animais serem filhotes para sempre! E talvez traga uns docinhos pelo caminho também!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:melted_sugar",
+   "title": "Açúcar Derretido",
+   "text": "Derreta açúcar em uma fogueira para criar Açúcar Derretido! Ele pode ser colocado para endurecer e virar Açúcar Endurecido depois de alguns minutos. Você também pode encerá-lo com Favo de Mel para não endurecer. Retire a cera com qualquer machado."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:hardened_sugar_shard",
+   "title": "Fragmento de Açúcar Endurecido",
+   "text": "Quebrar Açúcar Endurecido solta Fragmentos de Açúcar Endurecido! Use uma picareta com Fortuna para conseguir ainda mais. Você também pode quebrá-lo com uma picareta de Toque Suave para usar como bloco de construção (ou transformar em 4 fragmentos)."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:squish_essence",
+   "title": "Essência Squish",
+   "text": "Para preparar a Essência Squish, coloque um Fragmento de Açúcar Endurecido e Frascos de Água em um Suporte de Poções. Não esqueça o pó de blaze! Este líquido cintilante é essencial em todas as receitas do Squish!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:lollipop",
+   "title": "Pirulito",
+   "text": "Faça um Pirulito com um Fragmento de Açúcar Endurecido e um Graveto. Ele sacia a fome e dá saturação rapidinho, mas também é um ingrediente essencial do Doce Squish!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:squish_candy",
+   "title": "Doce Squish",
+   "text": "Jogue Pirulitos no chão e arremesse Essência Squish neles para transformá-los magicamente em Doce Squish! Use nos seus pets ou animais clicando com o botão direito agachado para que sejam filhotes para sempre. Mas cuidado... se você comer um, as coisas podem ficar meio malucas! Arremesse mais Essência Squish para aumentar o nível de Infusão e fazer o efeito de Pico de Açúcar durar mais!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:bitter_sugar_shard",
+   "title": "Fragmento de Açúcar Amargo",
+   "text": "Asse ou defume um Fragmento de Açúcar Endurecido para criar um Fragmento de Açúcar Amargo. Esse açúcar escurecido é usado no Doce Amargo!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:bitter_candy",
+   "title": "Doce Amargo",
+   "text": "Faça um Doce Amargo com um Fragmento de Açúcar Amargo e um Graveto. Clique com o botão direito agachado em um animal encolhido para reverter o efeito e fazê-lo voltar ao tamanho adulto! Não é recomendado comer!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:explosive_essence",
+   "title": "Essência Explosiva",
+   "text": "Combine Pólvora com Essência Squish em uma bancada de trabalho para criar essa mistura volátil! Arremesse em Pirulitos no chão para transformá-los em Doce Explosivo."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:explosive_candy",
+   "title": "Doce Explosivo",
+   "text": "Esta guloseima perigosa domestica Filhotes de Creeper! Dê a um Filhote de Creeper para torná-lo seu companheiro fiel. Não coma. Não faça isso. Não faça isso mesmo. Não."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:poppy_essence",
+   "title": "Essência de Papoula",
+   "text": "Combine uma Papoula com Essência Squish em uma bancada de trabalho para criar esse elixir floral! Arremesse em Pirulitos no chão para transformá-los em Doce de Papoula."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:poppy_candy",
+   "title": "Doce de Papoula",
+   "text": "Esta guloseima domestica Filhotes de Golem de Ferro! Dê a um Filhote de Golem de Ferro para torná-lo seu amigo fiel. Se você comer, ganha 30 segundos de Regeneração II!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:ender_essence",
+   "title": "Essência do End",
+   "text": "Combine uma Pérola do Ender com Essência Squish em uma bancada de trabalho para criar esse elixir místico! Arremesse em Pirulitos no chão para transformá-los em Doce do Ender."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:ender_candy",
+   "title": "Doce do Ender",
+   "text": "Esta guloseima domestica Filhotes de Enderman! Dê a um Filhote de Enderman para torná-lo seu companheiro fiel. Se você comer, vai se teleportar aleatoriamente, como com uma Fruta do Coro!"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:skelly_essence",
+   "title": "Essência Esquelética",
+   "text": "Combine um Osso com Essência Squish em uma bancada de trabalho para criar essa mistura esquelética! Arremesse em Pirulitos no chão para transformá-los em Doce Esquelético."
+  },
+  {
+   "type": "patchouli:spotlight",
+   "item": "squish:skelly_candy",
+   "title": "Doce Esquelético",
+   "text": "Esta guloseima domestica Filhotes de Esqueleto! Dê a um Filhote de Esqueleto para torná-lo seu companheiro fiel. Se você comer, ganha 30 segundos de Resistência II!"
+  }
+ ]
+}

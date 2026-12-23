@@ -1,0 +1,21 @@
+{
+ "name": "Ouriço-do-mar",
+ "icon": "wildlife:seaurchin",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Equinodermos arredondados e cheios de espinhos, encontrados em todos os oceanos.$(br2)Apesar de cobertos por espinhos fortes, afiados e às vezes venenosos, os ouriços-do-mar são um dos alimentos preferidos de muitas espécies marinhas.$(br2)Onde faltam predadores naturais, eles podem devastar o ecossistema local ao pastar demais, criando desertos de ouriços."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/seaurchin.png"
+   ],
+   "title": "Ouriço-do-mar",
+   "text": "$(br)Um ouriço-do-mar.",
+   "border": true
+  }
+ ]
+}

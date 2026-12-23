@@ -1,0 +1,13 @@
+{
+ "libjf-web-v1.jfconfig.title": "LibJF Web v0",
+ "libjf-web-v1.jfconfig.serverIp": "IP do Servidor",
+ "libjf-web-v1.jfconfig.serverIp.tooltip": "O IP/nome de host público enviado aos clientes",
+ "libjf-web-v1.jfconfig.port": "Porta",
+ "libjf-web-v1.jfconfig.port.tooltip": "A porta para hospedar o conteúdo: 0 escolhe uma aleatória e -1 reaproveita a porta do minecraft em servidores (precisa reiniciar)",
+ "libjf-web-v1.jfconfig.portOverride": "Substituir Porta",
+ "libjf-web-v1.jfconfig.portOverride.tooltip": "A porta enviada aos clientes (para proxies reversos, -1 desativa)",
+ "libjf-web-v1.jfconfig.maxConnections": "Máx. de Conexões",
+ "libjf-web-v1.jfconfig.maxConnections.tooltip": "O número máximo de conexões simultâneas neste servidor",
+ "libjf-web-v1.jfconfig.enableFileHost": "Ativar Hospedagem de Arquivos",
+ "libjf-web-v1.jfconfig.enableFileHost.tooltip": "Define se os arquivos de config/wwwroot serão hospedados como recursos estáticos"
+}

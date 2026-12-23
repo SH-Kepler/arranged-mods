@@ -1,0 +1,10 @@
+{
+ "key.kyrptconfig.config.restartRequired": "É preciso reiniciar",
+ "key.kyrptconfig.config.exit": "Sair",
+ "key.kyrptconfig.config.saveExit": "Salvar e Sair",
+ "key.kyrptconfig.config.true": "Sim",
+ "key.kyrptconfig.config.false": "Não",
+ "key.kyrptconfig.config.reset": "Redefinir",
+ "key.kyrptconfig.config.add": "Adicionar",
+ "key.kyrptconfig.config.delete": "Excluir"
+}

@@ -1,0 +1,69 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Veios de minério infinitos"
+  },
+  "description": [
+   "O /6/Create Ore Excavation/6/ esconde /e/veios de minério infinitos/e/ e reservatórios de fluidos pelo mundo. Cada chunk pode ter no máximo um veio.",
+   "",
+   "Encontre-os com o /e/Localizador de Veios de Minério/e/ e minere-os para sempre com /e/Máquinas de Perfuração/e/ e /e/Extratores de Fluidos/e/ movidos a rotação.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     100,
+     -480
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createoreexcavation:vein_finder",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Create Ore Excavation"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

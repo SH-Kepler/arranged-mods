@@ -1,0 +1,38 @@
+{
+ "name": "Estação Espacial",
+ "icon": "ad_astra:/textures/gui/sprites/space_station.png",
+ "sortnum": 0,
+ "category": "ad_astra:the_moon",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Estação Espacial",
+   "text": "Uma estação espacial é uma estrutura pré-construída criada na tela de planetas, desde que você tenha os materiais necessários. As estações espaciais ficam sempre na órbita de uma lua ou planeta e permitem colocar blocos nessa dimensão orbital."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Estação Espacial",
+   "text": "As estações espaciais foram feitas para serem expandidas, permitindo que você construa a base dos seus sonhos sobre uma lua/planeta. Todas as suas estações espaciais aparecem na tela de planetas. Outros jogadores não conseguem criar novas estações espaciais na mesma área da sua, então sua estrutura fica segura."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Movendo-se no Espaço",
+   "text": "A física no espaço é muito diferente da da Terra. Neste ambiente de gravidade zero, você flutua e não é afetado pela gravidade nem pelo atrito, o que pode dificultar a movimentação. Uma ferramenta que ajuda é a pistola propulsora. Ela usa oxigênio e o consome rapidamente para impulsionar você para a frente, permitindo que você se mova pelo espaço. Cuidado para controlar sua velocidade: como não há atrito, você pode sair voando e se perder."
+  },
+  {
+   "type": "patchouli:crafting",
+   "title": "Pistola Propulsora",
+   "recipe": "ad_astra:zip_gun"
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Cadmus",
+   "text": "Se o $(l:https://modrinth.com/mod/cadmus)Cadmus$(/l) estiver instalado, os chunks 3x3 da sua estação espacial serão protegidos. Além disso, os jogadores não poderão criar novas estações espaciais em nenhum dos seus chunks protegidos."
+  },
+  {
+   "type": "patchouli:text",
+   "title": "Argonauts",
+   "text": "Se o $(l:https://modrinth.com/mod/argonauts)Argonauts$(/l) estiver instalado, outros jogadores do seu grupo ou guilda poderão pousar na sua estação espacial, e você poderá pousar na deles."
+  }
+ ]
+}

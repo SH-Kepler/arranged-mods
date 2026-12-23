@@ -1,0 +1,9 @@
+{
+ "overlay.flightlib.control.toggle_active": "Ativo",
+ "message.flightlib.control.toggle_active": "Motor da mochila a jato: %s",
+ "message.flightlib.control.toggle_hover": "Modo flutuar da mochila a jato: %s",
+ "overlay.flightlib.control.toggle_hover": "Flutuar",
+ "key.jetpack.toggle_hover.description": "Alternar Modo Flutuar",
+ "key.jetpack.toggle_active.description": "Ligar/Desligar Motor da Mochila a Jato",
+ "flightlib.subtitle.whoosh": "Mochila a jato zunindo"
+}

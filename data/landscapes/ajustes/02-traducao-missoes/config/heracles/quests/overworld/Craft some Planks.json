@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Get a log"
+ ],
+ "tasks": {
+  "planks": {
+   "type": "heracles:item",
+   "item": "minecraft:oak_planks",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:oak_planks",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "stick": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:stick",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 25,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Troncos viram material de construção"
+  },
+  "description": [
+   "Coloque um tronco na grade de fabricação do inventário para transformá-lo em /e/4 tábuas/e/.",
+   "",
+   "Tábuas viram gravetos, ferramentas, baús e quase tudo o que você precisa no começo."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     -240,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:oak_planks",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Faça umas Tábuas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

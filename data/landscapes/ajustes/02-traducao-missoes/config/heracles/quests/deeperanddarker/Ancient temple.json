@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Structure"
+ ],
+ "tasks": {
+  "deeperdarker:ancient_temple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "structures": "deeperdarker:ancient_temple",
+   "type": "heracles:structure"
+  }
+ },
+ "rewards": {
+  "echo_shard": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:echo_shard",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Três andares de tesouros"
+  },
+  "description": [
+   "O /e/Templo Antigo/e/ tem três andares. O /e/andar inferior escondido/e/ é alcançado quebrando o chão sob a piscina de água 2x2 no meio do andar de entrada.",
+   "",
+   "Vasos antigos e baús guardam livros encantados, equipamentos de diamante e fragmentos de eco. O andar inferior é cheio de minério de diamante de pedra-sculk, e duas celas escondem crânios de esqueleto.",
+   "",
+   "Uma cela tem um baú que pode conter o raríssimo /e/Transmissor de Sculk/e/."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -40,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:ancient_vase",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Templo Antigo"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

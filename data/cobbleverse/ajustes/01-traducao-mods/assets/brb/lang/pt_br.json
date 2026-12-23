@@ -1,0 +1,13 @@
+{
+ "brb.gui.settings.open": "Abrir configurações",
+ "brb.gui.pin.add": "Aperte %s para fixar esta receita",
+ "brb.gui.pin.remove": "Aperte %s para desafixar esta receita",
+ "brb.gui.togglePotions.brewable": "Mostrando poções possíveis",
+ "brb.gui.instantCraft.on": "Fabricação instantânea ativada",
+ "brb.gui.instantCraft.off": "Fabricação instantânea desativada",
+ "brb.gui.crafting.lockedRecipe": "Fabrique uma vez para desbloquear:",
+ "brb.gui.furnace.lockedRecipe": "Funda uma vez para desbloquear:",
+ "brb.gui.smithable": "Mostrando itens de ferraria",
+ "category.brb": "Better Recipe Book",
+ "key.brb.pin": "Fixar Receita"
+}

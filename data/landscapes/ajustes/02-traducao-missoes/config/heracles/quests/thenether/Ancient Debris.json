@@ -1,0 +1,104 @@
+{
+ "dependencies": [
+  "Find a bastion"
+ ],
+ "tasks": {
+  "debris": {
+   "type": "heracles:item",
+   "item": "minecraft:ancient_debris",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "ancient_debris": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:ancient_debris",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "tnt": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:tnt",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "O minério mais raro do Nether"
+  },
+  "description": [
+   "Os /e/Detritos Ancestrais/e/ ficam na parte baixa do Nether e são totalmente à prova de explosões.",
+   "",
+   "Camas e TNT são um jeito rápido de achá-los: as explosões limpam o netherrack e os detritos sobrevivem.",
+   "",
+   "/7/Dica: os detritos são mais comuns por volta de Y 8-22./7/"
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     -40,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:ancient_debris",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Detritos Ancestrais"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

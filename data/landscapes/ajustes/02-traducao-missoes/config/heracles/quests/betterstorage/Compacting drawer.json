@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Extended Drawers Book"
+ ],
+ "tasks": {
+  "Compacting Drawer": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "extended_drawers:compacting_drawer"
+  }
+ },
+ "rewards": {
+  "single_drawer": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "extended_drawers:single_drawer",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Pepitas, barras e blocos em um só"
+  },
+  "description": [
+   "Um /e/Gaveteiro Compactador/e/ converte automaticamente entre as formas de um item.",
+   "",
+   "Por exemplo, coloque pepitas de ferro no espaço inferior direito e você poderá retirar barras e blocos sempre que tiver o suficiente. É perfeito para minérios."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -180,
+     -180
+    ]
+   }
+  },
+  "icon": {
+   "item": "extended_drawers:compacting_drawer",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Gaveteiro Compactador"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

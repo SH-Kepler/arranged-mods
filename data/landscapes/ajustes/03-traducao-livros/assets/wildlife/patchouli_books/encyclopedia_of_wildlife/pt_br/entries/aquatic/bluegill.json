@@ -1,0 +1,21 @@
+{
+ "name": "Bluegill",
+ "icon": "wildlife:raw_bluegill",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um peixe comum, encontrado nas águas rasas de muitos lagos e lagoas de água doce.$(br2)Sua dieta inclui quase tudo que couber na boca, geralmente insetos e peixes pequenos.$(br2)Às vezes também é conhecido pelos nomes \"bream\", \"brim\", \"sunny\", \"copper nose\" ou \"perch\"."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/bluegill.png"
+   ],
+   "title": "Bluegill",
+   "text": "$(br)Um bluegill.",
+   "border": true
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "traducao-livros",
+ "nome": "Tradução PT-BR (livros-guia)",
+ "descricao": "Livros de dentro do jogo em português: boas-vindas, engenharia e diário do Homestead, grimório do Hexalia e guia do Squish.",
+ "ativo": true,
+ "versao": 1,
+ "pacote": "Arranged-Traducao-Livros",
+ "pasta": "03-traducao-livros",
+ "limpar": [
+  "patchouli_books/homestead/pt_br",
+  "patchouli_books/roots_take_hold/pt_br",
+  "patchouli_books/welcome/pt_br"
+ ]
+}

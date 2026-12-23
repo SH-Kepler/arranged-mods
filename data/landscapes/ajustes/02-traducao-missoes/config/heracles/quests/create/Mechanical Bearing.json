@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Andesite Casing"
+ ],
+ "tasks": {
+  "bearing": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:mechanical_bearing"
+  }
+ },
+ "rewards": {
+  "slime_ball": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:slime_ball",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Gire qualquer coisa"
+  },
+  "description": [
+   "O /e/Rolamento Mecânico/e/ gira tudo o que estiver colado na face dele. É a peça central de máquinas giratórias como brocas, colheitadeiras e ventiladores."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -160,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:mechanical_bearing",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Rolamento Mecânico"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

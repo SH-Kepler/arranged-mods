@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Belt"
+ ],
+ "tasks": {
+  "a funnel": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:andesite_funnel"
+  }
+ },
+ "rewards": {
+  "andesite_funnel": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:andesite_funnel",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Esteiras encontram baús"
+  },
+  "description": [
+   "Os /e/Funis de Andesito/e/ tiram itens de um inventário, um de cada vez, e os soltam em uma esteira ou depósito. Eles também podem inserir itens em um inventário."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -120,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:andesite_funnel",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Funil Bidirecional de Andesito"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

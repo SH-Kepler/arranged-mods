@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Molten Carbon"
+ ],
+ "tasks": {
+  "diamond": {
+   "type": "heracles:item",
+   "item": "createfoundry:molten_diamond_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "diamond_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:diamond_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Carbono sob pressão"
+  },
+  "description": [
+   "Misture /e/minério de diamante/e/ com superaquecimento, ou /e/prense Carbono Derretido/e/ superaquecido, para obter /e/Diamante Derretido/e/.",
+   "",
+   "Ele pode voltar a ser um bloco de diamante mais um diamante. Transformar carvão em diamantes faz desta uma das receitas mais valiosas do pack."
+  ],
+  "groups": {
+   "Create Foundry": {
+    "position": [
+     -80,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createfoundry:molten_diamond_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Diamante Derretido"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

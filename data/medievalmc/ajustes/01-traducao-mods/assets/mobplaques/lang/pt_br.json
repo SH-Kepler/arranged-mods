@@ -1,0 +1,5 @@
+{
+ "key.categories.mobplaques": "Mob Plaques",
+ "key.toggle_plaques": "Ligar/Desligar Mob Plaques",
+ "key.toggle_plaques.message": "Exibir Mob Plaques: %s"
+}

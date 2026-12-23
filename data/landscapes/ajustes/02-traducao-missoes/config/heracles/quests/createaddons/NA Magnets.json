@@ -1,0 +1,107 @@
+{
+ "dependencies": [
+  "Generator Coil"
+ ],
+ "tasks": {
+  "layered_magnet": {
+   "type": "heracles:item",
+   "item": "create_new_age:layered_magnet",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "redstone_magnet": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create_new_age:redstone_magnet",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "fluxuated_magnetite": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create_new_age:fluxuated_magnetite",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mais força, mais energia"
+  },
+  "description": [
+   "Ímãs mais fortes fazem as bobinas produzirem mais energia:",
+   "• Magnetita: força 1",
+   "• Ímã de Redstone: força 2",
+   "• Ímã em Camadas: força 4",
+   "• Magnetita Flutuante: força 8",
+   "• Ímã de Netherita: força 24",
+   "",
+   "Os níveis superiores são fabricados com materiais sobrecarregados. Faça um /e/Ímã em Camadas/e/ para concluir esta missão."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     -200
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:layered_magnet",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ímãs Mais Fortes"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

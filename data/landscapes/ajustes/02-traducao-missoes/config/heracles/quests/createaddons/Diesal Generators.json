@@ -1,0 +1,69 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Motores, petróleo e indústria"
+  },
+  "description": [
+   "O /6/Create: Diesel Generators/6/ adiciona /e/motores/e/ a combustível, /e/perfuração e refino de petróleo/e/, fermentação e vários materiais e ferramentas industriais.",
+   "",
+   "A linha de cima trata dos motores, as do meio tratam de petróleo e combustível, e a de baixo trata de ferramentas e materiais de construção.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     100,
+     -400
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createdieselgenerators:diesel_engine",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Create: Diesel Generators"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

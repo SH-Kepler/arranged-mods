@@ -1,0 +1,21 @@
+{
+ "name": "Cobra-leiteira",
+ "icon": "wildlife:milk_snake",
+ "category": "wildlife:reptiles",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma cobra pequena e não venenosa, muito parecida com espécies venenosas.$(br2)Vive em habitats úmidos no verão e migra para lugares mais altos e secos no inverno, para hibernar."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/milk_snake.png"
+   ],
+   "title": "Cobra-leiteira",
+   "text": "$(br)Uma cobra-leiteira.",
+   "border": true
+  }
+ ]
+}

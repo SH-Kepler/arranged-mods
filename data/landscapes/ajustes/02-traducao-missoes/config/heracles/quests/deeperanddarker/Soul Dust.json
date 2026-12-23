@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Sculk Leech"
+ ],
+ "tasks": {
+  "soul": {
+   "type": "heracles:item",
+   "item": "deeperdarker:soul_dust",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "deeperdarker:soul_dust",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "soul_dust": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "deeperdarker:soul_dust",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Das sanguessugas e agarradores"
+  },
+  "description": [
+   "O /e/Pó das Almas/e/ é solto por Sanguessugas de Sculk e Agarradores de Sculk."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -40,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:soul_dust",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Pó das Almas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

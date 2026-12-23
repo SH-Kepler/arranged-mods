@@ -1,0 +1,14 @@
+{
+ "carryon.category.settings": "Configurações",
+ "carryon.category.blacklist": "Lista negra",
+ "carryon.category.modeloverrides": "Substituição de Modelos (Avançado)",
+ "carryon.category.custompickupconditions": "Condições de Coleta Personalizadas (Avançado)",
+ "carryon.category.whitelist": "Lista branca",
+ "carryon.general.modeloverrides.modeloverrides": "Substituição de Modelos",
+ "carryon.general.blacklist.forbiddenentities": "Entidades que o jogador não pode pegar",
+ "carryon.general.blacklist.forbiddentiles": "Blocos que o jogador não pode pegar",
+ "carryon.category.custompickupconditions.custompickupconditionsblocks": "Condições Personalizadas de Coleta de Blocos",
+ "carryon.category.custompickupconditions.custompickupconditionsentities": "Condições Personalizadas de Coleta de Entidades",
+ "key.carry.desc": "Carregar",
+ "key.carry.category": "Carry On"
+}

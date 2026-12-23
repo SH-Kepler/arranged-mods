@@ -1,0 +1,21 @@
+{
+ "name": "Pintassilgo",
+ "icon": "wildlife:goldfinch",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma ave sociável, conhecida por formar grandes bandos para se alimentar e migrar. $(br2)Às vezes fica territorial durante a construção do ninho, mas essa agressividade dura pouco."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/goldfinch.png"
+   ],
+   "title": "Pintassilgo",
+   "text": "$(br)Um pintassilgo.",
+   "border": true
+  }
+ ]
+}

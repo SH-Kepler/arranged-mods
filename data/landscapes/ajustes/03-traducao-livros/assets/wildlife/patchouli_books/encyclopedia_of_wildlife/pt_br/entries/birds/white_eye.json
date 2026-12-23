@@ -1,0 +1,21 @@
+{
+ "name": "Juruviara-de-olho-branco",
+ "icon": "wildlife:white_eye",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma pequena ave canora, comum em campos e brejos."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/white_eye.png"
+   ],
+   "title": "Juruviara-de-olho-branco",
+   "text": "$(br)Um juruviara-de-olho-branco.",
+   "border": true
+  }
+ ]
+}

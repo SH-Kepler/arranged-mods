@@ -1,0 +1,83 @@
+{
+ "dependencies": [
+  "Brass Casing"
+ ],
+ "tasks": {
+  "mech craft": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:mechanical_crafter"
+  }
+ },
+ "rewards": {
+  "mechanical_crafter": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:mechanical_crafter",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Receitas grandes, automatizadas"
+  },
+  "description": [
+   "Os /e/Fabricadores Mecânicos/e/ se unem em uma grade de fabricação de até /e/9x9/e/.",
+   "",
+   "A maior receita de que você vai precisar em breve é a Roda Moedora, que usa este formato (X = fabricador):",
+   "OXXXO",
+   "XXXXX",
+   "XXXXX",
+   "XXXXX",
+   "OXXXO",
+   "",
+   "A recompensa adianta parte dos fabricadores de que você vai precisar."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     40,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:mechanical_crafter",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Fabricador Mecânico"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

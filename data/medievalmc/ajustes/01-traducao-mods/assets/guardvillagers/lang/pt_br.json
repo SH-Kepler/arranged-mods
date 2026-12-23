@@ -1,0 +1,6 @@
+{
+ "guardinventory.health": "Vida: %s",
+ "guardinventory.armor": "Armadura: %s",
+ "entity.guardvillagers.guard": "Guarda",
+ "item.guardvillagers.guard_spawn_egg": "Ovo Gerador de Guarda"
+}

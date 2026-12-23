@@ -1,0 +1,4 @@
+{
+ "entity_sound_features.suffix_property": "Sufixo de Som (Opcional)\ncorresponde ao número do último sufixo de som aleatório definido para o som da entidade\npadrão é 0\nExemplo: soundSuffix.1= 2 4 6\n§asoundSuffix.<n>=<list>",
+ "entity_sound_features.rule_property": "Regra de Som (Opcional)\ncorresponde ao número da última regra de som aleatório que o som da entidade atendeu\npadrão é 0\nExemplo: soundRule.1= 2 4 6\n§asoundRule.<n>=<list>"
+}

@@ -1,0 +1,75 @@
+{
+ "dependencies": [
+  "NA Wiring"
+ ],
+ "tasks": {
+  "overcharged_diamond_wire": {
+   "type": "heracles:item",
+   "item": "create_new_age:overcharged_diamond_wire",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "overcharged_iron": {
+   "item": {
+    "id": "create_new_age:overcharged_iron",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 400,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Fios mais longos e melhores"
+  },
+  "description": [
+   "Melhore sua fiação com fios sobrecarregados:",
+   "• /e/Fio de Ferro Sobrecarregado/e/: 32 blocos, condutividade média",
+   "• /e/Fio de Ouro Sobrecarregado/e/: 48 blocos, condutividade alta",
+   "• /e/Fio de Diamante Sobrecarregado/e/: 64 blocos, condutividade muito alta",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:overcharged_diamond_wire",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Fios Sobrecarregados"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

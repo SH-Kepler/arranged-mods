@@ -1,0 +1,7 @@
+{
+ "tooltip.toms_storage.sorting_space_efficiency": "Ordenar por Economia de Espaço",
+ "tooltip.toms_storage.sorting_id": "Ordenar por ID do Item",
+ "tooltip.toms_storage.sorting_type": "Ordenar por Tipo de Item",
+ "tooltip.toms_storage.item_sync_error": "Erro de sincronização de pilha de itens",
+ "tooltip.toms_storage.slots_used": "Espaços Usados: %d"
+}

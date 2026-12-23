@@ -1,0 +1,12 @@
+{
+ "sound.mobs_of_mythology.drake_roar": "Rugido do Drake",
+ "sound.mobs_of_mythology.drake_death": "Morte do Drake",
+ "sound.mobs_of_mythology.robotic_voice": "Voz robótica",
+ "entity.mobs_of_mythology.pegasus": "Pégaso",
+ "item.mobs_of_mythology.basilisk_head": "Cabeça de Autômato",
+ "advancements.mobs_of_mythology.tame_basilisk.title": "Gigante Gentil",
+ "advancements.mobs_of_mythology.tame_basilisk.description": "Dome um Basilisco mortal",
+ "entity.mobs_of_mythology.basilisk": "Basilisco",
+ "item.mobs_of_mythology.basilisk_spawn_egg": "Ovo Gerador de Basilisco",
+ "item.mobs_of_mythology.pegasus_spawn_egg": "Ovo Gerador de Pégaso"
+}

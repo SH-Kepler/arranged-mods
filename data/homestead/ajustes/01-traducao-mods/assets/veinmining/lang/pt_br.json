@@ -1,0 +1,9 @@
+{
+ "key.veinmining.activate.error": "(Desativado pela configuração)",
+ "tutorial.veinmining.enchantment.standing": "Agache para parar a mineração em veia.",
+ "tutorial.veinmining.enchantment.crouching": "Agache para minerar em veia.",
+ "tutorial.veinmining.enchantment.key": "Segure %s para minerar em veia.",
+ "tutorial.veinmining.enchantment.no_key": "A tecla de mineração em veia não está definida. Defina uma tecla para ativar os controles.",
+ "tutorial.veinmining.key.no_configuration": "Sua configuração de mineração em veia não usa teclas.",
+ "tutorial.veinmining.key.no_enchantment": "Você precisa do encantamento §3Mineração em Veia §fna sua ferramenta para minerar em veia."
+}

@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "High Logistics"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create:pulp",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Primeiro passo do papelão"
+  },
+  "description": [
+   "A /e/Polpa/e/ é a matéria-prima do papelão. Ela é feita processando matéria vegetal.",
+   "",
+   "/7/Dica: procure Polpa no visualizador de receitas para ver todas as formas de fazê-la./7/"
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     120,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:pulp",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Polpa"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

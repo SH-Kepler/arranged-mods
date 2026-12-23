@@ -1,0 +1,66 @@
+{
+ "dependencies": [
+  "Generator Coil"
+ ],
+ "tasks": {
+  "copper_wire": {
+   "type": "heracles:item",
+   "item": "create_new_age:copper_wire",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "copper_wire": {
+   "item": {
+    "id": "create_new_age:copper_wire",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Leve sua energia"
+  },
+  "description": [
+   "A energia viaja entre /e/Conectores Elétricos/e/ por fios. Use um fio em um conector e depois em outro para ligá-los.",
+   "",
+   "Os conectores podem ser ajustados para /e/puxar/e/ energia do bloco em que estão presos, ou ficar /e/inertes/e/ para só repassá-la.",
+   "",
+   "O /e/Fio de Cobre/e/ alcança até 16 blocos, mas não conduz muito bem."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -260,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:copper_wire",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Conectores e Fio de Cobre"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

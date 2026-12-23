@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "SB Deposit"
+ ],
+ "tasks": {
+  "advanced_deposit_upgrade": {
+   "type": "heracles:item",
+   "item": "sophisticatedbackpacks:advanced_deposit_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "chest": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:chest",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mais filtros, mais opções"
+  },
+  "description": [
+   "A versão avançada tem /e/16 espaços de filtro/e/ e pode combinar por tags, durabilidade e mais. Também tem o modo /e/Combinar com o Conteúdo da Mochila/e/."
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     0,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedbackpacks:advanced_deposit_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Módulo avançado de transferência"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "dependencies": [
+  "Heart of the warden"
+ ],
+ "tasks": {
+  "centepede": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "entity": {
+    "type": "deeperdarker:sculk_centipede"
+   },
+   "amount": 1,
+   "title": "",
+   "type": "heracles:kill_entity"
+  }
+ },
+ "rewards": {
+  "golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Conheça seu inimigo"
+  },
+  "description": [
+   "O /6/Deeper and Darker/6/ adiciona um ecossistema inteiro de criaturas de sculk:",
+   "- Defensor, Phantom, Agarrador de Sculk",
+   "- Sanguessuga de Sculk, Estilhaçado, Minhoca Sonora",
+   "- Stalker e Centopeia de Sculk",
+   "",
+   "Comece derrotando uma /e/Centopeia de Sculk/e/. Várias das outras criaturas soltam materiais para os /e/Élitros das Almas/e/."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -120,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:sculk_centipede_spawn_egg",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Criaturas das Profundezas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

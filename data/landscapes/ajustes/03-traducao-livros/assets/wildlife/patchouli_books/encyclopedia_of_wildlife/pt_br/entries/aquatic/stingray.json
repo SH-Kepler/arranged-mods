@@ -1,0 +1,21 @@
+{
+ "name": "Arraia-prego",
+ "icon": "wildlife:textures/gui/entries/stingray.png",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Comum em águas costeiras do mundo todo, seu corpo achatado é ótimo para se esconder sob a areia do fundo do mar.$(br2)A maioria come moluscos, crustáceos e peixes pequenos, mas é preciso cuidado para não pisar nelas sem querer, pois podem atacar com os ferrões afiados da cauda se forem provocadas."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/stingray.png"
+   ],
+   "title": "Arraia-prego",
+   "text": "$(br)Uma arraia-prego.",
+   "border": true
+  }
+ ]
+}

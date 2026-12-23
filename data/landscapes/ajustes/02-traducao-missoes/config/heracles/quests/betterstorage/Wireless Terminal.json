@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Storage Terminal"
+ ],
+ "tasks": {
+  "wireless terminal": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "toms_storage:ts.wireless_terminal"
+  }
+ },
+ "rewards": {
+  "precision_mechanism": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:precision_mechanism",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Armazenamento à distância"
+  },
+  "description": [
+   "O /e/Terminal Sem Fio/e/ abre seu terminal de armazenamento a uma curta distância. Vincule-o a um terminal primeiro."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     140,
+     -100
+    ]
+   }
+  },
+  "icon": {
+   "item": "toms_storage:ts.wireless_terminal",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Terminal Sem Fio"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

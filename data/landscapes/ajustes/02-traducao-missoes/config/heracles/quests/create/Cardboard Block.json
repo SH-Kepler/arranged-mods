@@ -1,0 +1,70 @@
+{
+ "dependencies": [
+  "Cardboard"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "create:cardboard_block",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Armazenamento compacto, textura bonita"
+  },
+  "description": [
+   "Guarde seu papelão como um /e/Bloco de Papelão/e/. Ele também é um bloco de construção útil."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     200,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:cardboard_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Bloco de Papelão"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Água-viva",
+ "icon": "wildlife:textures/gui/entries/jellyfish.png",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As águas-vivas são animais marinhos que nadam livremente, com longos tentáculos, e são encontradas em todos os oceanos do mundo.$(br2)Sua anatomia única faz delas um dos nadadores que menos gastam energia entre todos os animais. Caçam de forma passiva, usando os tentáculos para atordoar e/ou matar as presas.$(br2)Quando as condições são favoráveis, podem formar enxames enormes."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/jellyfish.png"
+   ],
+   "title": "Água-viva",
+   "text": "$(br)Uma água-viva.",
+   "border": true
+  }
+ ]
+}

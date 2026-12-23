@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "SS Shulker Box"
+ ],
+ "tasks": {
+  "limited_barrel_1": {
+   "type": "heracles:item",
+   "item": "sophisticatedstorage:limited_barrel_1",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "barrel": {
+   "item": {
+    "id": "minecraft:barrel",
+    "count": 4
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Poucos espaços, pilhas enormes"
+  },
+  "description": [
+   "Os /e/Barris Limitados/e/ têm só de 1 a 4 espaços, mas níveis maiores aumentam o /e/tamanho da pilha/e/ em vez de criar espaços. Pense neles como gavetas.",
+   "",
+   "Fabrique um barril limitado de 1 espaço para completar esta missão."
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     280,
+     -180
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedstorage:limited_barrel_1",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Barris Limitados"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

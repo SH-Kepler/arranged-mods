@@ -1,0 +1,91 @@
+{
+ "dependencies": [
+  "Tank"
+ ],
+ "tasks": {
+  "pipe": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:fluid_pipe"
+  }
+ },
+ "rewards": {
+  "fluid_pipe": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:fluid_pipe",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "mechanical_pump": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:mechanical_pump",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Leve fluidos de um lado a outro"
+  },
+  "description": [
+   "Os /e/Tubos de Fluidos/e/ transportam fluidos, e uma /e/Bomba Mecânica/e/ (movida por rotação) os empurra.",
+   "",
+   "O sentido da rotação decide para que lado a bomba flui. Use uma chave inglesa na bomba para invertê-la."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -40,
+     -200
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:fluid_pipe",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Tubos e Bombas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

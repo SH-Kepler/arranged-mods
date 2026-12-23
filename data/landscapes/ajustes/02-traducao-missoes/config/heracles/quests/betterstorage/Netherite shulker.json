@@ -1,0 +1,61 @@
+{
+ "dependencies": [
+  "Diamond shulker"
+ ],
+ "tasks": {
+  "netherite shulker": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "#reinfshulker:netherite_shulker_boxes"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "144 espaços"
+  },
+  "description": [
+   "Uma /e/Caixa de Shulker de Netherita/e/ do /6/Reinforced Shulker Boxes/6/ guarda /e/144 espaços/e/. /c/À prova de fogo e explosões./c/",
+   "",
+   "Como uma caixa de shulker comum, ela mantém o conteúdo quando é quebrada."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -60,
+     100
+    ]
+   }
+  },
+  "icon": {
+   "item": "reinfshulker:netherite_shulker_box",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Caixa de Shulker de Netherita"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

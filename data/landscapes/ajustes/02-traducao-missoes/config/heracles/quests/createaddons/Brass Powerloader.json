@@ -1,0 +1,62 @@
+{
+ "dependencies": [
+  "Andesite Powerloader"
+ ],
+ "tasks": {
+  "Brass_Power_Loader": {
+   "type": "heracles:item",
+   "item": "create_power_loader:brass_chunk_loader",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 400,
+   "type": "heracles:xp"
+  },
+  "brass_block": {
+   "item": {
+    "id": "create:brass_block",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "O carregador aprimorado"
+  },
+  "description": [
+   "O /e/Carregador de Chunks de Latão/e/ é a versão avançada. Ele até pode ir junto em engenhocas e trens."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     180,
+     400
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_power_loader:brass_chunk_loader",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Carregador de Chunks de Latão"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "item.sophisticatedbackpacks.stack_upgrade_omega_tier": "Empilhador Nível Ômega",
+ "item.sophisticatedbackpacks.stack_upgrade_omega_tier.tooltip": "Aumenta o limite de tamanho da pilha para 2.147.483.647",
+ "item.sophisticatedbackpacks.stack_downgrade_tier_1": "Redutor de Pilha Nível 1",
+ "item.sophisticatedbackpacks.stack_downgrade_tier_1.tooltip": "Divide por 8 o número de pilhas que cabem em um espaço",
+ "item.sophisticatedbackpacks.stack_downgrade_tier_2": "Redutor de Pilha Nível 2",
+ "item.sophisticatedbackpacks.stack_downgrade_tier_2.tooltip": "Divide por 16 o número de pilhas que cabem em um espaço",
+ "item.sophisticatedbackpacks.stack_downgrade_tier_3": "Redutor de Pilha Nível 3",
+ "item.sophisticatedbackpacks.stack_downgrade_tier_3.tooltip": "Divide por 32 o número de pilhas que cabem em um espaço",
+ "item.sophisticatedbackpacks.survival_infinity_upgrade": "Módulo do Infinito de Sobrevivência",
+ "item.sophisticatedbackpacks.survival_infinity_upgrade.tooltip": "Torna infinitos todos os itens da mochila\nTodos os jogadores podem definir itens infinitos e quebrar ou recolher a mochila"
+}

@@ -1,0 +1,10 @@
+{
+ "libjf-translate-v1.jfconfig.title": "LibJF Translate v1",
+ "libjf-translate-v1.jfconfig.translationService": "Serviço de Tradução",
+ "libjf-translate-v1.jfconfig.translationService.tooltip": "O serviço usado para traduzir. Outros mods podem acessar os serviços diretamente, mas este deve ser usado",
+ "libjf-translate-v1.jfconfig.libreTranslateHost": "Servidor do LibreTranslate",
+ "libjf-translate-v1.jfconfig.libreTranslateHost.tooltip": "O servidor do LibreTranslate a usar, se for a opção escolhida",
+ "libjf-translate-v1.jfconfig.translationService.Google": "Google",
+ "libjf-translate-v1.jfconfig.translationService.LibreTranslate": "LibreTranslate",
+ "libjf-translate-v1.jfconfig.translationService.Noop": "NOOP"
+}

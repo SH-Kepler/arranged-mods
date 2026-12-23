@@ -1,0 +1,118 @@
+{
+ "dependencies": [
+  "NA Heat Transport"
+ ],
+ "tasks": {
+  "stirling ": {
+   "type": "heracles:item",
+   "item": "create_new_age:stirling_engine",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:stirling_engine",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "basic": {
+   "type": "heracles:item",
+   "item": "create_new_age:basic_solar_heating_plate",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:basic_solar_heating_plate",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "boiler": {
+   "type": "heracles:item",
+   "item": "create_new_age:heater",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create_new_age:heater",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "reactor_casing": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create_new_age:reactor_casing",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Ponha o calor para trabalhar"
+  },
+  "description": [
+   "• /e/Aquecedor de Caldeira/e/: substitui um Queimador de Blaze embaixo de uma caldeira do Create e funciona com calor",
+   "• /e/Motor Stirling/e/: transforma calor em rotação (32 SU)",
+   "",
+   "Junte um aquecedor, um motor stirling e uma placa de aquecimento solar básica.",
+   "",
+   "/7/Dica: veja as cenas de Ponderar para saber como montá-los./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -180,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:heater",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Aquecedor de Caldeira e Motor Stirling"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

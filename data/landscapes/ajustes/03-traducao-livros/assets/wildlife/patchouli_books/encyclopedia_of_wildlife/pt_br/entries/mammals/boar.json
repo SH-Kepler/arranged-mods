@@ -1,0 +1,21 @@
+{
+ "name": "Javali",
+ "icon": "wildlife:textures/gui/entries/boar.png",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um suídeo corpulento e maciço, de pernas curtas e relativamente finas. $(br2)A cabeça funciona como um arado e é ótima para cavar, e os fortes músculos do pescoço permitem revirar o solo com facilidade. $(br2)Consegue virar pedras com mais de 38 kg."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/boar.png"
+   ],
+   "title": "Javali",
+   "text": "$(br)Um javali.",
+   "border": true
+  }
+ ]
+}

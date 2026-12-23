@@ -1,0 +1,86 @@
+{
+ "dependencies": [
+  "Sculk Centipede"
+ ],
+ "tasks": {
+  "stalker": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "entity": {
+    "type": "deeperdarker:stalker"
+   },
+   "amount": 1,
+   "title": "",
+   "type": "heracles:kill_entity"
+  }
+ },
+ "rewards": {
+  "golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 700,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Cace no Otherside"
+  },
+  "description": [
+   "Derrote um /c/Stalker/c/, um dos caçadores mais perigosos do Otherside. Os Stalkers soltam /e/Cristais das Almas/e/."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -80,
+     200
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:stalker_spawn_egg",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Derrote um Stalker"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

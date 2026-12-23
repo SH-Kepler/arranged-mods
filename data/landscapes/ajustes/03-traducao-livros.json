@@ -1,0 +1,13 @@
+{
+ "id": "traducao-livros",
+ "nome": "Tradução PT-BR (livros-guia)",
+ "descricao": "Livros de dentro do jogo em português: enciclopédia de animais, Ad Astra, Better End, aeronaves e armazenamento.",
+ "ativo": true,
+ "versao": 1,
+ "pacote": "Arranged-Traducao-Livros",
+ "pasta": "03-traducao-livros",
+ "limpar": [
+  "patchouli_books/immersive_aircraft/pt_br",
+  "patchouli_books/toms_simple_storage/pt_br"
+ ]
+}

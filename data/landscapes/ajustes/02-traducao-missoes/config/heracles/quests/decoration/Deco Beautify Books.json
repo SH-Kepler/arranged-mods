@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "Deco Beautify"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "beautify:bookstack",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "book": {
+   "item": {
+    "id": "minecraft:book",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Material de leitura"
+  },
+  "description": [
+   "As /e/Pilhas de Livros/e/ têm vários modelos e podem /e/fortalecer uma mesa de encantamentos/e/ como as estantes.",
+   "",
+   "/7/Fabrique uma Pilha de Livros para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     20,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "beautify:bookstack",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Pilhas de Livros"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

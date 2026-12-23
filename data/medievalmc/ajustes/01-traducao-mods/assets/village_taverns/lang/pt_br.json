@@ -1,0 +1,5 @@
+{
+ "block.village_taverns.barrel": "Barril de Fermentação",
+ "block.village_taverns.barrel.hint": "Bancada de trabalho dos Aldeões Taberneiros.",
+ "entity.minecraft.villager.bartender": "Taberneiro"
+}

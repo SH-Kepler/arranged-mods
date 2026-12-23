@@ -1,0 +1,17 @@
+{
+ "gui.wirelessredstone.frequency.title": "Frequência",
+ "item.wirelessredstone.tooltip.frequency": "Frequência: %s",
+ "item.wirelessredstone.tooltip.state": "Estado: %s",
+ "block.wirelessredstone.redstone_receiver": "Receptor de Redstone",
+ "block.wirelessredstone.redstone_transmitter": "Transmissor de Redstone",
+ "item.wirelessredstone.circuit": "Circuito",
+ "item.wirelessredstone.frequency_sniffer": "Farejador de Frequência",
+ "item.wirelessredstone.frequency_tool": "Ferramenta de Frequência",
+ "item.wirelessredstone.remote": "Controle Remoto",
+ "item.wirelessredstone.tooltip.state.off": "Desligado",
+ "item_group.wirelessredstone.wirelessredstone": "Redstone sem Fio",
+ "message.wirelessredstone.no_frequency": "Nenhuma frequência definida",
+ "message.wirelessredstone.teleport": "Teleportar para cá",
+ "message.wirelessredstone.transmitters.active": "Transmissores ativos nesta frequência (%s): %s",
+ "message.wirelessredstone.transmitters.empty": "Não há transmissores ativos nesta frequência (%s)"
+}

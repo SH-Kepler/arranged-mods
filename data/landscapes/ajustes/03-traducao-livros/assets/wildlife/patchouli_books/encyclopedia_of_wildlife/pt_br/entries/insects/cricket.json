@@ -1,0 +1,21 @@
+{
+ "name": "Esperança",
+ "icon": "wildlife:cricket",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma espécie grande de esperança. Diferente dos gafanhotos, ela é ativa tanto de dia quanto de noite.$(br2)Sabe voar, mas costuma evitar quando possível.$(br2)Na maioria das vezes se desloca \"a pé\" ou aos saltos, o que permite passear por arbustos e árvores."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/cricket.png"
+   ],
+   "title": "Esperança",
+   "text": "$(br)Uma esperança.",
+   "border": true
+  }
+ ]
+}

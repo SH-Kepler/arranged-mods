@@ -1,0 +1,103 @@
+{
+ "dependencies": [
+  "Find the Stronghold"
+ ],
+ "tasks": {
+  "end": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "from": "minecraft:overworld",
+   "to": "minecraft:the_end",
+   "title": "",
+   "type": "heracles:changed_dimension"
+  }
+ },
+ "rewards": {
+  "carved_pumpkin": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:carved_pumpkin",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "A última dimensão"
+  },
+  "description": [
+   "Ative o Portal do End e entre no /6/Fim/6/.",
+   "",
+   "/c/Não olhe os Endermen nos olhos./c/ Uma abóbora esculpida na cabeça impede que eles fiquem bravos.",
+   "",
+   "Continue nos capítulos /6/O End/6/ e /6/Chefões/6/."
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     320,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:end_portal_frame",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Entre no End"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

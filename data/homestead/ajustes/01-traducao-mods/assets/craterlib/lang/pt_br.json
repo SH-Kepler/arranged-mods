@@ -1,0 +1,10 @@
+{
+ "t.clc.save": "Salvar",
+ "t.clc.cancel_discard": "Descartar",
+ "cl.buttons.edit": "Editar",
+ "t.clc.opensubconfig": "Abrir Configuração",
+ "t.clc.quit_config": "Alterações Não Salvas",
+ "t.clc.quit_discard": "Sair e Descartar",
+ "cl.buttons.add_entry": "+ Adicionar Entrada",
+ "cl.buttons.entry": "Entrada %s"
+}

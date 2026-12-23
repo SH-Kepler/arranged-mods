@@ -1,0 +1,17 @@
+{
+ "name": "Proxima Centauri",
+ "icon": "ad_astra:/textures/painting/alpha_centauri.png",
+ "sortnum": 1,
+ "category": "ad_astra:the_hot_planets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "title": "Proxima Centauri",
+   "text": "Quando você encontrar Calorita suficiente para fabricar um foguete de nível quatro, poderá deixar este sistema solar e entrar em um novo. O primeiro planeta que você visitará em Proxima Centauri é Glacio. Glacio é brutalmente frio, mas tem oxigênio, o que permite sobreviver lá sem traje espacial."
+  },
+  {
+   "type": "patchouli:text",
+   "text": "Este é o fim da progressão de Ad Astra por enquanto. Este guia será expandido conforme mais conteúdo for adicionado. Obrigado por jogar Ad Astra!"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "jm.common.fullscreen.minimal_mode": "Minimal UI",
+ "jm.waypoint.delete_waypoint.confirm.checkbox": "Show Delete Confirmation",
+ "jm.webmap.topo_button_text": "Topo",
+ "jm.webmap.topo_button_title": "Um mapa topográfico do mundo",
+ "jm.colorpalette.retrieving_colors": "Obtendo cores...",
+ "jm.common.fullscreen.minimal_mode.tooltip": "Esconde vários botões para deixar a interface um pouco mais limpa.",
+ "jm.waypoint.delete_group.confirm.checkbox": "Excluir os Pontos de Referência junto com o Grupo",
+ "jm.waypoint.delete_waypoint.confirm.checkbox.tooltip": "Isso pode ser ativado/desativado nas opções do ponto de referência.",
+ "jm.waypoint.delete_group_native.title": "Excluir Todos os Pontos de Referência de %s",
+ "jm.waypoint.delete_group_native.purge": "Exclui apenas os pontos de referência deste Grupo."
+}

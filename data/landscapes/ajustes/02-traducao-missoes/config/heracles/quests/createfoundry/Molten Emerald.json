@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Create Foundry"
+ ],
+ "tasks": {
+  "emerald": {
+   "type": "heracles:item",
+   "item": "createfoundry:molten_emerald_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "emerald_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:emerald_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mistura superaquecida"
+  },
+  "description": [
+   "Misture /e/minério de esmeralda/e/ com superaquecimento para obter um balde de /e/Esmeralda Derretida/e/.",
+   "",
+   "Ela pode voltar a ser um bloco de esmeralda mais uma esmeralda."
+  ],
+  "groups": {
+   "Create Foundry": {
+    "position": [
+     -40,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createfoundry:molten_emerald_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Esmeralda Derretida"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

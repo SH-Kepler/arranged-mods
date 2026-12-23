@@ -1,0 +1,12 @@
+{
+ "category.freecam.freecam": "Freecam",
+ "key.freecam.toggle": "Alternar Freecam",
+ "key.freecam.playerControl": "Controlar Jogador",
+ "key.freecam.tripodReset": "Redefinir Tripé",
+ "key.freecam.configGui": "Interface de Configuração",
+ "msg.freecam.enable": "Freecam foi ativada.",
+ "msg.freecam.disable": "Freecam foi desativada.",
+ "msg.freecam.openTripod": "Abrindo câmera nº",
+ "msg.freecam.closeTripod": "Fechando câmera nº",
+ "msg.freecam.tripodReset": "Câmera redefinida nº"
+}

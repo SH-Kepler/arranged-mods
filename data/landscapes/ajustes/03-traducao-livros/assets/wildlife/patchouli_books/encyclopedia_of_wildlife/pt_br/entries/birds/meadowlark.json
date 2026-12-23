@@ -1,0 +1,21 @@
+{
+ "name": "Cotovia-dos-prados",
+ "icon": "wildlife:meadowlark",
+ "category": "wildlife:birds",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma ave de porte médio encontrada em campos abertos, pradarias e pastagens. $(br2)Essas aves têm um canto trinado que lembra uma flauta."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/meadowlark.png"
+   ],
+   "title": "Cotovia-dos-prados",
+   "text": "$(br)Uma cotovia-dos-prados.",
+   "border": true
+  }
+ ]
+}

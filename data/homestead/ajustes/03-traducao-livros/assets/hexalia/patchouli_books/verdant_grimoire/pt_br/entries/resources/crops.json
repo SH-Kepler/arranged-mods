@@ -1,0 +1,66 @@
+{
+ "name": "Plantações",
+ "icon": "hexalia:mandrake",
+ "category": "hexalia:resources",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Plantações",
+   "text": "Hexalia traz plantações únicas espalhadas pelo mundo, cada uma ligada a ambientes e usos específicos. Elas são essenciais para fazer comidas, apoiar rituais e liberar efeitos especiais."
+  },
+  {
+   "type": "text",
+   "title": "Tipos de Plantação",
+   "anchor": "types",
+   "text": "As plantações se dividem em dois grandes grupos.$(br2)$(li)Plantações Silvestres são achadas na natureza e cultivadas a partir de sementes.$(li)Plantações Especiais exigem métodos próprios, como infusão ou transformação ritual."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:mandrake",
+   "title": "Mandrágora",
+   "anchor": "mandrake",
+   "text": "Uma raiz volátil encontrada em prados e em florestas de bétulas ou de flores. O grito dela é perigoso sem proteção, mas ela é valorizada em refeições reforçadas, como o Ensopado de Mandrágora."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:sunfire_tomato",
+   "title": "Tomate Fogo-do-Sol",
+   "anchor": "sunfire_tomato",
+   "text": "Uma plantação de clima quente encontrada nas savanas. Muito usada em pratos temperados que dão explosões de velocidade e vitalidade."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:chillberries",
+   "title": "Bagas Gélidas",
+   "anchor": "chillberries",
+   "text": "Frutinhas do frio encontradas nas taigas. Podem ser colhidas e replantadas, e costumam ser usadas em refeições que protegem do calor."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:saltsprout",
+   "title": "Broto de Sal",
+   "anchor": "saltsprout",
+   "text": "Uma planta do deserto que pode ser processada em Sal, material essencial para rituais e trabalhos mágicos."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:galeberries",
+   "title": "Bagas-do-Vento",
+   "anchor": "galeberries",
+   "text": "As Bagas-do-Vento não crescem naturalmente: são obtidas por um $(l:hexalia:core_mechanics/celestial_infusion)Ritual Celestial$(/l). São usadas em comidas ligadas à percepção aguçada."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:rabbage",
+   "title": "Rabbage",
+   "anchor": "rabbage",
+   "text": "Formado pelo $(l:hexalia:core_mechanics/natures_ritual)Ritual da Natureza$(/l), o Rabbage é recurso e ferramenta ao mesmo tempo, e pode ser usado de formas pouco convencionais, além da simples alimentação."
+  },
+  {
+   "type": "text",
+   "title": "Sobre o Cultivo",
+   "text": "Muitas plantações começam na natureza, mas o verdadeiro valor vem do cultivo. Com o conhecimento certo, elas podem ser plantadas, processadas e integradas a sistemas mais avançados de Hexalia."
+  }
+ ]
+}

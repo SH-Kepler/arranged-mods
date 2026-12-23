@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Netherite Ingot"
+ ],
+ "tasks": {
+  "netherite iron": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_iron_ingot",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_iron_ingot",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_iron_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "advancednetherite:netherite_iron_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Netherita Avançada nível 1"
+  },
+  "description": [
+   "/e/Netherita-Ferro/e/ é o próximo nível da /6/Netherita Avançada/6/.",
+   "",
+   "Fabrique com /e/4 Barras de Ferro/e/ e uma /e/Barra de Netherita/e/.",
+   "",
+   "Use com o molde de ferraria correspondente para aprimorar seu equipamento."
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     0,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "advancednetherite:netherite_iron_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Netherita-Ferro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

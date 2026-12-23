@@ -1,0 +1,79 @@
+{
+ "dependencies": [
+  "Ender Bucket"
+ ],
+ "tasks": {
+  "ender tank": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "endertanks:ender_tank"
+  }
+ },
+ "rewards": {
+  "ender_eye": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:ender_eye",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Fluidos ligados entre dimensões"
+  },
+  "description": [
+   "Os /e/Tanques de Ender/e/ compartilham os fluidos com todos os outros tanques da mesma cor e rede.",
+   "• Tinja as faixas para mudar a cor. Cada combinação de cores é uma rede própria.",
+   "• /e/Diamante/e/: torna a rede privada. /e/Esmeralda/e/: torna a rede da equipe.",
+   "• Aplique melhorias agachando e clicando com o botão direito.",
+   "• /e/Pérola de ender/e/ +8 baldes, /e/Olho de ender/e/ +16 baldes, até 256 no total.",
+   "• /e/Pistão/e/: transferência mais rápida, até 4 baldes por segundo."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     140,
+     60
+    ]
+   }
+  },
+  "icon": {
+   "item": "endertanks:ender_tank",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Tanque de Ender"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

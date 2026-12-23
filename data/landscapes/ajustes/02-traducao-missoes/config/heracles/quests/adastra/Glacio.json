@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Tier 4 Ship"
+ ],
+ "tasks": {
+  "glacio": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "advancements": [
+    "ad_astra:interstellar"
+   ],
+   "type": "heracles:advancement"
+  }
+ },
+ "rewards": {
+  "enchanted_golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:enchanted_golden_apple",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 2500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Um mundo de gelo ao redor de outra estrela"
+  },
+  "description": [
+   "Boas-vindas a /6/Glacio/6/, um planeta congelado em outro sistema estelar e a última parada da sua jornada pelo espaço.",
+   "",
+   "/6/Parabéns, astronauta!/6/"
+  ],
+  "groups": {
+   "Ad Astra": {
+    "position": [
+     280,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "ad_astra:glacio_globe",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Glacio"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

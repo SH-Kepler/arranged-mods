@@ -1,0 +1,93 @@
+{
+ "dependencies": [
+  "Citadel"
+ ],
+ "tasks": {
+  "Wildfire": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "entity": {
+    "type": "friendsandfoes:wildfire"
+   },
+   "amount": 1,
+   "title": "",
+   "type": "heracles:kill_entity"
+  }
+ },
+ "rewards": {
+  "blaze_rod": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:blaze_rod",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 800,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Rainha dos Blazes"
+  },
+  "description": [
+   "O /c/Incêndio/c/ é um chefão blaze protegido por escudos giratórios, e ele chama blazes para ajudar.",
+   "",
+   "Resistência ao Fogo é indispensável.",
+   "",
+   "Ele pode deixar cair /e/pedaços da Coroa do Incêndio/e/. A coroa é um capacete com mais resistência que o de ferro e dá Resistência ao Fogo enquanto usada."
+  ],
+  "groups": {
+   "Chefões": {
+    "position": [
+     100,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "friendsandfoes:wildfire_crown",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Derrote o Incêndio"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

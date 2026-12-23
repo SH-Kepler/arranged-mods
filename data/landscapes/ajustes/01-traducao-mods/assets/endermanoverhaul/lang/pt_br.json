@@ -1,0 +1,12 @@
+{
+ "entity.endermanoverhaul.coral_enderman": "Enderman de Coral",
+ "item.endermanoverhaul.coral_enderman_spawn_egg": "Ovo Gerador de Enderman de Coral",
+ "subtitles.endermanoverhaul.entity.ancient_pearl.hit": "Pérola Antiga acerta",
+ "subtitles.endermanoverhaul.entity.bubble_pearl.hit": "Pérola de Bolhas estoura",
+ "subtitles.endermanoverhaul.entity.bubble_pearl.thrown": "Pérola de Bolhas arremessada",
+ "subtitles.endermanoverhaul.entity.corrupted_pearl.hit": "Pérola Corrompida acerta",
+ "subtitles.endermanoverhaul.entity.icy_pearl.hit": "Pérola Gélida acerta",
+ "subtitles.endermanoverhaul.entity.soul_pearl.hit": "Pérola das Almas acerta",
+ "subtitles.endermanoverhaul.entity.summoner_pearl.hit": "Pérola do Invocador acerta",
+ "tooltip.endermanoverhaul.hood": "Permite olhar para endermen sem irritá-los"
+}

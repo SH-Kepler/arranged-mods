@@ -1,0 +1,105 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "Break a log": {
+   "block": "#minecraft:completes_find_tree_tutorial",
+   "state": {},
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:block_interaction"
+  }
+ },
+ "rewards": {
+  "genesis_logo": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "genesis:genesis_logo",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 25,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Comece aqui!"
+  },
+  "description": [
+   "/6/Boas-vindas ao Landscapes Reimagined: Genesis!/6/",
+   "",
+   "Este livro de missões é o seu guia por todo o modpack, do primeiro tronco até os últimos itens Criativos. Você não precisa segui-lo, mas ele sempre vai indicar algo que vale a pena fazer em seguida.",
+   "",
+   "/e/Como funciona o livro de missões/e/",
+   "• Cada /6/capítulo/6/ à esquerda trata de uma parte do pack.",
+   "• As /6/setas/6/ mostram quais missões liberam quais. Novas missões aparecem conforme você avança.",
+   "• A maioria das missões se conclui sozinha quando você pega o item, visita o lugar ou derrota o mob.",
+   "• Algumas missões têm um /6/marcador/6/: clique nele depois de ler a missão.",
+   "• Lembre-se de /6/resgatar suas recompensas/6/. A maioria das missões dá experiência, e muitas dão itens que ajudam no próximo passo.",
+   "",
+   "/e/Por onde começar/e/",
+   "• /6/Superfície/6/: das primeiras ferramentas até o Portal do End. Comece por aqui.",
+   "• /6/Create/6/: o coração do pack. Comece assim que encontrar andesito.",
+   "• /6/Armazenamento Melhorado/6/, /6/Sophisticated/6/, /6/Mochilas do Viajante/6/ e /6/Decoração/6/: armazenamento, mochilas e construção, quando você quiser.",
+   "• /6/O Nether/6/, /6/O End/6/ e /6/Chefões/6/: dimensões, Netherita Avançada e as grandes batalhas.",
+   "• /6/Addons do Create/6/ e /6/Create Foundry/6/: eletricidade, motores, encantamento e metais derretidos.",
+   "• /6/Deeper and Darker/6/ e /6/Ad Astra/6/: o Otherside e o espaço sideral.",
+   "• /6/Itens Criativos/6/: o objetivo final. Colete todos para completar o pack!",
+   "",
+   "/e/Entre para a comunidade/e/",
+   "As duas missões ao lado desta levam ao nosso Discord e ao nosso rastreador de problemas. Venha dar um oi, mostre suas construções e avise se algo quebrar.",
+   "",
+   "/7/Dica: quebre qualquer tronco para completar esta missão e receber o logo do pack./7/"
+  ],
+  "groups": {
+   "Principal": {
+    "position": [
+     0,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "genesis:genesis_logo",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Boas-vindas ao Landscapes Reimagined"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": true,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

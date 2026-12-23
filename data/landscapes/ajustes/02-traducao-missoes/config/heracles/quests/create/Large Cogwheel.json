@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Cogwheel"
+ ],
+ "tasks": {
+  "l cog": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:large_cogwheel"
+  }
+ },
+ "rewards": {
+  "large_cogwheel": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:large_cogwheel",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mude a velocidade e a direção"
+  },
+  "description": [
+   "Uma /e/Engrenagem Grande/e/ encaixada em uma pequena /e/dobra ou reduz pela metade/e/ a velocidade.",
+   "",
+   "Duas engrenagens grandes colocadas a 90 graus uma da outra fazem a rotação virar uma esquina."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -160,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:large_cogwheel",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Engrenagem Grande"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

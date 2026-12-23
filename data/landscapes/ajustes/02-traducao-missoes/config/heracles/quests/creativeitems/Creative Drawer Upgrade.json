@@ -1,0 +1,92 @@
+{
+ "dependencies": [
+  "Creative Blaze Cake"
+ ],
+ "tasks": {
+  "drawer upgrade": {
+   "type": "heracles:item",
+   "item": "extended_drawers:creative_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "extended_drawers:creative_upgrade",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "creative_blaze_cake": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:creative_blaze_cake",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 2000,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Armazenamento infinito"
+  },
+  "description": [
+   "A /e/Melhoria de Gaveta Criativa/e/ permite que uma única gaveta guarde uma quantidade ilimitada de um item.",
+   "",
+   "/6/Receita do Fabricador Mecânico/6/ /7/(grade 3x3)/7/",
+   "- 6 Barras de Netherita-Diamante",
+   "- 2 Melhorias de Gaveta Nível 4",
+   "- 1 Bolo de Blaze Criativo",
+   "",
+   "A recompensa te devolve o Bolo de Blaze Criativo."
+  ],
+  "groups": {
+   "Itens Criativos": {
+    "position": [
+     -80,
+     20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "extended_drawers:creative_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Melhoria de Gaveta Criativa"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

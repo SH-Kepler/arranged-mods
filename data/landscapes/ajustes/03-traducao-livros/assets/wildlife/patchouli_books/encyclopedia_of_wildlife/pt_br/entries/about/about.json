@@ -1,0 +1,13 @@
+{
+ "name": "Informações de Licença",
+ "icon": "minecraft:writable_book",
+ "category": "wildlife:about",
+ "read_by_default": true,
+ "pages": [
+  {
+   "title": "Informações de Licença",
+   "type": "patchouli:text",
+   "text": "Áudios de cantos de aves amostrados, editados e compostos a partir de várias fontes hospedadas em xeno-canto.org sob a licença CC BY-NC-SA 4.0.$(br2)Efeitos sonoros adicionais de https://www.zapsplat.com$(br2)Código-fonte do projeto e materiais que não são de áudio: Todos os Direitos Reservados."
+  }
+ ]
+}

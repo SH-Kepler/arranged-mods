@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "TB Collection"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:redstone",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  },
+  "redstone": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:redstone",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mochila de material"
+  },
+  "description": [
+   "A /e/Mochila do Viajante de Redstone/e/ faz parte da coleção de materiais.",
+   "",
+   "/6/Habilidade: /6/Quando colocada, age como um bloco de redstone e emite um sinal forte."
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     160,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:redstone",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Mochila do Viajante de Redstone"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

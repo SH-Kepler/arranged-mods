@@ -1,0 +1,87 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "warden Heart": {
+   "type": "heracles:item",
+   "item": "deeperdarker:heart_of_the_deep",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "echo_shard": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:echo_shard",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "A chave para o Otherside"
+  },
+  "description": [
+   "Boas-vindas ao /6/Deeper and Darker/6/!",
+   "",
+   "Derrote o Defensor para obter o /e/Coração das Profundezas/e/. Use-o na moldura de portal de ardósia reforçada no meio de uma Cidade Ancestral para abrir o caminho até /6/o Otherside/6/, um espelho sombrio da Escuridão Profunda.",
+   "",
+   "/7/Dica: veja o capítulo de Chefões para conselhos sobre como lutar contra o Defensor./7/"
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -160,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:heart_of_the_deep",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/diamonds.png",
+  "title": {
+   "text": "Coração das Profundezas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

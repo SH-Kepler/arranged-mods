@@ -1,0 +1,59 @@
+{
+ "dependencies": [
+  "Diamond barrel"
+ ],
+ "tasks": {
+  "netherite barrel": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "reinfbarrel:netherite_barrel"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "144 espaços"
+  },
+  "description": [
+   "Um /e/Barril de Netherita/e/ do /6/Reinforced Barrels/6/ guarda /e/144 espaços/e/. /c/À prova de fogo e explosões./c/"
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -60,
+     60
+    ]
+   }
+  },
+  "icon": {
+   "item": "reinfbarrel:netherite_barrel",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Barril de Netherita"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

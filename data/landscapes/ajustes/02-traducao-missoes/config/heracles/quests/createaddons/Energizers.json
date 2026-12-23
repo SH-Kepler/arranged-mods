@@ -1,0 +1,69 @@
+{
+ "dependencies": [
+  "Energized Items"
+ ],
+ "tasks": {
+  "advanced": {
+   "type": "heracles:item",
+   "item": "create_new_age:advanced_energiser",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "icon": {
+    "item": {
+     "id": "create_new_age:advanced_energiser",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "overcharged_iron": {
+   "item": {
+    "id": "create_new_age:overcharged_iron",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 300,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Carga de nível 2"
+  },
+  "description": [
+   "O /e/Energizador Avançado/e/ carrega mais rápido e pode fazer /e/Ouro Sobrecarregado/e/ e /e/Folhas de Ouro Sobrecarregadas/e/."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -180,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:advanced_energiser",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Energizador Avançado"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

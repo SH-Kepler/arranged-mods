@@ -1,0 +1,17 @@
+{
+ "attribute.name.ranged_weapon.damage": "Dano à Distância",
+ "attribute.name.ranged_weapon.haste": "Velocidade de Saque",
+ "attribute.name.ranged_weapon.pull_time": "s de Tempo de Tensão",
+ "attribute.name.ranged_weapon.velocity": "Velocidade da flecha",
+ "item.modifiers.both_hands": "Quando Empunhado:",
+ "effect.ranged_weapon.damage": "Impacto",
+ "effect.ranged_weapon.haste": "Disparo Rápido",
+ "item.minecraft.tipped_arrow.effect.ranged_weapon.damage": "Flecha de Dano à Distância",
+ "item.minecraft.potion.effect.ranged_weapon.damage": "Poção de Dano à Distância",
+ "item.minecraft.splash_potion.effect.ranged_weapon.damage": "Poção Arremessável de Dano à Distância",
+ "item.minecraft.lingering_potion.effect.ranged_weapon.damage": "Poção Prolongada de Dano à Distância",
+ "item.minecraft.tipped_arrow.effect.ranged_weapon.haste": "Flecha de Velocidade de Saque",
+ "item.minecraft.potion.effect.ranged_weapon.haste": "Poção de Velocidade de Saque",
+ "item.minecraft.splash_potion.effect.ranged_weapon.haste": "Poção Arremessável de Velocidade de Saque",
+ "item.minecraft.lingering_potion.effect.ranged_weapon.haste": "Poção Prolongada de Velocidade de Saque"
+}

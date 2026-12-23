@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "Create Foundry"
+ ],
+ "tasks": {
+  "Zinc Bucket": {
+   "type": "heracles:item",
+   "item": "createfoundry:molten_zinc_bucket",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "zinc_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:zinc_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Mistura superaquecida"
+  },
+  "description": [
+   "Misture /e/minério de zinco ou zinco bruto/e/ com superaquecimento para obter um balde de /e/Zinco Derretido/e/.",
+   "",
+   "Ele pode voltar a ser um bloco de zinco mais uma barra de zinco."
+  ],
+  "groups": {
+   "Create Foundry": {
+    "position": [
+     40,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createfoundry:molten_zinc_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Zinco Derretido"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

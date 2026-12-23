@@ -1,0 +1,21 @@
+{
+ "name": "Furão",
+ "icon": "wildlife:ferret",
+ "category": "wildlife:mammals",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um mamífero pequeno e ágil, o furão faz seu lar em áreas com capim. $(br2)Pode ter várias tocas espalhadas pelo território. $(br2)Sua pelagem de inverno é macia e espessa, com um subpelo curto e denso e pelos de guarda longos e esparsos. "
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/ferret.png"
+   ],
+   "title": "Furão",
+   "text": "$(br)Um furão.",
+   "border": true
+  }
+ ]
+}

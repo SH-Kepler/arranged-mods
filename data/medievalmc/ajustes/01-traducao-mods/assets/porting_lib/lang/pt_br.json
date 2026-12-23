@@ -1,0 +1,6 @@
+{
+ "porting_lib.swim_speed": "Velocidade de natação",
+ "porting_lib.name_tag_distance": "Distância de renderização de etiqueta",
+ "porting_lib.entity_gravity": "Gravidade",
+ "porting_lib.step_height": "Altura do passo"
+}

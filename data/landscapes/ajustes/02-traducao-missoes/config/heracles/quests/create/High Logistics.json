@@ -1,0 +1,90 @@
+{
+ "dependencies": [
+  "Precision Mechanism"
+ ],
+ "tasks": {
+  "read": {
+   "type": "heracles:check",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "brass_casing": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:brass_casing",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Create 6.0: caixas, rãs e lojas"
+  },
+  "description": [
+   "O /6/Create 6.0/6/ adicionou uma /e/rede de logística/e/ completa.",
+   "",
+   "Os itens são embalados em /e/caixas de papelão/e/, endereçados, enviados por transportadores de corrente ou de trem e pedidos sob demanda em um telégrafo de estoque central.",
+   "",
+   "Este ramo guia você por tudo, desde fazer papelão até operar fábricas e lojas automatizadas.",
+   "",
+   "/7/Dica: segure W sobre qualquer item do Create para abrir a cena de Ponderar dele./7/",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     80,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create:stock_ticker",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Logística Avançada"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

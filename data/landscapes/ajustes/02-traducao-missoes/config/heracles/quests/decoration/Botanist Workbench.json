@@ -1,0 +1,87 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "botanist": {
+   "type": "heracles:item",
+   "item": "chipped:botanist_workbench",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "moss_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:moss_block",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Blocos decorativos da natureza"
+  },
+  "description": [
+   "A /e/Bancada de Botânico/e/ transforma blocos da natureza em dezenas de variantes decorativas, de graça.",
+   "",
+   "Coloque blocos no espaço de entrada, escolha a variante que quiser e pegue quantos precisar.",
+   "",
+   "/7/Dica: nenhuma das missões do Chipped depende das outras. Faça-as em qualquer ordem./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     60,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "chipped:botanist_workbench",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Bancada de Botânico"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

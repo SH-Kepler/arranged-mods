@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Andesite Casing"
+ ],
+ "tasks": {
+  "mill": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:millstone"
+  }
+ },
+ "rewards": {
+  "wheat": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:wheat",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Moa tudo"
+  },
+  "description": [
+   "O /e/Moedor/e/ mói itens. Por exemplo, transforma trigo em farinha e netherrack em /e/farinha de netherrack/e/ (necessária para o Bolo de Blaze).",
+   "",
+   "É lento, mas barato. As Rodas Moedoras são a evolução mais rápida."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -240,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:millstone",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Moedor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

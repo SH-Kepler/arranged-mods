@@ -1,0 +1,23 @@
+{
+ "block.more_barrel_variants.oak_barrel": "Barril de Carvalho",
+ "block.more_barrel_variants.birch_barrel": "Barril de Bétula",
+ "block.more_barrel_variants.acacia_barrel": "Barril de Acácia",
+ "block.more_barrel_variants.bamboo_barrel": "Barril de Bambu",
+ "block.more_barrel_variants.crimson_barrel": "Barril Carmesim",
+ "block.more_barrel_variants.warped_barrel": "Barril Distorcido",
+ "container.more_barrel_variants.oak_barrel": "Barril de Carvalho",
+ "container.more_barrel_variants.birch_barrel": "Barril de Bétula",
+ "container.more_barrel_variants.acacia_barrel": "Barril de Acácia",
+ "container.more_barrel_variants.bamboo_barrel": "Barril de Bambu",
+ "container.more_barrel_variants.crimson_barrel": "Barril Carmesim",
+ "container.more_barrel_variants.warped_barrel": "Barril Distorcido",
+ "block.more_barrel_variants.jungle_barrel": "Barril da Selva",
+ "block.more_barrel_variants.dark_oak_barrel": "Barril de Carvalho Escuro",
+ "block.more_barrel_variants.mangrove_barrel": "Barril de Mangue",
+ "block.more_barrel_variants.cherry_barrel": "Barril de Cerejeira",
+ "container.more_barrel_variants.jungle_barrel": "Barril da Selva",
+ "container.more_barrel_variants.dark_oak_barrel": "Barril de Carvalho Escuro",
+ "container.more_barrel_variants.mangrove_barrel": "Barril de Mangue",
+ "container.more_barrel_variants.cherry_barrel": "Barril de Cerejeira",
+ "block_type.more_barrel_variants.barrel": "Barril de %s"
+}

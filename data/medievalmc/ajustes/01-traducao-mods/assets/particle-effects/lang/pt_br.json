@@ -1,0 +1,6 @@
+{
+ "particle-effects.modmenu.formatter.enabled_or_disabled.true": "Ativado",
+ "particle-effects.modmenu.formatter.enabled_or_disabled.false": "Desativado",
+ "particle-effects.modmenu.title": "§lConfiguração do Particle Effects",
+ "particle-effects.modmenu.category.general.name": "§lGeral"
+}

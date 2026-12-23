@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Copper barrel"
+ ],
+ "tasks": {
+  "iron barrel": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "reinfbarrel:iron_barrel"
+  }
+ },
+ "rewards": {
+  "gold_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:gold_ingot",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "53 espaços"
+  },
+  "description": [
+   "Um /e/Barril de Ferro/e/ do /6/Reinforced Barrels/6/ guarda /e/53 espaços/e/."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     -180,
+     60
+    ]
+   }
+  },
+  "icon": {
+   "item": "reinfbarrel:iron_barrel",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Barril de Ferro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

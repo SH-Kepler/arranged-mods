@@ -1,0 +1,42 @@
+{
+ "name": "Mariposa de Seda",
+ "icon": "hexalia:silk_moth_spawn_egg",
+ "category": "hexalia:entities",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Mariposas de Seda",
+   "text": "As Mariposas de Seda vivem em florestas e são o começo do caminho até os equipamentos de seda. Elas também podem ser obtidas por $(l:hexalia:core_mechanics/natures_ritual#sacrifice)Invocação$(/l), que exige uma alma do Athame."
+  },
+  {
+   "type": "text",
+   "title": "Comportamento",
+   "anchor": "behavior",
+   "text": "As Mariposas de Seda são atraídas por luzes próximas. Elas também passeiam e descansam de vez em quando; há variedades diferentes na natureza."
+  },
+  {
+   "type": "text",
+   "title": "Reprodução",
+   "anchor": "breeding",
+   "text": "As Mariposas de Seda podem ser reproduzidas com Néctar Perfumado, feito no $(l:hexalia:core_mechanics/mortar_and_pestle)Pilão$(/l)."
+  },
+  {
+   "type": "text",
+   "title": "Ciclo de Vida",
+   "anchor": "lifecycle",
+   "text": "As mariposas põem Cachos de Ovos em folhas ou Blocos de Ninho. Cada Cacho dá dois Bichos-da-Seda, que você pode colocar em troncos para formar casulos."
+  },
+  {
+   "type": "text",
+   "title": "Casulos",
+   "text": "Casulos também podem crescer em certas árvores. Quebre um para soltar um Bicho-da-Seda, ou use nele o item de um bloco que emite luz para fazer nascer uma Mariposa de Seda."
+  },
+  {
+   "type": "text",
+   "title": "Recursos de Seda",
+   "anchor": "resources",
+   "text": "O ciclo da mariposa rende Fibra de Seda. Transforme-a em $(l:hexalia:content/equipment_armor#silkweave)Trama de Seda$(/l) e depois use $(l:hexalia:core_mechanics/celestial_infusion)Rituais Celestiais$(/l) para aprimorar a Trama de Seda em $(l:hexalia:content/equipment_armor#moonweave)Trama Lunar$(/l)."
+  }
+ ]
+}

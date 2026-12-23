@@ -1,0 +1,66 @@
+{
+ "dependencies": [
+  "Deco Adorn"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "adorn:oak_chair",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "white_wool": {
+   "item": {
+    "id": "minecraft:white_wool",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Sente-se"
+  },
+  "description": [
+   "Clique com o botão direito em uma /e/cadeira/e/ ou em um /e/sofá/e/ para se sentar.",
+   "",
+   "Os sofás também servem para /e/tirar um cochilo/e/, e existem em todas as cores.",
+   "",
+   "/7/Fabrique uma Cadeira de Carvalho para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -100,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "adorn:oak_chair",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Cadeiras e Sofás"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

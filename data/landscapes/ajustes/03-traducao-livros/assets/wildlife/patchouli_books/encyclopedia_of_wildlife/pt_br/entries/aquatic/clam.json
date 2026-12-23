@@ -1,0 +1,21 @@
+{
+ "name": "Molusco",
+ "icon": "wildlife:raw_clam",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Moluscos bivalves comestíveis que vivem em muitos ambientes diferentes, tanto de água doce quanto salgada.$(br2)A maioria das espécies passa a vida enterrada na areia do fundo do mar ou do leito dos rios, filtrando partículas de alimento da água."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/clam.png"
+   ],
+   "title": "Molusco",
+   "text": "$(br)Um molusco.",
+   "border": true
+  }
+ ]
+}

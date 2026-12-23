@@ -1,0 +1,21 @@
+{
+ "gui.farm_and_charm.text_edit.done": "Concluído",
+ "block.farm_and_charm.chicken_nest": "Ninho de Galinha",
+ "gui.farm_and_charm.stove_burn_time": "Tempo de Queima Restante: %s",
+ "gui.farm_and_charm.pet_bowl.edit": "Editar Tigela de Ração",
+ "tooltip.farm_and_charm.dungarees_1": "Quando nas Pernas:",
+ "tooltip.farm_and_charm.dungarees_2": "Impede Pisotear Terra Arada",
+ "tooltip.farm_and_charm.dungarees_3": "Mostra o Nível de Alimentação dos Animais da Fazenda",
+ "item.farm_and_charm.dungarees": "Jardineira",
+ "item.farm_and_charm.chicken_coop": "Galinheiro",
+ "block.farm_and_charm.pet_bowl": "Tigela de Ração",
+ "block.farm_and_charm.dog_food_bag": "Saco de Ração para Cachorro",
+ "block.farm_and_charm.cat_food_bag": "Saco de Ração para Gato",
+ "block.farm_and_charm.chicken_coop": "Galinheiro",
+ "tooltip.farm_and_charm.chickencoop_chickens": "%s de %s Galinhas dentro",
+ "tooltip.farm_and_charm.chickencoop_eggs": "%s de %s Ovos guardados",
+ "advancement.farm_and_charm.place_chicken_coop.desc": "Coloque um Galinheiro",
+ "advancement.farm_and_charm.place_chicken_coop": "Palácio Cocoricó",
+ "advancement.farm_and_charm.place_chicken_nest.desc": "Coloque um Ninho de Galinha",
+ "advancement.farm_and_charm.place_chicken_nest": "O Que Veio Primeiro...?"
+}

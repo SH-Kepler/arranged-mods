@@ -1,0 +1,87 @@
+{
+ "dependencies": [
+  "SS Tier 3"
+ ],
+ "tasks": {
+  "diamond_to_netherite_tier_upgrade": {
+   "type": "heracles:item",
+   "item": "sophisticatedstorage:diamond_to_netherite_tier_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_scrap": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:netherite_scrap",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 700,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Aprimore no lugar"
+  },
+  "description": [
+   "Clique com o botão direito com isto num bloco de armazenamento de diamante já colocado para aprimorá-lo para /e/Netherita/e/. O conteúdo continua dentro.",
+   "",
+   "Cada nível adiciona mais espaços e mais espaços de módulo."
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     280,
+     -140
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedstorage:diamond_to_netherite_tier_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Atualização de Nível Diamante para Netherita"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

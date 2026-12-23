@@ -1,0 +1,16 @@
+{
+ "libjf-config-core-v2.presets": "Predefinições",
+ "libjf-config-core-v2.default": "Padrão",
+ "libjf-config-core-v2.reset": "Redefinir",
+ "libjf-config-core-v2.edit": "Editar",
+ "libjf-config-core-v2.jfconfig.title": "LibJF Config",
+ "libjf-config-core-v2.jfconfig.watchForChanges": "Monitorar mudanças",
+ "libjf-config-core-v2.jfconfig.watchForChanges.tooltip": "Recarrega as configurações automaticamente quando mudam",
+ "libjf-config-core-v2.errored_entry": "Não foi possível exibir a entrada: %s",
+ "libjf-config-core-v2.see-also": "Veja também: %s",
+ "libjf-config-core-v2.no-screen": "Sem tela",
+ "libjf-config-core-v2.no-screen.description": "Nenhum mod para exibir telas de configuração foi encontrado. Instale o LibJF para adicionar um.",
+ "libjf-config-core-v2.true": "§aVerdadeiro",
+ "libjf-config-core-v2.false": "§cFalso",
+ "libjf-config-core-v2.null": "§dNulo"
+}

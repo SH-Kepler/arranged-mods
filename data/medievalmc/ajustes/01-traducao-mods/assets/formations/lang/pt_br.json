@@ -1,0 +1,23 @@
+{
+ "formations.template.edit.name": "Nome",
+ "formations.template.edit.location": "Local",
+ "formations.template.edit.size": "Tamanho",
+ "formations.template.edit.cancel": "Cancelar",
+ "formations.template.edit.delete": "Excluir",
+ "formations.template.edit.confirm": "Confirmar",
+ "formations.template.edit.save": "Salvar",
+ "formations.edit_loot.loot_table_hint": "Tabela de saque",
+ "formations.edit_loot.cancel": "Cancelar",
+ "formations.edit_loot.save": "Salvar",
+ "formations.item_group": "Ferramentas de Desenvolvimento do Formations",
+ "formations.item.template_editor": "Cajado de Modelos",
+ "formations.template_editor_item.left_click_block": "%s: Selecionar a primeira posição",
+ "formations.template_editor_item.right_click_block": "%s: Selecionar a segunda posição",
+ "formations.template_editor_item.shift_right_click": "%s + %s: Criar modelo",
+ "formations.template_editor_item.left_click": "%s no modelo: Editar modelo",
+ "formations.template.edit.edit_template": "Editar Modelo",
+ "formations.template.edit.new_template": "Novo Modelo",
+ "formations.template.edit.name_hint": "Nome do modelo",
+ "formations.template.edit.no_selection": "Selecione uma área",
+ "formations.edit_loot.title": "Editar Tabela de Saque"
+}

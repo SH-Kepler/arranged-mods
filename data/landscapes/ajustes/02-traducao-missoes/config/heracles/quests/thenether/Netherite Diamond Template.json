@@ -1,0 +1,91 @@
+{
+ "dependencies": [
+  "Netherite 4",
+  "Netherite Emerald Template"
+ ],
+ "tasks": {
+  "diamond": {
+   "type": "heracles:item",
+   "item": "genesis:netherite_diamond_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "genesis:netherite_diamond_upgrade",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_diamond_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "advancednetherite:netherite_diamond_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 450,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Um molde de ferraria especial"
+  },
+  "description": [
+   "Para aprimorar seu equipamento de Netherita-Esmeralda é preciso um /e/Molde de Ferraria de Netherita-Diamante/e/. Ele é feito com o Create Foundry:",
+   "",
+   "1) Misture com superaquecimento /e/700mb de Netherita Derretida/e/ com /e/900mb de Diamante Derretido/e/ para obter /e/Netherita-Diamante Derretida/e/.",
+   "2) Misture com superaquecimento /e/100mb/e/ disso com um /e/Molde de Ferraria de Netherita-Esmeralda/e/.",
+   "",
+   "/7/Dica: o superaquecimento exige um Queimador de Blaze alimentado com um Bolo de Blaze./7/"
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     40,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "genesis:netherite_diamond_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Molde de Netherita-Diamante"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "dependencies": [
+  "Warden Pickaxe"
+ ],
+ "tasks": {
+  "axe": {
+   "type": "heracles:item",
+   "item": "deeperdarker:warden_axe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "deeperdarker:warden_axe",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:netherite_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Netherita + molde + fragmento de eco reforçado"
+  },
+  "description": [
+   "Melhore a versão de netherita do mesmo jeito.",
+   "",
+   "/6/Atributos/6/",
+   "- Dano 11",
+   "- Velocidade de ataque 1",
+   "- Alcance 3"
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     80,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:warden_axe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Machado do Defensor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

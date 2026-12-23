@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Cogwheel"
+ ],
+ "tasks": {
+  "gearb": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:gearbox"
+  }
+ },
+ "rewards": {
+  "cogwheel": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:cogwheel",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Rotação em todas as direções"
+  },
+  "description": [
+   "Uma /e/Caixa de Transmissão/e/ envia rotação pelos lados, então você pode ramificar uma linha de eixos ou virar uma esquina sem engrenagens grandes."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -240,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:gearbox",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Caixa de Transmissão"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "dependencies": [
+  "End city"
+ ],
+ "tasks": {
+  "elytra": {
+   "type": "heracles:item",
+   "item": "minecraft:elytra",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "firework_rocket": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:firework_rocket",
+    "count": 32
+   },
+   "type": "heracles:item"
+  },
+  "phantom_membrane": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:phantom_membrane",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 600,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Ganhe os céus"
+  },
+  "description": [
+   "Algumas Cidades do End têm um /e/Navio do End/e/ flutuando por perto. A Élitra está pendurada na moldura dele.",
+   "",
+   "Equipe no espaço do peitoral, pule e pule de novo no ar para planar. Foguetes de artifício dão impulso.",
+   "",
+   "/7/Dica: conserte com membranas de phantom ou coloque Remendo nela./7/"
+  ],
+  "groups": {
+   "O End": {
+    "position": [
+     40,
+     60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:elytra",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Élitra"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

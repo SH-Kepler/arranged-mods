@@ -1,0 +1,104 @@
+{
+ "dependencies": [
+  "Find a nether fortress"
+ ],
+ "tasks": {
+  "skulls": {
+   "type": "heracles:item",
+   "item": "minecraft:wither_skeleton_skull",
+   "amount": 3,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "soul_sand": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:soul_sand",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "golden_apple": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:golden_apple",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 300,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Ingredientes para um chefão"
+  },
+  "description": [
+   "Os Esqueletos Wither das fortalezas às vezes soltam o /e/crânio/e/. Uma espada com Pilhagem aumenta as chances.",
+   "",
+   "Três crânios sobre quatro areias das almas em forma de T invocam /c/o Wither/c/. Veja o capítulo /6/Chefões/6/ antes de tentar.",
+   "",
+   "/7/Dica: a areia das almas abaixo é exatamente o que a invocação precisa./7/"
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     -40,
+     -80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Crânios de Esqueleto Wither"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

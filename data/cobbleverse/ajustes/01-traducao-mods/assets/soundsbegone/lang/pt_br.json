@@ -1,0 +1,12 @@
+{
+ "soundsbegone.config": "Abrir Janela de Configuração.",
+ "soundsbegone.discord": "Discord",
+ "soundsbegone.enable": "Ativar",
+ "key.category.soundsbegone.keybinds": "Sounds Be Gone",
+ "soundsbegone.translate": "Ajude a Traduzir!",
+ "soundsbegone.support": "Apoiar no Ko-fi",
+ "soundsbegone.disable": "Desativar",
+ "soundsbegone.cmd.translate": "Joga Minecraft em outro idioma?\nVocê pode ajudar a traduzir o %s!\n\nÉ só clicar no link abaixo para começar.\nÉ super fácil e dá para fazer direto no navegador.\nNão precisa baixar nada nem criar uma conta especial.",
+ "soundsbegone.cmd.crowdin": "Traduzir no Crowdin",
+ "soundsbegone.cmd.crowdin.tooltip": "Clique para abrir a página de tradução no Crowdin"
+}

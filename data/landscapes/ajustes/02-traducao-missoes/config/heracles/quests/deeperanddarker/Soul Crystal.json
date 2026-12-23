@@ -1,0 +1,85 @@
+{
+ "dependencies": [
+  "Stalker"
+ ],
+ "tasks": {
+  "soul": {
+   "type": "heracles:item",
+   "item": "deeperdarker:soul_crystal",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "deeperdarker:soul_crystal",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "soul_crystal": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "deeperdarker:soul_crystal",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Do Stalker"
+  },
+  "description": [
+   "Os /e/Cristais das Almas/e/ são soltos pelos Stalkers."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -40,
+     200
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:soul_crystal",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Cristal das Almas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "dependencies": [
+  "Netherite Gold Template",
+  "Netherite Iron Tool"
+ ],
+ "tasks": {
+  "p": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_gold_pickaxe",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_gold_pickaxe",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_gold_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "advancednetherite:netherite_gold_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 450,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Aprimore uma picareta para completar"
+  },
+  "description": [
+   "Aprimore uma picareta do nível anterior numa Mesa de Ferraria. Todas as ferramentas de Netherita-Ouro funcionam do mesmo jeito.",
+   "",
+   "/6/Drops extras/6/",
+   "• Picareta: 30% de chance de ouro bruto extra no minério de ouro; 60% de chance de 1-3 pepitas no minério de ouro do Nether",
+   "• Espada: 15% de chance de uma barra de ouro dos Piglins; 50% de chance de 0-3 pepitas dos Piglins Zumbis",
+   "",
+   "/6/Atributos/6//7/ (em comparação com a Netherita comum)/7/",
+   "• Durabilidade: /e/2313/e/ contra 2031",
+   "• Velocidade de mineração: /e/20/e/ contra 9",
+   "• Encantabilidade: /e/25 contra 15/e/",
+   "• Dano de ataque: Espada 8, Machado 11, Picareta 6, Pá 6.5, Enxada 1",
+   "• Velocidade de ataque: Espada 1.6, Picareta 1.2, Machado 1, Pá 1, Enxada 4"
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     80,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "advancednetherite:netherite_gold_pickaxe",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Ferramentas de Netherita-Ouro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

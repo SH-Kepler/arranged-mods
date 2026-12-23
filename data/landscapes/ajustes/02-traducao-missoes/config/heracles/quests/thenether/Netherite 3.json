@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Netherite 2"
+ ],
+ "tasks": {
+  "netherite em": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_emerald_ingot",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_emerald_ingot",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_emerald_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "advancednetherite:netherite_emerald_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 400,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Netherita Avançada nível 3"
+  },
+  "description": [
+   "/e/Netherita-Esmeralda/e/ é o próximo nível da /6/Netherita Avançada/6/.",
+   "",
+   "Fabrique com /e/4 Esmeraldas/e/ e uma /e/Barra de Netherita-Ouro/e/.",
+   "",
+   "Use com o molde de ferraria correspondente para aprimorar seu equipamento."
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     0,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "advancednetherite:netherite_emerald_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Netherita-Esmeralda"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

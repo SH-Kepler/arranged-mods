@@ -1,0 +1,13 @@
+{
+ "name": "Limitadores de Capacidade",
+ "icon": "extended_drawers:limiter",
+ "category": "extended_drawers:modifiers",
+ "pages": [
+  "$(item)Capacity Limiters/$ are useful little items that allow you to limit the capacity of $(l:drawers)drawers@!. They can be useful in contraptions and assembly lines where you want the limit the amount stored without advanced redstone. @p@Right click with one in hand to open it's configuration screen where you can set the limit.",
+  {
+   "type": "patchouli:crafting",
+   "recipe": "extended_drawers:limiter",
+   "text": "Os limitadores de capacidade podem ser aplicados a gaveteiros agachando e clicando com um limitador configurado. @p@Limitadores podem ser copiados colocando um limitador configurado junto com um sem configuração na grade de fabricação."
+  }
+ ]
+}

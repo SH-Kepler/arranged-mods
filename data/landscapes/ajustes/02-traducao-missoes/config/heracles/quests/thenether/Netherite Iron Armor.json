@@ -1,0 +1,163 @@
+{
+ "dependencies": [
+  "Netherite Iron Tool",
+  "Netherite Armor"
+ ],
+ "tasks": {
+  "h": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_iron_helmet",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_iron_helmet",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  },
+  "b": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_iron_boots",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_iron_boots",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  },
+  "l": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_iron_leggings",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_iron_leggings",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  },
+  "ch": {
+   "type": "heracles:item",
+   "item": "advancednetherite:netherite_iron_chestplate",
+   "nbt": {
+    "Damage": 0
+   },
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "advancednetherite:netherite_iron_chestplate",
+     "count": 1,
+     "nbt": {
+      "Damage": 0
+     }
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "netherite_iron_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "advancednetherite:netherite_iron_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "As quatro peças"
+  },
+  "description": [
+   "Aprimore um conjunto completo de armadura para /e/Netherita-Ferro/e/.",
+   "",
+   "/6/Bônus de conjunto/6/",
+   "• Phantoms ficam passivos com você",
+   "",
+   "/6/Atributos/6//7/ (em comparação com a Netherita comum)/7/",
+   "• Resistência: /e/3.5/e/ contra 3",
+   "• Encantabilidade: /e/igual à Netherita/e/",
+   "• Durabilidade / armadura: Capacete 429/4, Peitoral 624/8, Calças 585/6, Botas 507/4"
+  ],
+  "groups": {
+   "O Nether": {
+    "position": [
+     120,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "advancednetherite:netherite_iron_helmet",
+    "count": 1,
+    "nbt": {
+     "Damage": 0
+    }
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Armadura de Netherita-Ferro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

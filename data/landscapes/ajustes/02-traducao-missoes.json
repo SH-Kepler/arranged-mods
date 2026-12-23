@@ -1,0 +1,8 @@
+{
+ "id": "traducao-missoes",
+ "nome": "Tradução PT-BR (missões)",
+ "descricao": "As 544 missões do Landscapes (Heracles) em português, com os nomes dos capítulos.",
+ "ativo": true,
+ "versao": 1,
+ "pasta": "02-traducao-missoes"
+}

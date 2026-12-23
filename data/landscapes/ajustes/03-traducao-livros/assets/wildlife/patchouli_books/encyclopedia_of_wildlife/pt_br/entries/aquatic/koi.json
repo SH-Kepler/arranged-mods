@@ -1,0 +1,21 @@
+{
+ "name": "Carpa Koi",
+ "icon": "wildlife:raw_koi",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um peixe ornamental popular, a koi é uma subespécie de carpa de cores vibrantes.$(br2)Criadas a partir de carpas selvagens, as kois se destacam pelas cores e padrões marcantes.$(br2)Porém, se puderem se reproduzir livremente, voltam à coloração selvagem original em poucas gerações."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/koi.png"
+   ],
+   "title": "Carpa Koi",
+   "text": "$(br)Uma carpa koi.",
+   "border": true
+  }
+ ]
+}

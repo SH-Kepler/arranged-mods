@@ -1,0 +1,77 @@
+{
+ "name": "Bebidas",
+ "icon": "hexalia:rustic_bottle",
+ "category": "hexalia:content",
+ "sortnum": 7,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Preparo de Bebidas",
+   "text": "O capítulo do $(l:hexalia:core_mechanics/brewing)Caldeirão Pequeno$(/l) ensina o método de preparo e lista cada combinação de ingredientes. Estas páginas registram o que cada bebida pronta faz."
+  },
+  {
+   "type": "text",
+   "title": "Sobre Bebidas",
+   "text": "As bebidas dão efeitos poderosos, mas quase sempre equilibrados. A maioria dura um tempo moderado, que aumenta quando você veste o conjunto de Trama Lunar."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brew_of_bloodlust",
+   "title": "Bebida da Sede de Sangue",
+   "text": "Concede Sede de Sangue, que permite curar-se com o dano causado, mas impede a regeneração natural."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brew_of_spikeskin",
+   "title": "Bebida da Pele Espinhosa",
+   "text": "Aumenta a armadura e reflete parte do dano recebido, ao custo de velocidade de movimento reduzida."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brew_of_slimewalker",
+   "title": "Bebida do Passo de Slime",
+   "text": "Anula o dano de queda e permite quicar, mas deixa você mais lento no chão."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brew_of_homestead",
+   "title": "Bebida do Lar",
+   "text": "Ao usar, leva você de volta ao local vinculado. O efeito é desorientador e não é afetado por bônus de duração."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brew_of_siphon",
+   "title": "Bebida do Sifão",
+   "text": "Aumenta a velocidade de mineração e puxa itens próximos até você, mas aumenta a exaustão enquanto você minera."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brew_of_daybloom",
+   "title": "Bebida da Flor do Dia",
+   "text": "Concede regeneração e velocidade à luz do dia, mas se torna nociva em locais escuros."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brew_of_arachnid_grace",
+   "title": "Bebida da Graça Aracnídea",
+   "text": "Permite escalar paredes, remove veneno e deixa você andar livremente por teias, mas enfraquece você na água."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brew_of_gravebloom",
+   "title": "Bebida da Flor da Cova",
+   "text": "Enquanto a bênção durar, os monstros que você matar podem deixar um pequeno tapete de musgo onde caírem, com ervas frescas e outras plantas brotando dele."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:brew_of_hollow_silence",
+   "title": "Bebida do Silêncio Oco",
+   "text": "Silencia sua presença perto de criaturas sensíveis a som, como o Warden, mas às vezes aplica escuridão."
+  },
+  {
+   "type": "text",
+   "title": "Sobre Descobertas",
+   "text": "A melhor forma de descobrir bebidas é experimentando. Use visualizadores de receitas para ver as combinações exatas de ingredientes."
+  }
+ ]
+}

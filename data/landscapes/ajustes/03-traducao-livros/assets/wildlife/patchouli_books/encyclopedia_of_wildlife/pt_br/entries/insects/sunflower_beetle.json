@@ -1,0 +1,21 @@
+{
+ "name": "Besouro-do-girassol",
+ "icon": "wildlife:sunflowerbeetle",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Uma espécie de besouro-das-folhas que se alimenta de girassóis.$(br2)Seus élitros amarelos têm três listras marrons alongadas."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/sunflower_beetle.png"
+   ],
+   "title": "Besouro-do-girassol",
+   "text": "$(br)Um besouro-do-girassol.",
+   "border": true
+  }
+ ]
+}

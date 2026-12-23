@@ -1,0 +1,71 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Una a energia cinética e a elétrica"
+  },
+  "description": [
+   "O /6/Create Crafts & Additions/6/ conecta a força de rotação do Create à /e/Forge Energy (FE)/e/.",
+   "",
+   "O /e/Motor Elétrico/e/ transforma FE em rotação, e o /e/Alternador/e/ faz o contrário com 75% de eficiência.",
+   "",
+   "Tudo aqui começa com a /e/Laminadora/e/, que faz as varetas e os fios.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -300,
+     -360
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createaddition:electric_motor",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Crafts & Additions"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

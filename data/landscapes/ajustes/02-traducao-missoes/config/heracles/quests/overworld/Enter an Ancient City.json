@@ -1,0 +1,62 @@
+{
+ "dependencies": [
+  "Enter the Deep Dark"
+ ],
+ "tasks": {
+  "Enter an Ancient City": {
+   "structures": "#minecraft:ancient_city",
+   "type": "heracles:structure"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 350,
+   "type": "heracles:xp"
+  },
+  "experience_bottle": {
+   "item": {
+    "id": "minecraft:experience_bottle",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Ruínas de uma civilização esquecida"
+  },
+  "description": [
+   "As Cidades Ancestrais se escondem na Escuridão Profunda. Os baús delas têm fragmentos de eco, livros encantados e saque raro.",
+   "",
+   "/7/Dica: blocos de lã absorvem vibrações, então coloque-os ao seu redor enquanto saqueia./7/"
+  ],
+  "groups": {
+   "Superfície": {
+    "position": [
+     238,
+     -60
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:reinforced_deepslate",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Entre em uma Cidade Ancestral"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

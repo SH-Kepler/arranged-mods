@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Mechanical Bearing"
+ ],
+ "tasks": {
+  "harv": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:mechanical_harvester"
+  }
+ },
+ "rewards": {
+  "wheat_seeds": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:wheat_seeds",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "bone_meal": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:bone_meal",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 75,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Fazenda sem usar as mãos"
+  },
+  "description": [
+   "Prenda uma /e/Colheitadeira Mecânica/e/ a uma engenhoca em movimento e ela colhe e replanta plantações maduras ao passar."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -200,
+     40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:mechanical_harvester",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Colheitadeira Mecânica"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

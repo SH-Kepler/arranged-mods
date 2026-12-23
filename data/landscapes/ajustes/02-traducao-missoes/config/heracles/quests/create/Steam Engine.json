@@ -1,0 +1,93 @@
+{
+ "dependencies": [
+  "Tank"
+ ],
+ "tasks": {
+  "steam e": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:steam_engine"
+  }
+ },
+ "rewards": {
+  "copper_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "minecraft:copper_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "fluid_tank": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:fluid_tank",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Potência de verdade"
+  },
+  "description": [
+   "Coloque um /e/Motor a Vapor/e/ na lateral de um tanque de fluidos cheio de água com uma fonte de calor embaixo.",
+   "",
+   "Mais calor significa mais potência. /e/Queimadores de Blaze/e/ alimentados com Bolos de Blaze dão o máximo, e no nível mais alto um tanque pode mover vários motores.",
+   "",
+   "/7/Dica: segure W sobre qualquer item do Create para abrir a cena de Ponderar dele./7/"
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -40,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:steam_engine",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Motor a Vapor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

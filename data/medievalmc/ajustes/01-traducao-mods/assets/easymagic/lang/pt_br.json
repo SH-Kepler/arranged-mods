@@ -1,0 +1,6 @@
+{
+ "container.enchant.experience.many": "%s Pontos de Experiência",
+ "container.enchant.experience.one": "1 Ponto de Experiência",
+ "container.enchant.reroll": "Sortear encantamentos novamente",
+ "container.invalidBlock": "Não foi possível abrir. Quebre e recoloque para usar."
+}

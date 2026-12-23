@@ -1,0 +1,57 @@
+{
+ "name": "A Virada (História)",
+ "icon": "create:cogwheel",
+ "category": "patchouli:basics",
+ "pages": [
+  {
+   "type": "text",
+   "title": "O Primeiro Giro",
+   "text": "Muito antes de o vapor chiar ou de as engrenagens estalarem, o mundo girava em silêncio. Então veio a Grande Virada: uma época em que algo nas profundezas do solo começou a rodar. A terra gemeu. Os rios correram mais depressa. E com eles veio o movimento. Ninguém sabe o que começou tudo. Uns dizem que foi uma semente de latão puro plantada pelo primeiro sonhador. Outros, que foi uma máquina esquecida despertando."
+  },
+  {
+   "type": "text",
+   "title": "Os Primeiros Engenheiros",
+   "text": "$(br)Os primeiros a entender o Giro não foram reis nem guerreiros: foram inventores. Fazendeiros que colavam alavancas em carroças. Pastores que faziam girar moinhos para moer trigo. Seus descendentes são os engenheiros de hoje: humildes, espertos, curiosos. Criando máquinas não para conquistar, mas para viver com conforto."
+  },
+  {
+   "type": "text",
+   "title": "Uma Força Gentil",
+   "text": "$(br)Aqui, na terra moldada pelo musgo e pelo movimento, a força não faz barulho. É silenciosa. Ela zumbe pelas vigas de carvalho e pelos eixos de pedra, pelas gotas de chuva nas rodas d'água e pelo estalar suave das engrenagens sob as estrelas. Neste mundo, o progresso sussurra em vez de rugir."
+  },
+  {
+   "type": "text",
+   "title": "T.M. Gearsprocket",
+   "text": "$(br)Entre os primeiros engenheiros havia uma alma gentil chamada T.M. Gearsprocket. Amante de chá; um pensador com as mangas manchadas de óleo; Gearsprocket acreditava que as máquinas deviam trazer sossego, não impérios. Seus diários, cheios de diagramas e rabiscos, viraram a base da engenharia aconchegante que conhecemos."
+  },
+  {
+   "type": "text",
+   "title": "Os Diários",
+   "text": "$(br)Espalhados pela terra, dizem que os diários de Gearsprocket guardam não só instruções, mas reflexões: sobre por que o vento gira, como a luz pousa no latão e o que significa construir algo com carinho. Algumas páginas estão sujas de geleia. Outras, de fuligem. Todas são tesouros."
+  },
+  {
+   "type": "text",
+   "title": "O Grande Moinho Giratório",
+   "text": "$(br)Dizem que no centro da floresta antiga, escondido sob heras e cogumelos, há um Moinho Giratório tão grandioso que um dia movimentou um vale inteiro. Ninguém lembra o que ele alimentava. Uns dizem que alimentava sonhos. Outros, que simplesmente girava, porque podia."
+  },
+  {
+   "type": "text",
+   "title": "O Povo-Engrenagem",
+   "text": "$(br)Nos cantos tranquilos do mundo, há quem diga ter conhecido o Povo-Engrenagem: pequenos seres de cobre e curiosidade. Não são máquinas, nem bem pessoas. Consertam esteiras quebradas, assobiam nas chaminés e somem se você agradece. Gearsprocket jurava que o ajudaram a construir seu primeiro rolamento."
+  },
+  {
+   "type": "text",
+   "title": "Sobre a Super Cola",
+   "text": "$(br)T.M. Gearsprocket escreveu certa vez: 'A Super Cola é menos um adesivo e mais uma promessa. A promessa de que um bloco sempre ficará com o outro, não importa o quanto girem.' A anotação vinha com o desenho de duas ovelhas amarradas a uma plataforma giratória. A legenda dizia 'NÃO REPETIR'."
+  },
+  {
+   "type": "text",
+   "title": "Por Que Construímos",
+   "text": "$(br)Não construímos para dominar. Construímos para fazer chá sem levantar. Construímos para que o trigo se colha sozinho e nossas costas não doam. Construímos para ouvir o zumbido tranquilo do propósito na névoa da manhã. Isso basta. Isso é tudo."
+  },
+  {
+   "type": "text",
+   "title": "No Giro",
+   "text": "$(br)Construir é lembrar. Girar a engrenagem é honrar o Giro. E enquanto houver mãos para colocar um eixo e corações para se perguntar por que ele roda, o mundo nunca estará de fato parado."
+  }
+ ]
+}

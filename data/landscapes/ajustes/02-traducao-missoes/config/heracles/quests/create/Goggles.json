@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Cogwheel"
+ ],
+ "tasks": {
+  "goggles": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:goggles"
+  }
+ },
+ "rewards": {
+  "andesite_alloy": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:andesite_alloy",
+    "count": 4
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Veja o que suas máquinas veem"
+  },
+  "description": [
+   "Use os /e/Óculos de Engenheiro/e/ para ver capacidade de estresse, uso de estresse, velocidade e conteúdo de fluidos ao olhar para blocos do Create.",
+   "",
+   "Se uma máquina parou, os óculos geralmente mostram o motivo."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -200,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:goggles",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Óculos de Engenheiro"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

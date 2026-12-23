@@ -1,0 +1,9 @@
+{
+ "key.trashslot.toggle_lock": "Travar/Destravar TrashSlot",
+ "trashslot.hint.toggleOn": "Pressione %s para ativar o espaço de lixo nesta tela!",
+ "trashslot.hint.toggledOff": "Você desativou o espaço de lixo! Pressione %s para reativar.",
+ "trashslot.hint.deletedWhileHidden": "Item jogado no lixo!",
+ "trashslot.hint.deletionDenied": "Este item não pode ir para o lixo!",
+ "trashslot.hint.locked": "Espaço de lixo travado. Pressione %s para destravar.",
+ "trashslot.hint.unlocked": "Espaço de lixo destravado. Pressione %s para travar."
+}

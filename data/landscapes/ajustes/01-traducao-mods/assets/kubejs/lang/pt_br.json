@@ -1,0 +1,8 @@
+{
+ "item.kubejs.molten_calorite_bucket": "Balde de Calorite Derretida",
+ "item.kubejs.molten_ostrum_bucket": "Balde de Ostrum Derretido",
+ "item.kubejs.molten_desh_bucket": "Balde de Desh Derretido",
+ "fluid.kubejs.molten_calorite": "Calorite Derretida",
+ "fluid.kubejs.molten_ostrum": "Ostrum Derretido",
+ "fluid.kubejs.molten_desh": "Desh Derretido"
+}

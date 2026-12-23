@@ -1,0 +1,76 @@
+{
+ "dependencies": [
+  "Windmill Bearing"
+ ],
+ "tasks": {
+  "sail": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:white_sail"
+  }
+ },
+ "rewards": {
+  "white_sail": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:white_sail",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Pás maiores, mais força"
+  },
+  "description": [
+   "Prenda /e/Velas/e/ aos blocos do rolamento de moinho. Você pode montá-las no formato que quiser.",
+   "",
+   "Quanto mais blocos de vela, mais estresse o moinho produz. Tinja-as para combinar com sua construção."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -280,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:white_sail",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Velas"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

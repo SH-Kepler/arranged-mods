@@ -1,0 +1,21 @@
+{
+ "name": "Estrela-do-mar",
+ "icon": "wildlife:starfish",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As estrelas-do-mar habitam todo tipo de oceano, desde os trópicos rasos e quentes até as profundezas polares.$(br2)A maioria é predadora generalista e come microalgas, esponjas, bivalves e outros animais pequenos.$(br2)Algumas espécies conseguem regenerar braços perdidos, mas isso pode levar de vários meses a vários anos."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/starfish.png"
+   ],
+   "title": "Estrela-do-mar",
+   "text": "$(br)Uma estrela-do-mar.",
+   "border": true
+  }
+ ]
+}

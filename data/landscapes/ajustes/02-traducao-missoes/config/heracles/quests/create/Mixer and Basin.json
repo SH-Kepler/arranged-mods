@@ -1,0 +1,82 @@
+{
+ "dependencies": [
+  "Mechanical Press"
+ ],
+ "tasks": {
+  "mixer": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:mechanical_mixer"
+  },
+  "basin": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "create:basin"
+  }
+ },
+ "rewards": {
+  "andesite_casing": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:andesite_casing",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Fabricação sem formato, automatizada"
+  },
+  "description": [
+   "Uma /e/Batedeira Mecânica/e/ sobre uma /e/Bacia/e/ cuida de receitas sem formato e com fluidos.",
+   "",
+   "Ela faz Liga de Andesito com apenas /e/1 andesito + 1 pepita/e/ e, com um Queimador de Blaze embaixo, libera receitas aquecidas como o /e/Latão/e/."
+  ],
+  "groups": {
+   "Create": {
+    "position": [
+     -120,
+     -40
+    ]
+   }
+  },
+  "icon": {
+   "item": "create:mechanical_mixer",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Batedeira e Bacia"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "dependencies": [
+  "Creative Motor"
+ ],
+ "tasks": {
+  "generator": {
+   "type": "heracles:item",
+   "item": "createaddition:creative_energy",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "createaddition:creative_energy",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "creative_fluid_tank": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:creative_fluid_tank",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 3500,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Energia infinita"
+  },
+  "description": [
+   "O bloco de /e/Energia Criativa/e/ do Crafts & Additions fornece um suprimento sem fim de FE.",
+   "",
+   "/6/Receita do Fabricador Mecânico/6/ /7/(grade 6x6)/7/",
+   "- 20 Sopros do Dragão",
+   "- 4 Alternadores",
+   "- 4 Acumuladores Modulares",
+   "- 2 Bobinas de Tesla",
+   "- 2 Estrelas do Nether",
+   "- 2 Corações das Profundezas",
+   "- 2 Tanques de Fluidos Criativos",
+   "",
+   "A recompensa te devolve um Tanque de Fluidos Criativo."
+  ],
+  "groups": {
+   "Itens Criativos": {
+    "position": [
+     0,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createaddition:creative_energy",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Gerador Criativo"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

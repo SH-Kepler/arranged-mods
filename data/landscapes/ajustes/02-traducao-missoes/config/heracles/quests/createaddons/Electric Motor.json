@@ -1,0 +1,129 @@
+{
+ "dependencies": [
+  "Rolling Mill"
+ ],
+ "tasks": {
+  "motor": {
+   "type": "heracles:item",
+   "item": "createaddition:electric_motor",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  },
+  "spool": {
+   "type": "heracles:item",
+   "item": "createaddition:copper_spool",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  },
+  "rod": {
+   "type": "heracles:item",
+   "item": "createaddition:iron_rod",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  },
+  "capactior": {
+   "type": "heracles:item",
+   "item": "createaddition:capacitor",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "gold_spool": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "createaddition:gold_spool",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 250,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Entra FE, sai rotação"
+  },
+  "description": [
+   "O /e/Motor Elétrico/e/ transforma Forge Energy em rotação. Ajuste a velocidade no painel de valores.",
+   "",
+   "Junte o motor e suas peças: um carretel de cobre, uma vareta de ferro e um capacitor."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -220,
+     -440
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createaddition:electric_motor",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Motor Elétrico"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

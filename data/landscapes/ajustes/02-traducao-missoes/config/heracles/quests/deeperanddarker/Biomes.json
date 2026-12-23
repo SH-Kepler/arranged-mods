@@ -1,0 +1,69 @@
+{
+ "dependencies": [
+  "Enter the Otherside"
+ ],
+ "tasks": {
+  "c": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Três biomas para explorar"
+  },
+  "description": [
+   "O Otherside tem /e/três biomas/e/. As missões à direita tratam de cada um.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Deeper and Darker": {
+    "position": [
+     -80,
+     -200
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "deeperdarker:sculk_stone",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Biomas do Otherside"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

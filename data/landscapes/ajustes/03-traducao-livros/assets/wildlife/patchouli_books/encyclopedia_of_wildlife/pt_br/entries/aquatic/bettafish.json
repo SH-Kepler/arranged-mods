@@ -1,0 +1,21 @@
+{
+ "name": "Peixe-betta",
+ "icon": "wildlife:raw_bettafish",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um peixe de água doce muito tolerante a pouco oxigênio e água de má qualidade. Esses peixes têm um órgão labiríntico único que permite respirar o ar da superfície quando necessário.$(br2)Embora sejam populares como animais de estimação, esses peixinhos são conhecidos por serem muito territoriais e não devem ser mantidos em pares no mesmo aquário."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/bettafish.png"
+   ],
+   "title": "Peixe-betta",
+   "text": "$(br)Um peixe-betta.",
+   "border": true
+  }
+ ]
+}

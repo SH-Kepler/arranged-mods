@@ -1,0 +1,14 @@
+{
+ "jei.tooltip.recipe.slot.options": "Segure %s para fixar esta dica e clique em um ingrediente para ver as receitas.",
+ "key.jei.recipeForward": "Próxima Receita",
+ "key.jei.pauseRecipeCycling": "Pausar Rotação de Ingredientes",
+ "key.jei.showBookmarkTooltipFeatures": "Mostrar Detalhes do Favorito",
+ "key.jei.quickMove": "Mover Item Fantasma Rapidamente",
+ "key.jei.shareToChat": "Compartilhar Item no Chat",
+ "gui.jei.search": "Filtro de Ingredientes",
+ "jei.message.missing.recipes.from.server": "Faltam receitas no JEI. Instale o JEI no servidor para sincronizar as receitas com o cliente.",
+ "jei.message.server.recipe.sync.error": "Este servidor enviou receitas ao JEI, mas nenhuma era utilizável. O JEI não consegue mostrar as receitas do servidor. Verifique a instalação do JEI, os pacotes de dados e os mods de receitas do servidor.",
+ "jei.message.server.recipe.sync.vanilla": "Este é um servidor vanilla. O JEI está mostrando as receitas padrão do seu cliente, que podem ser diferentes se o servidor usar pacotes de dados. Instale Forge, NeoForge ou Fabric no servidor, junto com o JEI, para mostrar corretamente as receitas dele.",
+ "jei.message.server.recipe.sync.unavailable": "Este servidor %s não fornece receitas ao JEI. O JEI está mostrando as receitas padrão do seu cliente, que podem ser diferentes no servidor.",
+ "jei.message.server.recipe.sync.jei.missing": "Este servidor %s não tem o JEI instalado. O JEI está mostrando as receitas padrão do seu cliente, que podem ser diferentes no servidor. Instale o JEI no servidor para mostrar corretamente as receitas dele."
+}

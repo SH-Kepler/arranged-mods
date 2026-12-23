@@ -1,0 +1,63 @@
+{
+ "dependencies": [
+  "Deco Chisel"
+ ],
+ "tasks": {
+  "read": {
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  },
+  "stone_bricks": {
+   "item": {
+    "id": "minecraft:stone_bricks",
+    "count": 64
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Algo para toda construção"
+  },
+  "description": [
+   "O Rechiseled tem famílias de variantes para a maioria dos blocos de construção vanilla: pedra, madeira, tijolos, vidro, blocos de metal e mais.",
+   "",
+   "Segure um bloco e procure-o no seu visualizador de receitas para ver as versões cinzeladas.",
+   "",
+   "/7/Faça qualquer bloco cinzelado e depois clique na marca de confirmação./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -60,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "minecraft:chiseled_stone_bricks",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Famílias de Blocos"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

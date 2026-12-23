@@ -1,0 +1,6 @@
+{
+ "libjf-config-ui-tiny.entry.json.read.fail.title": "Não foi possível ler",
+ "libjf-config-ui-tiny.entry.json.read.fail.description": "Não foi possível ler a entrada a partir de um texto. Edite a configuração manualmente",
+ "libjf-config-ui-tiny.entry.json.write.fail.title": "Não foi possível gravar",
+ "libjf-config-ui-tiny.entry.json.write.fail.description": "Não foi possível converter a entrada em texto. Edite a configuração manualmente"
+}

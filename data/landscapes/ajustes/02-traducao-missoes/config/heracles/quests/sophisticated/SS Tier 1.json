@@ -1,0 +1,66 @@
+{
+ "dependencies": [
+  "SS Chest"
+ ],
+ "tasks": {
+  "basic_to_iron_tier_upgrade": {
+   "type": "heracles:item",
+   "item": "sophisticatedstorage:basic_to_iron_tier_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "iron_ingot": {
+   "item": {
+    "id": "minecraft:iron_ingot",
+    "count": 16
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 150,
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Aprimore no lugar"
+  },
+  "description": [
+   "Clique com o botão direito com isto num bloco de armazenamento básico já colocado para aprimorá-lo para /e/Ferro/e/. O conteúdo continua dentro.",
+   "",
+   "Cada nível adiciona mais espaços e mais espaços de módulo.",
+   "",
+   "/7/Dica: alguns aprimoramentos de nível pulam vários níveis de uma vez. Veja no visualizador de receitas./7/"
+  ],
+  "groups": {
+   "Sophisticated": {
+    "position": [
+     160,
+     -140
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sophisticatedstorage:basic_to_iron_tier_upgrade",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Atualização de Nível Básico para Ferro"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "Inventory Connector"
+ ],
+ "tasks": {
+  "cable": {
+   "type": "heracles:item",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "item": "toms_storage:ts.inventory_cable"
+  }
+ },
+ "rewards": {
+  "brass_ingot": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:brass_ingot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 50,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Alcance mais longe"
+  },
+  "description": [
+   "Os /e/Cabos de Inventário/e/ conectam à rede os inventários que estão longe do conector."
+  ],
+  "groups": {
+   "Armazenamento Melhorado": {
+    "position": [
+     100,
+     -180
+    ]
+   }
+  },
+  "icon": {
+   "item": "toms_storage:ts.inventory_cable",
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Cabo de Inventário"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": false
+ }
+}

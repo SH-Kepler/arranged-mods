@@ -1,0 +1,64 @@
+{
+ "dependencies": [
+  "Deco Beautify"
+ ],
+ "tasks": {
+  "item": {
+   "type": "heracles:item",
+   "item": "beautify:hanging_pot",
+   "amount": 1,
+   "collection": "AUTOMATIC"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "poppy": {
+   "item": {
+    "id": "minecraft:poppy",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Verde vindo de cima"
+  },
+  "description": [
+   "Os /e/Vasos Pendurados/e/ guardam plantas e ficam pendurados no teto ou em uma /e/corda/e/. A corda também pode ser escalada.",
+   "",
+   "/7/Fabrique um Vaso Pendurado para concluir esta missão./7/"
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -100,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "beautify:hanging_pot",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Vasos Pendurados e Corda"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

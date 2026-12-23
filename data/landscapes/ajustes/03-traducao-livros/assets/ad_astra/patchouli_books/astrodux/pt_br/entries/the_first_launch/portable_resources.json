@@ -1,0 +1,29 @@
+{
+ "name": "Recursos Portáteis",
+ "icon": "ad_astra:gas_tank",
+ "sortnum": 6,
+ "category": "ad_astra:the_first_launch",
+ "pages": [
+  {
+   "type": "patchouli:spotlight",
+   "title": "Tanques de Gás",
+   "item": "ad_astra:gas_tank",
+   "text": "Os tanques de oxigênio permitem armazenar oxigênio de forma prática e portátil. Apesar do nome, eles podem armazenar qualquer fluido. Segurar o botão direito distribui o oxigênio pelos itens do seu inventário, com preferência para a armadura."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "ad_astra:gas_tank",
+   "recipe2": "ad_astra:large_gas_tank"
+  },
+  {
+   "type": "patchouli:spotlight",
+   "title": "Capacitor Etriônico",
+   "item": "ad_astra:etrionic_capacitor",
+   "text": "O Capacitor Etriônico é um item semelhante a uma bateria para armazenar energia de forma portátil. Ele pode ser colocado no espaço de energia das máquinas para alimentá-las e, como os tanques de gás, pode ser distribuído pelo seu inventário segurando o botão direito. Ele tem dois modos: Sequencial e Rodízio. O Sequencial distribui a energia item por item, enquanto o Rodízio distribui a energia de forma uniforme. O modo pode ser alterado clicando com o botão direito enquanto você se agacha."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "ad_astra:etrionic_capacitor"
+  }
+ ]
+}

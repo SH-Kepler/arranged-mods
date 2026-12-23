@@ -1,0 +1,51 @@
+{
+ "name": "Sal",
+ "icon": "hexalia:salt",
+ "category": "hexalia:resources",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "text",
+   "title": "Sal",
+   "text": "O sal é um material fundamental em Hexalia, unindo a fabricação prática e os rituais. Em geral vem do crescimento natural e é refinado para uso mágico."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:salt",
+   "title": "Como Obter Sal",
+   "anchor": "obtaining",
+   "text": "O sal é obtido principalmente processando o $(l:hexalia:resources/crops#saltsprout)Broto de Sal$(/l) com um $(l:hexalia:core_mechanics/mortar_and_pestle)Pilão$(/l)."
+  },
+  {
+   "type": "text",
+   "title": "Uso em Rituais",
+   "anchor": "rituals",
+   "text": "O sal tem papel central no $(l:hexalia:core_mechanics/natures_ritual)Ritual da Natureza$(/l). Muitas vezes é exigido nas oferendas, sendo a base de muitas transformações e processos."
+  },
+  {
+   "type": "text",
+   "title": "Sobre Substitutos",
+   "anchor": "tags",
+   "text": "O sal é flexível. Qualquer item das tags comuns de sal pode ser usado no lugar dele na fabricação ou nas oferendas, o que permite compatibilidade com outras fontes."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:salt_block",
+   "title": "Bloco de Sal",
+   "anchor": "salt_block",
+   "text": "O sal compactado pode virar blocos, para facilitar o armazenamento e o transporte em grandes quantidades."
+  },
+  {
+   "type": "spotlight",
+   "item": "hexalia:salt_lamp",
+   "title": "Lâmpada de Sal",
+   "anchor": "salt_lamp",
+   "text": "Uma fonte de luz feita de sal. Emite um brilho quente e pode ser colocada livremente, inclusive pendurada."
+  },
+  {
+   "type": "text",
+   "title": "Sobre Purificação",
+   "text": "O sal também é usado em transformações simples, como refinar materiais que seriam inúteis em algo mais prático."
+  }
+ ]
+}

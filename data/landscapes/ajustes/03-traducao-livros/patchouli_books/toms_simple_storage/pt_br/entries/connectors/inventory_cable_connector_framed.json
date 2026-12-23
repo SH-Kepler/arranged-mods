@@ -1,0 +1,12 @@
+{
+ "name": "Conector de Cabo de Inventário Emoldurado",
+ "icon": "toms_storage:ts.inventory_cable_connector_framed",
+ "category": "patchouli:connectors",
+ "pages": [
+  "The framed inventory cable connector connects the inventory to the inventory network, or gives it access to the network, plus can be painted. Required to connect cables to the $(l:terminals)terminals/$. Additionally requires the $(l:patchouli:connectors/inventory_cable_connector)inventory cable connector/$ in its recipe.",
+  {
+   "type": "patchouli:crafting",
+   "recipe": "toms_storage:inventory_cable_connector_framed"
+  }
+ ]
+}

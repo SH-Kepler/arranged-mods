@@ -1,0 +1,21 @@
+{
+ "name": "Aranha",
+ "icon": "wildlife:spider",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um artrópode que respira ar, com oito patas, presas venenosas e fiandeiras que soltam seda.$(br2)A maioria detecta presas sentindo vibrações, mas algumas espécies caçadoras ativas têm visão apurada."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/spider.png"
+   ],
+   "title": "Aranha",
+   "text": "$(br)Uma pequena aranha.",
+   "border": true
+  }
+ ]
+}

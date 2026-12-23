@@ -1,0 +1,73 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 100,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Eletricidade ao estilo Create"
+  },
+  "description": [
+   "O /6/Create: New Age/6/ adiciona eletricidade no estilo Create:",
+   "• /e/Bobinas de gerador/e/ transformam rotação em energia",
+   "• /e/Fios/e/ a levam pela sua base",
+   "• /e/Energizadores/e/ carregam materiais",
+   "• /e/Motores/e/ transformam a energia de volta em rotação",
+   "",
+   "Mais tarde você vai encontrar calor solar e /c/reatores nucleares/c/ para mover as caldeiras do Create.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -300,
+     -160
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:generator_coil",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/octagons.png",
+  "title": {
+   "text": "Create: New Age"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

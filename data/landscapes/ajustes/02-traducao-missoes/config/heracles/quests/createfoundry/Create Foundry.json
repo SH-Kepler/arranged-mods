@@ -1,0 +1,88 @@
+{
+ "dependencies": [
+  "Blaze Cake"
+ ],
+ "tasks": {
+  "start": {
+   "type": "heracles:check",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "blaze_cake": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:blaze_cake",
+    "count": 2
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 200,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Onde os sonhos derretidos se realizam"
+  },
+  "description": [
+   "Boas-vindas ao /6/Create Foundry/6/!",
+   "",
+   "Com um misturador /c/superaquecido/c/, você pode derreter minérios e materiais em fluidos derretidos. Eles podem ser fundidos de volta em blocos e barras, muitas vezes rendendo mais do que você colocou, ou misturados em ligas de novos materiais.",
+   "",
+   "Combine com um minerador automático e você processa minérios brutos direto em materiais prontos.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Create Foundry": {
+    "position": [
+     0,
+     0
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createfoundry:molten_copper_bucket",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/gears.png",
+  "title": {
+   "text": "Create Foundry"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

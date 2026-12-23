@@ -1,0 +1,175 @@
+{
+ "dependencies": [
+  "World Shaper"
+ ],
+ "tasks": {
+  "2": {
+   "type": "heracles:item",
+   "item": "createaddition:creative_energy",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "createaddition:creative_energy",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "item": {
+   "type": "heracles:item",
+   "item": "create:handheld_worldshaper",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create:handheld_worldshaper",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "4": {
+   "type": "heracles:item",
+   "item": "create:creative_blaze_cake",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create:creative_blaze_cake",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "5": {
+   "type": "heracles:item",
+   "item": "create:creative_crate",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create:creative_crate",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "6": {
+   "type": "heracles:item",
+   "item": "create:creative_fluid_tank",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create:creative_fluid_tank",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "7": {
+   "type": "heracles:item",
+   "item": "create:creative_motor",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "create:creative_motor",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  },
+  "item 1": {
+   "type": "heracles:item",
+   "item": "extended_drawers:creative_upgrade",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "extended_drawers:creative_upgrade",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "trophy_block": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "genesis:trophy_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 10000,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Você venceu o Landscapes Reimagined Genesis"
+  },
+  "description": [
+   "/6/Parabéns!/6/ Segure todos os itens Criativos ao mesmo tempo para terminar o /6/Landscapes Reimagined Genesis/6/.",
+   "",
+   "Como recompensa, você ganha um /e/troféu/e/ especial. Entre no nosso Discord e poste uma captura de tela sua com o troféu!",
+   "",
+   "/c/O troféu só pode ser quebrado com uma picareta,/c/ então tome cuidado para não perdê-lo.",
+   "",
+   "A seguir, experimente a continuação: /6/Landscapes Reimagined Forge Frontier/6/, disponível no Modrinth."
+  ],
+  "groups": {
+   "Itens Criativos": {
+    "position": [
+     120,
+     -20
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "genesis:trophy_block",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/hexagons.png",
+  "title": {
+   "text": "Pack Concluído!"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": true,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

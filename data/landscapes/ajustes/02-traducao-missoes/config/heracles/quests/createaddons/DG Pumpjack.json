@@ -1,0 +1,74 @@
+{
+ "dependencies": [
+  "DG Oil Scanner"
+ ],
+ "tasks": {
+  "pumpjack_crank": {
+   "type": "heracles:item",
+   "item": "createdieselgenerators:pumpjack_crank",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 400,
+   "type": "heracles:xp"
+  },
+  "fluid_pipe": {
+   "item": {
+    "id": "create:fluid_pipe",
+    "count": 16
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Bombeie petróleo bruto"
+  },
+  "description": [
+   "Monte uma /e/Bomba de Petróleo/e/ sobre um chunk com petróleo, com rolamento, manivela e cabeça, e dê rotação a ela para bombear /e/petróleo bruto/e/.",
+   "",
+   "/7/Dica: segure W sobre qualquer item do Create para abrir a cena de Ponderar dele./7/",
+   "",
+   "/7/Fabrique-a para completar esta missão./7/"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     140,
+     -320
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "createdieselgenerators:pumpjack_crank",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Bomba de Petróleo"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "dependencies": [],
+ "tasks": {
+  "read": {
+   "type": "heracles:check"
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 50,
+   "type": "heracles:xp"
+  },
+  "flower_pot": {
+   "item": {
+    "id": "minecraft:flower_pot",
+    "count": 4
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Decorações aconchegantes"
+  },
+  "description": [
+   "O /6/Beautify/6/ adiciona decorações aconchegantes: plantas penduradas, persianas, porta-retratos, pilhas de livros e muitas luzes.",
+   "",
+   "A maioria dos blocos tem pequenos recursos extras. Por exemplo, a farinha de osso pode duplicar certas plantas em vaso.",
+   "",
+   "Clique na marca de seleção para começar."
+  ],
+  "groups": {
+   "Decoração": {
+    "position": [
+     -140,
+     80
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "beautify:botanist_workbench",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Beautify"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "dependencies": [
+  "Travel's Backpacks"
+ ],
+ "tasks": {
+  "white_sleeping_bag": {
+   "type": "heracles:item",
+   "item": "travelersbackpack:white_sleeping_bag",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 100,
+   "type": "heracles:xp"
+  },
+  "white_wool": {
+   "item": {
+    "id": "minecraft:white_wool",
+    "count": 8
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Durma em qualquer lugar"
+  },
+  "description": [
+   "Um /e/Saco de Dormir/e/ permite dormir na estrada. Existem sacos de dormir nas 16 cores.",
+   "",
+   "/7/Fabrique um branco para completar esta missão./7/"
+  ],
+  "groups": {
+   "Mochilas do Viajante": {
+    "position": [
+     -400,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "travelersbackpack:white_sleeping_bag",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Saco de Dormir"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": false,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}

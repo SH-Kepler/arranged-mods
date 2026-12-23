@@ -1,0 +1,89 @@
+{
+ "dependencies": [
+  "Create Slice & Dice"
+ ],
+ "tasks": {
+  "sprinkler": {
+   "type": "heracles:item",
+   "item": "sliceanddice:sprinkler",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "fluid_pipe": {
+   "title": "",
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "item": {
+    "id": "create:fluid_pipe",
+    "count": 8
+   },
+   "type": "heracles:item"
+  },
+  "xp": {
+   "icon": {
+    "item": {
+     "id": "minecraft:air",
+     "count": 0
+    },
+    "type": "heracles:item"
+   },
+   "xptype": "POINTS",
+   "amount": 150,
+   "title": "",
+   "type": "heracles:xp"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "text": "Água, lava, poções..."
+  },
+  "description": [
+   "Canalize um fluido para um /e/Aspersor/e/ e ele o espalha por uma pequena área abaixo:",
+   "• /3/Água/3/: deixa a área molhada, como se estivesse chovendo",
+   "• /c/Lava/c/: causa um leve dano de fogo",
+   "• /e/Poções/e/: aplicam o efeito por pouco tempo",
+   "• /a/Fertilizante Líquido/a/: funciona como farinha de osso"
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     140,
+     120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "sliceanddice:sprinkler",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "text": "Aspersor"
+  }
+ },
+ "settings": {
+  "unlockNotification": false,
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "individual_progress": false,
+  "hidden": "LOCKED"
+ }
+}

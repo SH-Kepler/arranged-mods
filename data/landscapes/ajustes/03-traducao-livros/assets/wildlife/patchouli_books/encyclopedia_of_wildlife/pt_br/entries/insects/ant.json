@@ -1,0 +1,21 @@
+{
+ "name": "Formiga",
+ "icon": "wildlife:ant",
+ "category": "wildlife:insects",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "As formigas formam colônias que vão de algumas dezenas de indivíduos a colônias altamente organizadas com milhões.$(br2)Elas prosperam na maioria dos ecossistemas."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/ant.png"
+   ],
+   "title": "Formiga",
+   "text": "$(br)Uma formiga.",
+   "border": true
+  }
+ ]
+}

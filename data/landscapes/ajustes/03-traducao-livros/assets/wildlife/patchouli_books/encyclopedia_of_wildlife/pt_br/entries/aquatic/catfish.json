@@ -1,0 +1,21 @@
+{
+ "name": "Bagre",
+ "icon": "wildlife:raw_catfish",
+ "category": "wildlife:aquatic_creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Um peixe que se alimenta no fundo, conhecido pelos barbilhões que lembram bigodes de gato.$(br2)Os bagres não têm escamas, mas têm quimiorreceptores pelo corpo todo, que permitem \"sentir o gosto\" do que tocam e \"cheirar\" substâncias presentes na água.$(br2)Muitas espécies têm ferrões nas nadadeiras dorsais, usados para se defender de agressores."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "wildlife:textures/gui/entries/illustrations/catfish.png"
+   ],
+   "title": "Bagre",
+   "text": "$(br)Um bagre.",
+   "border": true
+  }
+ ]
+}

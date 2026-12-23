@@ -1,0 +1,20 @@
+{
+ "chat.fallingtree.break_tree_too_small": "Esta árvore é pequena demais e não será quebrada pelo mod",
+ "chat.fallingtree.break_tree_too_big": "Esta árvore é grande demais e não pode ser quebrada de uma vez (tamanho máx.: %d)",
+ "chat.fallingtree.search_aborted": "Detecção de árvore interrompida, motivo: ",
+ "chat.fallingtree.search_aborted.adjacent": "Encontrado o bloco %s, que não é permitido nos blocos adjacentes.",
+ "chat.fallingtree.force_tool_usage": "O uso de ferramenta é obrigatório, mas você não usou uma ferramenta válida.",
+ "chat.fallingtree.veinminer_incompatibility": "FallingTree: o VeinMiner está presente e isso pode causar incompatibilidades. Recomenda-se rodar o comando: /veinminer groups remove Wood",
+ "enchantment.fallingtree.chopper": "Lenhador",
+ "enchantment.fallingtree.chopper.desc": "Permite que a ferramenta encantada derrube árvores de uma vez com o modo padrão",
+ "enchantment.fallingtree.chopper_instantaneous": "Lenhador (instantâneo)",
+ "enchantment.fallingtree.chopper_instantaneous.desc": "Permite que a ferramenta encantada derrube árvores de uma vez com o modo instantâneo",
+ "enchantment.fallingtree.chopper_fall_block": "Lenhador (cair bloco)",
+ "enchantment.fallingtree.chopper_fall_block.desc": "Permite que a ferramenta encantada derrube árvores de uma vez com o modo de queda de blocos",
+ "enchantment.fallingtree.chopper_fall_all_block": "Lenhador (cair todos os blocos)",
+ "enchantment.fallingtree.chopper_fall_all_block.desc": "Permite que a ferramenta encantada derrube árvores de uma vez com o modo de queda de todos os blocos",
+ "enchantment.fallingtree.chopper_fall_item": "Lenhador (cair item)",
+ "enchantment.fallingtree.chopper_fall_item.desc": "Permite que a ferramenta encantada derrube árvores de uma vez com o modo de queda de itens",
+ "enchantment.fallingtree.chopper_shift_down": "Lenhador (agachando)",
+ "enchantment.fallingtree.chopper_shift_down.desc": "Permite que a ferramenta encantada derrube árvores de uma vez com o modo agachado"
+}

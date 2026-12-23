@@ -1,0 +1,71 @@
+{
+ "dependencies": [
+  "NA Wiring"
+ ],
+ "tasks": {
+  "basic": {
+   "type": "heracles:item",
+   "item": "create_new_age:basic_energiser",
+   "amount": 1,
+   "collection": "AUTOMATIC",
+   "icon": {
+    "item": {
+     "id": "create_new_age:basic_energiser",
+     "count": 1
+    },
+    "type": "heracles:item"
+   }
+  }
+ },
+ "rewards": {
+  "xp": {
+   "xptype": "POINTS",
+   "amount": 200,
+   "type": "heracles:xp"
+  },
+  "magnetite_block": {
+   "item": {
+    "id": "create_new_age:magnetite_block",
+    "count": 2
+   },
+   "type": "heracles:item"
+  }
+ },
+ "display": {
+  "subtitle": {
+   "translate": "Carga de nível 1"
+  },
+  "description": [
+   "O /e/Energizador Básico/e/ precisa de rotação e de eletricidade. Ele carrega os itens colocados embaixo dele.",
+   "",
+   "Este nível faz /e/Ferro Sobrecarregado/e/ e /e/Folhas de Ferro Sobrecarregadas/e/."
+  ],
+  "groups": {
+   "Complementos do Create": {
+    "position": [
+     -260,
+     -120
+    ]
+   }
+  },
+  "icon": {
+   "item": {
+    "id": "create_new_age:basic_energiser",
+    "count": 1
+   },
+   "type": "heracles:item"
+  },
+  "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+  "title": {
+   "translate": "Energizador Básico"
+  }
+ },
+ "settings": {
+  "showDependencyArrow": true,
+  "repeatable": false,
+  "autoClaimRewards": false,
+  "individual_progress": false,
+  "hidden": "LOCKED",
+  "unlockNotification": false
+ }
+}
